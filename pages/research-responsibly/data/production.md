@@ -220,7 +220,7 @@ Every translation was checked automatically: whether every scan was translated, 
 
 Annotations were not carried over to the translations.
 
-The translations have not been checked by people. The project compared a sample with published translations made by historians; see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#translation). Details are in the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#machine-translation).
+The translations have not been checked by people. Their fluent English can sound more certain than the transcription allows, and can hide passages the model could not make sense of. The project compared a sample with published translations made by historians; see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#translation). Details are in the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#machine-translation).
 
 ## 8. Publishing the results
 
