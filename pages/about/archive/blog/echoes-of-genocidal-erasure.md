@@ -19,8 +19,7 @@ featured: false
 hero:
   src: "/assets/images/about/archive/blog/echoes-of-genocidal-erasure/NG-1985-7-2-15-slaafgemaakte-kok.jpg"
   alt: "Detail from a drawing of a woman cooking in the background."
-  caption: "A woman cooking in a European house in Batavia, likely an enslaved person.
-Detail from the sketchbook of Jan Brandes, dl. 2 (1808), p. 23."
+  caption: "A woman cooking in a European house in Batavia, likely an enslaved person. Detail from the sketchbook of Jan Brandes, dl. 2 (1808), p. 23."
   credit: ""
   source: "https://globalise.huygens.knaw.nl/wp-content/uploads/2025/12/NG-1985-7-2-15-slaafgemaakte-kok.jpg"
   licence: ""
