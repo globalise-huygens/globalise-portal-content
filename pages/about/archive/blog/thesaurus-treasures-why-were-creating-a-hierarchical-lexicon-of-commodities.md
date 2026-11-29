@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/"
   date: "2024-02-15"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 15 February 2024 ([original URL](https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Thesaurus Treasures: Why We’re Creating a Hierarchical Lexicon of Commodities
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 15 February 2024 ([original URL](https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Kay Pepping is a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
 

@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/"
   date: "2024-04-02"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 2 April 2024 ([original URL](https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Unearthing Insights at the GLOBALISE Commodity Data Sprint
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 2 April 2024 ([original URL](https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Kay Pepping is a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
 

@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/"
   date: "2023-04-05"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 April 2023 ([original URL](https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Textile Taxonomies – GLOBALISE’s efforts in defining traded textiles in the Indian Ocean Region
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 5 April 2023 ([original URL](https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Henrike Vellinga was a student assistant and junior researcher in the historical contextualisation team of the Globalise project from June 2022 to August 2024.
 

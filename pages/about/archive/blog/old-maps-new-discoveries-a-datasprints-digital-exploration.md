@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/"
   date: "2023-11-06"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 6 November 2023 ([original URL](https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Old Maps, New Discoveries: A Datasprint’s Digital Exploration
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 6 November 2023 ([original URL](https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Leon van Wissen leads the semantic contextualisation team of the Globalise project and is based at the University of Amsterdam.
 

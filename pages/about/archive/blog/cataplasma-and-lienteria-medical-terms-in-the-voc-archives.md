@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/"
   date: "2026-03-27"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 27 March 2026 ([original URL](https://globalise.huygens.knaw.nl/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Cataplasma and Lienteria: Medical Terms in the VOC Archives
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 27 March 2026 ([original URL](https://globalise.huygens.knaw.nl/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Linda Robertus, a public health physician and Research Master's student in Historical Studies at Radboud University, Nijmegen, interned with the Globalise project from September 2025 to January 2026.
 

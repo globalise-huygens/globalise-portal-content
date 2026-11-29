@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/"
   date: "2024-01-29"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 January 2024 ([original URL](https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # An interactive design collaboration with the University of Utrecht
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 29 January 2024 ([original URL](https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Arno Bosse was team lead for digital infrastructure in the Globalise project from January 2022 to September 2025.
 

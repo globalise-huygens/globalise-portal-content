@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/"
   date: "2025-11-05"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 November 2025 ([original URL](https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Guide to finding places in the GLOBALISE corpus of VOC documents
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 5 November 2025 ([original URL](https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Nikhil Bellarykar is an external contributor to the Globalise project who helps to create the places dataset; no further biographical information was given on the former project website.
 

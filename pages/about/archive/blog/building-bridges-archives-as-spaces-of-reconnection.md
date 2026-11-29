@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/"
   date: "2026-04-09"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 9 April 2026 ([original URL](https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Building Bridges: Archives as Spaces of Reconnection
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 9 April 2026 ([original URL](https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Tara Huveneers was an intern with the Globalise project from September 2025 to March 2026, as part of the Master's programme in Archival and Information Studies at the University of Amsterdam.
 

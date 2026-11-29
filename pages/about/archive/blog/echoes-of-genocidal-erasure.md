@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/"
   date: "2025-12-19"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 19 December 2025 ([original URL](https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Echoes of genocidal erasure: a reflection on historical ‘voices’ and digital infrastructure for colonial archives
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 19 December 2025 ([original URL](https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Matthias van Rossum, project leader of Globalise, is Senior Researcher at the International Institute of Social History in Amsterdam and Professor of Global Histories of Labour and Colonialism at Radboud University, Nijmegen.
 

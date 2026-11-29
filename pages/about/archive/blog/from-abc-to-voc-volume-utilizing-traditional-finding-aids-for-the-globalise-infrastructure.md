@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/"
   date: "2024-06-20"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 20 June 2024 ([original URL](https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # From ABC to VOC Volume: Utilizing Traditional Finding Aids for the GLOBALISE Infrastructure
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 20 June 2024 ([original URL](https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Renate Smit was an intern and student assistant in the historical contextualisation team of the Globalise project from September 2023 to August 2025.
 

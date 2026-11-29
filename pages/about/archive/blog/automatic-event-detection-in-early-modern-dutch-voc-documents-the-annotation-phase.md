@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/"
   date: "2022-10-04"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 4 October 2022 ([original URL](https://globalise.huygens.knaw.nl/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Automatic Event Detection in Early Modern Dutch (VOC) documents: the Annotation Phase
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 4 October 2022 ([original URL](https://globalise.huygens.knaw.nl/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Stella Verkijk is a natural language processing developer in the semantic contextualisation team of the Globalise project, based at VU University Amsterdam.
 

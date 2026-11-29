@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/"
   date: "2023-03-01"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 March 2023 ([original URL](https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Aligning GLOBALISE with Researchers’ Needs
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 1 March 2023 ([original URL](https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Merve Tosun was coordinator of user interaction and outreach in the Globalise project from January 2022 to January 2024.
 

@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/towards-creating-meaningful-infrastructures-for-colonial-archives/"
   date: "2025-03-04"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 4 March 2025 ([original URL](https://globalise.huygens.knaw.nl/towards-creating-meaningful-infrastructures-for-colonial-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Towards Creating Meaningful Infrastructures for Colonial Archives
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 4 March 2025 ([original URL](https://globalise.huygens.knaw.nl/towards-creating-meaningful-infrastructures-for-colonial-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Renate Smit was an intern and student assistant in the historical contextualisation team of the Globalise project from September 2023 to August 2025.
 

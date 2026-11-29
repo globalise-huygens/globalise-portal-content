@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/"
   date: "2024-10-25"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 25 October 2024 ([original URL](https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Closeness at a Distance? The Port Town Paradox
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 25 October 2024 ([original URL](https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Marc Widmer, a graduate in Global History from the Free University of Berlin and the Humboldt University of Berlin, interned with the Globalise project in September 2023 and helped to create the dataset on places.
 

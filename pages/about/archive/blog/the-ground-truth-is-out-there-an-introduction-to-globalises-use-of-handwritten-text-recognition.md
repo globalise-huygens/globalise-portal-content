@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/"
   date: "2022-12-13"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 13 December 2022 ([original URL](https://globalise.huygens.knaw.nl/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # The (Ground) Truth is out there: an introduction to GLOBALISE’s use of Handwritten Text Recognition
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 13 December 2022 ([original URL](https://globalise.huygens.knaw.nl/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the authors:** Maartje Hids was a research assistant in the historical contextualisation team of the Globalise project from February 2022 to January 2023; Kay Pepping is a junior researcher in the same team at the Huygens Institute.
 

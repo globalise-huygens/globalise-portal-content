@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/from-acts-of-resistance-and-feminist-theory-to-tortoiseshell-trade-and-17th-century-currency-not-everything-i-learnt-at-the-globalise-conference/"
   date: "2026-04-16"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 16 April 2026 ([original URL](https://globalise.huygens.knaw.nl/from-acts-of-resistance-and-feminist-theory-to-tortoiseshell-trade-and-17th-century-currency-not-everything-i-learnt-at-the-globalise-conference/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # From acts of resistance and feminist theory to tortoiseshell trade and 17th-century currency – (not) everything I learnt at the GLOBALISE conference
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 16 April 2026 ([original URL](https://globalise.huygens.knaw.nl/from-acts-of-resistance-and-feminist-theory-to-tortoiseshell-trade-and-17th-century-currency-not-everything-i-learnt-at-the-globalise-conference/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Lina de Swaaf was an intern in the project management and user interaction team of the Globalise project from January to March 2026.
 

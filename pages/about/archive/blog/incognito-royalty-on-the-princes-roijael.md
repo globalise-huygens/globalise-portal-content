@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/"
   date: "2025-05-29"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 May 2025 ([original URL](https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Incognito Royalty on the Princes Roijael
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 29 May 2025 ([original URL](https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Ann Heylen, a guest researcher with the Globalise project, is a professor at National Taiwan Normal University (NTNU) in Taipei, where she directs the International Taiwan Studies Center.
 

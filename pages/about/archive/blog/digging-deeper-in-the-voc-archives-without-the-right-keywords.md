@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/"
   date: "2026-02-04"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 4 February 2026 ([original URL](https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Digging deeper in the VOC archives, without the right keywords
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 4 February 2026 ([original URL](https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Arlette Verdonk was an intern in the project management and user interaction team of the Globalise project from September 2025 to January 2026.
 

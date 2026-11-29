@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/"
   date: "2026-04-21"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 21 April 2026 ([original URL](https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Documenting the Indonesian princely states
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 21 April 2026 ([original URL](https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Hans Hägerdal, a member of the Globalise advisory board, is Professor in History at Linnaeus University, Sweden, and has published widely on colonial encounters in Southeast Asia, the history of slavery and early European–Asian diplomacy.
 

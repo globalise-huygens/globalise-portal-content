@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/"
   date: "2022-06-30"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 June 2022 ([original URL](https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Rediscovering Early Modern Polities: First Thoughts on Dataset Creation
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 30 June 2022 ([original URL](https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Manjusha Kuruppath leads the historical contextualisation team of the Globalise project at the Huygens Institute.
 

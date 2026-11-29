@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/"
   date: "2025-08-01"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 August 2025 ([original URL](https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # A Gazetteer for the Dutch East India Company Archives: The GLOBALISE Places Dataset
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 1 August 2025 ([original URL](https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Dung Pham is a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
 

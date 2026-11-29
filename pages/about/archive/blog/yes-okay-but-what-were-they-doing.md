@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/"
   date: "2025-04-07"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 ([original URL](https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Yes okay – but what were they doing?
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 ([original URL](https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Stella Verkijk is a natural language processing developer in the semantic contextualisation team of the Globalise project, based at VU University Amsterdam.
 

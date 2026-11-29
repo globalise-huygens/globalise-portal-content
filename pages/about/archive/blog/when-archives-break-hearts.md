@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/when-archives-break-hearts/"
   date: "2025-08-08"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 8 August 2025 ([original URL](https://globalise.huygens.knaw.nl/when-archives-break-hearts/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # When Archives Break Hearts
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 8 August 2025 ([original URL](https://globalise.huygens.knaw.nl/when-archives-break-hearts/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Asawari Luthra, trained as a historian and anthropologist, was a guest researcher with the Globalise project from June 2024 to May 2025.
 

@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/"
   date: "2025-12-30"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 ([original URL](https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Looking Back and Ahead: Access and Research in a Changing Archive
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 ([original URL](https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Tara Huveneers was an intern with the Globalise project from September 2025 to March 2026, as part of the Master's programme in Archival and Information Studies at the University of Amsterdam.
 

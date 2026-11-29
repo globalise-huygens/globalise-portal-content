@@ -1,5 +1,5 @@
 ---
-title: "GLOBALISE Ethics Policy"
+title: "Globalise Ethics Policy"
 subtitle: ""
 summary: "The ethics policy of the Globalise project (version 2.0, 2025), archived from the Globalise documentation website."
 type: "archived-post"
@@ -13,6 +13,7 @@ dateUpdated: "2026-11-13"
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/ethics/policy/"
   date: "2025-02-19"
+  note: "**Archived document.** This policy was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at [docs.globalise.huygens.knaw.nl/ethics/policy/](https://docs.globalise.huygens.knaw.nl/ethics/policy/) (version 2.0, dated 19 February 2025; last revised in the documentation repository on 12 March 2025). It is reproduced here without changes to the text. For a summary, and for what became of the policy in practice, see [Ethics policy](/pages/research-responsibly/ethics/policy.md)."
 
 featured: false
 
@@ -27,11 +28,9 @@ hero:
 related: ["archive", "ethics-policy"]
 ---
 
-# GLOBALISE Ethics Policy
+# Globalise Ethics Policy
 
-> **Archived document.** This policy was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at [docs.globalise.huygens.knaw.nl/ethics/policy/](https://docs.globalise.huygens.knaw.nl/ethics/policy/) (version 2.0, dated 19 February 2025; last revised in the documentation repository on 12 March 2025). It is reproduced here without changes to the text. Like all content of the documentation website, it is available under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence. Section IV of the policy mentions CC BY-SA 4.0; this was a mistake, and CC BY 4.0 applies. For a summary, and for what became of the policy in practice, see [Ethics policy](/pages/research-responsibly/ethics/policy.md).
-
-<!-- Source: https://github.com/globalise-huygens/docs.globalise.huygens.knaw.nl/blob/main/docs/ethics/policy.md (retrieved 2026-10-01). Formatting changes only: ORCID icons replaced by text links, inline colour styling removed from tables, the empty template table converted to Markdown. Moved here from pages/research-responsibly/ethics/policy.md on 2026-11-13. -->
+<!-- Source: https://github.com/globalise-huygens/docs.globalise.huygens.knaw.nl/blob/main/docs/ethics/policy.md (retrieved 2026-10-01). Formatting changes only: ORCID icons replaced by text links, inline colour styling removed from tables, the empty template table converted to Markdown, definitions set as italic paragraphs instead of blockquotes (so that they are not shown as quotations). Moved here from pages/research-responsibly/ethics/policy.md on 2026-11-13. -->
 
 ---
 
@@ -55,11 +54,11 @@ In GLOBALISE, ethical adherence is a cornerstone throughout the project lifecycl
 ### 1. Diversity, Equity, and Inclusion (DEI) 
 GLOBALISE is dedicated to advancing DEI in every part of the project: people, governance, perspectives, datasets, algorithms, and interfaces. 
 
-> **Diversity** encompasses a wide range of differences and variations within any given environment or system. Diversity may include variations in not only individual characteristics like ethnicity, age, gender identity, religion, physical abilities and disabilities, cultural background, and education but also extends to encompass differences in ideas, perspectives, datasets, algorithms, infrastructural elements, and any other factors that contribute to the overall complexity and richness of the system in question. Embracing diversity means recognizing, appreciating, and leveraging the breadth and depth of distinctions.
-> 
-> **Equity** strives to rectify disparities and create a level playing field for all elements within a system. 
->
-> **Inclusion** refers to the behaviours, attitudes, and social norms within our project that ensures that there is space for multiple identities, groups and expressions.
+_**Diversity** encompasses a wide range of differences and variations within any given environment or system. Diversity may include variations in not only individual characteristics like ethnicity, age, gender identity, religion, physical abilities and disabilities, cultural background, and education but also extends to encompass differences in ideas, perspectives, datasets, algorithms, infrastructural elements, and any other factors that contribute to the overall complexity and richness of the system in question. Embracing diversity means recognizing, appreciating, and leveraging the breadth and depth of distinctions._
+
+_**Equity** strives to rectify disparities and create a level playing field for all elements within a system._
+
+_**Inclusion** refers to the behaviours, attitudes, and social norms within our project that ensures that there is space for multiple identities, groups and expressions._
 
 The way in which we advance DEI is visible in the following points:
 
@@ -79,7 +78,7 @@ The way in which we advance DEI is visible in the following points:
 
 ### 2. Transparency
 
-> means open disclosure about our project’s data sources, algorithms, decisions, and governance structures. 
+_means open disclosure about our project’s data sources, algorithms, decisions, and governance structures._
 
 This entails:
 
@@ -91,7 +90,7 @@ This entails:
 
 ### 3. Accountability
 
-> refers to the project’s ownership of its decisions and outcomes, adherence to laws and policies, and its obligation to address consequences.
+_refers to the project’s ownership of its decisions and outcomes, adherence to laws and policies, and its obligation to address consequences._
 
 This includes:
 
@@ -108,11 +107,11 @@ This includes:
 ### 4. Societal and Environmental Wellbeing
 GLOBALISE should benefit society and ensure that it is sustainable and minimises environmental impact. 
 
-> **Societal Wellbeing** involves recognising how the project can affect various communities. 
+_**Societal Wellbeing** involves recognising how the project can affect various communities._
 
 This entails understanding the social and cultural dimensions of the content within the archive. Archives contain materials that use language or express views that are now considered offensive or inappropriate. It’s important to address this issue sensitively. GLOBALISE will warn users of such content in the VOC archives and will contextualise records of contentious or violent past events with sensitivity toward affected groups.
 
-> **Ecological Impact** involves consideration of the environmental footprint.
+_**Ecological Impact** involves consideration of the environmental footprint._
 
 GLOBALISE will consider the environmental footprint of the project throughout its entire lifecycle, from development to implementation. 
 	
@@ -122,13 +121,11 @@ GLOBALISE will consider the environmental footprint of the project throughout it
 
 **Publishing for Accessibility** In publishing our data and tooling, we ensure that our deliverables are optimised for varied computational environments. We provide clear documentation and support for both our full-scale and minimal models, ensuring that users can choose the most suitable option for their specific context.
 
-> The last 2 apply to AI systems:
-
 ### 5. Robustness
 
 GLOBALISE prioritises social robustness of the models it employs. 
 
-> **Robustness** is the ability of a model to perform well on new and unseen data, not just on the data it was trained on. In particular, we will check our models to ensure that they do not provide discriminatory or biased results. 
+_**Robustness** is the ability of a model to perform well on new and unseen data, not just on the data it was trained on. In particular, we will check our models to ensure that they do not provide discriminatory or biased results._
 
 **Curation of Training and Testing Data** Our primary strategy for ensuring social robustness lies in the careful curation and selection of the training and testing data. We will invest additional time and resources in evaluating how our models perform across various data categories. This careful selection process conducted by those with relevant historical expertise/domain experts aims to minimise biases and ensure that our models are as inclusive and representative as possible.
 
@@ -138,11 +135,11 @@ GLOBALISE prioritises social robustness of the models it employs.
 
 ### 6. Privacy and Data Governance
 
-> **Privacy** is the right of individuals to control or influence what infomration related to them may be collected and stored, and regulate who may have access to that information.
->
-> **Data Protection** includes measures and practices implemented to ensure that personal data is handled in compliance with data protection laws and regulations, safeguarding the rights and freedoms of individuals.
->
-> **Data Governance** refers to the overall management of the availability, usability, integrity, and security of the data employed our project, including the policies, processes, standards, and metrics that ensure the effective and efficient use of the data.  
+_**Privacy** is the right of individuals to control or influence what infomration related to them may be collected and stored, and regulate who may have access to that information._
+
+_**Data Protection** includes measures and practices implemented to ensure that personal data is handled in compliance with data protection laws and regulations, safeguarding the rights and freedoms of individuals._
+
+_**Data Governance** refers to the overall management of the availability, usability, integrity, and security of the data employed our project, including the policies, processes, standards, and metrics that ensure the effective and efficient use of the data._
 
 We prioritize data protection and commit to not collecting or storing personal user information. For research data, our governance framework includes comprehensive oversight mechanisms for collection, storage, processing, and access control. All research data is stored with certified trusted repositories, ensuring long-term sustainability and security. 
 

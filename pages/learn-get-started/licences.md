@@ -83,6 +83,8 @@ Images on content pages, such as illustrations in themes and archived blog posts
 
 When you reuse texts or data from this portal under CC BY 4.0, credit them as:
 
-> Globalise portal, <https://globalise.nl/>
+```text
+Globalise portal, https://globalise.nl/
+```
 
 Where possible, also link to the page or record you used. Transcriptions are CC0 and need no credit, but we appreciate it if you mention the source. To cite specific documents, entities or datasets in research, see the [Citation guide](/pages/learn-get-started/citation.md).

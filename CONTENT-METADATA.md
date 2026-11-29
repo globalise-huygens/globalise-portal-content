@@ -20,7 +20,7 @@ The page front matter uses YAML. The schema has been slightly expanded from the 
 | `featured` | Yes | Whether the page is eligible for featured placement |
 | `hero` | Yes | Structured hero image metadata. Fill in `src`, `alt`, `caption`, `credit`, `source` and `licence` |
 | `related` | No | List of related content slugs |
-| `originalPublication` | For `archived-post` | Where and when an archived text was first published: `url` and `date` (`YYYY-MM-DD`) |
+| `originalPublication` | For `archived-post` | Where and when an archived text was first published: `url`, `date` (`YYYY-MM-DD`) and `note`, the archive notice shown above the text (Markdown, one paragraph). The portal renders the note as a notice set apart from the text; do not repeat it in the body |
 
 ## Images
 

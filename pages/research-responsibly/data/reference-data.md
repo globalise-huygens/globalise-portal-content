@@ -117,7 +117,7 @@ Every entity and concept has one **preferred label** per language, the name unde
 
 ## The final reference datasets
 
-> **To be added:** a description of the final reference datasets as used on the portal: per type of reference data, what a record contains, the number of records, the version and date, how the dataset was compiled from the datasets listed below, and where it can be downloaded.
+<!-- TODO: add a description of the final reference datasets as used on the portal: per type of reference data, what a record contains, the number of records, the version and date, how the dataset was compiled from the datasets listed below, and where it can be downloaded. -->
 
 | Reference data                           | Kind     | Final dataset                                                     | Number of records                     | Version and date         | Download                                       |
 | ---------------------------------------- | -------- | ----------------------------------------------------------------- | ------------------------------------- | ------------------------ | ---------------------------------------------- |
@@ -154,7 +154,7 @@ The documentation of the datasets points to a number of limitations that apply t
 
 #### Places
 
-> **Final reference data — to be added:** a description of the final places reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final places reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 Place records give the names by which a place was and is known, its coordinates, and its type (such as a town, fort, river or island), taken from the place types in the thesaurus.
 
@@ -168,7 +168,7 @@ Place records give the names by which a place was and is known, its coordinates,
 
 #### Polities and rulers
 
-> **Final reference data — to be added:** a description of the final polities and rulers reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final polities and rulers reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 Polity records describe states and other political entities that existed between 1600 and 1815, with their rulerships and rulers, and the dates and locations associated with them.
 
@@ -183,7 +183,7 @@ Polity records describe states and other political entities that existed between
 
 #### Persons
 
-> **Final reference data — to be added:** a description of the final persons reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final persons reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 The project aimed to describe the people who appear in the archive of the Dutch East India Company (VOC), so that researchers can identify them, link them to other datasets and place them in context. Where relevant, the data also includes people who were not Company employees but lived under its control or dealt with it, such as rulers, enslaved people, free burghers, ship captains and traders. In practice, it is built from a number of separate sources, each of which covers a specific group of people:
 
@@ -210,7 +210,7 @@ The dataset contains 729,246 reconstructed persons, each represented by a unique
 
 #### Ships
 
-> **Final reference data — to be added:** a description of the final ships reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final ships reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 **Based on:** the Dutch-Asiatic Shipping (DAS) database, which records the voyages of VOC ships (and those of its predecessors) between the Netherlands and Asia from 1595 to 1795: 4,722 outbound and 3,359 homebound voyages. The Globalise project published an enriched version in which individual ships are identified.
 
@@ -233,7 +233,7 @@ The project aimed to describe organisations and organisational units that struct
 
 #### Ethnicities, religious groups and castes
 
-> **Final reference data — to be added:** a description of the final ethnicities, religious groups and castes reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final ethnicities, religious groups and castes reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 These concepts define and contextualise the ethnic, religious and caste categories that appear in the VOC archives. In the thesaurus they form the vocabulary *Ethnic, religious and caste categories* (577 concepts in October 2026).
 
@@ -245,7 +245,7 @@ These concepts define and contextualise the ethnic, religious and caste categori
 
 #### Commodities
 
-> **Final reference data — to be added:** a description of the final commodities reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final commodities reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 The commodities thesaurus defines goods traded by the VOC and arranges them in a hierarchy of broader and narrower categories, based on the Standard International Trade Classification (SITC).
 
@@ -259,7 +259,7 @@ The commodities thesaurus defines goods traded by the VOC and arranges them in a
 
 #### Weights, measures and currencies
 
-> **Final reference data — to be added:** a description of the final weights, measures and currencies reference data, the number of records, and how it was compiled from the datasets listed below.
+<!-- TODO: add a description of the final weights, measures and currencies reference data, the number of records, and how it was compiled from the datasets listed below. -->
 
 These concepts define units of weight, measure and currency used in VOC settlements in Asia, and how they converted into each other. In the thesaurus they form the vocabulary *Units of measure* (427 concepts in October 2026, among them 171 units of weight and 133 currencies).
 

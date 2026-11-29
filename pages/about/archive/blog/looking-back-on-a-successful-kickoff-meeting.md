@@ -13,6 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/"
   date: "2022-05-23"
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 23 May 2022 ([original URL](https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 
@@ -28,8 +29,6 @@ related: ["archive"]
 ---
 
 # Looking back on a successful kickoff meeting
-
-> **Archived blog post.** This post was originally published on the Globalise project website on 23 May 2022 ([original URL](https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work.
 
 **About the author:** Merve Tosun was coordinator of user interaction and outreach in the Globalise project from January 2022 to January 2024.
 
