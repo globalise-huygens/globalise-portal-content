@@ -1,5 +1,5 @@
 ---
-title: "The Dutch East India Company (VOC) archives and what the Globalise project makes available"
+title: "The VOC archives and what Globalise makes available"
 subtitle: "All that you didn’t know you needed to know"
 summary: "A practical introduction to the archives of the VOC."
 type: "page"

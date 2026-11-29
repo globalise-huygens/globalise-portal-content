@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-13"
+dateUpdated: "2026-11-29"
 
 featured: false
 
@@ -29,7 +29,7 @@ related: ["what-is-globalise", "outputs"]
 
 <!-- TODO: this page depends on the final team list (see CONTENT.md). Check names, roles and affiliations before publication. -->
 
-The Globalise project was carried out by a team of historians, computational linguists, developers, data specialists and outreach staff, working across several research institutions in the Netherlands. It also relied on guest researchers, interns and student assistants, an advisory board of experts from around the world, and collaborations with other research projects.
+The Globalise project was carried out by a team of historians, computational linguists, developers, data specialists and outreach staff, working across several research institutions in the Netherlands. It also relied on student assistants, interns, external collaborators and guest researchers, an advisory board, and collaborations with other research projects.
 
 ## Partner institutions
 
@@ -39,8 +39,8 @@ The Globalise project was based at the **Huygens Institute** in Amsterdam and fu
 * [International Institute of Social History (IISH)](https://iisg.amsterdam/), Amsterdam
 * [KNAW Humanities Cluster](https://huc.knaw.nl/), Digital Infrastructure department, Amsterdam
 * [University of Amsterdam](https://www.uva.nl/)
-* [Vrije Universiteit Amsterdam](https://www.vu.nl/)
-* [Nationaal Archief](https://www.nationaalarchief.nl/) (Dutch National Archives), The Hague, which holds the VOC archives and provided the scans on which the Globalise project built
+* [VU University Amsterdam](https://www.vu.nl/)
+* [Nationaal Archief](https://www.nationaalarchief.nl/) (Dutch National Archives), The Hague
 
 ## Project management
 
@@ -48,48 +48,48 @@ The project was led by a project management team:
 
 * Matthias van Rossum – Project leader (International Institute of Social History)
 * Lodewijk Petram – Project manager (Huygens Institute)
-* Arno Bosse – Team lead, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Arno Bosse – Team lead, Technical infrastructure (2022-2025; KNAW Humanities Cluster, Digital Infrastructure)
 * Manjusha Kuruppath – Team lead, Historical contextualisation (Huygens Institute)
 * Leon van Wissen – Team lead, Semantic contextualisation (University of Amsterdam)
 
 ## The team
 
-The work was organised in four teams. **Historical contextualisation** created the reference data and thesauri, and annotated documents by hand. **Semantic contextualisation** worked on language models, entity and event recognition, and the ontology that links everything together. **Technical infrastructure** developed text recognition, data processing and this portal. **Project management & user interaction** coordinated the project and its contacts with researchers and the wider public.
+The work was organised in four teams. **Historical contextualisation** created the reference data and thesauri, and annotated documents by hand. **Semantic contextualisation** worked on developing models for entity and event recognition, and the ontology that links everything together. **Technical infrastructure** was responsible for the transcriptions and developed this portal. **Project management & user interaction** coordinated the project and its contacts with researchers and the wider public.
 
 Everyone who worked in the Globalise team, including former team members, interns and student assistants, in alphabetical order. Team members were based at the Huygens Institute, unless another affiliation is given.
 
 * Anjana Aby – Volunteer, Historical contextualisation
-* Sophie Arnoult – Postdoc (Natural language processing), Semantic contextualisation (Vrije Universiteit Amsterdam)
-* Jarno Bakker – Developer (Structured data), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Sophie Arnoult – Postdoc, Semantic contextualisation (VU University Amsterdam)
+* Jarno Bakker – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Pierre Barrault – Research data engineer, Semantic contextualisation
 * Sterre Berentzen – Research assistant, Historical contextualisation
 * Tanne van den Berg – Research assistant, Historical contextualisation
 * Arno Bosse – Team lead, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Femke Brink – Student assistant, Historical contextualisation
-* Hennie Brugman – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Bram Buitendijk – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Sebastiaan van Daalen – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* QiQing Ding – Developer (Structured data), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Robert Goené – Consultant, Technical infrastructure (Clean Code)
-* Maarten van Gompel – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Hennie Brugman – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Bram Buitendijk – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Sebastiaan van Daalen – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* QiQing Ding – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Robert Goené – Consultant (Clean Code)
+* Maarten van Gompel – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Hannah Goossens – Intern, Semantic contextualisation
 * Maartje Hids – Research assistant, Historical contextualisation
 * Andy Houwer – Intern, Historical contextualisation
 * Tara Huveneers – Intern, Project management & user interaction
-* Hayco de Jong – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Hayco de Jong – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Lija Joseph – Intern, Historical contextualisation
-* Stefan Klut – Developer (Handwritten text recognition), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Rutger van Koert – Developer (Handwritten text recognition), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Stefan Klut – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Rutger van Koert – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Gerhard de Kok – Postdoc, Semantic contextualisation
 * Manjusha Kuruppath – Team lead, Historical contextualisation
 * Ruben Land – Intern & Student assistant, Historical contextualisation
-* Bas Leenkegt – Developer (Text infrastructure), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Bas Leenkegt – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Gavin Lip – Intern & Student assistant, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Johan List – Developer (Structured data), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Johan List – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Mrinalini Luthra – Data ethics specialist, Historical contextualisation
-* Martijn Maas – Developer (Handwritten text recognition), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Martijn Maas – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Philippe Maillard – Student assistant, Historical contextualisation
-* Kerim Meijer – Developer (Structured data), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Kerim Meijer – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Sailaja Mundakkal – Intern, Historical contextualisation
 * Brecht Nijman – Junior researcher, Historical contextualisation
 * Eva Otten – Intern, Project management & user interaction
@@ -106,22 +106,22 @@ Everyone who worked in the Globalise team, including former team members, intern
 * Merve Tosun – Coordinator user interaction and outreach, Project management & user interaction
 * Henrike Vellinga – Student assistant & Junior researcher, Historical contextualisation
 * Arlette Verdonk – Intern, Project management & user interaction
-* Stella Verkijk – Developer (Natural language processing), Semantic contextualisation (Vrije Universiteit Amsterdam)
-* Piek Vossen – Professor (Computational linguistics), Semantic contextualisation (Vrije Universiteit Amsterdam)
+* Stella Verkijk – Junior researcher, Semantic contextualisation (VU University Amsterdam)
 * Marc Widmer – Intern, Historical contextualisation
-* Menzo Windhouwer – Developer (Structured data), Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Menzo Windhouwer – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Leon van Wissen – Team lead, Semantic contextualisation (University of Amsterdam)
 
 ## External collaborators
 
 Specialist contributors shared their expertise on particular regions, languages and communities:
 
-* Nikhil Bellarykar – Independent researcher, Dutch sources on Maratha history
-* Johny A. Khusyairi – Associate professor, Universitas Airlangga, Surabaya
-* Madison MacKenzie – Former instructor, International Studies, Leiden University
-* Yedda Ljeljeng lja Palemek – Member of the Indigenous Paiwan community, Taiwan
-* Roni Tabroni – Junior researcher, Research Center for Treasures of Religion and Civilization, National Research and Innovation Agency (BRIN), Indonesia
-* Yeh Chunting – Graduate student, National Tsing Hua University, Taiwan
+* Nikhil Bellarykar 
+* Johny A. Khusyairi
+* Paul Phillip van der Linde
+* Madison MacKenzie
+* Yedda Ljeljeng lja Palemek
+* Roni Tabroni
+* Yeh Chunting
 
 ## Guest researchers
 
@@ -171,15 +171,15 @@ Members of the user panel tested the portal during its development and gave feed
 * Sebastiaan Derks (Huygens Institute)
 * Dirk van Miert (Huygens Institute)
 * Julia Noordegraaf (University of Amsterdam)
-* Piek Vossen (Vrije Universiteit Amsterdam)
+* Piek Vossen (VU University Amsterdam)
 
 ### Advisory board
 
 The advisory board brought together experts in history, archives, linguistics and digital humanities from the Netherlands and abroad.
 
-* Victor de Boer (Vrije Universiteit Amsterdam)
+* Victor de Boer (VU University Amsterdam)
 * Ulbe Bosma (International Institute of Social History)
-* Pepijn Brandon (Vrije Universiteit Amsterdam; International Institute of Social History)
+* Pepijn Brandon (VU University Amsterdam; International Institute of Social History)
 * Titas Chakraborty (Duke Kunshan University, China)
 * Katrien Depuydt (Dutch Language Institute)
 * Afelonne Doek (Nationaal Archief)
@@ -197,7 +197,7 @@ The advisory board brought together experts in history, archives, linguistics an
 * Els Jacobs (Rotterdam Centre for Modern Maritime History of Erasmus University and Maritime Museum Rotterdam)
 * Bondan Kanumoyoso (Universitas Indonesia, Indonesia)
 * Geert Janssen (University of Amsterdam)
-* Wim Manuhutu (Vrije Universiteit Amsterdam)
+* Wim Manuhutu (VU University Amsterdam)
 * Sri Margana (Universitas Gadjah Mada, Indonesia)
 * Anne McCants (MIT, USA)
 * Chris Nierstrasz (Erasmus University Rotterdam)
@@ -214,19 +214,15 @@ The advisory board brought together experts in history, archives, linguistics an
 
 The Globalise project worked with other research projects and educational programmes that used, tested or extended its data and methods:
 
-* [Enduring Empire](https://www.huygens.knaw.nl/en/projecten/enduring-empire/) – Huygens Institute, Amsterdam; Erasmus School of Economics, Rotterdam (since October 2025)
-* [Necessary Reunions: Remarrying Maps to Text and Reconceptualizing Histories of Early Modern Kerala](https://necessaryreunions.org/) – Huygens Institute, Amsterdam (since March 2025)
-* [Combatting Bias project](https://combattingbias.huygens.knaw.nl/) – Huygens Institute, Amsterdam (since September 2024)
-* Course Critical Storytelling – MA Non Linear Narrative, Royal Academy of Art, The Hague (January – July 2024)
-* [Trifecta project](https://trifecta.dhlab.nl/) – DHLab, KNAW Humanities Cluster, Amsterdam (since November 2023)
-* [The Global Business of Slave Trade project](https://iisg.amsterdam/en/blog/filipa-ribeiro-da-silva-has-been-awarded-nwo-open-competition-ssh-funding) – International Institute of Social History, Amsterdam (since autumn 2023)
-* [Resisting Enslavement project](https://iisg.amsterdam/nl/node/1105) – International Institute of Social History, Amsterdam (since summer 2023)
-* [CAPASIA project](https://www.eui.eu/en/projects/capasia) – European University Institute, Florence, Italy (since summer 2023)
-* [DigiDuRe project](https://research-software-directory.org/projects/digidure) – Vrije Universiteit Amsterdam & Netherlands eScience Center, Amsterdam (since April 2023)
-* [Leveraging AI for HTR post-correction (LAHTeR)](https://research-software-directory.org/projects/lahter) – SSI Humanities 2022 project; Netherlands eScience Center, Amsterdam (March 2023 – September 2024)
-* Course Ontwerpen van Interactieve Systemen – Department of Information and Computing Sciences (ICS), Utrecht University, Utrecht (spring 2023)
-* [ESTA project](https://iisg.amsterdam/nl/research/projects/slave-trade-asia) – International Institute of Social History, Amsterdam (since spring 2022)
-
-## Researchers and users
-
-Many people outside the team contributed to the Globalise project. They took part in user panel meetings, data sprints and workshops, gave feedback on the design of this portal, and helped to define commodities, places and other concepts in the archive. The project is grateful to all of them.
+* [Enduring Empire](https://www.huygens.knaw.nl/en/projecten/enduring-empire/) – Huygens Institute, Amsterdam; Erasmus School of Economics, Rotterdam
+* [Necessary Reunions: Remarrying Maps to Text and Reconceptualizing Histories of Early Modern Kerala](https://necessaryreunions.org/) – Huygens Institute, Amsterdam
+* [Combatting Bias project](https://combattingbias.huygens.knaw.nl/) – Huygens Institute, Amsterdam
+* Course Critical Storytelling – MA Non Linear Narrative, Royal Academy of Art, The Hague
+* [Trifecta project](https://trifecta.dhlab.nl/) – DHLab, KNAW Humanities Cluster, Amsterdam
+* [The Global Business of Slave Trade project](https://iisg.amsterdam/en/blog/filipa-ribeiro-da-silva-has-been-awarded-nwo-open-competition-ssh-funding) – International Institute of Social History, Amsterdam
+* [Resisting Enslavement project](https://iisg.amsterdam/nl/node/1105) – International Institute of Social History, Amsterdam
+* [CAPASIA project](https://www.eui.eu/en/projects/capasia) – European University Institute, Florence, Italy
+* [DigiDuRe project](https://research-software-directory.org/projects/digidure) – VU University Amsterdam & Netherlands eScience Center, Amsterdam
+* [Leveraging AI for HTR post-correction (LAHTeR)](https://research-software-directory.org/projects/lahter) – SSI Humanities 2022 project; Netherlands eScience Center, Amsterdam
+* Course Ontwerpen van Interactieve Systemen – Department of Information and Computing Sciences (ICS), Utrecht University, Utrecht
+* [ESTA project](https://iisg.amsterdam/nl/research/projects/slave-trade-asia) – International Institute of Social History, Amsterdam
