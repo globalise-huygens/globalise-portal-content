@@ -33,13 +33,13 @@ This page gives an introduction to how almost 5 million scanned pages of handwri
 
 ## 1. From scans to text
 
-The starting point was the set of high-quality scans of the _Overgekomen Brieven en Papieren_ (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives).
+The starting point was the set of high-quality scans of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives).
 
-These scans were transcribed automatically using **handwritten text recognition (HTR)**: software that recognises handwriting on an image and turns it into machine-readable text. The Globalise project used Loghi, open-source transcription software, developed by the Digital Infrastructure department of the KNAW Humanities Cluster. [@VanKoert2024loghi] Loghi first applied a Laypa model to analyse the layout of each page, detecting text regions and the lines of text within them, [@Klut2023laypa] and then transcribed each line.
+These scans were transcribed automatically using **handwritten text recognition (HTR)**: software that recognises handwriting on an image and turns it into machine-readable text. The Globalise project used Loghi, open-source transcription software, developed by the Digital Infrastructure department of the KNAW Humanities Cluster [@VanKoert2024]. Loghi first applied a Laypa model [@Klut2023] to analyse the layout of each page, detecting text regions and the lines of text within them, and then transcribed each line.
 
 To train the transcription and layout recognition models, the project created **ground truth**: a set of pages transcribed and checked by hand, from which the software learned what the handwriting looks like. Additionally, ground truth from other projects was used. The ground truth produced within the project and the trained models have been published openly (see [Outputs](/pages/about/outputs.md)).
 
-Automatic transcriptions are not perfect. The software also could not read non-Latin scripts, such as Chinese, Persian or Sinhala (see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md)). When you read a transcription on this portal, always compare it with the scan if the exact wording matters.
+Automatic transcriptions are not perfect. In a test, about one in every thirteen characters in the transcriptions on the portal was wrong. Ordinary running text is usually readable, but tables, lists and notes in the margin are transcribed less well (see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#evaluation-of-text-recognition)). The software also could not read non-Latin scripts, such as Chinese, Persian or Sinhala (see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md)). When you read a transcription on this portal, always compare it with the scan if the exact wording matters.
 
 ## 2. From pages to documents
 

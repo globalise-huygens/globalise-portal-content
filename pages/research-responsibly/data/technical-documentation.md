@@ -20,13 +20,7 @@ hero:
   source: ""
   licence: ""
 
-related:
-  [
-    "how-the-data-was-produced",
-    "data-model-and-ontologies",
-    "accessing-the-data",
-    "outputs",
-  ]
+related: ["how-the-data-was-produced", "data-model-and-ontologies", "accessing-the-data", "outputs"]
 ---
 
 # Technical documentation
@@ -49,11 +43,33 @@ This page brings together the technical details of each step described in [How t
 | GLOBALISE Ground Truth for Handwritten Text and Layout Recognition | Training and evaluation data                                    | <https://doi.org/10.34894/IQ0YMT>   |
 | VOC transcriptions v2 – GLOBALISE                                  | Earlier published version of the transcriptions (2024)          | <https://doi.org/10.34894/50ZYWS>   |
 
-<!-- TODO: state which model versions produced the transcriptions on the portal, and whether the transcriptions on the portal will be published as a new dataset version. -->
+The transcriptions on the portal are those of [*VOC transcriptions v2*](https://doi.org/10.34894/50ZYWS), made with the GLOBALISE Loghi model of August 2023. The datasets on DataverseNL describe the models in detail: the [text recognition model](https://doi.org/10.34894/HHM4TE) (including its hyperparameters), the [baseline](https://doi.org/10.34894/JPS8TB) and [region](https://doi.org/10.34894/E4CGBF) models, the [ground truth](https://doi.org/10.34894/IQ0YMT) they were trained on, and the datasheet of the [transcriptions](https://doi.org/10.34894/50ZYWS).
+
+<!-- TODO: state whether the transcriptions on the portal will be published as a new dataset version. -->
 
 ### Evaluation of text recognition
 
-See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#evaluation-of-text-recognition) for a summary of the evaluation of the HTR model's performance.
+<!-- Sources: CERberus evaluation of March 2024 (figures supplied by Leon van Wissen); htr-quality analysis of the LAHTeR classifications of the v1 (May 2023) and v2 (September 2023) transcriptions, https://github.com/globalise-huygens/htr-quality (private repository, retrieved 2026-11-30). The shares per period are unweighted averages of the shares per inventory number, by the first year of the inventory number. -->
+
+**Character error rate.** The quality of automatic transcriptions is usually expressed as the character error rate (CER). An automatic transcription is compared with a transcription of the same text that was checked by hand. The CER is the number of characters that would have to be added, removed or replaced to make the two match, divided by the number of characters in the checked transcription. A CER of 5% means that on average 5 of every 100 characters are wrong.
+
+In March 2024, the project compared three automatic transcriptions with pages from its ground truth, using the evaluation tool CERberus [@Haverals2024]:
+
+| Transcription | Model                                                                                                                    | CER   |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------ | ----- |
+| v2-globalise  | [GLOBALISE Loghi Handwritten Text Recognition Model – August 2023](https://doi.org/10.34894/HHM4TE), used for the portal | 7.57% |
+| v2-generic    | Loghi generic model                                                                                                      | 8.34% |
+| Transkribus   | Transkribus model Dutchess I                                                                                             | 3.07% |
+
+The test pages were part of the ground truth on which the Globalise model was trained, so its score is probably somewhat better than it would be on unseen pages. Transkribus, a commercial platform, made the fewest errors. The project did not use it for cost reasons: transcribing almost 5 million pages with it would have been far more expensive. Loghi also has the advantage of being open source, unlike Transkribus: anyone can inspect, run and adapt the software, and the project's models and ground truth are published openly, so that the transcriptions can be reproduced and improved by others. 
+
+A CER is a way of putting a number on quality, and no more than that. Every error counts the same, whether it is a missing comma or a misread letter in a name, and the number does not tell you whether a text is usable. In practice, the transcriptions of ordinary pages of running text are good enough for a human reader, and for modern language models, to follow. Most problems occur on pages with a more difficult layout: tables, lists and, sometimes, notes in the margin.
+
+**Quality of each page.** A CER requires a checked transcription, so it can only be measured on a sample. To gauge the quality of all pages, the project also ran the HTR quality classifier [@Schnober2023] developed in the LAHTeR project ([Research Software Directory](https://research-software-directory.org/software/htr-quality-classifier)), based on a method by Schneider and Maurer [@Schneider2022]. It needs no checked transcription. Instead, it judges the text of a page itself, for example by how many of its words occur in a dictionary of historical Dutch and how many character sequences are implausible, and classifies the page as empty, good, mediocre or bad. It was applied to every scan of the transcriptions.
+
+For the transcription version used in this portal, about nine in ten pages with text were classed as good, fewer than one in ten as mediocre, and about 0.2% as bad. Quality was lowest in the early seventeenth century: in inventory numbers from before 1650, about one in five pages with text was classed as mediocre, against about one in fifteen around 1700–1750. These classes give an indication, not a measurement: the classifier was built for Dutch, and it is a model with its own errors.
+
+A plain-language summary of what this means for users is on [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#evaluation-of-text-recognition).
 
 ### Language identification
 
@@ -70,8 +86,8 @@ The language of each page was identified from its transcription, line by line. O
 
 **Two classifications per line.** Each line was classified in two ways, restricted to ten languages known to occur in the corpus: Dutch, English, French, German, Latin, Italian, Portuguese, Spanish, Danish and Malay in Latin script.
 
-- **lingua** recognises a language from typical combinations of characters. It returns the most likely language and a confidence score. Its models were trained on modern texts; Malay was detected with its model for Indonesian.
-- **lexmatch** looks up each word of at least three characters in a word list per language, and returns the share of the line's words found in each list. Dutch has two lists: one of historical Dutch derived from [ground truth transcriptions of VOC documents](https://zenodo.org/record/6414086), and one of modern Dutch. The Latin list contains the most common Latin words; the other lists contain the 10,000 most frequent words in that language in the OpenSubtitles 2018 corpus (via [FrequencyWords](https://github.com/hermitdave/FrequencyWords)). The [lexicons](https://github.com/knaw-huc/globalise-tools/tree/main/pipelines/langdetect/lexicons) are published with the pipeline.
+* **lingua** recognises a language from typical combinations of characters. It returns the most likely language and a confidence score. Its models were trained on modern texts; Malay was detected with its model for Indonesian.
+* **lexmatch** looks up each word of at least three characters in a word list per language, and returns the share of the line's words found in each list. Dutch has two lists: one of historical Dutch derived from [ground truth transcriptions of VOC documents](https://zenodo.org/record/6414086), and one of modern Dutch. The Latin list contains the most common Latin words; the other lists contain the 10,000 most frequent words in that language in the OpenSubtitles 2018 corpus (via [FrequencyWords](https://github.com/hermitdave/FrequencyWords)). The [lexicons](https://github.com/knaw-huc/globalise-tools/tree/main/pipelines/langdetect/lexicons) are published with the pipeline.
 
 **Reconciling the two.** The two results were combined with a fixed set of rules ([gt_classify_language.py](https://github.com/knaw-huc/globalise-tools/blob/main/scripts/gt_classify_language.py)), applied in this order:
 
@@ -84,7 +100,7 @@ The language of each page was identified from its transcription, line by line. O
 7. If the lexicon score is at least 0.5 and at least as high as the character model's confidence, the best lexicon match is assigned.
 8. Otherwise the line counts as unknown.
 
-**From lines to pages.** For each paragraph region, a language was assigned if it accounts for at least a quarter of the region's lines, with lines classified as unknown included in the count. A language other than Dutch must in addition occur on at least three lines. The first rule allows a region to be assigned two languages, for example when it has Dutch and French in parallel columns. The second keeps short phrases from counting. A page receives every language assigned to any of its paragraph regions, and _unknown_ if none was assigned. Languages are recorded as [ISO 639-3](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) codes.
+**From lines to pages.** For each paragraph region, a language was assigned if it accounts for at least a quarter of the region's lines, with lines classified as unknown included in the count. A language other than Dutch must in addition occur on at least three lines. The first rule allows a region to be assigned two languages, for example when it has Dutch and French in parallel columns. The second keeps short phrases from counting. A page receives every language assigned to any of its paragraph regions, and *unknown* if none was assigned. Languages are recorded as [ISO 639-3](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) codes.
 
 **Non-Latin scripts and manual corrections.** The automatic method cannot identify languages in non-Latin scripts, because Loghi cannot read them. On such pages, Loghi produces Latin characters that look similar, such as digits, and otherwise falls back on rare letters and symbols, such as ꝝ, ȼ or ꝕ. The project searched the transcriptions for unusual combinations of such characters and leafed through volumes whose inventory descriptions mention documents in other languages. The pages found this way are listed in `non-latin.scripts.tsv` (186 pages, including 8 in cipher). A separate list, `corrections.lang.tsv`, contains 884 manual corrections and additions to the automatic identifications. Both are merged into the published `pages.lang.tsv`.
 
@@ -115,73 +131,73 @@ Pages with each language, alone or together with others: French 5,604; English 3
 | GLOBALISE – Document Segmentation of the VOC Archives                         | The resulting documents, the evaluation, the method, and the code and inputs needed to reproduce them (5.7 GB)                   | <https://doi.org/10.34894/P826UY>                                                         |
 | GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799) | Document-level index entries from the TANAP and Nationaal Archief finding aids (version 4.0 used)                                | <https://doi.org/10.34894/OP20NM>                                                         |
 | Early Modern Dutch Colonial Court Records (Resilient Diversity project)       | Court cases of the Councils of Justice of Batavia and the Cape, used as documents in volumes without an index (version 3.0 used) | <https://doi.org/10.34894/S1BIHJ>                                                         |
-| Overzicht van Generale Missiven in het archief van de VOC                     | The _Generale Missiven_ identified by hand (version 5.0 used, with corrected first and last scans of 3 missives)                 | <https://doi.org/10.34894/SRDMFU>                                                         |
+| Overzicht van Generale Missiven in het archief van de VOC                     | The *Generale Missiven* identified by hand (version 5.0 used, with corrected first and last scans of 3 missives)                 | <https://doi.org/10.34894/SRDMFU>                                                         |
 | GLOBALISE – VOC Document Segmentation Dataset                                 | Dataset for training and evaluating document segmentation (version 3.0 used)                                                     | <https://doi.org/10.34894/XAJ12C>                                                         |
 | SKOS Thesauri for VOC Archival Document Classification                        | Document types: the TANAP classification and the Globalise classification (version 1.0 used)                                     | <https://doi.org/10.34894/B2WBZZ>                                                         |
 
-Publication: Schnober et al. (2024), _Page Embeddings: Extracting and Classifying Historical Documents with Generic Vector Representations_ (`Schnober2024` in the bibliography).
+Publication: Schnober et al. (2024), *Page Embeddings: Extracting and Classifying Historical Documents with Generic Vector Representations* (`Schnober2024` in the bibliography).
 
 ### The segmentation model
 
-The documents were identified with a single segmentation model, applied to all 6,914 inventory numbers and stored as the method _Segmentation model_ (final run and import: 30 October 2026). A plain-language summary and the counts per kind of document are on [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents).
+The documents were identified with a single segmentation model, applied to all 6,914 inventory numbers and stored as the method *Segmentation model* (final run and import: 30 October 2026). A plain-language summary and the counts per kind of document are on [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents).
 
 **Inputs.**
 
-- The index entries of the _Digitized Indexes_ (TANAP index and Nationaal Archief typescripts), combined with the corrected TANAP list in the physical order of the volumes. The _Digitized Indexes_ list some documents more than once, once for each settlement the indexers filed them under (in inventory 3558, OBP 95419 under _Batavia_ and 95420 under _Japan_ describe the same report). Entries in the same inventory with the same description, folios and dates were merged into one document, linked to all of their settlements and index identifiers (991 entries in 943 groups).
-- The 933 [_Generale Missiven_](https://doi.org/10.34894/SRDMFU) identified by hand, which override the model (start, extent, title and dates).
-- The court cases of the [_Early Modern Dutch Colonial Court Records_](https://doi.org/10.34894/S1BIHJ) (Resilient Diversity project), used for _Raad van Justitie_ volumes without an index. A case with a start and end scan is a fixed document, and the ranges of the individual accused are its parts.
-- The HTR text and the PageXML layout of [_VOC transcriptions v2_](https://doi.org/10.34894/50ZYWS) (version 1.0), the page metadata of every scan (folio numbers, headers, signatures, blank pages), and GloBERTise page embeddings. The embeddings cover 95% of the scans; nearly all scans without one are blank.
-- As ground truth, the 22 inventories segmented by hand, published as the [_GLOBALISE – VOC Document Segmentation Dataset_](https://doi.org/10.34894/XAJ12C): documents, parts, documents sharing a scan, and the types of non-document pages.
+* The index entries of the *Digitized Indexes* (TANAP index and Nationaal Archief typescripts), combined with the corrected TANAP list in the physical order of the volumes. The *Digitized Indexes* list some documents more than once, once for each settlement the indexers filed them under (in inventory 3558, OBP 95419 under *Batavia* and 95420 under *Japan* describe the same report). Entries in the same inventory with the same description, folios and dates were merged into one document, linked to all of their settlements and index identifiers (991 entries in 943 groups).
+* The 933 [*Generale Missiven*](https://doi.org/10.34894/SRDMFU) identified by hand, which override the model (start, extent, title and dates).
+* The court cases of the [*Early Modern Dutch Colonial Court Records*](https://doi.org/10.34894/S1BIHJ) (Resilient Diversity project), used for *Raad van Justitie* volumes without an index. A case with a start and end scan is a fixed document, and the ranges of the individual accused are its parts.
+* The HTR text and the PageXML layout of [*VOC transcriptions v2*](https://doi.org/10.34894/50ZYWS) (version 1.0), the page metadata of every scan (folio numbers, headers, signatures, blank pages), and GloBERTise page embeddings. The embeddings cover 95% of the scans; nearly all scans without one are blank.
+* As ground truth, the 22 inventories segmented by hand, published as the [*GLOBALISE – VOC Document Segmentation Dataset*](https://doi.org/10.34894/XAJ12C): documents, parts, documents sharing a scan, and the types of non-document pages.
 
 **Method.**
 
 1. **Scan features.** Predictors describe every scan:
-   - opening and closing formulas in the text, and a closing followed by a new opening on the same page;
-   - how well the text matches an index entry's description;
-   - blank pages, text length, and text that recurs on nearby scans (such as a small sheet scanned on top of a larger page);
-   - position in the inventory and signature marks;
-   - page and folio numbers, cleaned of misreadings, stamps and restarts of the numbering;
-   - running headers and header dates, language changes and marginalia;
-   - page layout from the PageXML: where text starts and stops, gaps, headings and catch-words;
-   - GloBERTise page embeddings: kNN start scores, similarity with the neighbouring scans, and linear probes for first, last and non-document pages.
+   * opening and closing formulas in the text, and a closing followed by a new opening on the same page;
+   * how well the text matches an index entry's description;
+   * blank pages, text length, and text that recurs on nearby scans (such as a small sheet scanned on top of a larger page);
+   * position in the inventory and signature marks;
+   * page and folio numbers, cleaned of misreadings, stamps and restarts of the numbering;
+   * running headers and header dates, language changes and marginalia;
+   * page layout from the PageXML: where text starts and stops, gaps, headings and catch-words;
+   * GloBERTise page embeddings: kNN start scores, similarity with the neighbouring scans, and linear probes for first, last and non-document pages.
 2. **Scan models.** Four logistic regressions turn the features into scores per scan. Each answers one question:
-   - **start:** does a document, or a part of one, begin on this scan?
-   - **end:** does a document end on this scan?
-   - **same scan:** given that a document starts here, does the previous one end on this same scan? This is typical of copy-books, in which one letter ends halfway down a page and the next copy begins below it.
-   - **non-document:** is the scan a cover, blank page, table of contents, title page or other page outside the documents?
+   * **start:** does a document, or a part of one, begin on this scan?
+   * **end:** does a document end on this scan?
+   * **same scan:** given that a document starts here, does the previous one end on this same scan? This is typical of copy-books, in which one letter ends halfway down a page and the next copy begins below it.
+   * **non-document:** is the scan a cover, blank page, table of contents, title page or other page outside the documents?
 
    Each regression combines 72 features of the scan itself with the same features of its neighbours, because a boundary is often recognised by what lies next to it. For example, a start is likely after a scan that ends with a closing formula, or is followed by a blank page. The weights were fitted on the 22 hand-segmented inventories. A missing feature, such as the layout of a scan without PageXML, counts as neutral.
 
    The result is a score per scan for each question, expressed as log-odds: 0 means a 50% chance, +2 about 88%, and −2 about 12%. Among the strongest signals are:
-   - for a start: text beginning at the very top of the page, and text that differs from that of the previous scan (measured with the embeddings);
-   - for an end: the page numbering starting again on the next scan;
-   - for both: being near the start or end of the inventory, where covers and indexes are bound.
+   * for a start: text beginning at the very top of the page, and text that differs from that of the previous scan (measured with the embeddings);
+   * for an end: the page numbering starting again on the next scan;
+   * for both: being near the start or end of the inventory, where covers and indexes are bound.
 
    On their own, these scores treat each scan separately. A **length prior** adds how plausible a document of a given length is, learned from the documents in the hand-segmented inventories (most are short: half have three scans or fewer). It discourages, for example, splitting a long letter into many short pieces on weak evidence.
 
-3. **Index alignment.** The index lists the documents of a volume in the order in which they are bound, so their start scans must follow that order: the alignment is _monotone_. It works in two steps.
+3. **Index alignment.** The index lists the documents of a volume in the order in which they are bound, so their start scans must follow that order: the alignment is *monotone*. It works in two steps.
 
    First, for every entry, the model lists up to 20 candidate start scans, each with a score:
-   - **exact:** a scan whose page or folio number equals the entry's start folio, with a correction for entries starting on the verso of a leaf;
-   - **interpolated:** scans near the position estimated from the nearest numbered pages, scoring less the further they are from it (the number of scans per folio is estimated per volume, as it differs between paginated and foliated volumes and between single and double scans);
-   - **text:** scans whose opening words match the entry's description;
-   - **register:** for registers of papers, pages recognised by the entries they list.
+   * **exact:** a scan whose page or folio number equals the entry's start folio, with a correction for entries starting on the verso of a leaf;
+   * **interpolated:** scans near the position estimated from the nearest numbered pages, scoring less the further they are from it (the number of scans per folio is estimated per volume, as it differs between paginated and foliated volumes and between single and double scans);
+   * **text:** scans whose opening words match the entry's description;
+   * **register:** for registers of papers, pages recognised by the entries they list.
 
    Each candidate's score also includes the scan's start score from the scan models, and whether the date in the running header agrees with the entry's date.
 
    Second, the model chooses one candidate for each entry so that the entries never go backwards in the volume and the total score is highest. Choosing each entry's best candidate on its own would let a single misread folio number pull an entry far out of place. Instead, the total also scores each pair of consecutive entries:
-   - **span:** how well the number of scans between them fits the number of folios that the index gives the first one;
-   - **shared scan:** a cost when both start on the same scan (a letter and its enclosures can, but this costs more the further apart their folios are in the index, and is ruled out after an entry that covers more than one folio);
-   - **skipped entry:** a cost for every entry left without a place, so that entries are only skipped when no candidate fits.
+   * **span:** how well the number of scans between them fits the number of folios that the index gives the first one;
+   * **shared scan:** a cost when both start on the same scan (a letter and its enclosures can, but this costs more the further apart their folios are in the index, and is ruled out after an entry that covers more than one folio);
+   * **skipped entry:** a cost for every entry left without a place, so that entries are only skipped when no candidate fits.
 
-   Trying all combinations would be impossible for volumes with hundreds of entries. A _dynamic programme_ finds the best one efficiently: it works through the entries in order and keeps, for every candidate of the current entry, only the best placement of the entries before it.
+   Trying all combinations would be impossible for volumes with hundreds of entries. A *dynamic programme* finds the best one efficiently: it works through the entries in order and keeps, for every candidate of the current entry, only the best placement of the entries before it.
 
-   Entries without a usable candidate are then placed between their placed neighbours, on the strongest start evidence, drawn towards the position their own folio implies. Titles that announce a number of documents (_Vier brieven van Ternaten ..._; 6.6% of the index titles) make the model look for that many parts: it finds 71% of the starts inside such entries, against 57% without this.
+   Entries without a usable candidate are then placed between their placed neighbours, on the strongest start evidence, drawn towards the position their own folio implies. Titles that announce a number of documents (*Vier brieven van Ternaten ...*; 6.6% of the index titles) make the model look for that many parts: it finds 71% of the starts inside such entries, against 57% without this.
 
 4. **Segmentation.** A second dynamic programme divides the whole volume into documents and stretches of non-document scans. Of all possible divisions, it chooses the one with the highest total score. The total adds up:
-   - for every document, the start score of its first scan, the end score of its last scan and the length prior;
-   - for every boundary, the same-scan score: the next document starts on the same scan, on the next scan, or after non-document scans;
-   - for every scan outside the documents, the non-document score.
+   * for every document, the start score of its first scan, the end score of its last scan and the length prior;
+   * for every boundary, the same-scan score: the next document starts on the same scan, on the next scan, or after non-document scans;
+   * for every scan outside the documents, the non-document score.
 
    The placed index entries are fixed starts, a document never starts on a blank scan, and only blank scans (or scans that mostly repeat text from nearby scans) may lie outside documents.
 
@@ -189,7 +205,7 @@ The documents were identified with a single segmentation model, applied to all 6
 
    Documents are then labelled as index entries, court cases, unindexed documents, or parts. A part is a document that falls within the page range of the preceding index entry, such as an enclosure or appendix. Index entries are never parts of each other. Title pages lie outside documents, as in the hand-segmented inventories.
 
-**Evaluation.** The model was cross-validated on the 22 hand-segmented inventories, which hold 2,532 document starts: each inventory was scored with a model fitted on the other 21, including the embedding probes. The _Generale Missiven_ (920 letters in 545 inventories) were used for evaluation only, and scored by the model fitted on all 22 inventories. With an exact scan match (±1 scan in brackets):
+**Evaluation.** The model was cross-validated on the 22 hand-segmented inventories, which hold 2,532 document starts: each inventory was scored with a model fitted on the other 21, including the embedding probes. The *Generale Missiven* (920 letters in 545 inventories) were used for evaluation only, and scored by the model fitted on all 22 inventories. With an exact scan match (±1 scan in brackets):
 
 |                                                 | With index    | Without index |
 | ----------------------------------------------- | ------------- | ------------- |
@@ -199,42 +215,42 @@ The documents were identified with a single segmentation model, applied to all 6
 | End correct, given a correct start              | 66.8% (80.6%) | 58.3% (70.6%) |
 | Same-scan boundaries, F1                        | 89.3          | 90.0          |
 | Non-document scans, F1                          | 69.2          | 67.9          |
-| _Generale Missiven_: starts found               | 88.9% (94.0%) | 64.9% (70.4%) |
-| _Generale Missiven_: false starts per 100 scans | 0.14          | 0.15          |
+| *Generale Missiven*: starts found               | 88.9% (94.0%) | 64.9% (70.4%) |
+| *Generale Missiven*: false starts per 100 scans | 0.14          | 0.15          |
 
-- **Index entries placed on the right scan.** 79.4% in the hand-segmented inventories (91.2% within one scan), and 76.3% in the _Generale Missiven_ (81.9%).
-- **Baseline.** For comparison, a baseline that splits on blank pages and signatures finds 71.7% of the starts of the _Generale Missiven_, with 0.35 false starts per 100 scans.
-- **Parts without an index.** In the hand-segmented inventories, some documents are parts of others, such as enclosures. Without an index, the model has no way to tell this, so when it correctly finds where an enclosure begins, it reports that as the start of an ordinary document. Strictly, the top-level score would count such a start as a false start, although the start itself is right. These starts (373) are therefore not counted in the top-level score without an index. Counted as errors, the F1 score would be 47.0 instead of 53.0.
-- **Title pages.** The model still starts a document on its title page in about one in five cases.
-- **Choice of test set.** The _Generale Missiven_ are much longer than most documents (median 49 scans, against a median of 3 in the hand-segmented inventories and in the archive as a whole), so they mainly test long documents. Models were therefore chosen on the hand-segmented inventories.
+* **Index entries placed on the right scan.** 79.4% in the hand-segmented inventories (91.2% within one scan), and 76.3% in the *Generale Missiven* (81.9%).
+* **Baseline.** For comparison, a baseline that splits on blank pages and signatures finds 71.7% of the starts of the *Generale Missiven*, with 0.35 false starts per 100 scans.
+* **Parts without an index.** In the hand-segmented inventories, some documents are parts of others, such as enclosures. Without an index, the model has no way to tell this, so when it correctly finds where an enclosure begins, it reports that as the start of an ordinary document. Strictly, the top-level score would count such a start as a false start, although the start itself is right. These starts (373) are therefore not counted in the top-level score without an index. Counted as errors, the F1 score would be 47.0 instead of 53.0.
+* **Title pages.** The model still starts a document on its title page in about one in five cases.
+* **Choice of test set.** The *Generale Missiven* are much longer than most documents (median 49 scans, against a median of 3 in the hand-segmented inventories and in the archive as a whole), so they mainly test long documents. Models were therefore chosen on the hand-segmented inventories.
 
 **Titles, dates and types.**
 
-- **Who made the title.** Every document records the source of its title (`title_source`): `VOC` (an index entry, or a _Generale Missive_ identified by hand), `Resilient Diversity` (court cases) or `inferred`. Titles not given by the VOC are stored in square brackets.
-- **Inferred titles** take the form _type, place, date_.
-  - The type comes from a classifier on the opening of the first page and the end of the last page, trained on documents with an index entry. Cross-validated, it is right for 84% of the documents, and assigns a type to 78% of them at a confidence threshold of 0.5.
-  - Place and date come from the closing formula on the last page or the page before, read with the Globalise entity annotations; failing that, from the last full date on the last page or the date in the running header.
-  - Places are first matched to the **VOC gazetteer**: the Globalise dataset on the [organisational structure of the VOC](https://doi.org/10.34894/2VNEUG). It lists the Company's offices and establishments (247 in all, such as the _comptoir_ of Surat or the government of Ambon), with their names and spelling variants, their place in the hierarchy of the Company and, by period, the place where they were located (as a GLOB identifier of the places dataset). The closing formula of a letter usually names such an office (_Gamron_, _Cochin_). A place is matched to an exact label of the gazetteer, then to an exact name or variant in the [Globalise places dataset](https://doi.org/10.34894/UFFFNO) (version 3.0), and finally to the closest gazetteer label, to allow for misreadings. It is shown as written, with the preferred label of the places dataset in brackets: _Batavia (Jakarta)_.
+* **Who made the title.** Every document records the source of its title (`title_source`): `VOC` (an index entry, or a *Generale Missive* identified by hand), `Resilient Diversity` (court cases) or `inferred`. Titles not given by the VOC are stored in square brackets.
+* **Inferred titles** take the form *type, place, date*.
+  * The type comes from a classifier on the opening of the first page and the end of the last page, trained on documents with an index entry. Cross-validated, it is right for 84% of the documents, and assigns a type to 78% of them at a confidence threshold of 0.5.
+  * Place and date come from the closing formula on the last page or the page before, read with the Globalise entity annotations; failing that, from the last full date on the last page or the date in the running header.
+  * Places are first matched to the **VOC gazetteer**: the Globalise dataset on the [organisational structure of the VOC](https://doi.org/10.34894/2VNEUG). It lists the Company's offices and establishments (247 in all, such as the *comptoir* of Surat or the government of Ambon), with their names and spelling variants, their place in the hierarchy of the Company and, by period, the place where they were located (as a GLOB identifier of the places dataset). The closing formula of a letter usually names such an office (*Gamron*, *Cochin*). A place is matched to an exact label of the gazetteer, then to an exact name or variant in the [Globalise places dataset](https://doi.org/10.34894/UFFFNO) (version 3.0), and finally to the closest gazetteer label, to allow for misreadings. It is shown as written, with the preferred label of the places dataset in brackets: *Batavia (Jakarta)*.
 
   <!-- TODO: the organisational structure dataset (https://doi.org/10.34894/2VNEUG) has not yet been published on DataverseNL; check the link once it has. -->
 
-- **Dates of index entries.** Where the enriched index has no date, dates were parsed from the entry's description. On entries whose dates were known, the parser agreed with them for 97% of begin and end dates. Missing years of dates such as _dato 14 September_ were inferred from the typescript's year and the neighbouring entries; with years hidden as a test, this was right in 99.3% of cases with a receipt date and 92.1% without.
-- **Checks of dates after the segmentation.** Dates that lay more than two years outside the years of the inventory or typescript (1,499) were checked against evidence independent of the entry's description: the document's own text, the previous entry for _Dito_ entries, and the years of the typescript and inventory. Of these, 1,194 were kept (mostly periods covered, or older acts the description names), 217 were corrected, 1 was cleared, and 87 were flagged and left alone. This changed the dates of 218 documents and of the index entries they took them from.
-- **Cleaning of titles after the segmentation.** The titles from the typescripts were read by OCR. Their spacing and hyphenation were corrected (_Brie fje_ → _Briefje_, _No-vember_ → _November_) in 919 documents and the index entries they took them from; their wording was not changed. The segmentation itself read the uncorrected dates and titles, so its boundaries are not affected.
-- **Identifiers.** Each document is linked to its Globalise document type (and, for index entries, the TANAP type), to its index identifiers (OBP, TANAP, typescript, and OBP NT, the Nationaal Archief's new detailed finding aid), and to the place as a GLOB identifier of the Globalise places dataset (`place_glob_id`). A few places of inferred titles are missing from the places dataset and have no GLOB identifier.
-- **Evidence.** How the model found each document is stored with it as JSON evidence. This covers the index placement, the page numbers and dates read, the start and end probabilities, and their main reasons.
+* **Dates of index entries.** Where the enriched index has no date, dates were parsed from the entry's description. On entries whose dates were known, the parser agreed with them for 97% of begin and end dates. Missing years of dates such as *dato 14 September* were inferred from the typescript's year and the neighbouring entries; with years hidden as a test, this was right in 99.3% of cases with a receipt date and 92.1% without.
+* **Checks of dates after the segmentation.** Dates that lay more than two years outside the years of the inventory or typescript (1,499) were checked against evidence independent of the entry's description: the document's own text, the previous entry for *Dito* entries, and the years of the typescript and inventory. Of these, 1,194 were kept (mostly periods covered, or older acts the description names), 217 were corrected, 1 was cleared, and 87 were flagged and left alone. This changed the dates of 218 documents and of the index entries they took them from.
+* **Cleaning of titles after the segmentation.** The titles from the typescripts were read by OCR. Their spacing and hyphenation were corrected (*Brie fje* → *Briefje*, *No-vember* → *November*) in 919 documents and the index entries they took them from; their wording was not changed. The segmentation itself read the uncorrected dates and titles, so its boundaries are not affected.
+* **Identifiers.** Each document is linked to its Globalise document type (and, for index entries, the TANAP type), to its index identifiers (OBP, TANAP, typescript, and OBP NT, the Nationaal Archief's new detailed finding aid), and to the place as a GLOB identifier of the Globalise places dataset (`place_glob_id`). A few places of inferred titles are missing from the places dataset and have no GLOB identifier.
+* **Evidence.** How the model found each document is stored with it as JSON evidence. This covers the index placement, the page numbers and dates read, the start and end probabilities, and their main reasons.
 
-**Data, code and reproducibility.** Everything is in the deposit [_GLOBALISE – Document Segmentation of the VOC Archives_](https://doi.org/10.34894/P826UY):
+**Data, code and reproducibility.** Everything is in the deposit [*GLOBALISE – Document Segmentation of the VOC Archives*](https://doi.org/10.34894/P826UY):
 
-- the results, with a codebook: the documents, their scans, the direct output of the segmentation, the inferred titles, and the records of the date and title corrections;
-- the Digitized Indexes with each entry's start and end scan;
-- the full evaluation output and its definitions;
-- a description of the method, including the approaches that were tried and dropped;
-- the code and the fitted model, the part of the documents database that the method reads, the transcriptions, the page layout, and the page embeddings or the features computed from them.
+* the results, with a codebook: the documents, their scans, the direct output of the segmentation, the inferred titles, and the records of the date and title corrections;
+* the Digitized Indexes with each entry's start and end scan;
+* the full evaluation output and its definitions;
+* a description of the method, including the approaches that were tried and dropped;
+* the code and the fitted model, the part of the documents database that the method reads, the transcriptions, the page layout, and the page embeddings or the features computed from them.
 
 Run from the deposit and two published datasets on 6 November 2026, the code reproduced all 636,542 segments with identical boundaries, and the inferred titles and the evaluation exactly. Embeddings computed again from the sources differ slightly, so a segmentation from the sources is close to these results, but not identical.
 
-**Credits.** The segmentation was made in the Globalise project by Lodewijk Petram, with Renate Smit (the ground truth of the hand-segmented inventories and the Globalise document classification), Kay Pepping (the digitisation of the typescripts, the ground truth of the _Generale Missiven_, and segmentation scripts), Leon van Wissen (segmentation scripts and the documents database), Brecht Nijman (segmentation scripts) and Marijn Koolen (the embedding pipeline).
+**Credits.** The segmentation was made in the Globalise project by Lodewijk Petram, with Renate Smit (the ground truth of the hand-segmented inventories and the Globalise document classification), Kay Pepping (the digitisation of the typescripts, the ground truth of the *Generale Missiven*, and segmentation scripts), Leon van Wissen (segmentation scripts and the documents database), Brecht Nijman (segmentation scripts) and Marijn Koolen (the embedding pipeline).
 
 <!-- TODO: the globalise-huygens/documents repository, linked in the table above, will not be kept. The scripts that export the IIIF collection and manifests are not in the deposit: decide where they will be kept, and update the link. -->
 
@@ -252,7 +268,7 @@ GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained
 | Pre-training code | <https://github.com/globalise-huygens/GloBERTise>      |
 | Evaluation code   | <https://github.com/globalise-huygens/GloBERTise-eval> |
 
-Publications: Verkijk, Vossen & Sommerauer (2025), _Language Models Lack Temporal Generalization and Bigger is Not Better_ (`Verkijk2025`); Verkijk & Vossen (2026), _Out-Of-Tune rather than Fine-Tuned_ (`Verkijk2026`).
+Publications: Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalization and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *Out-Of-Tune rather than Fine-Tuned* (`Verkijk2026`).
 
 ## Named entity recognition
 
@@ -285,7 +301,7 @@ The labels and examples are taken from the annotation guidelines. Some labels (S
 | Inference model used on the corpus       | <https://huggingface.co/globalise/globalise-NER>                                             |
 | Training dataset (train A+B)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
 
-Publication: Arnoult, Nijman & Van Wissen (2025), _Fine-grained Named-Entity Recognition for the East-India Company domain_ (`Arnoult2025`).
+Publication: Arnoult, Nijman & Van Wissen (2025), *Fine-grained Named-Entity Recognition for the East-India Company domain* (`Arnoult2025`).
 
 ### Evaluation of the NER model
 
@@ -307,7 +323,7 @@ Event detection is done in two steps, both with models fine-tuned from GloBERTis
 | Evaluation of event classifiers                   | <https://github.com/globalise-huygens/nlp-event-classifier-evaluation>              |
 | Validation of model output by external historians | <https://github.com/globalise-huygens/nlp-event-external-machine-output-validation> |
 
-Publications: Verkijk & Vossen (2023), _Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives_ (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), _Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text_ (`Verkijk2024`).
+Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives* (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), *Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text* (`Verkijk2024`).
 
 ### Methodology and evaluation
 
@@ -348,13 +364,13 @@ Content to be developed.
 
 **Running headers.** Copy books repeat the source and date of a letter at the top of every page ("Van Siam onder den 8=e Januarij 1704:"). Such headers were removed before translation: a short line counts as a header when a nearly identical line (allowing for transcription errors) occurs on one of the three scans before or after it. In a sample of 400 inventories (275,000 scans), 25–30% of the scans had one. In the test set described below, about 94% of the copy-book headers were removed.
 
-**Page filters.** Only pages without usable text were skipped: blank pages (fewer than 20 characters) and pages of garbled text (of the words, fewer than 25% have four or more letters, and fewer than 10 such words in all). In two test inventories, 37 of 385 (VOC 3773) and 127 of 1,112 scans (VOC 3598) were skipped, nearly all blank. Pages that the model could only render as _[illegible]_ were marked as skipped too. Tables, accounts and lists were translated: headings, labels and entries are translated, bare columns of figures are not.
+**Page filters.** Only pages without usable text were skipped: blank pages (fewer than 20 characters) and pages of garbled text (of the words, fewer than 25% have four or more letters, and fewer than 10 such words in all). In two test inventories, 37 of 385 (VOC 3773) and 127 of 1,112 scans (VOC 3598) were skipped, nearly all blank. Pages that the model could only render as *[illegible]* were marked as skipped too. Tables, accounts and lists were translated: headings, labels and entries are translated, bare columns of figures are not.
 
 **Glossary.** In each request, words whose meaning in the VOC and Asian context may not be obvious are marked, and explained in a glossary with their Dutch and English label and a short definition. The terms come from:
 
-- the [Globalise thesaurus](/pages/research-responsibly/data/reference-data.md), matched against the page text with fuzzy matching that allows for spelling variants, inflection and transcription errors: all ethnic, religious and caste categories, and the unfamiliar terms among commodities, ship types, occupations, units of measure and financial terms;
-- the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026);
-- lists reviewed by the project: which concepts to explain, corrections of English labels and definitions, links that are often wrong, and terms the thesaurus lacks.
+* the [Globalise thesaurus](/pages/research-responsibly/data/reference-data.md), matched against the page text with fuzzy matching that allows for spelling variants, inflection and transcription errors: all ethnic, religious and caste categories, and the unfamiliar terms among commodities, ship types, occupations, units of measure and financial terms;
+* the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026);
+* lists reviewed by the project: which concepts to explain, corrections of English labels and definitions, links that are often wrong, and terms the thesaurus lacks.
 
 Place names are matched against the [Globalise places dataset](/pages/research-responsibly/data/reference-data.md). A capitalised spelling variant of a known place is glossed with its standard name: the spelling the VOC corpus uses most, not the modern name. Forts, buildings, Dutch town names (in the corpus mostly ship names) and names shared by different places are not used. Person names are never normalised.
 
@@ -364,10 +380,10 @@ The output is one English text per scan, with the model and the time of translat
 
 ### Evaluation of the translations
 
-There are no quantitative measures of translation quality. The project compared the translations with published translations made by historians, from two volumes in the _Harta Karun_ series of the Arsip Nasional Republik Indonesia (ANRI) and the Corts Foundation, which give the Dutch text and an English translation of letters from Asian rulers to the High Government in Batavia:
+There are no quantitative measures of translation quality. The project compared the translations with published translations made by historians, from two volumes in the *Harta Karun* series of the Arsip Nasional Republik Indonesia (ANRI) and the Corts Foundation, which give the Dutch text and an English translation of letters from Asian rulers to the High Government in Batavia:
 
-- Hendrik E. Niemeijer et al., _The Diplomatic Correspondence between Asian Rulers and Batavia Castle during the 17th and 18th centuries: The Digital Reconstruction of a Lost Treasure_ (Arsip Nasional Republik Indonesia (ANRI) & The Corts Foundation, 2015): three letters, from the Susuhunan of Mataram, the Sultan of Maguindanao and the King of Bone (1697–1700);
-- Hendrik E. Niemeijer et al., _The Diplomatic Correspondence between The Kingdom of Siam and The Castle of Batavia during the 17th and 18th centuries_ (Arsip Nasional Republik Indonesia (ANRI) & The Corts Foundation, 2016): eight letters from the kings of Siam and their Phrakhlang (1668–1769).
+* Hendrik E. Niemeijer et al., *The Diplomatic Correspondence between Asian Rulers and Batavia Castle during the 17th and 18th centuries: The Digital Reconstruction of a Lost Treasure* (Arsip Nasional Republik Indonesia (ANRI) & The Corts Foundation, 2015): three letters, from the Susuhunan of Mataram, the Sultan of Maguindanao and the King of Bone (1697–1700);
+* Hendrik E. Niemeijer et al., *The Diplomatic Correspondence between The Kingdom of Siam and The Castle of Batavia during the 17th and 18th centuries* (Arsip Nasional Republik Indonesia (ANRI) & The Corts Foundation, 2016): eight letters from the kings of Siam and their Phrakhlang (1668–1769).
 
 Copies of these eleven letters were found in fourteen places in the Globalise collection, together 195 scans. Several of the Siam letters are given in modernised spelling in the publication, which makes a word-by-word comparison with the transcription harder.
 
@@ -396,14 +412,14 @@ The transcriptions, entities and events are converted into W3C Web Annotations w
 
 <!-- TODO: confirm which embeddings model the service uses (possibly derived from the GLOBALISE Word2vec Experiment, https://doi.org/10.5281/zenodo.15038313), how it was trained and on which version of the transcriptions, and add a link. -->
 
-To help researchers deal with the spelling variation in the archive, the portal expands the words in a search with other spellings and word forms. The suggestions come from **Kweepeer** (from _kweepeer_, Dutch for quince), a query expansion service developed for Globalise by Maarten van Gompel at the KNAW Humanities Cluster. How users work with the expansions is described under [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion).
+To help researchers deal with the spelling variation in the archive, the portal expands the words in a search with other spellings and word forms. The suggestions come from **Kweepeer** (from *kweepeer*, Dutch for quince), a query expansion service developed for Globalise by Maarten van Gompel at the KNAW Humanities Cluster. How users work with the expansions is described under [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion).
 
-**How it works.** The portal sends the words of a search to Kweepeer as a query in Lucene syntax. Kweepeer parses the query, looks up each word in its expansion modules, and returns the suggestions per word and per module, together with a template of the query in which each word can be replaced by its expansions. Kweepeer does not search the index itself. The portal shows the suggestions to the user, builds the final query from the original words and the expansions the user keeps, and sends it to the search index. Each word is replaced by a disjunction of the word and its expansions (an _OR_ query), so that the structure of the original query, such as _AND_ between words, is kept. Words that refer to entities from the reference data, chosen from the suggestions while typing, are not sent to Kweepeer.
+**How it works.** The portal sends the words of a search to Kweepeer as a query in Lucene syntax. Kweepeer parses the query, looks up each word in its expansion modules, and returns the suggestions per word and per module, together with a template of the query in which each word can be replaced by its expansions. Kweepeer does not search the index itself. The portal shows the suggestions to the user, builds the final query from the original words and the expansions the user keeps, and sends it to the search index. Each word is replaced by a disjunction of the word and its expansions (an *OR* query), so that the structure of the original query, such as *AND* between words, is kept. Words that refer to entities from the reference data, chosen from the suggestions while typing, are not sent to Kweepeer.
 
 **Modules.** Kweepeer can combine several kinds of expansion: lookup in lists of variants, spelling variants within a given edit distance, anagram hashing with [analiticcl](https://github.com/proycon/analiticcl), and semantic similarity with word embeddings. Several of these were tested during development. The project chose the two modules that gave the most relevant results for the VOC archives, and only these are enabled in the service the portal uses:
 
-- **INT Historisch Lexicon** (`inthislex`, a lookup module). A list of Dutch words with the historical spellings and inflected forms in which they occur, compiled by the Instituut voor de Nederlandse Taal. The module returns every form listed for a word, which can be more than twenty (for example 21 for _nagel_), and nothing for words that are not in the lexicon. It was used earlier in Nederlab and Golden Agents; INT gave permission for its use in Globalise.
-- **Globalise word embeddings** (`embeddings`, a finalfusion module). A model of word vectors trained on the transcriptions of the VOC archives. For each word, the module returns the ten words whose vectors are closest to it, with their similarity scores. The number is a setting of the service (`k = 10`, the default). Because the model was trained on the automatic transcriptions, its nearest neighbours include spelling variants that occur in the archive, transcription errors, case variants and words with punctuation attached, but also words that occur in similar contexts without meaning the same, such as _buskruidt_ (gunpowder) for _kruidnagel_ (clove).
+* **INT Historisch Lexicon** (`inthislex`, a lookup module). A list of Dutch words with the historical spellings and inflected forms in which they occur, compiled by the Instituut voor de Nederlandse Taal. The module returns every form listed for a word, which can be more than twenty (for example 21 for *nagel*), and nothing for words that are not in the lexicon. It was used earlier in Nederlab and Golden Agents; INT gave permission for its use in Globalise.
+* **Globalise word embeddings** (`embeddings`, a finalfusion module). A model of word vectors trained on the transcriptions of the VOC archives. For each word, the module returns the ten words whose vectors are closest to it, with their similarity scores. The number is a setting of the service (`k = 10`, the default). Because the model was trained on the automatic transcriptions, its nearest neighbours include spelling variants that occur in the archive, transcription errors, case variants and words with punctuation attached, but also words that occur in similar contexts without meaning the same, such as *buskruidt* (gunpowder) for *kruidnagel* (clove).
 
 <!-- TODO: add the credit for the INT Historisch Lexicon in the wording agreed with INT, and its exact name, version and link. -->
 
