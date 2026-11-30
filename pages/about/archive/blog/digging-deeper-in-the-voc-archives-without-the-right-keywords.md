@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/digging-deeper-in-the-voc-archives-without-the-right-keywords/digging-deeper-masulipatam_mg_8557.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-masulipatam_mg_8557.jpg"
   alt: "Philip Baldaeus, Zicht op Masulipatnam, 1676. From A True and Exact Description of the most Celebrated East-India Coasts of Malabar and Coromandel. Wikimedia commons, public domain."
   caption: "Philip Baldaeus, Zicht op Masulipatnam, 1676. From A True and Exact Description of the most Celebrated East-India Coasts of Malabar and Coromandel. Wikimedia commons, public domain."
   credit: "Wikimedia Commons"
@@ -44,13 +44,13 @@ An accessible way to experiment with a chat function is *ChatGPT.* This tool can
 
 Searching with these kinds of chat tools produces lively stories, but not exactly the functionality that GLOBALISE would like to integrate in its search portal. The aim is not to provide descriptive answers, but search results in the form of a list of documents relevant to the question. Using two test versions of an experimental interface, first in the form of a notebook, then as a Streamlit app, I was able to ask a sample of 20 inventory numbers from the VOC archive questions about various topics in modern, natural language. This yielded varying results, from just a few to as many as fifteen relevant documents. For example, the question ‘which diseases are mentioned?’ yielded relevant references to scans, containing mentions of illnesses such as ‘*poraal vallende ziekte*’ (poral episodic disease) and ‘*cum obstructio nerv: optic*’.[^3]
 
-![](/assets/images/about/archive/blog/digging-deeper-in-the-voc-archives-without-the-right-keywords/digging-deeper-image.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-image.png)
 
 *Page from *missive* from Ceylon, 27 November 1751. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2775/file/NL-HaNA_1.04.02_2775_0536?eadID=1.04.02&unitID=2775&query=) CC0.*
 
 This topic unfortunately did not yield much, while questions about religion did. The question ‘what were the consequences of Dutch religion on the native population?’ yielded a larger number of relevant documents, with some confronting descriptions, such as: ‘*wij hebben voor den dienst vande Compe en de nootsaeckelijcke rust deses Eijlants geresolveert dat den selven aldaer alle sijne goederen sal vercoopen ende dat buijten de christensn Inwoonders geen heijdenen noch mooren eenige vaste landerijen tot Jaffanapatnam sal mogen besitten*’ (‘We have resolved, for the benefit of the Comp and the necessary peace of this Island, that he will sell all his goods there and that, besides the Christian inhabitants, no pagans or Moors will be allowed to possess any lands in Jaffanapatnam’).[^4] The results so far were positive, but a parallel keyword search in the same 20 inventory numbers revealed that the tool failed to find several relevant documents. One result for the question ‘What was the influence of rain on the pepper trade?’ is ‘*en door de Continueerende regen vrees ik een slegt gewas van dien Corl, want ken onmogelijk droog werden, en sal aan de ranken moeten rotten, wanneer het drooge weir niet spoedig een begin neemt*’ (‘and due to the continuing rain, I fear a poor crop for that Corn, because it cannot possibly become dry, and will rot on the vines if the dry weather doesn’t begin soon’).[^5] Missing from the results, however, is a page containing the line ‘*staende de peper thuijn die door droogte, en te weijnig water op de bank voor de revier int laden der peper, werd tegen gehouden*’ (‘standing pepper garden which was prevented from loading the pepper by drought and too little water on the bank in front of the river’).[^6] It is clear that the embeddings model behind the experimental app, [OpenAI’s ‘text-embedding-3-large’](https://platform.openai.com/docs/models/text-embedding-3-large), was unable to capture all the meaning of the VOC documents. A future implementation will hopefully perform better.
 
-![](/assets/images/about/archive/blog/digging-deeper-in-the-voc-archives-without-the-right-keywords/digging-deeper-image-1.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-image-1.png)
 
 *Screenshot from the experimental *VOC Natural Language Search Explorer**
 
@@ -58,7 +58,7 @@ Further study is also needed on the presence of women in different contexts. Dur
 
 Targeted searches like these – where natural language search can help to find the right keywords – reveal that women do appear in the archives and that they played a significant role in the early colonial society. Especially because official texts from the VOC archives primarily report on men, it is important to dig deeper to uncover women’s stories that have long stayed buried within the archives.
 
-![](/assets/images/about/archive/blog/digging-deeper-in-the-voc-archives-without-the-right-keywords/digging-deeper-image.jpeg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-image.jpeg)
 
 *Jacob Coeman, *Pieter Cnoll, Cornelia van Nijenrode, hun dochters en twee tot slaaf gemaakte bedienden*, 1665. [Rijksmuseum Amsterdam](https://id.rijksmuseum.nl/200109190), CC0.*
 

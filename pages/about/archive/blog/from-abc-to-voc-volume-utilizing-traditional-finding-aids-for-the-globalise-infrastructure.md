@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/abc-to-voc-volume-nl-hana_1.04.02_1619_0006-groot-1536x1182.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-nl-hana_1.04.02_1619_0006-groot-1536x1182.jpg"
   alt: "Index to VOC volume 1619"
   caption: "Index to VOC volume 1619"
   credit: ""
@@ -36,13 +36,13 @@ related: ["archive"]
 
 In June of 1699, seven-year-old Maria de Graeff attended school in the town of Cochin (present-day Kochi) on the southwest coast of India, together with her two sisters Francina and Johanna. Just like her peers, she was learning how to spell after learning her ABCs. Her father, Bartram de Graeff, was most likely employed by the Dutch East India Company (VOC), as were the parents of the other 54 children who attended the same school. All this information can be found in a document titled *[Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1619/file/NL-HaNA_1.04.02_1619_0528)* in the VOC archives. It was sent from the VOC establishment that Cochin was a part of, Malabar, to Batavia. There, it was copied and bundled together with other documents they received from the same location and sent to the company’s Amsterdam chamber.
 
-![Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren. Nationaal Archief, CC0.](/assets/images/about/archive/blog/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/abc-to-voc-volume-nl-hana_1.04.02_1619_0528-groot-2048x1566.jpg)
+![Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren. Nationaal Archief, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-nl-hana_1.04.02_1619_0528-groot-2048x1566.jpg)
 
 **Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren*. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1619/file/NL-HaNA_1.04.02_1619_0528), CC0.*
 
 This practice resulted in the creation of thousands of thick volumes which we now know as the [*Overgekomen brieven en papieren* (Received Letters and Papers, OBP)](https://globalise.huygens.knaw.nl/source-corpus/): the series that GLOBALISE aims to make more accessible. It comprises many documents whose contents vary greatly. There are, for example, the General Missives: summary reports the central administration in Batavia sent to the board of the VOC (The Gentlemen Seventeen). Other documents include daily journals that describe on a day-to-day basis all important events regarding a specific establishment, or resolutions taken by local councils. You will also find a wide array of letters that were, for example, sent between the establishments and between establishments and local rulers. Many documents also show other sides to the VOC beyond that of trade and correspondence, like the list of schoolchildren mentioned above, and that you may not expect to find in the company’s archive. All of these documents together offer a rich source of information for researching the early modern world.
 
-![A volume from the Overgekomen Brieven en Papieren series in the VOC archives. Photo Dave Straatmeyer.](/assets/images/about/archive/blog/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/abc-to-voc-volume-ce25e908-2f0a-4f2c-a1f7-986d77cbdc02.jpeg)
+![A volume from the Overgekomen Brieven en Papieren series in the VOC archives. Photo Dave Straatmeyer.](https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-ce25e908-2f0a-4f2c-a1f7-986d77cbdc02.jpeg)
 
 **A volume from the Overgekomen Brieven en Papieren series in the VOC archives*. Photo Dave Straatmeyer.*
 
@@ -52,13 +52,13 @@ As a part of making the OBP series more accessible, the GLOBALISE project aims t
 
 The TANAP project aimed (amongst other things) at increasing the accessibility of the VOC archives.[^1] As a part of this, the individual documents that can be found in the thousands of OBP volumes were described and ordered in indices based on the VOC office that created them (Fig. 4). Subsequently, they were assigned document categories, for example, ‘General daily journals, serial’, which were created in the context of the TANAP project. The TANAP project thereby greatly increased the accessibility of the OBP series by making it possible for users to find individual documents in the OBP volumes. Since their publication, they have become the essential index to the VOC archives for most historians. The TANAP website has been offline for some time, but the indexes can still be accessed through the [Wayback Machine](https://web.archive.org/web/20180623020037/http://databases.tanap.net/vocrecords/). Additionally, the Dutch National Archives have partially digitised their contents and made them available through the [*VOC: overgekomen brieven en papieren, 1609-1795* index](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/voc-overgekomen-brieven-en-papieren-1609-1795) on their website.
 
-![](/assets/images/about/archive/blog/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/abc-to-voc-volume-tanap.jpg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-tanap.jpg)
 
 **TANAP index of the VOC establishment Batavia, featuring the document category* Dagregisters en registers (inhoudsopgave) op dagregisters *and its subcategory* Algemene dagregisters, serieel*.**
 
 During my internship for the Master’s programme Archival and Information Studies at the University of Amsterdam, I was tasked to learn more about the creation of the TANAP indices to consider how GLOBALISE can use them for its infrastructure. What I discovered is that the descriptions of the documents are either based on the tables of contents that can be found in the OBP volumes, or are modelled after them (in case volumes do not contain a table of contents). The VOC chambers that received the OBP created the tables of contents to make it easier to find individual documents in the often huge OBP volumes. They have therefore been created from the perspective of the VOC chambers and include information about the individual documents they thought was useful. Often, they contain (a few of) the following components: document type, sender(s), recipient(s), topic(s), date(s), location(s), and appendix/appendices. 
 
-![The table of contents to the volume featuring the Rolle der schoolkinderen, which is mentioned on the right page, after 477.](/assets/images/about/archive/blog/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/abc-to-voc-volume-nl-hana_1.04.02_1619_0006-groot-1536x1182.jpg)
+![The table of contents to the volume featuring the Rolle der schoolkinderen, which is mentioned on the right page, after 477.](https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-nl-hana_1.04.02_1619_0006-groot-1536x1182.jpg)
 
 **The table of contents to the volume featuring the Rolle der schoolkinderen, which is mentioned on the right page, after 477.* [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1619/file/NL-HaNA_1.04.02_1619_0006), CC0.*
 

@@ -21,6 +21,7 @@ Commands:
            that no page references.
 
 Options: --dry-run (show what would happen, change nothing), --overwrite (upload only),
+         --only FILENAME (upload only: upload just this one file, e.g. to test the settings),
          --no-verify (rewrite only).
 
 Usage:
@@ -121,7 +122,9 @@ def require_unique_names():
 def client():
     try: import boto3
     except ImportError: sys.exit('boto3 is not installed: pip install boto3')
-    return boto3.client('s3', endpoint_url=setting('S3_ENDPOINT_URL', required=False) or None,
+    endpoint = setting('S3_ENDPOINT_URL', required=False)
+    if endpoint and '://' not in endpoint: endpoint = 'https://' + endpoint
+    return boto3.client('s3', endpoint_url=endpoint or None,
                         region_name=setting('S3_REGION', required=False) or None,
                         aws_access_key_id=setting('S3_ACCESS_KEY_ID'),
                         aws_secret_access_key=setting('S3_SECRET_ACCESS_KEY'))
@@ -136,13 +139,15 @@ def remote_etag(s3, bucket, key):
         raise
 
 
-def upload(dry_run, overwrite):
+def upload(dry_run, overwrite, only=None):
     require_unique_names()
     s3, bucket = client(), setting('S3_BUCKET')
     acl = setting('S3_ACL', required=False)
     cache = setting('S3_CACHE_CONTROL', required=False, default='public, max-age=31536000, immutable')
     counts = {'uploaded': 0, 'unchanged': 0, 'changed, skipped': 0}
-    for p in media_files():
+    files = [p for p in media_files() if only is None or p.name == only]
+    if only and not files: sys.exit(f'No media file named {only}')
+    for p in files:
         r, data = rel(p), p.read_bytes()
         key, md5 = key_for(r), hashlib.md5(data).hexdigest()
         etag = remote_etag(s3, bucket, key)
@@ -213,7 +218,9 @@ if __name__ == '__main__':
     load_env()
     args = sys.argv[1:]
     cmd = args[0] if args else ''
-    if cmd == 'upload': upload('--dry-run' in args, '--overwrite' in args)
+    if cmd == 'upload':
+        only = args[args.index('--only') + 1] if '--only' in args else None
+        upload('--dry-run' in args, '--overwrite' in args, only)
     elif cmd == 'rewrite': rewrite('--dry-run' in args, '--no-verify' not in args)
     elif cmd == 'check': check()
     else: sys.exit(__doc__)

@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-ng-2008-60-25.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-ng-2008-60-25.jpg"
   alt: ""
   caption: "NG-2008-60-25"
   credit: ""
@@ -40,7 +40,7 @@ In order to enable our users to not only look for entities, like places, people,
 
 We published a [paper](https://ceur-ws.org/Vol-3558/paper3332.pdf) explaining and motivating the ideas behind this approach to event modelling, set up our [wiki](https://github.com/globalise-huygens/nlp-event-detection/wiki) where we provide definitions of our event classes and finalized our [event annotation guidelines](https://docs.google.com/document/d/1hJ-HmomyGG_Am0A5w2LYPN4UFqcIeQOZrtFAG8ALLJI/edit?usp=sharing). We also started [mapping out](https://docs.google.com/spreadsheets/d/19V5mbjF86_-6XG9vQvYx1c0sw0cCbusYg_JiZqvTe7M/edit?usp=sharing) how our event classes relate to other event modelling schemas used in different projects. The event classes we define range from fairly general concepts, such as *Transportation*, to concepts more specific to our corpus, like *Mutiny*. Other examples of event types are *Killing*, *TakingUnderControl*, *Trade*, *FallingIll, Production* and many more. The event types are organized in a taxonomical structure so that they can be grouped. 
 
-![](/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-image-2.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-2.png)
 
 We continued annotating according to this schema. This means members of our team labelled words that referred to a specific event class in a selection of documents. For example, in *het affgevaerdigde schip,* ‘affgevaerdigde’ refers to the event class *Leaving*. The point of this is gathering examples of varying words in various contexts referring to the same event class, i.e., not only ‘affgevaerdigde’, but also ‘vertrocken’, ‘gelichte ankers’, ‘afscheid’, etc refer to *Leaving*.
 
@@ -56,13 +56,13 @@ The lexicon was created through an iterative process of three different techniqu
 
 After two manual annotation rounds, we analyzed all annotations and extracted words that were annotated with the same event class twice or more. We went through them manually and decided which ones should be in the lexicon. We also directly added some token-type pairs that we knew might be relevant as experts working with the corpus all the time. This combination resulted in 150 token-type pairs.
 
-![](/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-image-3.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-3.png)
 
 ### **Expert feedback**
 
 We used the first version of the lexicon for pre-annotation of documents and gathered annotators’  feedback on the quality of the token-type pairs, adding as well as deleting token-type pairs here and there: essential changes though not drastic ones.  
 
-![Adrianus Canter Visscher, Two young princes receive the blessing, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-image-59796d8b.png)
+![Adrianus Canter Visscher, Two young princes receive the blessing, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-59796d8b.png)
 
 *Adrianus Canter Visscher, *Two young princes receive the blessing*, c.1675-c.1725. [Rijksmuseum Amsterdam, CC0](https://id.rijksmuseum.nl/200563788).*
 
@@ -72,7 +72,7 @@ The biggest addition to this release of the lexicon came from an elaborate word2
 
 A word2vec model represents semantics that it encounters in its training data. For example, if you would train a word2vec model on text from fashion magazines, it would know the word ‘clutch’ and know it is similar to a tote bag but not to a beret, but if you would train it on cookbooks it would probably not. It is thus relevant on what text you train your word2vec model. 
 
-![](/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-image-1.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-1.png)
 
 We used the words gathered through annotation analysis and expert input as a ‘seed’ for this word2vec search. This means we put in a word we knew to refer to a specific event class and looked for the most similar words according to the word2vec model. Each similar word the model would suggest was evaluated, consulting the WNT[^3] when necessary, and added to the lexicon if the word was deemed to be indeed similar enough. Sometimes, words we accidentally came across, either through word2vec or through the WNT, were used again as a new seed. 
 
@@ -100,7 +100,7 @@ The lexicon in csv format along with a more technical description is available o
 
 *Let’s* [***Collaborate***](https://transcriptions.globalise.huygens.knaw.nl/?indexName=docs-2024-03-18&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoiYm9udGdlbm9vZHNjaGFwIGJvbmRnZW5vb2RzY2hhcCBib25kZ2Vub290c2NoYXAgYm9uZGdlbm9vZCBhbGlhbnRpZSBhbGxpYW50aWUgYm9udGdlbm9vdCBib25kZ2Vub290IGJvbnRnZW5vb3RzY2hhcCBib250Z2Vub29kIiwidGVybXMiOnt9fQ%3D%3D)*!*
 
-![Adrianus Canter Visscher, Two Moorish ladies, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](/assets/images/about/archive/blog/yes-okay-but-what-were-they-doing/what-were-they-doing-image-f19cd7eb.png)
+![Adrianus Canter Visscher, Two Moorish ladies, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-f19cd7eb.png)
 
 *Adrianus Canter Visscher, *Two Moorish ladies,* c.1675-c.1725. [Rijksmuseum Amsterdam, CC0](https://id.rijksmuseum.nl/200563792).*
 

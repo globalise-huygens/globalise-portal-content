@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/textile-taxonomies-figure-3.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -40,7 +40,7 @@ Do you know what a roll of ‘periemoenemolam’ is? Or what ‘gorgorongs’ ar
 
 This is where the work we do at GLOBALISE comes in. Contextualising the VOC archive for the wider public is one of the aims of the GLOBALISE project. One of the main subjects we focus on are commodities. We create datasets of the Company’s most traded commodities, that we then define and categorise. Perhaps surprisingly, our first dataset of five hundred goods that were among the most traded in the eighteenth century, turned out to contain over two hundred kinds of textiles. This led us to give ample attention to textiles traded by the VOC in our classification efforts, which proved to be a challenging and exciting exercise. In this blogpost, I want to elaborate on these challenges posed by trying to define and categorise the various textiles featured in the VOC archives. Our aim is that by overcoming these challenges, we will eventually make it easier for our users to identify *periemoenemolam* as a kind of cotton textile, and *gorgorongs* as kind of silk textile.
 
-![An example of a cargo list with textiles from Ceylon in the VOC archive, with several packs of bethilles, moeris, vlaggedoek, salempoeris, neusdoeken and periemoenemolam. Source: Nationaal Archief, CC0.](/assets/images/about/archive/blog/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/textile-taxonomies-figure-2.jpg)
+![An example of a cargo list with textiles from Ceylon in the VOC archive, with several packs of bethilles, moeris, vlaggedoek, salempoeris, neusdoeken and periemoenemolam. Source: Nationaal Archief, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-2.jpg)
 
 **An example of a cargo list with textiles from Ceylon in the VOC archive, with several packs of* bethilles, moeris, vlaggedoek, salempoeris, neusdoeken *and* periemoenemolam. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8902/file/NL-HaNA_1.04.02_8902_0001), CC0.*
 
@@ -50,7 +50,7 @@ To the general public, the VOC is best known for its trade in spices. However, a
 
 Users of the VOC archives will find that the VOC traded in a wide array of textiles and raw materials to produce textiles. One can find mentions of Persian, Bengal and Chinese raw silk; cotton piece goods (*katoene lijwaten*); silk piece goods (*zijde stoffen)*; silk and cotton yarns; wool and linen.[^6] The textiles in our dataset are mostly from the Boekhouder Generaal Batavia, which kept records on commodities for more than 50 years in the 18th century.[^7]
 
-![An eighteenth century palampore originating from the Coromandel Coast. Source: Rijksmuseum, CC0.](/assets/images/about/archive/blog/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/textile-taxonomies-figure-3.jpg)
+![An eighteenth century palampore originating from the Coromandel Coast. Source: Rijksmuseum, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3.jpg)
 
 **An eighteenth century palampore originating from the Coromandel Coast.* [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.353959), CC0.*
 
@@ -60,7 +60,7 @@ The history of the textile trade can shed a light on a broad range of topics. Kn
 
 Defining early modern textiles from the Indian Ocean world traded by European trading companies is notoriously tricky. The major issue being that there are not many surviving pieces of the textiles, which makes it hard to connect the names we find in the archive with what they actually were. Textile historians usually define textiles by referring to glossaries, which provide the name of a textile with its various alternative spellings, and its definition, lifted from written primary sources. What we at GLOBALISE would preferably like to know when a type of textile is mentioned, is the material it was made of, whether it was a fine or a coarse cloth, the colours it came in and if it was a cheap or an expensive cloth; periodisation; and the region of origin and trade. This information could help to contextualise the demand for textiles in certain areas and enlighten us about the pattern of consumption and trade. While in the past few decades, scholars have made headway in determining many of the textiles traded by European East India Companies, there still remain a few challenges.
 
-![An example of textile samples in the archive of the Danish East India Company.](/assets/images/about/archive/blog/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/textile-taxonomies-figure-1.jpg)
+![An example of textile samples in the archive of the Danish East India Company.](https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-1.jpg)
 
 **An example of textile samples in the archive of the Danish East India Company*. [Danish National Archives](https://www.sa.dk/ao-soegesider/da/billedviser?epid=20202401#293002,59148111). *This source has been kindly brought to my attention by dr. Marsely Kehoe and dr. Carrie Anderson of the* [Dutch Textile Trade Project](https://dutchtextiletrade.org) *and was shared with them by dr. Vibe Maria Martens of the Danish National Archives.**
 

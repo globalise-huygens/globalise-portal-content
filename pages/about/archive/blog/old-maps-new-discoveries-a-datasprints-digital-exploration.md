@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/old-maps-new-discoveries-a-datasprints-digital-exploration/old-maps-new-discoveries-recogito.resized.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized.png"
   alt: "Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)."
   caption: "Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)."
   credit: ""
@@ -44,7 +44,7 @@ Several online resources, such as the [Atlas of Mutual Heritage](https://www.atl
 
 After an introductory presentation in which our intern Ruben Land talked about his work on the places mentioned in the [book series with transcriptions of selected General Missives](https://resources.huygens.knaw.nl/vocgeneralemissiven) and presented his (very nice!) [interactive data visualisation](https://globalise.shinyapps.io/mapping_places/), the datasprint participants joined one of three simultaneous sessions on georeferencing of historical maps, data extraction from maps, and data linking respectively.
 
-![Screenshot of Ruben Land’s interactive data visualisation of places mentioned in the printed volumes of the VOC General Missives](/assets/images/about/archive/blog/old-maps-new-discoveries-a-datasprints-digital-exploration/old-maps-new-discoveries-image-1024x713.png)
+![Screenshot of Ruben Land’s interactive data visualisation of places mentioned in the printed volumes of the VOC General Missives](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-image-1024x713.png)
 
 *Screenshot of Ruben Land’s interactive data visualisation of places mentioned in the printed volumes of the VOC General Missives: [https://globalise.shinyapps.io/mapping_places/](https://globalise.shinyapps.io/mapping_places/)*
 
@@ -68,7 +68,7 @@ Following the exercise, the group had a critical discussion on the usability of 
 
 The georeference annotations are saved in the Allmaps platform. We plan to moreover embed them in the GLOBALISE infrastructure as annotations in the IIIF Manifests that we made for this map collection. For now, the results of this exercise can be inspected in an [online notebook](https://observablehq.com/@allmaps/globalise-datasprint#cell-515).
 
-![The Allmaps viewer, showing all our georeferenced maps on top of each other. The tool allows to inspect each map individually.](/assets/images/about/archive/blog/old-maps-new-discoveries-a-datasprints-digital-exploration/old-maps-new-discoveries-session1.gif)
+![The Allmaps viewer, showing all our georeferenced maps on top of each other. The tool allows to inspect each map individually.](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-session1.gif)
 
 *The Allmaps viewer, showing all our georeferenced maps on top of each other. The tool allows to inspect each map individually.*
 
@@ -87,7 +87,7 @@ This bottom-up approach resulted in almost 500 annotations of features that we t
 
 The next step entails interpreting these visuals, organising and standardising their tags, and assigning them specific definitions. For instance, the tag ‘flag’ might indicate a VOC outpost (see image below). This approach aims to condense our tagset, which should, in turn, enhance the consistency of these annotations. By integrating visual details from more early modern maps into this refined dataset, we aim to compile enough verified data to either train or refine a computer vision model that can consistently identify these features across the entire map corpus.
 
-![Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924).](/assets/images/about/archive/blog/old-maps-new-discoveries-a-datasprints-digital-exploration/old-maps-new-discoveries-recogito.resized.png)
+![Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924).](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized.png)
 
 *Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)*
 
@@ -105,7 +105,7 @@ Historical maps are a rich source of information that we can use to supplement o
 
 The next GLOBALISE data sprint will be held on 4 December 2023 (see the [Events page](https://globalise.huygens.knaw.nl/events/)). This time we will work on our commodities thesaurus, in which we seek to define as many commodities mentioned in VOC documents as possible and organise them in a logical structure. Again, we will try to make it an afternoon where all participants contribute knowledge or expertise and everyone gets something in return.
 
-![Participants of the GLOBALISE datasprint on historical maps and places exploring the Recogito tool.](/assets/images/about/archive/blog/old-maps-new-discoveries-a-datasprints-digital-exploration/old-maps-new-discoveries-image-1-1024x769.png)
+![Participants of the GLOBALISE datasprint on historical maps and places exploring the Recogito tool.](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-image-1-1024x769.png)
 
 *Participants of the GLOBALISE datasprint on historical maps and places exploring the Recogito tool.*
 

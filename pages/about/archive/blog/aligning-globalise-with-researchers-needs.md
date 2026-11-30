@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/aligning-globalise-with-researchers-needs/aligning-researchers-needs-image.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/aligning-researchers-needs-image.png"
   alt: ""
   caption: ""
   credit: ""
@@ -72,7 +72,7 @@ This confirms, [once again](/pages/about/archive/blog/looking-back-on-a-successf
 
 Of course, we also discussed various possible methods for searching through the GLOBALISE corpus with, for example, wildcards, custom thesauri, Boolean operators, keyword expansion, or by way of the entities and events that we identify in the documents. Each method has its unique features, with benefits and limits for different purposes. During the panels, we wanted to explore levels of familiarity with the different methods, and ways in which each method could advance research into the VOC archives.
 
-![A slide showing some of the similarity search methods discussed during one of our panel meetings. For more information on the INT lexicon, see Instituut voor de Nederlandse Taal.](/assets/images/about/archive/blog/aligning-globalise-with-researchers-needs/aligning-researchers-needs-similarity_search-2048x1135.png)
+![A slide showing some of the similarity search methods discussed during one of our panel meetings. For more information on the INT lexicon, see Instituut voor de Nederlandse Taal.](https://id.globalise.nl/hdl:20.500.14722/static/media/aligning-researchers-needs-similarity_search-2048x1135.png)
 
 A slide showing some of the similarity search methods discussed during one of our panel meetings. For more information on the INT lexicon, see [Instituut voor de Nederlandse Taal.](https://taalmaterialen.ivdnt.org/download/tstc-ne-lexicon-nederlands/)
 

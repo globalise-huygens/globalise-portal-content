@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/an-interactive-design-collaboration-with-the-university-of-utrecht/design-collaboration-utrecht-oisstudentsscreengrab.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/design-collaboration-utrecht-oisstudentsscreengrab.png"
   alt: ""
   caption: ""
   credit: ""

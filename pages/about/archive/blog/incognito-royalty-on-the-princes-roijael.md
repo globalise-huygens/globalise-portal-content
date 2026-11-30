@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/incognito-royalty-on-the-princes-roijael/incognito-royalty-devocoptaiwan1629-1662.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/incognito-royalty-devocoptaiwan1629-1662.jpg"
   alt: "Fort Zeelandia"
   caption: ""
   credit: ""
@@ -38,7 +38,7 @@ related: ["archive"]
 
 The Dutch East India Company (VOC) established and controlled numerous trading posts (factories) across maritime Asia, one of which was the Tayouan Factory from which the Company controlled the entire island of Taiwan or Formosa. Although VOC rule over the island only lasted forty odd years (1624-1662, 1664-1668), it holds a significant position in the globality of the Dutch colonial presence in Asia, and for the history of Taiwan in particular. Even today, the seventeenth century VOC presence features prominently in Taiwanese memory, and occupies a steadfast position in the historiography of the island and its education. This is mainly political and has to do with the identity quest central to Taiwanese nation building. What fuels this continued memory is partially thanks to the dedicated efforts of Dutch and Taiwanese academics in making the VOC archival sources public. Since the 1980s, extracts from the [*Dagregisters van het Kasteel Zeelandia*](https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=0&accessor=toc&view=homePane) and *De Missieven van de gouverneurs* have been transcribed, published and are currently also available (ongoing) in Mandarin and/or English translation such as the *Formosan Encounter*.[^1] These materials are but a small part of the archival data available on Taiwan that have been transcribed and made available online. Hence, the [GLOBALISE transcriptions viewer](https://transcriptions.globalise.huygens.knaw.nl/?indexName=docs-2024-03-18&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsInRlcm1zIjp7fX0%3D) offers a vast array of research opportunities to dig deeper and develop a more lucid portrait of ‘Dutch Formosa’ in the VOC globality of colonial history. 
 
-![](/assets/images/about/archive/blog/incognito-royalty-on-the-princes-roijael/incognito-royalty-image-2.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/incognito-royalty-image-2.png)
 
 *The four book volumes of [*Dagregisters van het Kasteel Zeelandia*](https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=0&accessor=toc&view=homePane)*
 
@@ -54,7 +54,7 @@ I initially started out to search the index of the printed *Dagregisters van het
 
 One of the results that came up in the search for ‘geboorte’ and ‘Taijouan’ featured in the letter dated 16<sup>th</sup> January, 1658 from the High Government in Batavia to Directors of the Company of the Chamber of Amsterdam.[^4] This document revealed the curious fact that one of the ‘passengers’ on the Princes Roijael was a certain ‘Fredrick woldenaer van Hoogewalt’. He deserved a mention because he claimed to be a biological son of King Christian the Fourth of Denmark, but also made it understood that he had served a few years incognito in Taijouan. Now in Batavia, he made his original identity known, and according to the ones who knew him in Denmark, he expressed the desire to go to Spain. In order to show him some respect – now that it was known that he was of noble birth – he was allowed to sleep in the cabin and eat on the deckhouse during the voyage. My search for more about this nobleman in the archives took me in a few directions. First, searching for Fredrick Woldenaer van Hoogewalt in a variety of spellings – because spellings in the VOC archives are not standardized – using the Word2vec led me to another entry made a couple of years earlier (1651-2).[^5] The Fredrick Hoogewolt in this document (here spelled as Fredrick Hoochwolt) was from Hamburg, who together with another soldier Hans Steffelaer from Neurenburch (Nuerenburg), found themselves in a situation where they prayed for forgiveness from the Council of India as they were accused (contra), and were inevitably punished for misconduct on the job – for having fallen asleep while holding guard. Fredrick Hoogewolt was sentenced to half a day on the ‘wooden horse’ (or Spanish donkey).[^6]
 
-![](/assets/images/about/archive/blog/incognito-royalty-on-the-princes-roijael/incognito-royalty-image-1.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/incognito-royalty-image-1.png)
 
 *Christian IV (1577–1648), King of Denmark, [National Trust Images](https://artuk.org/discover/artworks/christian-iv-15771648-king-of-denmark-kg-219070).*
 

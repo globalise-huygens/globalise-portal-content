@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/thesaurus-treasures-sk-a-4070.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -42,7 +42,7 @@ The answer is deceptively simple: the VOC generally did not talk about cloves. I
 
 To help people with finding what they’re looking for in the archives, GLOBALISE aims to provide several reference datasets. The first of these, [a dataset on the commodities of the early modern Indian Ocean World sourced from existing datasets based on the VOC archives](https://hdl.handle.net/10622/YAWDOV) has now been published.
 
-![Four people and a bird look at the wares on display in a Market Stall in Batavia.](/assets/images/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/thesaurus-treasures-sk-a-4070.jpg)
+![Four people and a bird look at the wares on display in a Market Stall in Batavia.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070.jpg)
 
 **A Market Stall in Batavia*, attributed to Albert Eckhout,  c. 1640 – c. 1666. [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.10087), CC0.*
 
@@ -64,7 +64,7 @@ To illustrate the aforementioned tree-like structure, let’s take a closer look
 
 “A device for enclosing and protecting a light source, usually consisting of walls of a translucent material, usually glass, formerly also often horn, set between some uprights and covered with a hood.”
 
-![An old woman looks at coins with a lantern that's opened at the front.](/assets/images/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/thesaurus-treasures-lantaarn-2-rijksmuseum-van-der-witt.jpg)
+![An old woman looks at coins with a lantern that's opened at the front.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-lantaarn-2-rijksmuseum-van-der-witt.jpg)
 
 **Oude vrouw bekijkt munte*n, Thomas van der Wilt*.* [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.47177), CC0.*
 
@@ -72,7 +72,7 @@ The utilitarian definition of a ‘lantern’ leads this concept to be classifie
 
 This results in the following place for the concept of *slons* within our hierarchy*.*
 
-![Commodities, followed by an arrow, followed by manufactured goods classified chiefly by use, followed by an arrow, followed by light source, followed by lantern, followed by an arrow, followed by slons](/assets/images/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/thesaurus-treasures-slons-in-hierarchy.png)
+![Commodities, followed by an arrow, followed by manufactured goods classified chiefly by use, followed by an arrow, followed by light source, followed by lantern, followed by an arrow, followed by slons](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-slons-in-hierarchy.png)
 
 1.  **Commodities:** as the highest level of this dataset, every concept in the dataset is in some form a commodity.
 2.  **Manufactured goods classified chiefly by use:** A commodity used as a light source is defined not as made from a specific material, but by its use in illumination.
@@ -84,7 +84,7 @@ For now, this is where our hierarchy ends. However, our group of NOT YET CLASSIF
 
 6\.   **Dievenslons:** a slons which only emits light at the front.
 
-![ierkante handlantaarn op ijzeren voetstuk met ingezwenkte naden en bolvormige pootjes. Opstaande rand met rond gaatje. Voor- en zijkant van glas. Het glas in de zijkanten is geslepen. Centraal in voorkant VOC-embleem en in de vier hoeken geschulpt bloemmotief. Hierboven een opstaande rand met ...-motief die overgaat in bovenkant met ingezwenkte randen waarop een bronzen knop (...vorm) is bevestigd. Hieroverheen is het handvat genageld. Achterzijde: ijzeren deurtje met bronzen plaat aan binnenzijde. Hierin een holle ronde vorm geperst. Sluiting in vorm van grendel met balustervormige sluiting. Scharnierend handvat aan buitenzijde van deur.](/assets/images/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/thesaurus-treasures-2.jpg)
+![ierkante handlantaarn op ijzeren voetstuk met ingezwenkte naden en bolvormige pootjes. Opstaande rand met rond gaatje. Voor- en zijkant van glas. Het glas in de zijkanten is geslepen. Centraal in voorkant VOC-embleem en in de vier hoeken geschulpt bloemmotief. Hierboven een opstaande rand met ...-motief die overgaat in bovenkant met ingezwenkte randen waarop een bronzen knop (...vorm) is bevestigd. Hieroverheen is het handvat genageld. Achterzijde: ijzeren deurtje met bronzen plaat aan binnenzijde. Hierin een holle ronde vorm geperst. Sluiting in vorm van grendel met balustervormige sluiting. Scharnierend handvat aan buitenzijde van deur.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-2.jpg)
 
 *VOC lantaarn, [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.363266), CC0.*
 

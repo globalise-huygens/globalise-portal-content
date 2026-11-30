@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/the-languages-of-globalise/languages-of-globalise-chinese-globalise.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/languages-of-globalise-chinese-globalise.png"
   alt: ""
   caption: ""
   credit: ""
@@ -38,7 +38,7 @@ related: ["archive"]
 
 The vast majority of documents in the GLOBALISE VOC corpus were written in Dutch. But what of the letters, petitions, treaties, and diplomatic notes in this collection which were exchanged in other regional and European languages with local rulers, trading companies or VOC employees? We already know that a significant but still unknown quantity of these documents exist because of references to them in the VOC inventories, previous scholarship by researchers and because we’ve occasionally even run across them ourselves during the course of our work. In fact, being able to filter search results by language was one of the most requested features during the [user panels](/pages/about/archive/blog/aligning-globalise-with-researchers-needs.md) we organised at the beginning of the GLOBALISE project. And so earlier this year we set out with the ambitious goal of identifying all of the language(s) in our corpus, sharing this metadata, and making it available as a filter option in our prototype transcriptions viewer.
 
-![Dutch-Malay manuscript image from the VOC archives](/assets/images/about/archive/blog/the-languages-of-globalise/languages-of-globalise-2cee753d-32c2-49f2-9235-03f5dfd1dd81-scaled.jpg)
+![Dutch-Malay manuscript image from the VOC archives](https://id.globalise.nl/hdl:20.500.14722/static/media/languages-of-globalise-2cee753d-32c2-49f2-9235-03f5dfd1dd81-scaled.jpg)
 
 *Dutch-Malay ([link](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1554_0601))*
 
@@ -48,7 +48,7 @@ With all of these texts already [machine-transcribed and searchable](https://tra
 
 Following a series of trial and error tests this summer, we arrived at a method that allowed us to automatically identify Latin-script languages in the GLOBALISE VOC corpus, leaving aside those (mostly tabular, but for example also blank) pages which contained too little continuous text for the algorithm. You can [read more about our methodology](https://github.com/globalise-huygens/language-identification-data/blob/main/README.md) but in essence, we decided that to be recorded as present, a non-Dutch language needed to be identified on at least three consecutive lines on a page or else in at least 25% of the total lines of text in the main body (i.e. layout) region. This rule was applied to filter out, on the one hand, very short, non-Dutch phrases (for example, names), but on the other hand also be able to accommodate pages that were evenly split between Dutch and non-Dutch in parallel columns. Each line of text is first examined using a character-based language recognition model for the presence of one or more instances of a pre-selected group of languages known to be present in the corpus (Dutch, French, Latin, English, Portuguese, Spanish, German, Italian, transliterated Malay, and Danish). These predictions were then compared on the word level with language-specific lexical models before the final language assignment was made.
 
-![English-Dutch manuscript image from the VOC archives](/assets/images/about/archive/blog/the-languages-of-globalise/languages-of-globalise-dual-columns-1536x1137.jpg)
+![English-Dutch manuscript image from the VOC archives](https://id.globalise.nl/hdl:20.500.14722/static/media/languages-of-globalise-dual-columns-1536x1137.jpg)
 
 *English-Dutch ([link](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3714_0343))*
 
@@ -56,7 +56,7 @@ In one sense, what we found was exactly what we had expected. The vast majority 
 
 Documents written in South and East Asian languages such as Chinese, Persian, or Sinhala presented different challenges. As we noted earlier, Loghi is unable to recognise non-Latin scripts and turns these into a series of seemingly random characters like this: 45 12 7.p 1 x 1 ƒ ƒ \#f. But the characters, or rather the *types* of characters Loghi produced are not entirely random. Confronted by, for example, a series of Arabic characters, it tries first to ‘make it fit’ to a Latin character that looks most like it (e.g. a number) and if it really can’t manage, it falls back on increasingly rarely used letters, punctuation and symbols such as ꝝ, ȼ or ꝕ. Could we take advantage of this and search the corpus for similar, ‘random’ combinations of obscure characters as a stand-in for the underlying non-Latin script languages? We could! After undertaking a series of explorations on this basis (plus a good deal of manual page flipping guided by the entries in the VOC inventories), we were able to identify a small number of additional pages written (wholly or partially) in [Malay](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1074_0461) (Arabic script), [Sinhala](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1616_0387), [Tamil](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1864_0957), [Bengali](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3687_0539), [Chinese](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_4384_0500), [Persian](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3715_0160), [Old Church Slavonic](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3658_1061), and even coded in [cipher](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1292_1221).
 
-![Chinese-Dutch manuscript image from the VOC archives](/assets/images/about/archive/blog/the-languages-of-globalise/languages-of-globalise-6b4c9203-a5d0-4155-9411-44cdd51f8760.jpg)
+![Chinese-Dutch manuscript image from the VOC archives](https://id.globalise.nl/hdl:20.500.14722/static/media/languages-of-globalise-6b4c9203-a5d0-4155-9411-44cdd51f8760.jpg)
 
 *Dutch-Chinese ([link](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_4384_0199))*
 

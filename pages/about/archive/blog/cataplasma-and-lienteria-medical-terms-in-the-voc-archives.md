@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/cataplasma-lienteria-image-2.jpeg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-2.jpeg"
   alt: "Jan Brandes, Surgeon’s cabin on the VOC ship Stavenisse, 1785-86. Rijksmuseum, https://id.rijksmuseum.nl/200211281. Public domain."
   caption: "Jan Brandes, Surgeon’s cabin on the VOC ship Stavenisse, 1785-86. Rijksmuseum, https://id.rijksmuseum.nl/200211281. Public domain."
   credit: "Rijksmuseum"
@@ -38,7 +38,7 @@ related: ["archive"]
 
 On the 1<sup>st</sup> of January 1738, the VOC ship *Karsenhof* departed from Texel with 289 people on board, bound for Ceylon (Sri Lanka) via the Cape of Good Hope. The *oppermeester* (senior surgeon) on that ship was Hendrick Leuseveld from Zwolle. He had made one previous journey as *oppermeester*, in 1735 on the *Klarabeek* to Batavia, returning in 1737 on the *Voorduin*. On January 1<sup>st</sup>, 1783, he wrote in his journal that he had been called to see the soldiers Johan Cams, Willem Hesselmeijer and Marten Rigter, who all had frozen toes. Although it was the first day of the voyage, it was probably not the first day on board for the men, because ships that departed in the winter months often had to wait days or even weeks for the right weather conditions, and once on board, the crew was not allowed to leave.
 
-![The first page of the journal written by Hendrick Leuseveld (1738) https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2431_0693](/assets/images/about/archive/blog/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/cataplasma-lienteria-leuseveld.jpg)
+![The first page of the journal written by Hendrick Leuseveld (1738) https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2431_0693](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-leuseveld.jpg)
 
 *The first page of the journal written by Hendrick Leuseveld (1738)\
 [https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2431_0693](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2431_0693)*
@@ -49,7 +49,7 @@ Leuseveld examined the patients and concluded that the toes of Johan Cams were c
 
 I interned with the GLOBALISE project in the autumn of 2025. Leuseveld’s journal is one of fifteen surgeons’ journals and a few other documents that I used to create a dataset of medical terms found in the VOC archives, which will be published later this year. I was drawn toward creating a dataset of medical terms because of my medical background. All the journals that I worked with were kept on the journey from the Netherlands to Ceylon via the Cape of Good Hope, a voyage that if all went well could be done in six months, but often took much longer, sometimes lasting as long as 16 months. The oldest journal dated from 1732, the newest from 1783. The dataset contains 275 concepts related to diseases, treatment, and the human body. For each term, I provide a definition mostly drawn from sources from the 17<sup>th</sup> to 18<sup>th</sup> centuries, such as dictionaries and medical works. Where I didn’t find a contemporary definition, I relied on definitions from medical dictionaries from the 19th or early 20th century since many medical terms were still in use in later periods. In a few cases, I’ve used modern-day scholarly work to define the concepts. These sources are mentioned in the dataset as well so users know exactly which sources I have used to procure the definitions. The original concepts are in Dutch and Latin, but for each concept I have added an English translation. This dataset will be especially useful for researchers interested in health and disease in the early modern period, as it will allow them to look up definitions of diseases that they find mentioned in the archive. It also contains alternative labels, which can be spelling variants or different words for the same concept.
 
-![](/assets/images/about/archive/blog/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/cataplasma-lienteria-image.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image.png)
 
 *Screenshot of the dataset*
 
@@ -59,7 +59,7 @@ On the 2<sup>nd</sup> of January 1738, surgeon Hendrick Leuseveld was consulted 
 
 The surgeon diagnosed this patient with *Lienteria* (a medical term that is no longer used, meaning ‘a form of diarrhoea where food is excreted without being digested’) and treated him with several medicinal substances, including rhubarb and cinnamon. He also prescribed ‘a good diet, with as many refreshments as possible’. Although the standard fare for sailors and soldiers aboard a VOC ship was of poor quality, the surgeon would have been able to provide some extras for his patients. However, in this case nothing worked. Leuseveld tried several more things until the end of April, when he ‘heard testimonies from the people that \[the patient\] secretly ate bacon and drank strong liquor’, and decided to no longer treat this man. When the ship arrived at the Cape on the 29<sup>th</sup> of May, the patient was taken to the hospital there. Since the Cape was the midway point on most journeys and ships would anchor here for a few weeks, sick people were admitted to the hospital. Some would come back on board for the next part of the journey, but this patient did not return to the *Karsenhof*.
 
-![Robert Sayer (Publisher), The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-Afrika, 1754 Rijksmuseum Amsterdam, public domain.](/assets/images/about/archive/blog/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/cataplasma-lienteria-image.jpeg)
+![Robert Sayer (Publisher), The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-Afrika, 1754 Rijksmuseum Amsterdam, public domain.](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image.jpeg)
 
 *Robert Sayer (Publisher), *The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-*Afrika, 1754\
 [Rijksmuseum Amsterdam](https://id.rijksmuseum.nl/200447728), public domain.*
@@ -72,7 +72,7 @@ In the morning I reported to the Captain that there were 36 sick people. And tha
 
 The *Karsenhof* arrived at St. Jago (Santiago in Cape Verde) on the 20<sup>th</sup> of February and stayed there until the 3<sup>rd</sup> of March. The ‘hot fevers’, often accompanied by severe headaches and vomiting, continued until early May. The ship reached the Cape on the 29<sup>th</sup> of May, where 15 sick people were taken to the hospital. In total, 25 people had died during the journey from Texel to the Cape, all except one (the soldier found hidden between decks) from ‘hot fevers’. This means that the mortality rate on this voyage was 8,7%, which is just above the average for the decade 1730-1740.[^1] There were only a few people with scurvy, which is unusual for a ship that left the Netherlands in winter, but this is likely the result of the call at St. Jago, where fresh fruit and vegetables would have been obtained.
 
-![Surgical objects recovered from the wreck of the VOC ship Rooswijk Maritiem muZEEum Zeeland, photograph by the author](/assets/images/about/archive/blog/cataplasma-and-lienteria-medical-terms-in-the-voc-archives/cataplasma-lienteria-image-1.jpeg)
+![Surgical objects recovered from the wreck of the VOC ship Rooswijk Maritiem muZEEum Zeeland, photograph by the author](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-1.jpeg)
 
 *Surgical objects recovered from the wreck of the VOC ship *Rooswijk*\
 Maritiem muZEEum Zeeland, photograph by the author.*
