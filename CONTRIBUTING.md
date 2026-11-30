@@ -211,7 +211,7 @@ python3 scripts/media_sync.py upload
 python3 scripts/media_sync.py rewrite
 ```
 
-This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. See the script for details.
+This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. Then remove the local copies (`git rm`): media files are not kept in this repository. These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. See the script for details.
 
 ## 9. External links
 
