@@ -11,8 +11,8 @@ Filenames must therefore be unique across all media folders: name files <short p
 in lowercase. upload and rewrite stop if two files share a name.
 
 Commands:
-  upload   Upload new or changed media files. Files already on the object store with the same
-           content (MD5) are skipped; a changed file is only overwritten with --overwrite, because
+  upload   Upload new or changed media files. Files larger than 64 MB are uploaded in parts.
+           Files already on the object store with the same content (MD5) are skipped; a changed file is only overwritten with --overwrite, because
            published URLs are meant to be persistent.
   rewrite  Replace /assets/images/... and /assets/videos/... paths in the Markdown pages and in
            assets/images/image-metadata.yml with the public URL. Only paths whose object exists
@@ -130,38 +130,65 @@ def client():
                         aws_secret_access_key=setting('S3_SECRET_ACCESS_KEY'))
 
 
-def remote_etag(s3, bucket, key):
-    """ETag of the object (without quotes), or None if it does not exist."""
+PART_SIZE = 64 * 1024 * 1024  # files larger than this are uploaded in parts of this size
+
+
+def file_md5(path):
+    h = hashlib.md5()
+    with open(path, 'rb') as f:
+        for chunk in iter(lambda: f.read(8 * 1024 * 1024), b''): h.update(chunk)
+    return h.hexdigest()
+
+
+def remote_md5(s3, bucket, key):
+    """MD5 of the object as stored, or None if it does not exist.
+
+    Uploads by this script store the MD5 in the object's metadata (x-amz-meta-md5), because the
+    ETag of an object uploaded in parts is not an MD5. For older single-part uploads the ETag is used.
+    """
     from botocore.exceptions import ClientError
-    try: return s3.head_object(Bucket=bucket, Key=key)['ETag'].strip('"')
+    try: head = s3.head_object(Bucket=bucket, Key=key)
     except ClientError as e:
         if e.response['Error']['Code'] in ('404', 'NoSuchKey', 'NotFound'): return None
         raise
+    return head.get('Metadata', {}).get('md5') or head['ETag'].strip('"')
+
+
+class Progress:
+    def __init__(self, size): self.size, self.done, self.shown = size, 0, -1
+    def __call__(self, n):
+        self.done += n
+        pct = self.done * 100 // self.size
+        if pct // 10 != self.shown // 10 or pct == 100:
+            self.shown = pct; print(f'    {pct}%', flush=True)
 
 
 def upload(dry_run, overwrite, only=None):
+    from boto3.s3.transfer import TransferConfig
     require_unique_names()
     s3, bucket = client(), setting('S3_BUCKET')
     acl = setting('S3_ACL', required=False)
     cache = setting('S3_CACHE_CONTROL', required=False, default='public, max-age=31536000, immutable')
+    config = TransferConfig(multipart_threshold=PART_SIZE, multipart_chunksize=PART_SIZE)
     counts = {'uploaded': 0, 'unchanged': 0, 'changed, skipped': 0}
     files = [p for p in media_files() if only is None or p.name == only]
     if only and not files: sys.exit(f'No media file named {only}')
     for p in files:
-        r, data = rel(p), p.read_bytes()
-        key, md5 = key_for(r), hashlib.md5(data).hexdigest()
-        etag = remote_etag(s3, bucket, key)
-        if etag == md5: counts['unchanged'] += 1; continue
-        if etag is not None and not overwrite:
-            # Note: objects uploaded in multiple parts have an ETag that is not an MD5; those land here too.
+        r, size = rel(p), p.stat().st_size
+        key, md5 = key_for(r), file_md5(p)
+        remote = remote_md5(s3, bucket, key)
+        if remote == md5: counts['unchanged'] += 1; continue
+        if remote is not None and not overwrite:
             print(f'CHANGED  {key} differs from the local file; not overwritten (use --overwrite)')
             counts['changed, skipped'] += 1; continue
         ctype = mimetypes.guess_type(p.name)[0] or 'application/octet-stream'
-        print(f'{"WOULD UPLOAD" if dry_run else "UPLOAD"}  {r} -> s3://{bucket}/{key} ({ctype}, {len(data) // 1024} KB)')
+        print(f'{"WOULD UPLOAD" if dry_run else "UPLOAD"}  {r} -> s3://{bucket}/{key} ({ctype}, {size / 1024 / 1024:.1f} MB)', flush=True)
         if not dry_run:
-            extra = {'ContentType': ctype, 'CacheControl': cache}
+            extra = {'ContentType': ctype, 'CacheControl': cache, 'Metadata': {'md5': md5}}
             if acl: extra['ACL'] = acl
-            s3.put_object(Bucket=bucket, Key=key, Body=data, **extra)
+            s3.upload_file(str(p), bucket, key, ExtraArgs=extra, Config=config,
+                           Callback=Progress(size) if size > PART_SIZE else None)
+            if remote_md5(s3, bucket, key) != md5: sys.exit(f'Upload of {key} could not be verified')
         counts['uploaded'] += 1
     print(', '.join(f'{v} {k}' for k, v in counts.items()) + (' (dry run)' if dry_run else ''))
 
@@ -175,7 +202,7 @@ def rewrite(dry_run, verify):
         if r not in exists:
             if not (ASSETS / r).is_file(): exists[r] = False
             elif not verify: exists[r] = True
-            else: exists[r] = remote_etag(s3, bucket, key_for(r)) is not None
+            else: exists[r] = remote_md5(s3, bucket, key_for(r)) is not None
         return exists[r]
 
     total = 0; missing = set()

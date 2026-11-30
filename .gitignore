@@ -23,3 +23,10 @@ scripts/preview.mjs
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Media are uploaded to the object store (scripts/media_sync.py), never committed
+assets/images/**/*.mp4
+assets/videos/**/*.mp4
+assets/videos/**/*.mov
+assets/videos/**/*.webm
+assets/videos/**/*.m4v
