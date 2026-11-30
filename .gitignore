@@ -19,3 +19,7 @@ package.json
 package-lock.json
 scripts/preview.mjs
 .env.example
+
+# Python bytecode
+__pycache__/
+*.pyc
