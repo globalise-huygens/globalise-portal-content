@@ -65,6 +65,10 @@ Use when content depends on an API, identifier, screenshot or other technical co
 
 ## 4. Pull Requests
 
+All changes to `main` go through a Pull Request. Direct pushes, force pushes and deleting `main` are blocked, also for organisation members. Work on a branch, open a Pull Request, and merge it once it has been approved. The maintainer listed in [`.github/CODEOWNERS`](.github/CODEOWNERS) is asked to review every Pull Request automatically.
+
+GitHub secret scanning with push protection is enabled: a push that contains a credential (for example from `.env`) is rejected. Never commit `.env`; it is listed in `.gitignore`.
+
 A Pull Request should:
 
 * describe what has changed;
