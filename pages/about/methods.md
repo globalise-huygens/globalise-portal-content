@@ -33,15 +33,13 @@ This page gives an introduction to how almost 5 million scanned pages of handwri
 
 ## 1. From scans to text
 
-The starting point was the set of high-quality scans of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives).
+The starting point was the set of high-quality scans of the _Overgekomen Brieven en Papieren_ (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives).
 
-These scans were transcribed automatically using **handwritten text recognition (HTR)**: software that recognises handwriting on an image and turns it into machine-readable text. The Globalise project used Loghi, open-source transcription software, developed by the Digital Infrastructure department of the KNAW Humanities Cluster. Loghi first applied a Laypa model to analyse the layout of each page, detecting text regions and the lines of text within them, and then transcribed each line.
+These scans were transcribed automatically using **handwritten text recognition (HTR)**: software that recognises handwriting on an image and turns it into machine-readable text. The Globalise project used Loghi, open-source transcription software, developed by the Digital Infrastructure department of the KNAW Humanities Cluster. [@VanKoert2024loghi] Loghi first applied a Laypa model to analyse the layout of each page, detecting text regions and the lines of text within them, [@Klut2023laypa] and then transcribed each line.
 
-To train the transcription and layout recognition models, members of the project team created **ground truth**: a set of pages transcribed and checked by hand, from which the software learned what the handwriting looks like. Additionally, ground truth from other projects was used. The ground truth produced within the project and the trained models have been published openly (see [Outputs](/pages/about/outputs.md)).
+To train the transcription and layout recognition models, the project created **ground truth**: a set of pages transcribed and checked by hand, from which the software learned what the handwriting looks like. Additionally, ground truth from other projects was used. The ground truth produced within the project and the trained models have been published openly (see [Outputs](/pages/about/outputs.md)).
 
 Automatic transcriptions are not perfect. The software also could not read non-Latin scripts, such as Chinese, Persian or Sinhala (see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md)). When you read a transcription on this portal, always compare it with the scan if the exact wording matters.
-
-<!-- TODO: add a short, plain-language statement of HTR accuracy (e.g. character error rate) and link to evaluation details. -->
 
 ## 2. From pages to documents
 
@@ -57,7 +55,7 @@ Given the size of the archive, the entity and event annotations across the corpu
 
 ## 4. Reference data and thesauri
 
-Alongside this computational work, historians in the team compiled **reference data**: structured datasets with information collected from source publications, secondary literature and the archive itself. These datasets include polities and their rulers, places, people, and weights and measures in the Indian Ocean world. Each records name variants and spellings. 
+Alongside this computational work, historians in the team compiled **reference data**: structured datasets with information collected from source publications, secondary literature and the archive itself. These datasets include polities and their rulers, places, people, and weights and measures in the Indian Ocean world. Each records name variants and spellings.
 
 The project also developed a **thesaurus** with definitions of concepts found in the archive, such as ethnic and religious groups, and hundreds of types of traded textiles and other commodities. This work was done together with colleagues from around the world.
 
