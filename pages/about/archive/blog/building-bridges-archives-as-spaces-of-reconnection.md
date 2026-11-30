@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Tara Huveneers was an intern with the Globalise project from September 2025 to March 2026, as part of the Master's programme in Archival and Information Studies at the University of Amsterdam.
 
-<!-- Bio source: Introduction to the blog post itself; former team members list, https://globalise.huygens.knaw.nl/team/ -->
-
 ---
 
 ## ***On Accessibility, Collaboration, and Working with Communities***

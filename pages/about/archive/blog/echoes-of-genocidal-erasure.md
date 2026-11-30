@@ -32,15 +32,11 @@ related: ["archive"]
 
 **About the author:** Matthias van Rossum, project leader of Globalise, is Senior Researcher at the International Institute of Social History in Amsterdam and Professor of Global Histories of Labour and Colonialism at Radboud University, Nijmegen.
 
-<!-- Bio source: Introduction to the blog post itself; team page -->
-
 ---
-
-> [Matthias van Rossum](https://iisg.amsterdam/en/about/staff/matthias-van-rossum) is Senior Researcher at the International Institute of Social History, Amsterdam and Professor of *Global Histories of Labour and Colonialism* at Radboud University, Nijmegen. Project leader (PI) of [GLOBALISE](https://globalise.huygens.knaw.nl/), [Voices of Resistance](https://voices.iisg.nl/projects/voices-of-resistance/) and [Resisting Enslavement](https://voices.iisg.nl/projects/about-the-project/).[^1]
 
 ## **The voice of Maria?**
 
-The fog of colonial history has obscured many marginalized voices that deserve to be heard. Yet sometimes, if we read carefully, such voices scream to us from the pages of the colonial archive. Although exact words may have been lost, the motions of the archive can still reflect the bravery and the voices of people whose actions would otherwise have gone unnoticed.
+The fog of colonial history has obscured many marginalized voices that deserve to be heard.[^1] Yet sometimes, if we read carefully, such voices scream to us from the pages of the colonial archive. Although exact words may have been lost, the motions of the archive can still reflect the bravery and the voices of people whose actions would otherwise have gone unnoticed.
 
 The actions of one woman present such a case of archival traces that reveal her strive for freedom. In the archive she appears derogatorily named as ‘Maria Cabbecabbe Poespas’. For lack of any archival references to her original name(s), we will call her here by this given name, Maria.
 

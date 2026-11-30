@@ -30,9 +30,7 @@ related: ["archive"]
 
 # Old Maps, New Discoveries: A Datasprint’s Digital Exploration
 
-**About the author:** Leon van Wissen leads the semantic contextualisation team of the Globalise project and is based at the University of Amsterdam.
-
-<!-- Bio source: Team page, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
+**About the author:** Leon van Wissen led the semantic contextualisation team of the Globalise project and is based at the University of Amsterdam.
 
 ---
 

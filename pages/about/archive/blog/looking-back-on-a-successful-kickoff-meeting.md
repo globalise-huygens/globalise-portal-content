@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Merve Tosun was coordinator of user interaction and outreach in the Globalise project from January 2022 to January 2024.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 On 11 May 2022, the International Institute of Social History hosted the GLOBALISE kickoff for those associated with the project as board and steering committee members and interested researchers and developers working on similar topics. An international group of more than sixty scholars, developers and heritage specialists attended, both on location and online.

@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Renate Smit was an intern and student assistant in the historical contextualisation team of the Globalise project from September 2023 to August 2025.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 In June of 1699, seven-year-old Maria de Graeff attended school in the town of Cochin (present-day Kochi) on the southwest coast of India, together with her two sisters Francina and Johanna. Just like her peers, she was learning how to spell after learning her ABCs. Her father, Bartram de Graeff, was most likely employed by the Dutch East India Company (VOC), as were the parents of the other 54 children who attended the same school. All this information can be found in a document titled *[Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1619/file/NL-HaNA_1.04.02_1619_0528)* in the VOC archives. It was sent from the VOC establishment that Cochin was a part of, Malabar, to Batavia. There, it was copied and bundled together with other documents they received from the same location and sent to the company’s Amsterdam chamber.
@@ -77,8 +75,6 @@ An example of what might happen if the information from the TANAP indices is reu
 What this consideration has shown is that it is important to be critical in reusing information from the TANAP indexes for the GLOBALISE infrastructure because it influences how users can work with the OBP series.
 
 In doing so, a balance has to be found between providing information about the colonial context wherein the OBP series was created, as well as facilitating new ways of engaging with the material beyond the VOC’s perspective. This will not only help users place the documents in their original context but will also open up new possibilities for exploring the rich details of the OBP volumes.
-
-## Notes
 
 [^1]: I want to thank dr. Lennart Bes for providing me with immensely useful information about the TANAP project, without which my research into the TANAP indexes would have been far less detailed.
 [^2]: M. Luthra, K. Todorov, C. Jeurgens and G. Colavizza, ‘Unsilencing Colonial Archives via Automated Entity Recognition’, *Journal of Documentation* (2023) 1-24, there 1. [https://doi.org/10.48550/arXiv.2210.02194](https://doi.org/10.48550/arXiv.2210.02194).

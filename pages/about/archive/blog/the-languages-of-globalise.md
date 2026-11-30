@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Arno Bosse was team lead for digital infrastructure in the Globalise project from January 2022 to September 2025.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 **Update: 25 July, 2025** We recently found examples of texts written in several new languages: [Buginese](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2828_0089), [Gujarati](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1143_0113), and [Japanese](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1116_0658).

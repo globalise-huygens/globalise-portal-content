@@ -30,7 +30,7 @@ related: ["archive"]
 
 # A Gazetteer for the Dutch East India Company Archives: The GLOBALISE Places Dataset
 
-**About the author:** Dung Pham is a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
+**About the author:** Dung Pham was a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
 
 <!-- Bio source: Team page, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
 

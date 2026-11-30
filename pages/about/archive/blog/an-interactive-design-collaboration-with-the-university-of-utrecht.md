@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Arno Bosse was team lead for digital infrastructure in the Globalise project from January 2022 to September 2025.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 Last year we had the pleasure of working with [Frans Wiering](https://www.uu.nl/staff/FWiering) and a large group of enthusiastic students from his [Designing Interactive Systems](https://osiris-student.uu.nl/#/onderwijscatalogus/extern/cursus?cursuscode=INFOB1OIS&taal=en&collegejaar=2023) course at the University of Utrecht. *Ontwerpen van Interactieve Systemen (OIS)* introduces Bachelor of Information Science, Game Technology, and Computer Science students to human-centred design: designing systems that closely match the activities, wishes and values of users and clients. We had heard that Frans was looking for design assignments for his students from non-profit organisations to give them an opportunity to develop their knowledge and skills in a real-world setting. The GLOBALISE project, in turn, was at the stage where we were just beginning to formulate the goals and principles on which our research portal would be built over the next several years – so we were happy to collaborate.

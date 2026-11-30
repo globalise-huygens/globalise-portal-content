@@ -30,13 +30,9 @@ related: ["archive"]
 
 # Documenting the Indonesian princely states
 
-**About the author:** Hans Hägerdal, a member of the Globalise advisory board, is Professor in History at Linnaeus University, Sweden, and has published widely on colonial encounters in Southeast Asia, the history of slavery and early European–Asian diplomacy.
-
-<!-- Bio source: Introduction to the blog post itself; advisory board list on https://globalise.huygens.knaw.nl/governance/ -->
+**About the author:** Hans Hägerdal, a member of the Globalise advisory board, is Professor in History at Linnaeus University, Sweden, and has published widely on colonial encounters in Southeast Asia, the history of slavery and early European–Asian diplomacy. In this blog post, he introduces the Kerajaan2 Indonesia dataset, which is published and can be accessed through the [Globalise dataverse](https://doi.org/10.34894/CBO80N). An earlier version of the Kerajaan2 Indonesia dataset was the principal source for the [GLOBALISE polities dataset](https://doi.org/10.34894/SIAUPO).
 
 ---
-
-> Hans Hägerdal is a Professor in History at Linnaeus University, Sweden. He has published extensively about Orientalism, colonial encounters in Southeast Asia, the history of slavery, and early European-Asian diplomacy. In this blog post, he introduces the Kerajaan2 Indonesia dataset, which is published and can be accessed through the [Globalise dataverse](https://doi.org/10.34894/CBO80N). An earlier version of the Kerajaan2 Indonesia dataset was the principal source for the [GLOBALISE polities dataset](https://doi.org/10.34894/SIAUPO).
 
 While modern Southeast Asian states such as Thailand, Burma (Myanmar) and Vietnam are keen to claim a historical continuity with premodern kingdoms, this is problematic in the case of Indonesia. The sprawling nation of 17,000 islands is basically a successor of the Dutch Colonial State that was forged through warfare and intimidation in the 19<sup>th</sup> and early 20<sup>th</sup> centuries. While the Majapahit Kingdom (1293-c. 1520) may have enjoyed a brief hegemony over various parts of the archipelago, the history of Indonesia – a term itself coined in the mid-19<sup>th</sup> century – is rather characterized by political dispersion. Many hundreds of larger and smaller kingdoms dotted the islands up to relatively modern times, while large areas were basically stateless until the encroachment of Dutch colonialism.
 

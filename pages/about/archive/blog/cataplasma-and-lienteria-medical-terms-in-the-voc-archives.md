@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Linda Robertus, a public health physician and Research Master's student in Historical Studies at Radboud University, Nijmegen, interned with the Globalise project from September 2025 to January 2026.
 
-<!-- Bio source: Introduction to the blog post itself (the team page gives September–December 2025 as the period of her internship) -->
-
 ---
 
 > Linda Robertus obtained her medical degree in Groningen in 1996. She trained as a public health physician before moving to Australia in 2007. She returned to the Netherlands in 2024 and is currently finishing a Research Master Historical Studies at Radboud University, Nijmegen. She interned with GLOBALISE from September 2025 to January 2026.
@@ -86,8 +84,6 @@ He also wrote in detail about the way he had treated this disease, and mentioned
 He then described several cases, including one of a sailor who during his sickness was found to have severe pressure ulcers on his lower back, with worms crawling in them. Although the surgeons tried their best (Leuseveld mentioned that they had to reapply bandages to the wounds repeatedly because the patient kept tearing them off), the sailor, who must have been in a severely malnourished state before he fell ill, died a few weeks later.
 
 During the last stretch of the voyage, from the Cape to Ceylon, there were a few cases of *anderendaagse koors* (intermittent fever, probably malaria) and several of *continueele coorsen* (continual fever). Two more patients died of fevers. On the 14<sup>th</sup> of September the ship arrived at Colombo, where two people were taken to hospital. Hendrick Leuseveld signed off on the 18<sup>th</sup>, declaring that everything he had written was the ‘sincere and pure truth’. According to the VOC records, he stayed in Asia until 1743, when he returned to the Netherlands on the *Schellag*. After that he made two more journeys to Asia, the first in 1744-1747, the second in 1747-1749. He died aboard the *Osdorp* in April 1749, on the return journey from Batavia.
-
-------------------------------------------------------------------------
 
 [^1]: J.R. Bruijn et al., *Dutch-Asiatic Shipping in the 17th and 18th Centuries*, I (Martinus Nijhoff, 1987), 163, <https://resources.huygens.knaw.nl/retroboeken/das/>.
 [^2]: Xin Chen et al., ‘Role of Viral Infection in Sudden Hearing Loss’, *The Journal of International Medical Research* 47, no. 7 (2019): 2865–72, <https://doi.org/10.1177/0300060519847860>.

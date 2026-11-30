@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Arlette Verdonk was an intern in the project management and user interaction team of the Globalise project from September 2025 to January 2026.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 Digging out a river along India’s Coromandel Coast in 1719 appears from the archives to have been a poorly thought-out plan: ‘*dog die is van selvs weder opgedroogt, wijlse geen af, of doortogt van boven konde crijgen, om dat ’t Lant aende zeekant hooger is, dan agter*’ (in English: ‘however, it dried up again, as no descent or passage could be obtained from above, because the land at the seaward end is higher than behind it’).[^1] Anyone looking for changes in rivers and harbors influenced by VOC activities will not easily find this passage, simply because the word ‘*rivier*’ (‘river’) appears in 67,355 pages in the GLOBALISE corpus.[^2]

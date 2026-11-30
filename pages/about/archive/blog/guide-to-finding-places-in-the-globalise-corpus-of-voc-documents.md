@@ -30,9 +30,7 @@ related: ["archive"]
 
 # Guide to finding places in the GLOBALISE corpus of VOC documents
 
-**About the author:** Nikhil Bellarykar is an external contributor to the Globalise project who helps to create the places dataset; no further biographical information was given on the former project website.
-
-<!-- Bio source: Opening paragraph of the blog post itself; listed as 'external collaborator' on https://globalise.huygens.knaw.nl/output/ -->
+**About the author:** Nikhil Bellarykar was an external contributor to the Globalise project who helped to create the places dataset.
 
 ---
 
@@ -62,7 +60,7 @@ For example, consider the search term *souratta*: more than 100 thousand results
 
 ![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image.jpeg)
 
-Given my own background in Maratha history, I tried to see if famous places related to this history were mentioned in Dutch records.<sup>[1]</sup> And sure enough, they were: consider, for example, the mountain fort Raigad, the seat of Shivaji’s coronation, which is frequently mentioned as Rairy.<sup>[2]</sup> The likely Dutch variant of the same would be *rairij* – which indeed appears in Dutch records too, mentioned both as a mountain and a fortress, as can be seen below.
+Given my own background in Maratha history, I tried to see if famous places related to this history were mentioned in Dutch records.[^1] And sure enough, they were: consider, for example, the mountain fort Raigad, the seat of Shivaji’s coronation, which is frequently mentioned as Rairy.[^2] The likely Dutch variant of the same would be *rairij* – which indeed appears in Dutch records too, mentioned both as a mountain and a fortress, as can be seen below.
 
 ![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-1.jpeg)
 
@@ -81,7 +79,7 @@ Many places in India tend to have common suffixes and prefixes. Here are the VOC
 
 Please note that this is by no means an exhaustive list. Other variations can and do occur, partly due to the HTR errors and partly due to the variety in spellings themselves.
 
-For an idea on how spellings differ in VOC documents, it would be instructive to take a look at the page 6 of the [VOC Glossarium](https://resources.huygens.knaw.nl/pdf/vocglossarium/VOCGlossarium.pdf).<sup>[3]</sup> A few examples from the same are as follows:
+For an idea on how spellings differ in VOC documents, it would be instructive to take a look at the page 6 of the [VOC Glossarium](https://resources.huygens.knaw.nl/pdf/vocglossarium/VOCGlossarium.pdf).[^3] A few examples from the same are as follows:
 
 - a – ae – aa – i – o
 - c – k – s
@@ -169,10 +167,8 @@ One final precaution would be to manually check the spelling in the handwritten 
 
 All in all, it is a very rewarding exercise. Despite historical vicissitudes, I found that many times the VOC descriptions and current geography match rather closely, which says a lot about how meticulous and precise the Dutch records were; despite the usual disclaimers about their veracity, which have more to do with their socio-political point of view rather than factual description of the landscape.
 
-------------------------------------------------------------------------
+[^1]: Marathas are an ethnic group originating western Deccan, who first consolidated into a polity in the 17th century CE and later expanded into a pan-Indian power in 18th century CE.
 
-<sup>[1]</sup> Marathas are an ethnic group originating western Deccan, who first consolidated into a polity in the 17th century CE and later expanded into a pan-Indian power in 18th century CE.
+[^2]: Shivaji was the founder of Maratha polity in 17th century
 
-<sup>[2]</sup> Shivaji was the founder of Maratha polity in 17th century
-
-<sup>[3]</sup> An online glossary of the terms used in VOC records. Marc Kooijmans and Judith Schooneveld-Oosterling, *VOC-Glossarium: Verklaringen van termen, verzameld uit de rijks geschiedkundige publicatiën die betrekking hebben op de Verenigde Oost-indische Compagnie* (Instituut voor Nederlandse Geschiedenis: Den Haag, 2000). [https://resources.huygens.knaw.nl/vocglossarium](https://resources.huygens.knaw.nl/vocglossarium)
+[^3]: An online glossary of the terms used in VOC records. Marc Kooijmans and Judith Schooneveld-Oosterling, *VOC-Glossarium: Verklaringen van termen, verzameld uit de rijks geschiedkundige publicatiën die betrekking hebben op de Verenigde Oost-indische Compagnie* (Instituut voor Nederlandse Geschiedenis: Den Haag, 2000). [https://resources.huygens.knaw.nl/vocglossarium](https://resources.huygens.knaw.nl/vocglossarium)

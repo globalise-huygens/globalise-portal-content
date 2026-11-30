@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Tara Huveneers was an intern with the Globalise project from September 2025 to March 2026, as part of the Master's programme in Archival and Information Studies at the University of Amsterdam.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/; introduction to her blog post of 9 April 2026 -->
-
 ---
 
 On 2 December 2025, GLOBALISE hosted the online roundtable **“The Changing Archive: Digitization, Translation, and Historical Research on the Early Modern Indian Ocean World.”** As the project enters its final year, the webinar offered a moment to reflect on a field in transition: from hand-edited printed volumes to AI-assisted transcription pipelines, and from a small group of specialists working in Dutch archives to a much wider international community being able to engage with digitised colonial records. These developments create new opportunities for research, while also raising important technical, social, and methodological challenges, as well as questions about the future use of these archival materials as they take on new digital forms and become available at a much larger scale.

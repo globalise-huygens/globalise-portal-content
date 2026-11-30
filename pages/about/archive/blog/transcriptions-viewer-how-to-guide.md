@@ -30,9 +30,7 @@ related: ["archive"]
 
 # Transcriptions Viewer How-to Guide
 
-**About the author:** Melinda Susanto is community and outreach manager of the Globalise project at the Huygens Institute.
-
-<!-- Bio source: Team page, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
+**About the author:** Melinda Susanto was community and outreach manager of the Globalise project at the Huygens Institute.
 
 ---
 
@@ -124,7 +122,7 @@ Next, check whether the record is found within the GLOBALISE corpus. The GLOBALI
 
 ### **Finding the correct inventory number**
 
-As an example, we aim to find a record cited in secondary literature as such: **VOC 1136, f. 951v**.<sup>1</sup> This number (**951v**) refers to the handwritten number on the original VOC record. A folio or page number is usually ***not*** the same as the scan number. By page, we usually mean the physical page of the record. Folio numbers generally mean records are numbered consecutively every two pages. The reverse page is usually unnumbered, and in this example, the folio will be **951** and its reverse **951v**. The next physical page with a number will be folio **952**. However, VOC records may feature either page numbers or folio numbers, or even a mix of both! The best option is check several pages of each inventory number to determine its pagination.
+As an example, we aim to find a record cited in secondary literature as such: **VOC 1136, f. 951v**.[^1] This number (**951v**) refers to the handwritten number on the original VOC record. A folio or page number is usually ***not*** the same as the scan number. By page, we usually mean the physical page of the record. Folio numbers generally mean records are numbered consecutively every two pages. The reverse page is usually unnumbered, and in this example, the folio will be **951** and its reverse **951v**. The next physical page with a number will be folio **952**. However, VOC records may feature either page numbers or folio numbers, or even a mix of both! The best option is check several pages of each inventory number to determine its pagination.
 
 There are two options to find a specific inventory number. The **first option** is to use **filter by inventory nr.** on the Transcriptions Viewer. To browse through the whole volume of an inventory number in order, leave the **full text search** field empty. The scans will be listed in ascending order for the inventory number, starting from scan page 0001.
 

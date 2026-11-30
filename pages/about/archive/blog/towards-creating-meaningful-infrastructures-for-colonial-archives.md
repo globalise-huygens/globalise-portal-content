@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Renate Smit was an intern and student assistant in the historical contextualisation team of the Globalise project from September 2023 to August 2025.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 The digitization of colonial archives opens up many possibilities for exploring collections in new ways – thereby making room for previously hidden perspectives – but it also has its challenges.

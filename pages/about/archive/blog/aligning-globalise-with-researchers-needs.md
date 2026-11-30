@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Merve Tosun was coordinator of user interaction and outreach in the Globalise project from January 2022 to January 2024.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 While reading through archival records, you probably often come across names of people or places that you are unfamiliar with. In those moments, nothing is better than having access to resources that have already provided context on those historical persons or places. If your curiosity is tickled enough after such encounters, or secondary resources do not disclose that much information, would it not be great to be able to search through the archives to find other mentions of a specific person, place, or commodity in different contexts?

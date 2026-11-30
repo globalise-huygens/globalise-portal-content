@@ -30,9 +30,7 @@ related: ["archive"]
 
 # The (Ground) Truth is out there: an introduction to GLOBALISE’s use of Handwritten Text Recognition
 
-**About the authors:** Maartje Hids was a research assistant in the historical contextualisation team of the Globalise project from February 2022 to January 2023; Kay Pepping is a junior researcher in the same team at the Huygens Institute.
-
-<!-- Bio source: Team page and former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
+**About the authors:** Maartje Hids was a student assistant in the historical contextualisation team of the Globalise project from February 2022 to January 2023; Kay Pepping was a junior researcher in the same team at the Huygens Institute.
 
 ---
 

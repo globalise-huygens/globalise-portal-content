@@ -32,8 +32,6 @@ related: ["archive"]
 
 **About the author:** Lina de Swaaf was an intern in the project management and user interaction team of the Globalise project from January to March 2026.
 
-<!-- Bio source: Former team members list, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
-
 ---
 
 Digital archives open up histories in an unprecedented way; however, they also come with a series of complex questions and difficulties, both for archival institutions and users. Digital colonial archives have another dimension of complexity to them, as they both allow one to shed light on underdocumented societies, but also pose a complex risk of giving in to the perspective and bias from the authors of the archives, namely the colonisers. To open up discussions about the further unlocking of colonial archives and present the possibilities of digitalisation along the lines of the GLOBALISE project, we hosted the conference ***Colonial Pasts, New Approaches and Historiographical Futures*** from 3 to 6 March. As someone who has been working with GLOBALISE for the past few months, but who, before that, was quite unfamiliar with colonial history or archival research, I will share some of my personal highlights and findings here.
