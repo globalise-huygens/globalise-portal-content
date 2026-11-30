@@ -44,21 +44,13 @@ Below are screen videos of the four final presentations by the OIS students. Wha
 
 Several other clever, interesting (and also interestingly impractical!) suggestions were made in each of the student presentations. We’ve linked the videos of their final presentations below. Can you guess which presentation we awarded as the winner? Please note: the videos below are between 25 and 60 MB in size. All are being made available under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en) license.
 
-<video controls src="https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS1_720p.mp4"></video>
+<video controls preload="metadata" src="https://id.globalise.nl/hdl:20.500.14722/static/media/design-collaboration-utrecht-ois1_720p.mp4"></video>
 
-<!-- TODO: video still hosted on the former project website (https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS1_720p.mp4); decide whether to host it elsewhere. -->
+<video controls preload="metadata" src="https://id.globalise.nl/hdl:20.500.14722/static/media/design-collaboration-utrecht-ois2_720p.mp4"></video>
 
-<video controls src="https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS2_720p.mp4"></video>
+<video controls preload="metadata" src="https://id.globalise.nl/hdl:20.500.14722/static/media/design-collaboration-utrecht-ois3_720p.mp4"></video>
 
-<!-- TODO: video still hosted on the former project website (https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS2_720p.mp4); decide whether to host it elsewhere. -->
-
-<video controls src="https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS3_720p.mp4"></video>
-
-<!-- TODO: video still hosted on the former project website (https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS3_720p.mp4); decide whether to host it elsewhere. -->
-
-<video controls src="https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS4_720p.mp4"></video>
-
-<!-- TODO: video still hosted on the former project website (https://globalise.huygens.knaw.nl/wp-content/uploads/2023/09/OIS4_720p.mp4); decide whether to host it elsewhere. -->
+<video controls preload="metadata" src="https://id.globalise.nl/hdl:20.500.14722/static/media/design-collaboration-utrecht-ois4_720p.mp4"></video>
 
 In summary, working with the Utrecht OIS group was a pleasure, and an inspiration, and something we can recommend to any digital humanities project in the Netherlands.
 
