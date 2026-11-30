@@ -20,8 +20,7 @@ hero:
   source: ""
   licence: ""
 
-related:
-  ["colonial-context", "responsible-use", "methods", "voc-archives-guide"]
+related: ["colonial-context", "responsible-use", "methods", "voc-archives-guide"]
 ---
 
 # Bias & limitations
@@ -38,15 +37,15 @@ Neutrality is not attainable. The aim of this page is not to excuse these limita
 
 The limitations of the VOC archives themselves carry over to everything on this portal. The [guide to the VOC archives](/pages/research-responsibly/voc-archives-guide.md#what-do-you-need-to-be-aware-of-when-using-historical-archives-like-the-records-of-the-voc) explains them:
 
-- the documents record events, people and societies as the Dutch East India Company (VOC) saw them, and people outside the company mostly appear when they mattered to it (see also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md));
-- most of the archives kept at the company's settlements have been lost (see [How was the Company's network of correspondence organized?](/pages/research-responsibly/voc-archives-guide.md#how-was-the-companys-network-of-correspondence-organized));
-- written, digitised and transcribed sources such as these are easily given more weight than other ways of recording the past, and than other archives from the Indian Ocean world. By making the VOC archives easier to search, Globalise adds to this risk.
+* the documents record events, people and societies as the Dutch East India Company (VOC) saw them, and people outside the company mostly appear when they mattered to it (see also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md));
+* most of the archives kept at the company's settlements have been lost (see [How was the Company's network of correspondence organized?](/pages/research-responsibly/voc-archives-guide.md#how-was-the-companys-network-of-correspondence-organized));
+* written, digitised and transcribed sources such as these are easily given more weight than other ways of recording the past, and than other archives from the Indian Ocean world. By making the VOC archives easier to search, Globalise adds to this risk.
 
 ## What Globalise covers
 
 ### Part of the VOC archives
 
-Globalise does not cover all VOC archives, nor even all of the VOC archive at the Nationaal Archief (Dutch National Archives). The Globalise project worked with the _Overgekomen Brieven en Papieren_ (OBP; in English the Copied Letters series) in series 1.04.02: about 6,900 inventory numbers and about 4.8 million pages, dating roughly from 1605 to 1794. Among other things, the resolutions of the company's directors, the correspondence sent from the Dutch Republic to Asia, and VOC archives held elsewhere in the world are not included. The guide lists [what Globalise covers](/pages/research-responsibly/voc-archives-guide.md#how-much-of-the-10402-series-of-the-voc-archives-did-the-globalise-project-cover) and [what it does not](/pages/research-responsibly/voc-archives-guide.md#what-sections-in-the-10402-series-of-the-voc-archives-did-the-globalise-project-not-cover).
+Globalise does not cover all VOC archives, nor even all of the VOC archive at the Nationaal Archief (Dutch National Archives). The Globalise project worked with the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) in series 1.04.02: about 6,900 inventory numbers and about 4.8 million pages, dating roughly from 1605 to 1794. Among other things, the resolutions of the company's directors, the correspondence sent from the Dutch Republic to Asia, and VOC archives held elsewhere in the world are not included. The guide lists [what Globalise covers](/pages/research-responsibly/voc-archives-guide.md#how-much-of-the-10402-series-of-the-voc-archives-did-the-globalise-project-cover) and [what it does not](/pages/research-responsibly/voc-archives-guide.md#what-sections-in-the-10402-series-of-the-voc-archives-did-the-globalise-project-not-cover).
 
 ### Incomplete inventories
 
@@ -62,11 +61,11 @@ The text recognition software used by the Globalise project cannot read non-Lati
 
 The language of each page was identified automatically (see [How the data was produced](/pages/research-responsibly/data/production.md#identifying-languages)). Keep the following in mind:
 
-- The tools used were designed for modern languages, and early modern spelling and text recognition errors make their task harder. Malay, for instance, was detected with a model for modern Indonesian.
-- The method was set up to be cautious. A page in another language is more often classified as Dutch or unknown than a Dutch page as another language. The number of non-Dutch pages is therefore an underestimate.
-- A language is recorded only if it occurs on a substantial share of a page's lines. A name, a phrase or a few lines in another language are not recorded, and neither are marginal notes. When a page mixes languages, deciding which of them it is "in" is always a choice.
-- For about 3% of pages (some 136,000), no language could be identified. Most are blank pages, tables or pages bound upside down or sideways, but pages in languages the method does not cover can also end up here.
-- Languages were identified per page, not per document.
+* The tools used were designed for modern languages, and early modern spelling and text recognition errors make their task harder. Malay, for instance, was detected with a model for modern Indonesian.
+* The method was set up to be cautious. A page in another language is more often classified as Dutch or unknown than a Dutch page as another language. The number of non-Dutch pages is therefore an underestimate.
+* A language is recorded only if it occurs on a substantial share of a page's lines. A name, a phrase or a few lines in another language are not recorded, and neither are marginal notes. When a page mixes languages, deciding which of them it is "in" is always a choice.
+* For about 3% of pages (some 136,000), no language could be identified. Most are blank pages, tables or pages bound upside down or sideways, but pages in languages the method does not cover can also end up here.
+* Languages were identified per page, not per document.
 
 The lists of pages with a non-Dutch or unknown language, including their text, are published, so that you can apply your own criteria. See the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#language-identification) and [The Languages of GLOBALISE](/pages/about/archive/blog/the-languages-of-globalise.md).
 
@@ -78,7 +77,17 @@ All transcriptions on the portal were produced automatically using handwritten t
 
 ### Evaluation of text recognition
 
-In a March 2024 CERberus [@Haverals2024cerberus] evaluation of HTR quality on our ground truth transcriptions, character error rates (CER) were 3.07% on the Dutch Transkribus model, 7.57% on v2-globalise (using the project's HTR model), and 8.34% on v2-generic (using the Loghi generic model), showing that the project's specific model outperforms the generic Loghi model while Transkribus recorded the lowest error rate in this test. Across these evaluated outputs, errors largely stem from missed characters, punctuation or spacing differences, and occasional character confusions, which is why even the strongest automatic transcriptions still contain minor inaccuracies and should be checked against the original scans whenever exact wording matters.
+The project measured the quality of the transcriptions in two ways: by comparing a sample with transcriptions checked by hand, and by having software judge the text of every page. In the hand-checked sample, about one in every thirteen characters was wrong. That figure counts every error the same, from a missing comma to a misread name, and it does not say whether a text is usable. On ordinary pages of running text, the transcriptions are good enough for a human reader, and for modern language models, to follow.
+
+What this means in practice:
+
+* **Difficult layouts suffer most.** Tables, lists and sometimes notes in the margin are transcribed less well than running text.
+* **Early documents are transcribed less well.** About nine in ten pages with text were judged to be of good quality, but pages from the first half of the seventeenth century were more often of mediocre quality than later ones.
+* **Searches miss words.** A word that was misread is not found by its correct spelling. [Query expansion](#query-expansion) finds some misreadings, but not all of them. A search that finds nothing does not prove that something is not in the archive.
+* **Counts are too low.** Counts of words, names or documents only include what was read correctly, so they underestimate how often something occurs.
+* **Names are vulnerable.** One wrong letter can make the name of a person, place or ship unrecognisable. Such errors carry through to the recognition and linking of entities.
+
+If the exact wording matters, always compare the transcription with the scan. The figures, and the models used, are in the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#evaluation-of-text-recognition).
 
 ### Documents and their titles
 
@@ -110,13 +119,13 @@ The English translations on the portal were made by a large language model, Clau
 
 What to watch out for in particular:
 
-- **Errors in the transcription carry through.** A misread word becomes a mistranslated word. Names of people and ships are kept as transcribed, misreadings included. Place names are standardised where the model was confident which place is meant, with the transcribed spelling in square brackets, but the identification can be wrong.
-- **Difficult syntax.** Early modern Dutch letters and resolutions contain long sentences with chains of conditions, double negations and the verb at the very end. The model was instructed to keep this structure, but it sometimes misses it, and then who did what to whom can come out wrong.
-- **Notes in the margin.** Margin notes were separated from the running text automatically before translation, and are given at the end of the page's translation. Notes that only repeat the running text were left out. The separation does not always succeed, especially on pages with tables, registers or several columns: a note can still end up in the middle of a sentence, or part of the main text can be treated as a note.
-- **Page boundaries.** Each page has its own translation, but sentences and documents run on from one page to the next. Where a sentence crosses a page break, part of it can be translated on the wrong page, and occasionally the translation under a page belongs to the page before or after it. The project checked for this automatically and translated such pages again, but the check does not catch every case. If a translation does not seem to match its page, look at the pages around it.
-- **What is left out.** Page numbers, catchwords and headers that are repeated on every page were removed, and so were margin notes that repeat the running text. Columns of figures are replaced by _[no translation available for table contents]_. Blank pages and pages whose transcription is unreadable were not translated, nor were pages in non-Latin scripts.
-- **Words for people.** Categories of people, such as _Moor_, _inlander_ or _heiden_, are translated literally, in their period meaning, without comment. Words for enslaved people are translated as "enslaved person" or "enslaved people". The model received a short explanation of such terms from the Globalise thesaurus, but it can still choose the wrong meaning. See [Colonial context](/pages/research-responsibly/ethics/colonial-context.md).
-- **Context the model does not have.** The model translated about 20 pages at a time. It does not know what was written in other volumes, or what historians know about the people and events involved.
+* **Errors in the transcription carry through.** A misread word becomes a mistranslated word. Names of people and ships are kept as transcribed, misreadings included. Place names are standardised where the model was confident which place is meant, with the transcribed spelling in square brackets, but the identification can be wrong.
+* **Difficult syntax.** Early modern Dutch letters and resolutions contain long sentences with chains of conditions, double negations and the verb at the very end. The model was instructed to keep this structure, but it sometimes misses it, and then who did what to whom can come out wrong.
+* **Notes in the margin.** Margin notes were separated from the running text automatically before translation, and are given at the end of the page's translation. Notes that only repeat the running text were left out. The separation does not always succeed, especially on pages with tables, registers or several columns: a note can still end up in the middle of a sentence, or part of the main text can be treated as a note.
+* **Page boundaries.** Each page has its own translation, but sentences and documents run on from one page to the next. Where a sentence crosses a page break, part of it can be translated on the wrong page, and occasionally the translation under a page belongs to the page before or after it. The project checked for this automatically and translated such pages again, but the check does not catch every case. If a translation does not seem to match its page, look at the pages around it.
+* **What is left out.** Page numbers, catchwords and headers that are repeated on every page were removed, and so were margin notes that repeat the running text. Columns of figures are replaced by *[no translation available for table contents]*. Blank pages and pages whose transcription is unreadable were not translated, nor were pages in non-Latin scripts.
+* **Words for people.** Categories of people, such as *Moor*, *inlander* or *heiden*, are translated literally, in their period meaning, without comment. Words for enslaved people are translated as "enslaved person" or "enslaved people". The model received a short explanation of such terms from the Globalise thesaurus, but it can still choose the wrong meaning. See [Colonial context](/pages/research-responsibly/ethics/colonial-context.md).
+* **Context the model does not have.** The model translated about 20 pages at a time. It does not know what was written in other volumes, or what historians know about the people and events involved.
 
 Unlike the models for entity and event recognition (see [Bias in models](#bias-in-models)), the translation model was not trained by the project. It is a general-purpose commercial model, trained on large amounts of text from the internet and other sources. Its biases cannot be traced back to the archive, and it may bring modern assumptions and phrasing into its translations.
 
@@ -124,7 +133,7 @@ Unlike the models for entity and event recognition (see [Bias in models](#bias-i
 
 ### Evaluation of translation
 
-There are no quantitative measures of the quality of the translations. The project compared them with published translations by historians of eleven diplomatic letters from Asian rulers, among them the kings of Siam, to the VOC government in Batavia (1668–1769), from the _Harta Karun_ series of the Arsip Nasional Republik Indonesia and the Corts Foundation. The machine translations were somewhat weaker: the model failed on some difficult syntax, and it lacked the context the historians had, so that some names of places and people came out wrong, mostly because of errors in the transcription. On the other hand, the machine translations are more literal and follow the original more closely, which makes them easier to check against the scan. See the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#evaluation-of-the-translations).
+There are no quantitative measures of the quality of the translations. The project compared them with published translations by historians of eleven diplomatic letters from Asian rulers, among them the kings of Siam, to the VOC government in Batavia (1668–1769), from the *Harta Karun* series of the Arsip Nasional Republik Indonesia and the Corts Foundation. The machine translations were somewhat weaker: the model failed on some difficult syntax, and it lacked the context the historians had, so that some names of places and people came out wrong, mostly because of errors in the transcription. On the other hand, the machine translations are more literal and follow the original more closely, which makes them easier to check against the scan. See the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#evaluation-of-the-translations).
 
 ### Bias in models
 
@@ -166,9 +175,9 @@ Searches on the portal can tell you what was recorded, where and when. Explainin
 
 The portal expands the words in a search with other spellings and word forms (see [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion)). This helps to find passages that use spellings you did not think of, but it has limits:
 
-- The expansions from word embeddings include words that occur in similar contexts without meaning the same. A search for _kruidnagel_ (clove) is expanded with _buskruidt_ (gunpowder), for example. Such expansions add irrelevant results, and can inflate counts.
-- The INT Historical Lexicon covers general historical Dutch. It has no forms for many words that are specific to the VOC archives, and none for words in other languages, including the many words from Asian languages that appear in the documents.
-- Neither source finds every spelling or every misreading in the transcriptions. A search that finds nothing, even with expansion, does not prove that something is not in the archive.
+* The expansions from word embeddings include words that occur in similar contexts without meaning the same. A search for *kruidnagel* (clove) is expanded with *buskruidt* (gunpowder), for example. Such expansions add irrelevant results, and can inflate counts.
+* The INT Historical Lexicon covers general historical Dutch. It has no forms for many words that are specific to the VOC archives, and none for words in other languages, including the many words from Asian languages that appear in the documents.
+* Neither source finds every spelling or every misreading in the transcriptions. A search that finds nothing, even with expansion, does not prove that something is not in the archive.
 
 Because results depend on which expansions are switched on, note them when you report search results or counts.
 
@@ -178,7 +187,7 @@ An AI assistant connected to the [Globalise MCP server](/pages/learn-get-started
 
 ## Known issues
 
-- Inventories 1212, 1286 and 1310 are incomplete: their first 992 scans are not available. See [Incomplete inventories](#incomplete-inventories).
+* Inventories 1212, 1286 and 1310 are incomplete: their first 992 scans are not available. See [Incomplete inventories](#incomplete-inventories).
 
 <!-- TODO: list known gaps and errors in the data and the portal (e.g. missing or problematic inventories, layout types that are poorly recognised), or link to where these are tracked. -->
 

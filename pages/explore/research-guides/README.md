@@ -35,29 +35,29 @@ Research guides show how Globalise can be used in practice. Some start from a ca
 
 ### Starting from a category of material
 
-- Events
-- Objects / commodities
-- Persons
-- Places
-- Ships & voyages
-- Other categories to be determined
+* Events
+* Objects / commodities
+* Persons
+* Places
+* Ships & voyages
+* Other categories to be determined
 
 ### Starting from a historical theme
 
-- Animal studies
-- Cultural history
-- Commodity history
-- Diplomatic history
-- Environmental history
-- Food history
-- Genealogical history
-- Gender history
-- Slavery history
-- Social history
-- History of science
-- Medicine and health
-- Technology
-- Visual and material culture
+* Animal studies
+* Cultural history
+* Commodity history
+* Diplomatic history
+* Environmental history
+* Food history
+* Genealogical history
+* Gender history
+* Slavery history
+* Social history
+* History of science
+* Medicine and health
+* Technology
+* Visual and material culture
 
 These lists are non-exhaustive.
 
