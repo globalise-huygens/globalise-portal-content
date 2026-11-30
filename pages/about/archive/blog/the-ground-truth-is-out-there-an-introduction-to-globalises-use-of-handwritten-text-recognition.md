@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/485436001.jpg"
+  src: "/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/ground-truth-485436001.jpg"
   alt: "Etching showing a room with four men seated around a table, one of them teaching from behind a pulpit (left), the three others copying text from books lying in front of them, another standing beyond (right), 1610-1657. Source: The Trustees of the British Museum, CC BY-NC-SA 4.0."
   caption: ""
   credit: "The Trustees of the British Museum"
@@ -38,7 +38,7 @@ Anyone who has ever worked with the archives of the Dutch East India Company is 
 
 Despite the efforts of countless historians who have created source publications of parts of the archive, most of this material is still only accessible as it was when it was created: page upon page of scribbles from scribes. GLOBALISE is working to convert these pages into the sort of text you and I are familiar with on our computers, so researchers can start exploring them through new methods.
 
-![](/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/485436001.jpg)
+![](/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/ground-truth-485436001.jpg)
 
 *A room with four men seated around a table, one of them teaching from behind a pulpit (left), the three others copying text from books lying in front of them, another standing beyond (right), 1610-1657. Source: [The Trustees of the British Museum](https://www.britishmuseum.org/collection/object/P_1928-0313-153), CC BY-NC-SA 4.0.*
 
@@ -50,7 +50,7 @@ Luckily, the GLOBALISE-project can stand on the shoulders of giants. Thanks to e
 
 Those differences and similarities could be described as both vertical (through time) and horizontal (between different types of documents in the VOC-archive). When looking at the General Missives, perhaps one of the best-known types of documents within the archive, this becomes clear. The General Missives are reports about the different VOC-settlements in Asia, sent over from Batavia to the Gentlemen XVII in the Dutch Republic to keep them up to date on the most important events. The differences between General Missives can be stark; the handwriting and language in a General Missive from 1622 is very different from one that was written in 1758. However, with regard to layout and content a missive from 1758 is much closer to a missive from 1622 than it is to a *monsterrol* (crewlist) from 1758. GLOBALISE is currently considering whether an all-encompassing VOC-model would provide better results than specific models trained on subsets of material, for example the General Missives. The ultimate goal is to train the model(s) to deal with these quirks of the VOC-archives as a whole.
 
-![Left: A page from a missive dated 1758. Source: National Archives, CC0. Right: A page from a monsterrol dated 1758. Source: National Archives, CC0.](/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/image-2-1.png)
+![Left: A page from a missive dated 1758. Source: National Archives, CC0. Right: A page from a monsterrol dated 1758. Source: National Archives, CC0.](/assets/images/about/archive/blog/the-ground-truth-is-out-there-an-introduction-to-globalises-use-of-handwritten-text-recognition/ground-truth-image-2-1.png)
 
 *Left: A page from a missive dated 1758. Source: [National Archives](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2888/file/NL-HaNA_1.04.02_2888_0017), CC0.\
 Right: A page from a *monsterrol* dated 1758. Source: [National Archives](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6363/file/NL-HaNA_1.04.02_6363_0686), CC0.*

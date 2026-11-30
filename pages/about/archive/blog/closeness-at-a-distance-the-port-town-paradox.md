@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/image.png"
+  src: "/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/port-town-paradox-image.png"
   alt: ""
   caption: ""
   credit: ""
@@ -36,13 +36,13 @@ related: ["archive"]
 
 How can social solidarity thrive in highly mobile, culturally diverse, yet ethnically segregated societies? Port cities, shaped by the constant flux of people due to trade and maritime activity, have long grappled with this challenge. Batavia, the Asian headquarters of the *Vereenigde Oostindische Compagnie* (VOC), is a good example of this social tension. Andries Beeckman’s famous painting *The Castle of Batavia* (c. 1662) portrays a vibrant, multicultural port city where Europeans, Chinese, Indians, and Indonesians engage in lively trade and seemingly coexist harmoniously.
 
-![Andries Beeckman, Het Kasteel Batavia (c. 1662), Rijksmuseum Amsterdam.](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/9328b7714ad3e7e6375d9ef9965d7820.jpg)
+![Andries Beeckman, Het Kasteel Batavia (c. 1662), Rijksmuseum Amsterdam.](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/port-town-paradox-9328b7714ad3e7e6375d9ef9965d7820.jpg)
 
 *Andries Beeckman, Batavia Castle (c. 1662), [Rijksmuseum Amsterdam](https://id.rijksmuseum.nl/200108197), license CCO.*
 
 However, this façade of peaceful cosmopolitanism starkly contrasted with the deep ethnic divisions and rigid social hierarchies. As J.J. Bollee reveals in his plan of Batavia (1667), the VOC meticulously designed the city from scratch to enforce and maintain ethnic boundaries. Each community was assigned its neighbourhood, strictly separated from others by walls and canals (see the map below). This juxtaposition of cosmopolitanism and segregation was not unique to Batavia but was a defining characteristic of many port cities across early modern Asia.
 
-![Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam (image available on Het Geheugen).](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/image.png)
+![Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam (image available on Het Geheugen).](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/port-town-paradox-image.png)
 
 *Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam.\
 (Image available on [Het Geheugen](https://resolver.kb.nl/resolve?urn=urn:gvn:KIT01:153129).)*
@@ -51,13 +51,13 @@ However, this façade of peaceful cosmopolitanism starkly contrasted with the de
 
 In my master’s thesis for the M.A. Global History programme in Berlin, I explored the paradoxical dynamics of port towns in greater depth.[^1] My research was guided by the question of what factors promoted divisions within these societies and, conversely, what fostered solidarity and intimacy between different communities. To explore this, I analysed the interplay between integration and segregation of migrant communities in the port cities of Kochi[^2], Melaka[^3] and Nagasaki[^4]. The three places are comparable not only in terms of their importance in maritime trade and their ethnically diverse, albeit relatively harmonious population but also because they were home to some of Asia’s earliest and longest-standing European communities. Moreover, since all three cities simultaneously underwent changes of rule accompanied by profound social and structural changes, they are particularly well-suited to examining the impact of urban governance on the segregation process. In a similar manner, the Portuguese and Dutch colonial administrations and the Tokugawa shogunate assigned each subject a specific category and associated rights and duties, erected spatial barriers to separate the different communities, and strictly regulated their mutual interactions. For example, colonial and Japanese officials were particularly eager to restrict sexual relations between Christians and non-Christians. A driving force behind such measures was the need of the rather vulnerable authorities to impose a controllable order on the complex social fabric and to foster a loyal population shielded from the harmful influences of the potentially seditious “others.”
 
-![A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), NL-HaNA, 4.VEL_0907, license CC0.](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/NL-HaNA_4.VEL_907-groot.jpg)
+![A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), NL-HaNA, 4.VEL_0907, license CC0.](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/port-town-paradox-nl-hana_4.vel_907-groot.jpg)
 
 *A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), [NL-HaNA, 4.VEL_0907](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL/invnr/907/file/NL-HaNA_4.VEL_907?eadID=4.VEL&unitID=907&query=), license CC0.*
 
 While the establishment of ethnic divisions and the enforcement of social distance are central themes in the official reports and legal texts of Melaka, Kochi and Nagasaki, instances of intimacy and solidarity between the different communities were often ignored or dismissed as insignificant by the authorities or simply remained beyond the scope of the official record. Nevertheless, a micro-historical study of individual residents can be an excellent method to uncover cross-ethnic relations and cultural hybridisation. An illustrative example is the wife of Abraham Couperus, the last Dutch governor of Melaka. Contemporary visitors and later historians, observing her exotic behaviour, her Malay attire and most likely her Portuguese-Creole mother tongue, described “Madam Couperus” as anything but Dutch; nevertheless, Catharina Johanna, née Koek, was a member of one of the most influential Dutch families in Melaka. Given the scarcity of female migrants and the necessity of intermarriage between foreign men and local women, cultural differences inevitably began to blur in many port cities over time. Furthermore, trial records from the collections of the Dutch judicial councils in Kochi and Melaka and the Japanese Nagasaki magistrates reveal vividly how personal relationships often bridged the social and spatial boundaries in the cities. For example, Sakuemon, a Japanese day labourer working on Dejima, smuggled his “black” friend, presumably a man from Indonesia serving the VOC, into one of Nagasaki’s notorious brothels, strictly forbidden to non-Japanese men. Likewise, Lumut, an enslaved man from Sumatra, regularly sneaked out of his master’s house, either to spend the night out with Chinese friends in the inns of Melaka Town or with his secret lover in the suburb of Tranquera. These and many other examples suggest that faith, origin, social status and gender often played a more decisive role in shaping personal networks than ethnic designations.
 
-![Kawahara Keiga, The party at the home of the Dutch chief on Deshima (c. 1825), National Maritime Museum, Amsterdam (image available on Het Geheugen).](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/urn-gvn-KONB11-A5219-01-large.jpeg)
+![Kawahara Keiga, The party at the home of the Dutch chief on Deshima (c. 1825), National Maritime Museum, Amsterdam (image available on Het Geheugen).](/assets/images/about/archive/blog/closeness-at-a-distance-the-port-town-paradox/port-town-paradox-urn-gvn-konb11-a5219-01-large.jpeg)
 
 *Kawahara Keiga, The party at the home of the Dutch chief on Deshima (c. 1825), National Maritime Museum, Amsterdam.\
 (Image available on [Het Geheugen](https://resolver.kb.nl/resolve?urn=urn:gvn:KONB11:A5219-01).)*

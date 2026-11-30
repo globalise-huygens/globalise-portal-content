@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/when-archives-break-hearts/library-building-property-bookcase-room-book-1549537-pxhere.com_-1.jpg"
+  src: "/assets/images/about/archive/blog/when-archives-break-hearts/archives-break-hearts-library-building-property-bookcase-room-book-1549537-pxhere.com_-1.jpg"
   alt: ""
   caption: "Source: https://pxhere.com/en/photo/1549537"
   credit: ""
@@ -66,7 +66,7 @@ This became clear through my conversations with people doing this work. The desi
 
 ‘My project in the archive is about bringing people to cry’, she told me, ‘because we haven’t made the proper mourning of this era. And we just keep going as if it was nothing but there is a lot of pain behind them. Still, we can feel it these days.’
 
-![Becoming La Llorona: Healing the Colonial Wound through Crying, 2024. Performance by Juliana Acero Castellanos (Non-linear Narrative, Royal Academy of Art, The Hague). Presented at Archival Frictions, The Hague. Photo: Matteo Montalvo.](/assets/images/about/archive/blog/when-archives-break-hearts/BecominglaLlorona.jpg)
+![Becoming La Llorona: Healing the Colonial Wound through Crying, 2024. Performance by Juliana Acero Castellanos (Non-linear Narrative, Royal Academy of Art, The Hague). Presented at Archival Frictions, The Hague. Photo: Matteo Montalvo.](/assets/images/about/archive/blog/when-archives-break-hearts/archives-break-hearts-becominglallorona.jpg)
 
 **Becoming La Llorona: Healing the Colonial Wound through Crying*, 2024.\
 Performance by Juliana Acero Castellanos (Non-linear Narrative, Royal Academy of Art, The Hague). Presented at Archival Frictions, The Hague. Photo: Matteo Montalvo.*

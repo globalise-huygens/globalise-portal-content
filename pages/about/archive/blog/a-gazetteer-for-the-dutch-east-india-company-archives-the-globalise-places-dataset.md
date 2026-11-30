@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/Liesvelt.jpg"
+  src: "/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/places-dataset-liesvelt.jpg"
   alt: "Various place names mentioned in a VOC archival document. Nationaal Archief, CC0"
   caption: ""
   credit: "Nationaal Archief"
@@ -42,7 +42,7 @@ These events were recounted in the VOC’s 1641-1642 records kept at Castle Bata
 
 This is where the [‘**GLOBALISE – Places in the Dutch East India Company Archives (1602-1799)**’ dataset](https://hdl.handle.net/10622/WYVERW) comes into use. This dataset is part of the [GLOBALISE project](https://globalise.huygens.knaw.nl/), whose aim is to make the VOC archives more accessible. As a step towards this goal, the researchers of the project have been creating several datasets that provide structured information on named entities in the archives, such as commodities, weights and measures, polities, and persons. Now, one can also search for place names using the Places dataset. The [first version](https://hdl.handle.net/10622/WYVERW) of the dataset has been published, featuring over 900 places mentioned in the VOC archives.
 
-![Various place names mentioned in a VOC archival document. Nationaal Archief, CC0](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/Liesvelt.jpg)
+![Various place names mentioned in a VOC archival document. Nationaal Archief, CC0](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/places-dataset-liesvelt.jpg)
 
 Various place names mentioned in a VOC archival document. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1925/file/NL-HaNA_1.04.02_1925_0305), CC0
 
@@ -62,7 +62,7 @@ The principal source on which the dataset was based on is the *Generale Missiven
 
 In creating our dataset, we have relied on these sources greatly, incorporating their data regarding coordinates, place labels and place types, among others. We have also added information from numerous secondary works related to the VOC and the early modern history of Asia and Africa. By assembling these different pieces of information in one place, the dataset can help to save much time and effort in identifying geographic names in the VOC archives. Users can simultaneously be directed to the various sources referenced in the dataset, which may further support their research.
 
-![Screenshot of the GLOBALISE places dataset.](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/Capture-1.jpg)
+![Screenshot of the GLOBALISE places dataset.](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/places-dataset-capture-1.jpg)
 
 Snippet of the [GLOBALISE Places dataset](https://hdl.handle.net/10622/WYVERW)
 
@@ -74,7 +74,7 @@ This is where the different labels provided by the GLOBALISE Places dataset come
 
 In this way, the dataset can help direct users to a larger number of relevant source materials and increase the chance of finding the information one needs from the VOC archives. While users currently have to search for variants manually, the GLOBALISE research portal that is due to go live by the end of 2026 will automate this functionality. Hopefully, the dataset can also spark new interest in using the archives to research more local histories. By facilitating the search process, we hope that the places dataset makes the myriad of local places in Asia and Africa – and the people and events associated with them – more visible in the archives, as well as in the region’s early modern history.
 
-![Kaart van Straat Bouton, van het Zuyder Eyland tot het eyland Wawony. Nationaal Archief, CC0. The Muna Island (in the centre, outlined in red) is labelled on this map as ‘Pangasane’.](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/pangasane.jpg)
+![Kaart van Straat Bouton, van het Zuyder Eyland tot het eyland Wawony. Nationaal Archief, CC0. The Muna Island (in the centre, outlined in red) is labelled on this map as ‘Pangasane’.](/assets/images/about/archive/blog/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/places-dataset-pangasane.jpg)
 
 *Kaart van Straat Bouton, van het Zuyder Eyland tot het eyland Wawony*. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL/invnr/468/file/NL-HaNA_4.VEL_468), CC0. The Muna Island (in the centre, outlined in red) is labelled on this map as ‘Pangasane’.
 

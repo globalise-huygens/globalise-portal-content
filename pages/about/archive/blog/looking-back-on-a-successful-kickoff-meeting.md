@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/IMG_9840-min-2048x1536.jpg"
+  src: "/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/kickoff-meeting-img_9840-min-2048x1536.jpg"
   alt: "Picture of the project presentation during the GLOBALISE kick-off event, May 2022."
   caption: ""
   credit: ""
@@ -36,7 +36,7 @@ related: ["archive"]
 
 On 11 May 2022, the International Institute of Social History hosted the GLOBALISE kickoff for those associated with the project as board and steering committee members and interested researchers and developers working on similar topics. An international group of more than sixty scholars, developers and heritage specialists attended, both on location and online.
 
-![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/IMG_9840-min-2048x1536.jpg)
+![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/kickoff-meeting-img_9840-min-2048x1536.jpg)
 
 *Getting started!*
 
@@ -58,9 +58,9 @@ The topic of transparency was in some ways also connected to questions of access
 
 Finally, we were also reminded of the importance of sustainable access, especially in light of projects and tools with similar aims slowly disappearing from the web.
 
-![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/PHOTO-2022-05-23-15-22-00-1.jpg)
+![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/kickoff-meeting-photo-2022-05-23-15-22-00-1.jpg)
 
-![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/PHOTO-2022-05-23-15-22-00-2-1.jpg)
+![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/kickoff-meeting-photo-2022-05-23-15-22-00-2-1.jpg)
 
 *An impression of two of four simultaneous breakout discussion sessions*
 
@@ -76,7 +76,7 @@ To circumvent perpetuating biases originating from the source material, particip
 
 We acknowledge the importance of recognising and challenging existing biases and are committed to reporting our methodology in data curation with transparency. Currently, we are curating datasets on ships, places and polities, because this data was most easily available to develop our pilot with. We will share these datasets as open access files as soon as the project pilot is finalised, which is soon!
 
-![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/IMG_9853-min-2048x1536.jpg)
+![](/assets/images/about/archive/blog/looking-back-on-a-successful-kickoff-meeting/kickoff-meeting-img_9853-min-2048x1536.jpg)
 
 *Session chairs presenting the main takeaways from their thematic tables*
 

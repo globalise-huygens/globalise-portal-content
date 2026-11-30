@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/IMG_20220704_164642541-1-scaled.jpg"
+  src: "/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/event-detection-annotation-img_20220704_164642541-1-scaled.jpg"
   alt: "Images of notes taken on flipover during first GLOBALISE event annotation pilot."
   caption: ""
   credit: ""
@@ -64,11 +64,11 @@ We ran a pilot in event annotation following FrameNet in June of this year and c
 
 In our event annotation pilot, we annotated 18 scans of reports from the VOC archives for events concerning ship movements and polities (the latter includes actions relating to themes such as diplomatic relations, conflict and employment within the VOC). In these scans we identified 44 instances of relevant frames (or events). During the process, we gathered the unique frames we identified in a preliminary ontology[^7]. Each time we identified an event that was not represented in FrameNet in the way we needed it, we created a new frame. It is important to note that we also included frames that were not represented in the scans, but which we deemed to be of importance based on (linguistic) intuition. For example, when we added the frame *Having_a_contract* (because we saw a sentence that should be annotated with this frame) we also added the new frame *Breaking_a_contract* to the ontology. In the end, the ontology contained 9 unique frames for ship movement and 37 unique frames for polities. Of the frames for polities, only 14 were copied as is from FrameNet, meaning we had to create 23 new frames (more than 60% of the total amount of unique frames identified for polities). As for the ship movement frames, we had to create 3 new frames (a third of the total amount of the unique frames identified for ship movement).
 
-![](/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/NL-HaNA_1.04.02_9018_1737-klein.jpg)
+![](/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/event-detection-annotation-nl-hana_1.04.02_9018_1737-klein.jpg)
 
 *Scan 1737 of inventory number 9018: one of the scans we annotated. Source: [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/9018/file/NL-HaNA_1.04.02_9018_1737), CC0.*
 
-![Images of notes taken on flipover during first GLOBALISE event annotation pilot.](/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/IMG_20220704_164642541-1-scaled.jpg)
+![Images of notes taken on flipover during first GLOBALISE event annotation pilot.](/assets/images/about/archive/blog/automatic-event-detection-in-early-modern-dutch-voc-documents-the-annotation-phase/event-detection-annotation-img_20220704_164642541-1-scaled.jpg)
 
 *Notes of frames and frame elements we detected during the pilot in some of the scans, including scan 1737 shown to the left.*
 

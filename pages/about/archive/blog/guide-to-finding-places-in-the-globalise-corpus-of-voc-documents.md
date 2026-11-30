@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/NL-HaNA_4.VELH_619.105-klein.jpg"
+  src: "/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-nl-hana_4.velh_619.105-klein.jpg"
   alt: "Vingboons, View of Visiapour. NL-HaNA, 4.VELH, inv.nr. 619.105."
   caption: ""
   credit: ""
@@ -58,11 +58,11 @@ This is the baseline. After all, one delves into the unknown via the known. For 
 
 For example, consider the search term *souratta*: more than 100 thousand results appear, as shown in the screenshot below.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image.jpeg)
 
 Given my own background in Maratha history, I tried to see if famous places related to this history were mentioned in Dutch records.[^1] And sure enough, they were: consider, for example, the mountain fort Raigad, the seat of Shivaji’s coronation, which is frequently mentioned as Rairy.[^2] The likely Dutch variant of the same would be *rairij* – which indeed appears in Dutch records too, mentioned both as a mountain and a fortress, as can be seen below.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-1.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-1.jpeg)
 
 ## Certain prefixes/suffixes that many places in India typically tend to have
 
@@ -93,23 +93,23 @@ Armed with this knowledge, and the capabilities of the GLOBALISE transcriptions 
 
 A screenshot for the search term *\*poer* as specified above is as follows. We have more than thirteen thousand results. The screenshot shows at least three different locations in the first three entries alone. Going through them one by one, the actual locations become evident.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-6.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-6.jpeg)
 
 In South India, many places have the suffix -puram. Considering the Dutch spelling of the same, if we give the search term *\*poeram*, the result is as follows. We get more than thirteen thousand results, and the first four entries show at least two different places.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-5.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-5.jpeg)
 
 Considering the prefix tiru- in many south Indian location names, if we use the search term tiroe\* then more than two thousand results appear and the first three entries show three different locations.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-2.jpg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-2.jpg)
 
 For places with -nagar in their names, the results are as follows. The search term to be used is \*negger. Numerous results appear and the first three entries show at least two identifiable locations.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-4.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-4.jpeg)
 
 For the suffix -bad, the Dutch variant often seen is -bath. The search for \*bath yields more than nine thousand results, and the first three results show at least two identifiable locations.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-3.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-3.jpeg)
 
 It is important to note that suffixes such as -pur or -nagar can also be used to find places in South East Asia such as Tanjongpura, Indrapura, etc.
 
@@ -123,7 +123,7 @@ This will search for all instances where the words *souratta* and *dorp* will oc
 
 The result is as follows. With the search term above, we get more than a thousand results. The very first two entries contain at least 2 village names.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-2.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-2.jpeg)
 
 Many other combinations can be used as well – apart from dorp, one can try stad, revier, etc. The name of the famous location can be changed as well.
 
@@ -137,7 +137,7 @@ e.g. (dorp AND gena\*) or (stad AND gena\*) etc.
 
 The result for the search term (dorp AND gena\*) is as follows. More than five thousand entries exist and the very first entry shows a number of villages. One such result found with this query can be seen below. The page mentions a *dorp genamt omback* i.e. a village named omback.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image.jpg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image.jpg)
 
 *Page from Cornelis van Maseijck’s journal from Japara and his voyage to Mataram, June-July 1618. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1068/file/NL-HaNA_1.04.02_1068_0305), CC0.*
 
@@ -147,7 +147,7 @@ But this is a more time-consuming approach than the earlier one, where one ‘an
 
 This approach yields the most number of examples with relatively less effort. In VOC records, one keeps coming across *missives*, a type of travel diary or report. The structure of these diaries is such that the beginning, end and every step of the journey are very well documented. Consider, for example, a *missive* of the travels of an VOC official from Agra to Surat of which a copy is signed and dispatched to the Company superiors in Batavia on the conclusion of the journey.
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-1.jpg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-1.jpg)
 
 *Page from *missive* from Surat, 1 October 1699. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1625/file/NL-HaNA_1.04.02_1625_0523), CC0.*
 
@@ -155,7 +155,7 @@ Here is a screenshot of a part of the missive. It records events and travels und
 
 Another well known example of a *missive* is that of Johan van Twist, who travelled from the west coast of India to Bijapur to meet the Adil Shahi Sultan in 1637 CE and obtain from him the royal approval to open a Dutch trading lodge at Vengurla. A sample page from this *missive* can be seen below. In only two paragraphs, numerous places in the Konkan region (west coast of India, between Mumbai and Goa) as well as the region east of the western ghats are mentioned, eg. *Chipelone* (Chiplun)*Helewaecko* (Helwak), *Dabul* (Dabhol), *gattamatte* (Ghatmatha), *Balagatte* (Balaghat), and *Cambari* (Kumbharli).
 
-![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/image-7.jpeg)
+![](/assets/images/about/archive/blog/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/finding-places-image-7.jpeg)
 
 *Page from Johan van Twist’s *missive*. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1122/file/NL-HaNA_1.04.02_1122_0701), CC0.*
 

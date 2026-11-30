@@ -87,7 +87,7 @@ The administration of the Company can be usefully divided into tiers.
 
 Most of these establishments in turn consisted of a chief factory and subordinate posts. For instance, the Government of Banda (Eastern Indonesia) had its headquarters in Castle Nassau in Neira, which was under the control of the Governor. Subordinate to Neira were the Company establishments in Lonthor, Ai, Rosengain and Waer. Similarly, Bengal, which was headed by a director, had its principal factory in Hugli with subordinate factories in places like Patna, Kasimbazar and Dhaka. The establishments had their own council of policy, court of justice and other administrative bodies; these could be organized differently according to the size and specific local contexts. 
 
-![Schematic diagram of the organization of the VOC in Asia](/assets/images/resources/voc-archives-guide/image4.png)
+![Schematic diagram of the organization of the VOC in Asia](/assets/images/resources/voc-archives-guide/voc-archives-guide-image4.png)
 
 *Schematic diagram of the organization of the VOC in Asia*
 
@@ -101,7 +101,7 @@ The aforementioned description illustrates how correspondence travelled, but it 
 
 Each factory and outpost of the VOC maintained an archive but unfortunately these are mostly lost. Those which survive can be found in the Western Cape Archives (South Africa), Chennai State Archives (India), National Archives Sri Lanka, Arsip Nasional Republik Indonesia (Indonesian National Archives) and the British Library (United Kingdom).[^10] 
 
-![Bird’s-Eye View of Fort Zeelandia, Taiwan](/assets/images/resources/voc-archives-guide/image6.jpg)
+![Bird’s-Eye View of Fort Zeelandia, Taiwan](/assets/images/resources/voc-archives-guide/voc-archives-guide-image6.jpg)
 
 *Bird’s-Eye View of Fort Zeelandia, Taiwan*
 
@@ -118,7 +118,7 @@ For insight into the structure and content of the OBP series of the VOC archives
 **Globalise \- Digitized Indexes of the Dutch East India Company OBP (1602-1799)**:  
 The TANAP index only covers part of the inventories that the Globalise project worked with. The Globalise \- Digitized Indices carries descriptions of many inventories that are not included in the TANAP index, and integrates them with those entries from the TANAP index which cover the Globalise collection. These additional descriptions are based on the typed document descriptions (typescript index) that were made by the Dutch National Archives. The Globalise \- Digitized Indexes can be accessed [on Dataverse](https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/OP20NM). To know more about the indices, see [Extending the TANAP Index by Digitizing the OBP Typescript Indices](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/#extending-the-tanap-index-by-digitizing-the-obp-typescript-indices). The diagram below indicates which inventory numbers have indices available.   
 
-![Diagram showing which inventory numbers have indices available](/assets/images/resources/voc-archives-guide/image3.png)
+![Diagram showing which inventory numbers have indices available](/assets/images/resources/voc-archives-guide/voc-archives-guide-image3.png)
 
 *Diagram showing which inventory numbers have indices available*
 
@@ -130,7 +130,7 @@ With this objective in mind, the Globalise project wanted to go beyond existing 
 
 The Globalise project transcribed and contextually enriched approximately 4.8M pages of VOC archives from the 1.04.02 series in the Dutch National Archives. 
 
-![Photo of one of the archival inventories of the OBP of the VOC](/assets/images/resources/voc-archives-guide/image2.jpg)  
+![Photo of one of the archival inventories of the OBP of the VOC](/assets/images/resources/voc-archives-guide/voc-archives-guide-image2.jpg)  
 
 *One of the archival inventories of the OBP of the VOC. Photo: Dave Straatmeyer*
 
@@ -169,7 +169,7 @@ The inventory numbers that the Globalise project worked with belong in the follo
 
 The Globalise corpus mostly bears handwritten textual material in early modern Dutch. A very small percentage of the corpus comprises [printed](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_9555_0225?query[fullText]=achmella&lastSearchResult=urn%3Aglobalise%3ANL-HaNA_1.04.02_2039_0661) text. Occasionally [maps](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1921_0032), other [drawings](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1337_0281), [dried pressed plants](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1470_0058), and [cloth samples](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3477_0710) can be found in the collection. Most maps that belonged in this archive now feature in different collections in the Dutch National Archives and can be accessed [here](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/overzicht-van-voc-archieven-1594-1814#collapse-5950) (see section on maps). 
 
-![Scan of a page from the VOC archives showing cloth samples](/assets/images/resources/voc-archives-guide/image5.jpg)  
+![Scan of a page from the VOC archives showing cloth samples](/assets/images/resources/voc-archives-guide/voc-archives-guide-image5.jpg)  
 
 *Cloth samples featured in a document titled “A paper covered with fourteen samples from Japanese Manufacturers”. VOC, 3477, 0710, transcription Globalise project (https://globalise.huygens.knaw.nl/), March 2024\. [https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA\_1.04.02\_3477\_0710](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3477_0710). I thank Arno Bosse for bringing the page to my attention.*
 
@@ -177,7 +177,7 @@ The Globalise corpus mostly bears handwritten textual material in early modern D
 
 Most of the archive is written in early modern Dutch, but the archive also has documents written in languages like Malay, Persian and Sinhala. The archive also features documents that are written in non-European languages but in Latin script. European language documents like English, Portuguese and Spanish also feature in the archive. Read [Arno Bosse’s blogpost](/pages/about/archive/blog/the-languages-of-globalise.md) for more information on which languages are represented in the archive.   
 
-![Scan of a page from the VOC archives showing text in both Sinhala (left) and Dutch (right) languages](/assets/images/resources/voc-archives-guide/image1.jpg)
+![Scan of a page from the VOC archives showing text in both Sinhala (left) and Dutch (right) languages](/assets/images/resources/voc-archives-guide/voc-archives-guide-image1.jpg)
 
 *The Lord’s Prayer in both Sinhala (left) and Dutch (right) languages. VOC, 1632, 0361 (scan). [https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@1632/file/NL-HaNA\_1.04.02\_1632\_0361](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@1632/file/NL-HaNA_1.04.02_1632_0361). This scan was found using the Globalise Transcription Viewer: transcription Globalise project (https://globalise.huygens.knaw.nl/), March 2024\.*
 

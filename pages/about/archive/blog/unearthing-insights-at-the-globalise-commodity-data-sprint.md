@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/RP-P-OB-75.440-edited.jpg"
+  src: "/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/commodity-data-sprint-rp-p-ob-75.440-edited.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -38,7 +38,7 @@ As you might have read in [our recent blog post about the commodities dataset](/
 
 Twenty researchers attended the event either in person or online. The goal of the sprint was to invite participants to find definitions for those commodities that were undefined in the first version of our dataset. This resulted in over a hundred new definitions. 
 
-![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/Screenshot-1.png)
+![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/commodity-data-sprint-screenshot-1.png)
 
 *Part of the sheet participants helped fill in to provide the dataset with new definitions.*
 
@@ -55,7 +55,7 @@ After the introduction, one participant enquired about the possibilities of auto
 
 The question concerning the possibilities of automation inspired one of our team members to run some new tests to re-assess the viability of this approach. They concluded that automation might indicate whether a word appears in a dictionary in some form, but returns full web pages, which can be impractical to work with. Additionally, we prefer manually curated definitions, especially in terms of legibility and usability and to keep track of problematic language. Nonetheless, automatically extracting links to possible definitions could be a way to speed up our process in the future.
 
-![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/RP-P-OB-75.440-edited.jpg)
+![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/commodity-data-sprint-rp-p-ob-75.440-edited.jpg)
 
 *Elephants were often gifted by the VOC. *Elephant hunting at Pegu, 1604*, anonymous. [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.450430), CC0.*
 
@@ -75,7 +75,7 @@ The reaction of the participants to this solution was positive. One participant 
 
 Halfway through the sprint, we had various attendees give short presentations about some of the commodities featured in the dataset. Renate Smit spoke about *leggers* (kegs) and the many ways they were put to use. Henrike Vellinga discussed *nickanees* (a textile) and Brecht Nijman reflected on trumpets, both of which interestingly feature in paintings from the period. Manjusha Kuruppath briefly introduced the much-maligned spice *asafoetida* and Pichayapat Naisupap spoke of generous gifts that could be received in Asia – elephants. While these presentations highlighted the diversity of concepts in our datasets, the presenters also shed light on how these objects inform us about the social context of their use: from the social status derived from owning an elephant with a particular number of toes to the blue-striped *nickanees* being visual indicators of enslaved or imprisoned status in Batavia. 
 
-![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/asafoetida-edited.jpg)
+![](/assets/images/about/archive/blog/unearthing-insights-at-the-globalise-commodity-data-sprint/commodity-data-sprint-asafoetida-edited.jpg)
 
 **Treatment of a root to obtain Asafoetida*, Jan Luyken, [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.147744), CC0.*
 

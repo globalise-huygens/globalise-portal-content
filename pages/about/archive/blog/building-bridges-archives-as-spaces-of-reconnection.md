@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/image.jpeg"
+  src: "/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/building-bridges-image.jpeg"
   alt: "Detail of View of the Tijgersgracht on Batavia (1682), from the Atlas van der Hagen, Part 4, Koninklijke Bibliotheek, The Hague."
   caption: "Detail of View of the Tijgersgracht on Batavia (1682), from the Atlas van der Hagen, Part 4, Koninklijke Bibliotheek, The Hague."
   credit: ""
@@ -38,7 +38,7 @@ related: ["archive"]
 
 > Tara Huveneers completed an internship with the GLOBALISE project as part of the Master’s programme in Archival and Information Studies at the University of Amsterdam, where she explored the accessibility of VOC archives for diverse and community-connected users.
 
-![Detail of View of the Tijgersgracht on Batavia (1682), from the Atlas van der Hagen, Part 4, Koninklijke Bibliotheek, The Hague.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/image.jpeg)
+![Detail of View of the Tijgersgracht on Batavia (1682), from the Atlas van der Hagen, Part 4, Koninklijke Bibliotheek, The Hague.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/building-bridges-image.jpeg)
 
 *Detail of View of the Tijgersgracht on Batavia (1682) from the Atlas van der Hagen, volume IV, [Koninklijke Bibliotheek](https://www.kb.nl/ontdekken-bewonderen/topstukken/atlas-van-der-hagen), The Hague. Public domain.*
 
@@ -54,7 +54,7 @@ Although I only played a small role in helping formulate initial questions, the 
 
 What follows is a reflection shaped by that roundtable, by the conference more broadly, and by the observations I gained during both my studies and my internship.
 
-![Impression of roundtable Decolonizing Infrastructure, Engaging Communities. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Picture: Poorvi Garag.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/image-1.jpeg)
+![Impression of roundtable Decolonizing Infrastructure, Engaging Communities. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Picture: Poorvi Garag.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/building-bridges-image-1.jpeg)
 
 *Impression of roundtable *Decolonizing Infrastructure, Engaging Communities*. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Photo: Poorvi Garag, licence CC BY 4.0.*
 
@@ -68,13 +68,13 @@ To explore this, I interviewed five heritage practitioners connected to regions 
 
 The interviews were followed by a questionnaire, distributed through the interviewees’ networks, which generated 118 responses. This was an attempt to reach a more inexperienced audience, since the interviewees themselves were relatively familiar with archives.
 
-![Chart showing survey respondents’ preferred types of guidance or support when accessing the VOC archives.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/image-1.png)
+![Chart showing survey respondents’ preferred types of guidance or support when accessing the VOC archives.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/building-bridges-image-1.png)
 
 *Survey respondents’ preferred types of guidance or support when accessing the VOC archives*
 
 A recurring point raised in the interviews was that there is often a general awareness that archives related to community histories exist, but not where to find these archives, or how to access them. This was noted by Bony Thomas, who works with intangible heritage communities in Kochi, India[^3], as well as by Bayu Amde Winata, who uses GLOBALISE materials in his research and exhibition work on Riau (Sumatra), Indonesia[^4]. A similar need was expressed by Uma Tavalan (Wan Shu-Chuan), who has worked with Dutch missionary archives for the revitalisation of the Siraya language in Taiwan.[^5] In her case, alongside language barriers, outreach was emphasised as a key next step.
 
-![Chart showing survey respondents’ themes of interest.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/image.png)
+![Chart showing survey respondents’ themes of interest.](/assets/images/about/archive/blog/building-bridges-archives-as-spaces-of-reconnection/building-bridges-image.png)
 
 *Survey respondents’ themes of interest*
 

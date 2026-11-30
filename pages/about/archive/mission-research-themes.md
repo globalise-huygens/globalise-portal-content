@@ -142,7 +142,7 @@ Researchers can use this overview to gain a clearer understanding of the types o
 
 The accompanying diagram provides an overview of this structure. The five research domains are represented in colored ellipses, each associated with guiding questions. Surrounding these domains are various components of the GLOBALISE infrastructure, displayed in white boxes. Colored diamonds indicate which components are relevant to each domain, illustrating how the infrastructure links diverse data elements to address a broad range of historical research needs.
 
-[![GLOBALISE Research Themes diagram](/assets/images/about/archive/mission-research-themes/GLOBALISE-ResearchThemes.png)](/assets/images/about/archive/mission-research-themes/GLOBALISE-ResearchThemes_bg.png)
+[![GLOBALISE Research Themes diagram](/assets/images/about/archive/mission-research-themes/mission-research-themes-globalise-researchthemes.png)](/assets/images/about/archive/mission-research-themes/mission-research-themes-globalise-researchthemes_bg.png)
 
 *Click image to enlarge*
 

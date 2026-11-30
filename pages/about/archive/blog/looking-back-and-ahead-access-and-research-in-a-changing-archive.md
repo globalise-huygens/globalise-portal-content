@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/Hongi.jpg"
+  src: "/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/looking-back-and-ahead-hongi.jpg"
   alt: "Drawing of an island with ships in the waters"
   caption: "Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3)."
   credit: "Allard Pierson Collection, University of Amsterdam"
@@ -36,7 +36,7 @@ related: ["archive"]
 
 On 2 December 2025, GLOBALISE hosted the online roundtable **“The Changing Archive: Digitization, Translation, and Historical Research on the Early Modern Indian Ocean World.”** As the project enters its final year, the webinar offered a moment to reflect on a field in transition: from hand-edited printed volumes to AI-assisted transcription pipelines, and from a small group of specialists working in Dutch archives to a much wider international community being able to engage with digitised colonial records. These developments create new opportunities for research, while also raising important technical, social, and methodological challenges, as well as questions about the future use of these archival materials as they take on new digital forms and become available at a much larger scale.
 
-![A screenshot of the online roundtable "The Changing Archive: Digitization, Translation and HIstorical Research on the Early Modern Indian Ocean World" with some of the speakers on screen.](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/Event1-2048x1218.jpg)
+![A screenshot of the online roundtable "The Changing Archive: Digitization, Translation and HIstorical Research on the Early Modern Indian Ocean World" with some of the speakers on screen.](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/looking-back-and-ahead-event1-2048x1218.jpg)
 
 To explore these issues, GLOBALISE invited **Asawari Luthra**, **Jos Gommans**, **Lennart Bes**, **Mahmood Kooria**, **Norifumi Daito**, and **Tristan Mostert**. The session was chaired by **Manjusha Kuruppath**, with an introduction by GLOBALISE project leader **Matthias van Rossum**. The speakers reflected on their experiences with source publications – such as the RGP series, on which GLOBALISE builds – and their searchable digital successors, and considered how new digital tools and infrastructures are reshaping this longstanding research practice.
 
@@ -62,7 +62,7 @@ Another core thread of the discussion was context: How do we guide users, resear
 
 **Tristan Mostert**, drawing on his work as one of the coordinators of the Atlas of Mutual Heritage, a growing image database related to images of places where the VOC and WIC operated, described similar experiences when digitising and publishing colonial imagery. Four years ago, a series of drawings depicting a violent siege in western Seram from the perspective of a colonial official triggered intense discussion and emotion in Maluku. Conversely, a recently digitised image of an Indigenous fleet near Sawai (north Seram) sparked enthusiasm and strong interest among local communities. These reactions, he noted, underscore both the potential and the sensitivity involved in making colonial materials publicly accessible online.
 
-![Image of an island with a fleet of ships in front. Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3).](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/Hongi.jpg)
+![Image of an island with a fleet of ships in front. Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3).](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/looking-back-and-ahead-hongi.jpg)
 
 Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3). Digitally accessible via the [Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/page/11181/hongi-near-the-village-of-sawai-north-seram#description-11181).
 
@@ -90,7 +90,7 @@ Digital infrastructures face a similar dilemma. Highlights can be helpful but ar
 
 A number of speakers emphasised that GLOBALISE should not simply funnel users toward VOC records, but also help them discover counter-narratives and sources beyond Dutch archives from the same period. Kooria highlighted materials from the Malabar region that offer perspectives missing in VOC documents. One example is the *1691 golden-coil treaty* between the Dutch East India Company and the Zamorin. Another is the Paṭappāṭṭu, a Malayalam war song describing a battle involving the Dutch, Portuguese, and local rulers such as the Raja of Cochin and the Zamorin of Calicut.
 
-![A golden coil manuscript with inscriptions on it. Treaty between Calicut and the Dutch, India, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/Manuscript-2048x1427.jpeg)
+![A golden coil manuscript with inscriptions on it. Treaty between Calicut and the Dutch, India, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.](/assets/images/about/archive/blog/looking-back-and-ahead-access-and-research-in-a-changing-archive/looking-back-and-ahead-manuscript-2048x1427.jpeg)
 
 *Treaty between Calicut and the Dutch, India*, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.  
 

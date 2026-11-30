@@ -204,6 +204,15 @@ Include full metadata for additional images in [`image-metadata.yml`](/assets/im
 
 Provide images in JPEG format in a reasonable size and resolution, and store them in a subfolder in `/assets/images/`. Ideal image dimensions depend on where and how the image is used, but generally: 1600 by 900 px (portrait or landscape)
 
+Images and videos are served from the GLOBALISE object store, not from this repository. On the object store all media files share one flat folder, so every filename must be unique: name each file `<short page title>-<description>.<ext>` in lowercase, for example `kickoff-meeting-group-photo.jpg`. After adding media files under `/assets/images/<section>/<page-slug>/` (or `/assets/videos/...`) and referencing them by their `/assets/...` path, a maintainer with object store credentials runs:
+
+```sh
+python3 scripts/media_sync.py upload
+python3 scripts/media_sync.py rewrite
+```
+
+This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. See the script for details.
+
 ## 9. External links
 
 Prefer stable sources; avoid links to temporary search results or pages that are likely to disappear.

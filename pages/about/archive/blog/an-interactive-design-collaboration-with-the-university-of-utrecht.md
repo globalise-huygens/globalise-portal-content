@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/an-interactive-design-collaboration-with-the-university-of-utrecht/oisstudentsscreengrab.png"
+  src: "/assets/images/about/archive/blog/an-interactive-design-collaboration-with-the-university-of-utrecht/design-collaboration-utrecht-oisstudentsscreengrab.png"
   alt: ""
   caption: ""
   credit: ""

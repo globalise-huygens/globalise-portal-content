@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/0_feature-2048x1095.jpg"
+  src: "/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-0_feature-2048x1095.jpg"
   alt: "The centre of the page shows an image of the archival record. On the left, the sidebar displays metadata of the scan. On the right, a transcription of the text is shown."
   caption: "A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616."
   credit: ""
@@ -62,7 +62,7 @@ Relative density means how often a keyword appears within a cluster of words. A 
 
 Currently, every scan page is searched individually, as the results are not yet stacked per inventory number. You may come across a different scan page from the same document, or from the same inventory number, much later in the list of search results.
 
-![A diagram visualising how archival records of the Dutch East India Company is structured in three levels. Each inventory number contains multiple documents. Each document has multiple pages. Every scan page is treated individually during a search.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/3_diagram_search.jpg)
+![A diagram visualising how archival records of the Dutch East India Company is structured in three levels. Each inventory number contains multiple documents. Each document has multiple pages. Every scan page is treated individually during a search.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-3_diagram_search.jpg)
 
 Because of this, it is not enough to view only the first few pages of search results, as relevant information may be found much further down the list. These search results are **out of context**. Interpreting search results requires further contextualisation using other historical sources. When a search query yields a very large number of results, try to develop a general ‘sense’ of inventory numbers which seem to be recurring, also note the **geography** or the **time period** that may appear relevant. Then try out keywords using ‘**AND’** combined with geography or time markers, to further direct your search queries.
 
@@ -70,11 +70,11 @@ Because of this, it is not enough to view only the first few pages of search res
 
 On any page, click on the three lines on the sidebar to the left to display metadata for each scan. This shows the year and location from where the document was sent. In the example below, the inventory number **[1616](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1616_0387)** is dated 1700 and comes from Ceylon (present-day Sri Lanka). The permalink leads back to the Nationaal Archief website, where the high-resolution image is available for download.
 
-![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the sidebar, to show metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/1_metadata-2048x1095.jpg)
+![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the sidebar, to show metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-1_metadata-2048x1095.jpg)
 
 Click on the third icon to browse through all scans in the same inventory number in order.
 
-![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the full list of scans within the same volume. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/2_listvol-2048x1099.jpg)
+![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the full list of scans within the same volume. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-2_listvol-2048x1099.jpg)
 
 ### Using the image viewer
 
@@ -84,27 +84,27 @@ Instead, click on **\< previous page** or **next page \>** (2) on the navigation
 
 In fact, this disconnect can be useful to browse and locate specific pages in the same volume. First, load the contents page of an inventory number, in this case [**2559**](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2559_0009). Make sure the corresponding transcription is displayed on the right. Next, click the sidebar (3) to display the list of scans in the same inventory number.
 
-![A page from the archives of the Dutch East India Company, the contents page of inventory number 2259. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/11_listscans_1-2048x1135.jpg)
+![A page from the archives of the Dutch East India Company, the contents page of inventory number 2259. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-11_listscans_1-2048x1135.jpg)
 
 In this example, we are looking for a list of gifts on folio **1310**. We can click down the list of scans to find the required page. This action does not automatically load corresponding transcriptions on the right. This is a fast way to navigate the volume, while still having the contents page open on the right. In this case, folio **1310** turns out to be scan number **[591](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2559_0591)**.
 
-![A page from the archives of the Dutch East India Company, inventory number 1130. The folio being displayed is numbered 1130, corresponding to scan number 591 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/12_listdoc-2048x1133.jpg)
+![A page from the archives of the Dutch East India Company, inventory number 1130. The folio being displayed is numbered 1130, corresponding to scan number 591 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-12_listdoc-2048x1133.jpg)
 
 ### **Moving between inventory numbers in search results**
 
 A recent update for the Transcriptions Viewer introduces a new function: two arrows in the lower left corner to move between search results. Take for example, a search query for ‘[**cardamom**](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoiY2FyZGFtb20iLCJ0ZXJtcyI6e319)‘.
 
-![The page listing search results for 'cardamom' in the GLOBALISE Transcriptions Viewer.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/New_Cardamom-2048x1114.jpg)
+![The page listing search results for 'cardamom' in the GLOBALISE Transcriptions Viewer.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-new_cardamom-2048x1114.jpg)
 
 The first three results are from inventory numbers 7581, 7735 and 1898. Clicking on the first link in this list of results brings us to the inventory number **[7581](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_7581_0315)**.
 
-![GLOBALISE Transcriptions Viewer showing a page from inventory number 7581.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/New_7581-2048x1109.jpg)
+![GLOBALISE Transcriptions Viewer showing a page from inventory number 7581.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-new_7581-2048x1109.jpg)
 
 If you click on ‘**Next \>**’ in the lower left corner, this will bring us to the next inventory number, 7735. 
 
 Either load the sidebar on the left (1), or use **\< Previous page** and **Next page \>** (2) arrows to browse through this inventory number (7735). While browsing this volume, clicking on **\<Prev or Next\>** (3) in the lower left corner will navigate **between** the different inventory numbers from the list of search results, **not** the current volume that is displayed.  
 
-![GLOBALISE Transcriptions Viewer showing a page from inventory number 7753, highlighting where to click, numbered (1) to load the sidebar on the left, (3) to toggle between search results in the lower right corner, or (2) move between pages on the lower left corner.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/New_7735-2048x1113.jpg)
+![GLOBALISE Transcriptions Viewer showing a page from inventory number 7753, highlighting where to click, numbered (1) to load the sidebar on the left, (3) to toggle between search results in the lower right corner, or (2) move between pages on the lower left corner.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-new_7735-2048x1113.jpg)
 
 With the recent updates, there is also a small technical bug where the **\< Previous page** and **Next page \>** arrows may be dormant and do not turn the pages. To resolve this, ensure that there is a query in the URL in the browser. If you have started your search using the Transcriptions Viewer, this query should appear automatically. If you have accessed the page from a previously saved link, you may add this manually the last part to the URL:
 
@@ -126,7 +126,7 @@ As an example, we aim to find a record cited in secondary literature as such: **
 
 There are two options to find a specific inventory number. The **first option** is to use **filter by inventory nr.** on the Transcriptions Viewer. To browse through the whole volume of an inventory number in order, leave the **full text search** field empty. The scans will be listed in ascending order for the inventory number, starting from scan page 0001.
 
-![The image shows a search query in the transcriptions viewer. The full text search field is left empty and inventory number 1136 is in the filter by inventory number field. On the right of the page, the list of results from inventory number 1136 is displayed in order of ascending scan number.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/New_search1136-2048x1110.jpg)
+![The image shows a search query in the transcriptions viewer. The full text search field is left empty and inventory number 1136 is in the filter by inventory number field. On the right of the page, the list of results from inventory number 1136 is displayed in order of ascending scan number.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-new_search1136-2048x1110.jpg)
 
 *Screenshot*
 
@@ -142,7 +142,7 @@ There are two options to find the correct scan page.
 
 Open the first page in the inventory number [**1136**](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_0001), and click on the sidebar on the left to browse the list of scans in this volume. 
 
-![](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/New_1136-2048x1114.jpg)
+![](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-new_1136-2048x1114.jpg)
 
 Click on any scan image on the left and check the corresponding folio number that is handwritten on the paper, usually visible in the top left corner. Scroll down the list of scan images until you find the folio number 951. This is scan number [**1909**](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1909). The citation **VOC 1136, f. 951v** refers to scan number **[1910](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1910)**.
 
@@ -150,15 +150,15 @@ Click on any scan image on the left and check the corresponding folio number tha
 
 Open any page in the inventory number 1136, then manually change the scan number in the URL bar. Make sure it is 4 digits. For small numbers, insert additional zeros (eg. **0045**). Scan numbers are often double the numeric value of the folio number. Since folio **951** is far into the volume, we can attempt scan number further along, for example **[1501](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1501)**. This yields a page with the folio number **785**, which is not close enough for our purposes.
 
-![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 785, corresponding to scan number 1501 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/5_URLchange_line-1-2048x1097.jpg)
+![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 785, corresponding to scan number 1501 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-5_urlchange_line-1-2048x1097.jpg)
 
 For a second attempt, we can try scan number **[1801](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1801)**. This brings us to folio number **902**, which is very close to the folio we are looking for.
 
-![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 902, corresponding to scan number 1801 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/6_secondattempt_line-1-2048x1097.jpg)
+![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 902, corresponding to scan number 1801 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-6_secondattempt_line-1-2048x1097.jpg)
 
 Through this manual trial and error method, we can reach folio **951**, corresponding to scan number **[1909](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1909)**:
 
-![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 951, corresponding to scan number 1909 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/7_correctpg_line-1-2048x1095.jpg)
+![A page from the archives of the Dutch East India Company, inventory number 1136. The folio being displayed is numbered 951, corresponding to scan number 1909 in the URL bar.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-7_correctpg_line-1-2048x1095.jpg)
 
 There is no scan page numbered **915v,** but this refers to the reverse page after **915**. So the citation **VOC 1136, f. 951v** refers to scan number **[1910](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1136_1910)**.
 
@@ -168,7 +168,7 @@ The VOC administrative infrastructure is built around specific types of document
 
 GLOBALISE Docs preserves some of these [TANAP resources](https://docs.globalise.huygens.knaw.nl/tanap/) including PDF lists of available [establishment reconstructions](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/#list-of-available-establishment-reconstructions).
 
-![The image shows the TANAP Resources section of the GLOBALISE website. The TANAP Index and Establishment Reconstructions is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/8_TANAP-1-2048x1097.jpg)
+![The image shows the TANAP Resources section of the GLOBALISE website. The TANAP Index and Establishment Reconstructions is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-8_tanap-1-2048x1097.jpg)
 
 Nationaal Archief Den Haag has made available the [VOC: overgekomen brieven en papieren, 1609-1795 index](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/voc-overgekomen-brieven-en-papieren-1609-1795), which works in a similar way to the search function on the former TANAP website. This search looks through **titles** of VOC records described in the indexes. For example, if you search for ‘**coffij**’ (coffee), the search yields **85 results**. This may seem like a strangely low number. Surely, coffee has been mentioned many more times than this within the VOC records? This just means that **coffij** appears in titles of 85 VOC records described in these indexes. This does not ascertain how many and which letters may discuss coffee in its **contents**. With the GLOBALISE Transcriptions Viewer, it is now also possible to search the full-text of VOC records within the GLOBALISE corpus for ‘**coffij**’ in the **contents** ([query here](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoiY29mZmlqfiIsInRlcm1zIjp7fX0%3D)).
 
@@ -208,7 +208,7 @@ Any historical event is made of up a series of interconnected actions and proces
 
 The Transcriptions Viewer only yields 37 pages of search results, but these are very promising results. In the first search result, inventory number **1160**, the table of contents already includes reports related to naval battles in and around Manila, dated between March and August 1646. Based on contextual knowledge from secondary literature, this is the correct timeframe for these naval battles.
 
-![A page from the archives of the Dutch East India Company, the contents page of inventory number 1160. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/9_manila-1-2048x1097.jpg)
+![A page from the archives of the Dutch East India Company, the contents page of inventory number 1160. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-9_manila-1-2048x1097.jpg)
 
 [Contents page of 1.04.02 inv. nr. 1160](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1160_0009)
 
@@ -268,7 +268,7 @@ Another useful tool for keyword exploration is the [Word2Vec tool](https://lab.g
 
 To start, click the **play icon**, one at a time, from the top of the page. Each cell will display a **check mark** once it is successfully run. Then continue down the page, clicking the play icon on the next cell below. Once everything is ready, you can insert your own keywords to replace the given examples. Note that it is only possible to search for **one** word, not **multiple** words, and it must all be in **lowercase**. If the tool returns an error when searching a particular keyword, this means that the term does not exist within the GLOBALISE corpus.
 
-![The image shows the GLOBALISE Word2Vec model in Google Colab environment. An arrow points to the first cell to be clicked to run the model.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/10_colab_line-1-2048x1088.jpg)
+![The image shows the GLOBALISE Word2Vec model in Google Colab environment. An arrow points to the first cell to be clicked to run the model.](/assets/images/about/archive/blog/transcriptions-viewer-how-to-guide/transcriptions-viewer-10_colab_line-1-2048x1088.jpg)
 
 [Running the Word2Vec model in Google CoLab](https://colab.research.google.com/github/globalise-huygens/lab.globalise.huygens.knaw.nl/blob/main/docs/experiments/GLOBALISE_Word2Vec_Lab.ipynb)
 
