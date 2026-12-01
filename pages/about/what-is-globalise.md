@@ -64,7 +64,5 @@ The Globalise project was based at the Huygens Institute in Amsterdam and funded
 
 The Globalise project was funded by the Dutch Research Council (NWO) in the funding scheme *Investeringen NWO-groot 2019/2020*, with file number 175.2019.003. The project started in January 2022 and ran for 5 years, until December 2026.
 
-The Globalise project also received additional grants from SURF, for computing capacity and servers, and from the Netherlands eScience Center.
+The Globalise project also received additional grants from SURF (grant numbers EINF-6280, EINF-11854, EINF-15849, EINF-18858, EINF-20040, EINF-21226, for computing capacity and development servers), and from the Netherlands eScience Center for a project on transcription quality and document segmentation (grant number NLESC.SSIH.2022a.SSIH014).
 
-<!-- TODO: add details of the SURF and Netherlands eScience Center grants (grant names or schemes, file numbers, years, and what each grant funded). -->
-<!-- TODO: TANAP dates (2000–2007) are taken from secondary sources; pages/learn-get-started/resources/related-projects.md says the programme was "launched in the late 1990s". Confirm and align both pages. -->
