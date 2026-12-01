@@ -29,7 +29,7 @@ The Globalise project ended in December 2026. The portal remains online and is m
 
 ## Reporting problems
 
-If part of the portal does not work as it should, for example a page that does not load, a search that gives an error or a broken link, you can report it to [info@huygens.knaw.nl](info@huygens.knaw.nl).
+If part of the portal does not work as it should, for example a page that does not load, a search that gives an error or a broken link, you can report it to [info@huygens.knaw.nl](mailto:info@huygens.knaw.nl).
 
 Please describe what you did, what went wrong, and include the address (URL) of the page, and, where relevant, the browser you used.
 
