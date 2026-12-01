@@ -105,6 +105,12 @@ Document metadata can contain errors. A document may begin or end on the wrong s
 
 Given the size of the archive, the Globalise project relied on machine learning to recognise entities (such as people, places and polities) and events in the text. Only part of these annotations could be checked by hand. Annotations on the portal are therefore model output: they can be wrong, incomplete or inconsistent, and they should not be treated as established facts.
 
+### Links to reference data
+
+Entities in the text are linked to the Globalise reference data where possible. These links are unevenly spread. Words for concepts, such as occupations and commodities, are mostly linked; names of persons (14%) and ships (11%) seldom are. The reference data covers only part of the people in the archive, and those the VOC recorded least about are the least likely to have a record. If you search or count by linked records, you will mostly find people, places and things that already have a record in the reference data, and miss those that do not.
+
+Links can also be wrong, and their accuracy has not yet been measured. A search or count based on links misses unlinked mentions and includes wrong ones. See [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#entity-linking).
+
 ### Evaluation of entity and event recognition
 
 Content to be developed.

@@ -76,9 +76,13 @@ Event detection was one of the most difficult tasks in the project, because even
 
 ## Links to reference data
 
-Content to be developed.
+Many entities are **linked** to a record in the Globalise reference data or to a concept in the Globalise thesaurus. A place name may be linked to a record of that place with its location and other spellings, a name to a person, a ship's name to a ship, and a word such as *peper* or *opperkoopman* to its definition in the thesaurus. Links make it possible to find mentions of the same place or thing, however it is spelled.
 
-<!-- TODO: describe how entity annotations are linked to records in the reference data (people, places, polities, commodities, ships, ...), what users see of these links in the portal, and how reliable they are. See /pages/research-responsibly/data/reference-data.md (section "Entity linking"). -->
+Not every entity is linked. Words for concepts, such as occupations, ship types and commodities, are linked most often, and names of places and organisations often. Names of persons and ships are rarely linked, because the reference data covers only part of the people and ships in the archive. An entity without a link is not necessarily unknown; it could not be connected to the reference data.
+
+Links were made partly by historians, who decided which record a spelling refers to, and partly by an automatic pipeline. In both cases, they can be wrong: a misread name can be linked to the wrong record, and a spelling linked as a whole receives the same link everywhere, even where it means something else. See [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#entity-linking).
+
+<!-- TODO: describe what users see of links in the viewer (e.g. a link from a highlighted entity to its record page), and whether the portal shows how a link was made. -->
 
 ## Documents, inventories and the collection
 

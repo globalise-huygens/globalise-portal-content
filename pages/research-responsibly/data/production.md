@@ -190,9 +190,15 @@ Content to be developed.
 
 ## 6. Linking to reference data
 
-Content to be developed.
+<!-- Source for the figures: entity statistics report on inventory_data.parquet and links_data.parquet (entity_statistics.md, dated 2026-11-29). -->
 
-<!-- TODO: describe how entity annotations were linked to records in the Globalise reference data (methods and metrics to be added). Summarise here and give details on /pages/research-responsibly/data/reference-data.md. -->
+Named entity recognition marks a word as, for example, a person's name or a commodity, but not *which* person or commodity is meant. Entity linking connects these mentions to a record in the Globalise reference data, such as a place, a person, a polity or a ship, or to a concept in the Globalise thesaurus, such as a commodity, an occupation or a ship type.
+
+The project linked mentions in two ways. Historians decided, spelling by spelling, which record or concept frequent words and their spelling variants refer to, and that decision was applied to every mention with that spelling. An automatic entity linking pipeline, trained on the manual links, then linked many of the remaining mentions, above all names of places. Links to persons and ships were kept only where the date of the document fits the period in which the person or ship is known.
+
+Leaving dates aside, about six in ten of the mentions recognised in the text are linked. Words for concepts, such as occupations and ship types, are linked most often; names of persons (14%) and ships (11%) least, because the reference data covers only part of the people and ships in the archive. The accuracy of the links has not yet been measured. Links are model output or decisions applied in bulk, and they can be wrong.
+
+The method, the coverage per category and the main sources of errors are described in [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#entity-linking).
 
 ## 7. Translating the text
 

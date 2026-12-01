@@ -329,9 +329,47 @@ Content to be developed.
 
 ## Entity linking
 
-Content to be developed.
+<!-- Source: entity statistics report on inventory_data.parquet and links_data.parquet (entity_statistics.md, dated 2026-11-29). -->
 
-<!-- TODO: document the entity linking method, code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
+<!-- TODO: document the code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
+
+Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
+
+**Totals.** The data contains 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. 70,218,480 annotations (53.5%) resolve to an entity or concept URI. Another 23,951,753 rows have no URI: 11,433,783 are interpreted dates, and the rest are candidates from the automatic pipeline that could not be disambiguated, with the candidates recorded in the comments.
+
+**Linking methods.**
+
+| Method                             | Link rows  | Entity types                                                    | Also found by `nlp-entity-linking` |
+| ---------------------------------- | ---------: | --------------------------------------------------------------- | ---------------------------------: |
+| `nlp-entity-linking`               | 36,656,231 | Persons, places, objects, commodities, organisations            | –                                  |
+| Manual linking (fuzzy cluster)     | 18,191,406 | All except dates                                                | 9,570,193                          |
+| OpenRefine                         | 13,681,366 | Person-related terms only                                       | 11,867,241                         |
+| `gemma-4-12b-it-trained`           | 11,433,782 | Dates only                                                      | –                                  |
+| LenticularLens                     | 9,940,550  | Mainly objects (documents, ships) and commodities               | 9,691,209                          |
+| Manual linking                     | 7,086,696  | Mainly persons and places                                       | 5,876,699                          |
+| Other (three smaller methods)      | 229,502    | Mainly persons                                                  | 125,012                            |
+
+When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement recorded in its comments; it did not add a row.
+
+<!-- TODO: explain the methods "definitive_linking" and "cluster_propagation", and the difference between "Manual linking" and "manual". -->
+
+**Types of match.** 98.78% of the rows are `la:equivalent`. The remaining rows link to thesaurus concepts with `skos:broadMatch` (906,432), `skos:narrowMatch` (163,828), `skos:closeMatch` (100,424), `skos:relatedMatch` (15,053) or `skos:exactMatch` (3,456).
+
+**Targets.**
+
+| Target type                     | Link rows  | Distinct targets |
+| ------------------------------- | ---------: | ---------------: |
+| Thesaurus concepts              | 53,996,123 | 4,068            |
+| Places                          | 13,538,997 | 1,904            |
+| Organisations (`group:`)        | 2,949,070  | 93               |
+| Persons                         | 2,372,105  | 135,501          |
+| Ships                           | 408,252    | 1,493            |
+| Polities                        | 3,229      | 32               |
+| No URI (dates, unresolved)      | 23,951,753 | –                |
+
+**Coverage per category.** The share of annotations that resolve to a URI, per NER category, is given in [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#coverage).
+
+<!-- TODO: the translation section below cites a different export (16 November 2026: 41.9 million annotations linked to 1,709 distinct concepts), while this report has 4,068 distinct thesaurus targets. Check whether the figures should be aligned. -->
 
 ## Reference data
 
