@@ -268,6 +268,29 @@ Use the relevant template: `collection.md` for a guide to a category of material
 
 Contributors should receive the relevant page brief from the Globalise team before drafting.
 
+### Importing guides from Google Docs
+
+External contributors write their guide in a Google Doc and put the images in a Google Drive folder. A maintainer imports them with [`scripts/import_guides.py`](scripts/import_guides.py), as often as needed while the guide is still being revised.
+
+What contributors do:
+
+* fill in a copy of the Theme (or Collection) Page Template in Google Docs: the text, the metadata table (title, subtitle, summary, authors, hero image), the author's bio and the image table (source, alt text, caption, credit, archival reference, rights);
+* put each image in the Drive folder and mark its place in the text with a paragraph such as `[INSERT FIG. 1 : <filename>]`;
+* give the rights in the image table as a licence where possible (`CC0`, `CC BY 4.0`);
+* resolve their suggestions before a new import; suggestions still open are left out, and comments are not imported.
+
+The script pairs the rows of the image table with the image files by the numbers they share (such as inventory and scan numbers) and prints the pairs; check them. A wrong pair can be fixed in `guides.yml`.
+
+What the maintainer does:
+
+1. Once: install pandoc 3 (`brew install pandoc`) and `pip install pillow pyyaml boto3`, fill in the object store settings in `.env` (see [Images](#8-images)), and set up a read-only Google Drive remote for rclone with `rclone config create gdrive drive scope=drive.readonly`.
+2. Add the guide to `scripts/guides.yml` (copy [`scripts/guides.example.yml`](scripts/guides.example.yml); the file is not committed because it holds the Google IDs).
+3. On a branch `guides/<slug>`, run `python3 scripts/import_guides.py <slug>`. This uploads new and changed images to the object store and writes `pages/explore/research-guides/<slug>.md`, linking the images by their object store URL, and their entries in `image-metadata.yml`, and lists what needs attention (missing alt text or licences, references to convert to citation keys, etc.). Rerun it for every new version of the Doc; the diff in the Pull Request shows what changed.
+
+The Google Doc is the source of the text until the guide is final: send editorial changes back to the contributor as suggestions in the Doc rather than editing the imported page, which the next import would overwrite. In the front matter, the fields contributors fill in (title, subtitle, summary, authors, hero) follow the Doc; the editorial fields (slug, status, datePublished, featured, related) are kept as they are in the repository.
+
+A changed image replaces the previous version under the same URL. When the guide is final, set `frozen: true` for it in `guides.yml` and convert references to citation keys. Without object store credentials, `--no-upload` saves the images in `assets/images/explore/research-guides/<slug>/` instead; a later run without it uploads them and removes the local copies.
+
 ## 13. Keeping content and implementation separate
 
 Markdown should contain the editorial content, not the implementation of the website. Avoid specific markup and/or HTML and Javascript.
