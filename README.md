@@ -98,9 +98,13 @@ templates/
 ├── standard-page.md
 ├── collection.md
 ├── theme.md
-└── tutorial.md
+├── tutorial.md
+└── image-metadata-sheet.csv   (columns of the image metadata sheet for research guides)
 
 scripts/
+├── import_guides.py         (imports research guides from Google Docs and Drive)
+├── guides.example.yml       (example list of guides to import)
+├── media_sync.py            (uploads images and videos to the object store)
 └── render_bibliography.py   (renders the bibliography page from references.bib)
 
 assets/

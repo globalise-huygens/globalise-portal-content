@@ -30,3 +30,7 @@ assets/videos/**/*.mp4
 assets/videos/**/*.mov
 assets/videos/**/*.webm
 assets/videos/**/*.m4v
+
+# Research guide import (scripts/import_guides.py): manifest with Google IDs, and downloads
+scripts/guides.yml
+.cache/

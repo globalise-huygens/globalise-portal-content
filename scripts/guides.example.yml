@@ -1,0 +1,20 @@
+# Research guides imported from Google Docs by scripts/import_guides.py.
+# Copy this file to scripts/guides.yml (not committed: the repository is public and the IDs give
+# access to drafts that are shared by link) and add one entry per guide.
+#
+#   slug            filename of the page (pages/explore/research-guides/<slug>.md) and prefix of its images
+#   doc             the Google Doc: its URL or ID
+#   images          the Drive folder with the images: URL or ID
+#   template        theme or collection; only used if the Doc's metadata table does not give the type
+#   authors         only used if the Doc's metadata table gives none
+#   image_rows      fixes pairs of image file and row in the Doc's image table, if the automatic pairing
+#                   is wrong, e.g. {MS984_131_HI.jpg: 3} (optional)
+#   metadata_sheet  for Docs without the template's image table: name of the metadata sheet (optional)
+#   marker          own pattern for image markers: a regular expression with a group (?P<file>...) (optional)
+#   frozen          true once the guide is final and edited in the repository: the import skips it
+
+- slug: example-guide
+  doc: https://docs.google.com/document/d/DOC_ID/edit
+  images: https://drive.google.com/drive/folders/FOLDER_ID
+  template: theme
+  authors: [First Last]
