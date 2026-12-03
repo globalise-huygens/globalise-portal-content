@@ -41,7 +41,7 @@ The documents cover trade, war, diplomacy, slavery, religion and much more, almo
 
 <!-- HOME-03 · Content warning. To be confirmed by Manjusha. Placed below the search bar, visually distinct from the text above. -->
 
-**Content warning.** The VOC archives, their transcriptions and their descriptions contain harmful and discriminatory language. They record violence and other events and views that can cause distress. [Read more about the colonial context](/pages/research-responsibly/ethics/colonial-context.md)
+**Content warning** The VOC archives, their transcriptions and their descriptions contain harmful and discriminatory language. They record violence and other events and views that can cause distress. [Read more about the colonial context](/pages/research-responsibly/ethics/colonial-context.md)
 
 <!-- HOME-04/05 · Tiles. One line per tile. "About Globalise" is optional, since it is also in the navigation bar. -->
 
