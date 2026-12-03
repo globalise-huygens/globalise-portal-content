@@ -42,7 +42,7 @@ The ontology distinguishes **dynamic events**, which change a situation (such as
 
 The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the end of the page. For each dynamic event on this page, it is listed what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arrival* leads to a *Presence at a place*. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology in Turtle format, go [here]. 
 
-The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company, for example by deleting, adding and adapting event classes, and simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch text. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
+The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company, for example by deleting, adding and adapting event classes, and simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
 
 ## Categories
 
