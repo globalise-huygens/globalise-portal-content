@@ -301,15 +301,17 @@ This is difficult. Names are spelled in many different ways, transcriptions cont
 
 The Globalise project linked mentions in two complementary ways.
 
-**Linking spellings, checked by people.** The same word is often written in many ways in the archive, and many words occur thousands of times. Instead of linking every mention separately, the project grouped mentions by their spelling, gathered spelling variants into clusters, and had historians decide which record or concept each spelling or cluster refers to. Tools such as [OpenRefine](https://openrefine.org/) and [Lenticular Lens](https://lenticularlens.org/) were used for this. A decision made this way applies to every mention with that spelling. This method was used above all for concepts, such as occupations and titles, commodities, ship types and types of documents, and for organisations.
+**Links made by historians.** The same word is often written in many ways in the archive, and many words occur thousands of times. Instead of linking every mention separately, the project grouped mentions by their spelling, gathered spelling variants into clusters, and had historians decide which record or concept each spelling or cluster refers to. Tools such as [OpenRefine](https://openrefine.org/) and [Lenticular Lens](https://lenticularlens.org/) were used for this. A decision made this way applies to every mention with that spelling. This method was used above all for concepts, such as occupations and titles, commodities, ship types and types of documents, and for organisations.
 
-**Automatic linking.** An automatic entity linking pipeline developed in the project was then run on all mentions. It linked mentions that the first method had not covered, most of the links to places among them, and it served as a check on the links that already existed (see [Evaluation](#evaluation)). Where the pipeline found more than one possible record and could not choose between them, it recorded the candidates but made no link.
+**Automatic linking.** An automatic entity linking pipeline developed in the project was then run on all mentions. It linked mentions that the historians had not covered, most of the links to places among them. Where it produced the same link as the historians, this was recorded (see [Evaluation](#evaluation)). Where the pipeline found more than one possible record and could not choose between them, it recorded the candidates but made no link.
 
-<!-- TODO: confirm the description of the cluster-based method (are links made per exact spelling, per cluster, and is context ever taken into account?), and describe how the nlp-entity-linking pipeline selects and ranks candidates. Relevant private repositories: nlp-entity-linking, entity-linking-reference-data. -->
+<!-- TODO: confirm the description of the links made by historians (are links made per exact spelling, per cluster, and is context ever taken into account?), and describe how the nlp-entity-linking pipeline selects and ranks candidates. Relevant private repositories: nlp-entity-linking, entity-linking-reference-data. -->
 
 Links to persons and ships were checked against dates: a link was kept only if the date of the document fits the period in which the person or ship is known from the reference data.
 
-Almost all links (98.8%) state that the mention and the record or concept refer to the same thing. The others, all to concepts in the thesaurus, state that the closest concept is broader, narrower or only related, for example when a word names a kind of textile that is not in the thesaurus, but a more general category is.
+<!-- TODO: what happened to links to person and ship records without dates (or with only an earliest or latest date)? Were they kept or dropped? State this here, since it affects which people end up linked. -->
+
+Almost all links (98%) state that the mention and the record or concept refer to the same thing. The others, all to concepts in the thesaurus, state that the closest concept is broader, narrower or only related, for example when a word names a kind of textile that is not in the thesaurus, but a more general category is.
 
 Dates are handled separately. A language model fine-tuned by the project interpreted the date expressions recognised in the text. Dates are not linked to reference data.
 
@@ -317,7 +319,7 @@ Dates are handled separately. A language model fine-tuned by the project interpr
 
 ### Coverage
 
-Not every mention could be linked. Leaving dates aside, about six in ten mentions recognised in the text (70.2 million of 119.7 million) are linked to a record in the reference data or a concept in the thesaurus. The share differs strongly per category:
+Not every mention could be linked. Leaving dates aside, about six in ten mentions recognised in the text are linked to a record in the reference data or a concept in the thesaurus. The share differs strongly per category:
 
 | Category                                     | Mentions   | Linked |
 | -------------------------------------------- | ---------: | -----: |
@@ -334,9 +336,9 @@ Not every mention could be linked. Leaving dates aside, about six in ten mention
 | Ship name                                    | 3,769,327  | 11%    |
 | Commodity qualifier                          | 3,144,181  | 3%     |
 
-<!-- TODO: adjectives derived from location names (LOC_ADJ) are left out of this table. The statistics report counts each of these 5,455,158 annotations twice (once as Place, once as PersistentItem), with inconsistent coverage figures (79.81% per class; 8.54% for PersistentItem). Clarify and add a row. Quantities (CMTY_QUANT) do not appear in the statistics at all: check whether they are not linked, or missing from the export. -->
+<!-- TODO: adjectives derived from location names (LOC_ADJ) are left out of this table. The statistics report counts each of these 5,455,158 annotations twice (once as Place, once as PersistentItem), with inconsistent coverage figures (79.81% per class; 8.54% for PersistentItem). Clarify and add a row; the double count also inflates the totals in the statistics report (see the TODO on the technical documentation page), so exact overall totals are left out here until it is resolved. Quantities (CMTY_QUANT) do not appear in the statistics at all: check whether they are not linked, or missing from the export. -->
 
-Words for concepts are linked well: the thesaurus was built with the archive in mind, and a limited number of terms account for most mentions. Names of persons and ships are linked much less often. The reference data covers only part of the people and ships that appear in the archive, and people and ships are harder to disambiguate: links were made to 135,501 different persons and 1,493 ships. Many people who appear in the VOC records have no record at all. Some 12.5 million mentions, about half of them names of persons, had several possible records that the automatic pipeline could not choose between, and were left unlinked.
+Words for concepts are linked well: the thesaurus was built with the archive in mind, and a limited number of terms account for most mentions. Names of persons and ships are linked much less often. The reference data covers only part of the people and ships that appear in the archive, and people and ships are harder to tell apart. Links point to 135,501 of the 729,246 person records (about one in five) and to 1,493 ship records. Many people who appear in the VOC records have no record at all. Some 12.5 million mentions, about half of them names of persons, had several possible records that the automatic pipeline could not choose between, and were left unlinked.
 
 A mention without a link therefore does not mean that nothing is known about that person, place or thing. It means that the project could not connect it to its reference data.
 
@@ -346,7 +348,7 @@ Coverage says how many mentions are linked, not whether the links are correct. A
 
 <!-- TODO: add plain-language evaluation metrics for entity linking (e.g. precision per entity type on a hand-checked sample), and explain how users can see how a link was made in the portal. -->
 
-There is one indication of consistency. About three quarters of the links made by the cluster-based methods (37.1 million of 49.1 million) were also found independently by the automatic pipeline. Agreement between two methods makes a link more plausible, but it does not prove that it is correct: both methods can go wrong on the same spelling.
+There is one indication of consistency. About three quarters of the links made by historians (37.1 million of 49.1 million) were also produced by the automatic pipeline. Because the pipeline was trained on part of these links, this agreement mainly shows consistency, not correctness.
 
 The most common sources of errors are:
 

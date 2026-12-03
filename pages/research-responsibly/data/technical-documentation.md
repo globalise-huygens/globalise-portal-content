@@ -335,7 +335,9 @@ Content to be developed.
 
 Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
 
-**Totals.** The data contains 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. 70,218,480 annotations (53.5%) resolve to an entity or concept URI. Another 23,951,753 rows have no URI: 11,433,783 are interpreted dates, and the rest are candidates from the automatic pipeline that could not be disambiguated, with the candidates recorded in the comments.
+**Totals.** The statistics report gives 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. This total counts the 5,455,158 adjectives derived from location names twice, so the number of distinct annotations is about 125.7 million. 70,218,480 annotations resolve to an entity or concept URI.
+
+<!-- TODO: the per-category counts (108,763,252) + 2 × LOC_ADJ (10,910,316) + dates (11,433,783) = 131,107,351, within 45,704 of the reported total, so the total almost certainly counts LOC_ADJ twice. Check whether the 70,218,480 resolved annotations include LOC_ADJ twice as well (79.81% as Place, 8.54% as PersistentItem would be about 4.8 million), and what the remaining 45,704 annotations are. Then restore a percentage. --> Another 23,951,753 rows have no URI: 11,433,783 are interpreted dates, and the rest are candidates from the automatic pipeline that could not be disambiguated, with the candidates recorded in the comments.
 
 **Linking methods.**
 
@@ -353,7 +355,7 @@ When `nlp-entity-linking` matched an annotation that already had a link to the s
 
 <!-- TODO: explain the methods "definitive_linking" and "cluster_propagation", and the difference between "Manual linking" and "manual". -->
 
-**Types of match.** 98.78% of the rows are `la:equivalent`. The remaining rows link to thesaurus concepts with `skos:broadMatch` (906,432), `skos:narrowMatch` (163,828), `skos:closeMatch` (100,424), `skos:relatedMatch` (15,053) or `skos:exactMatch` (3,456).
+**Types of match.** Of the 73,267,780 rows with a URI, 98.38% are `la:equivalent`. The remaining rows link to thesaurus concepts with `skos:broadMatch` (906,432), `skos:narrowMatch` (163,828), `skos:closeMatch` (100,424), `skos:relatedMatch` (15,053) or `skos:exactMatch` (3,456).
 
 **Targets.**
 
@@ -368,8 +370,6 @@ When `nlp-entity-linking` matched an annotation that already had a link to the s
 | No URI (dates, unresolved)      | 23,951,753 | –                |
 
 **Coverage per category.** The share of annotations that resolve to a URI, per NER category, is given in [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#coverage).
-
-<!-- TODO: the translation section below cites a different export (16 November 2026: 41.9 million annotations linked to 1,709 distinct concepts), while this report has 4,068 distinct thesaurus targets. Check whether the figures should be aligned. -->
 
 ## Reference data
 
@@ -403,7 +403,7 @@ When `nlp-entity-linking` matched an annotation that already had a link to the s
 **Glossary.** In each request, words whose meaning in the VOC and Asian context may not be obvious are marked, and explained in a glossary with their Dutch and English label and a short definition. The terms come from:
 
 * the [Globalise thesaurus](/pages/research-responsibly/data/reference-data.md), matched against the page text with fuzzy matching that allows for spelling variants, inflection and transcription errors: all ethnic, religious and caste categories, and the unfamiliar terms among commodities, ship types, occupations, units of measure and financial terms;
-* the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026);
+* the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026). Most links were made after the translations were generated, so the glossaries draw on far fewer links than the final data contains (see [Entity linking](#entity-linking));
 * lists reviewed by the project: which concepts to explain, corrections of English labels and definitions, links that are often wrong, and terms the thesaurus lacks.
 
 Place names are matched against the [Globalise places dataset](/pages/research-responsibly/data/reference-data.md). A capitalised spelling variant of a known place is glossed with its standard name: the spelling the VOC corpus uses most, not the modern name. Forts, buildings, Dutch town names (in the corpus mostly ship names) and names shared by different places are not used. Person names are never normalised.
