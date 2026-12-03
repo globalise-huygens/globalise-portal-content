@@ -19,13 +19,15 @@ Research guides are included in the structure, but their substantive content wil
 
 ## 1. Home
 
+All Home content is in `pages/home.md`, the portal's landing page. HOME-02 to HOME-05 are sections of that file, each marked with an HTML comment carrying its ID. Elsewhere in this plan, a section's "landing page" is the `index.md` in its folder.
+
 | ID      | Page                 | File                       | Purpose / key questions                                                                               | Suggested length      | Owner / source                         | Priority  | Status  | Dependencies         |
 | ------- | -------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------- | --------------------- | -------------------------------------- | --------- | ------- | -------------------- |
-| HOME-01 | Home                 | `pages/home.md`            | What is Globalise? What can I search? Where should I start?                                           | 200 words + cards | Editorial team                         | Essential | planned | Final UI             |
-| HOME-02 | What can I search?   | Component on Home          | What archival material, metadata, entities and other data can users search? What are the limitations? | 150 words         | Project team                      | Essential | planned | Final data model & search index     |
-| HOME-03 | Content warning      | Component + link to Ethics | What kind of colonial material might users encounter?                                                 | 50 words          | Manjusha                  | Essential | planned | none          |
-| HOME-04 | Explore the data     | Component                  | Provide visual entry points into the archive and the reference data                                   | —                     | External contributors + editorial team | Essential | planned | Final UI |
-| HOME-05 | Featured guides      | Component                  | Demonstrate research applications through selected research guides                                    | —                     | External contributors   + editorial team                | Essential | planned | Guide selection      |
+| HOME-01 | Home                 | `pages/home.md`            | What is Globalise? What can I search? Where should I start?                                           | 200 words + cards | Editorial team                         | Essential | draft   | Final UI             |
+| HOME-02 | What can I search?   | Section of `pages/home.md` | What archival material, metadata, entities and other data can users search? What are the limitations? | 150 words         | Project team                      | Essential | draft   | Final data model & search index     |
+| HOME-03 | Content warning      | Section of `pages/home.md`, links to Ethics | What kind of colonial material might users encounter?                                                 | 50 words          | Manjusha                  | Essential | draft   | none          |
+| HOME-04 | Where to start       | Section of `pages/home.md` | Tiles linking to Explore, Research guides, Learn & get started, Research responsibly and About        | —                     | External contributors + editorial team | Essential | planned | Final UI |
+| HOME-05 | Featured guides      | Section of `pages/home.md` | Demonstrate research applications through selected research guides (linked from the Research guides tile) | —                     | External contributors   + editorial team                | Essential | planned | Guide selection      |
 
 ## 2. Explore
 
@@ -195,7 +197,7 @@ Some information should not live on only one page.
 
 ### Content warning
 
-A concise warning should appear prominently on Home (the landing page) and where users encounter potentially sensitive archival material. It should link to the fuller explanation under Research responsibly › Ethics & Colonial Context.
+A concise warning should appear prominently on Home (the landing page, `pages/home.md`) and where users encounter potentially sensitive archival material. It should link to the fuller explanation under Research responsibly › Ethics & Colonial Context.
 
 ### Citation
 

@@ -2,7 +2,7 @@
 title: "Citation guide"
 subtitle: ""
 summary: "Guidance for citing Globalise documents, entities, datasets and other outputs."
-type: "guide"
+type: "page"
 slug: "citation-guide"
 status: "draft"
 

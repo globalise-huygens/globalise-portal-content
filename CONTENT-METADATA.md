@@ -11,7 +11,7 @@ The page front matter uses YAML. The schema has been slightly expanded from the 
 | `title` | Yes | Human-readable page title |
 | `subtitle` | No | Optional subtitle shown near the title |
 | `summary` | Yes | Short description for cards, search results and metadata |
-| `type` | Yes | Content type, e.g. `page`, `collection`, `theme`, `tutorial`, `resource-list`, `legal`, `archived-post` |
+| `type` | Yes | Content type, one of: `landing` (only `pages/home.md`, the portal's landing page), `section` (a section's `index.md`), `guide-index` (the research guides overview), `theme` and `collection` (research guides), `tutorial`, `resource-list`, `archived-post`, and `page` for everything else, including the footer pages |
 | `slug` | Yes | Stable URL/content identifier (NOTE: what kind of URL structure?) |
 | `status` | Yes | Editorial/publishing status |
 | `authors` | Yes | List of contributor IDs; keep IDs stable |

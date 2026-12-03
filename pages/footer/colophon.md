@@ -2,7 +2,7 @@
 title: "Colophon"
 subtitle: ""
 summary: "Credits for the Globalise portal, including people, institutions, software, datasets, licences and funding."
-type: "legal"
+type: "page"
 slug: "colophon"
 status: "draft"
 
