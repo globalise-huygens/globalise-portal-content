@@ -196,7 +196,7 @@ Someone sells something or someone in exchange for money or goods.
 
 `FinancialTransaction` · Dutch: *Betaling*
 
-Money changes hands, for example a payment, loan or settlement of accounts.
+Money is exchanged, for example for a payment, loan or settlement of accounts.
 
 *Dutch definition:* Geld wisselt van eigenaar, bijvoorbeeld bij een betaling, lening of vereffening.
 
@@ -206,7 +206,7 @@ Money changes hands, for example a payment, loan or settlement of accounts.
 
 `LosingPossession` · Dutch: *Verlies van bezit*
 
-Someone loses something they owned or held.
+An individual, group of people, organisation, or polity loses something they owned or held.
 
 *Dutch definition:* Iemand raakt iets kwijt dat hij of zij bezat of onder zich had.
 
@@ -322,7 +322,7 @@ People or organisations start a relationship, for example through a marriage or 
 
 `AlteringARelationship` · Dutch: *Opzettelijke verandering in een relatie*
 
-A continuing relationship changes.
+An existing relationship changes.
 
 *Dutch definition:* Een voortdurende relatie verandert.
 
@@ -368,13 +368,23 @@ An existing agreement is extended or renewed.
 
 <a id="EndingContractualAgreement"></a>
 
-### Ending or breaking an agreement
+### Ending or breaking an agreement 40
 
 `EndingContractualAgreement` · Dutch: *Beëindigen of verbreken van een overeenkomst*
 
 An agreement ends, either by mutual consent or because one party breaks it.
 
 *Dutch definition:* Een overeenkomst eindigt, in onderling overleg of doordat een partij haar verbreekt.
+
+<a id="SocialStatusChange"></a>
+
+### Change in status
+
+`SocialStatusChange` · Dutch: *Verandering in status*
+
+The social position of a person or organisation changes.
+
+*Dutch definition:* De maatschappelijke positie van een persoon of organisatie verandert.
 
 <a id="JoiningAnOrganization"></a>
 
@@ -490,7 +500,7 @@ Taking control of people or property against their will: arrest, seizure, enslav
 
 `TakingUnderControl` · Dutch: *Inbeslagname of arrestatie*
 
-Someone takes control of a person, group or thing, for example arresting someone or seizing a ship.
+Someone takes control of a person, group or thing, for example arresting someone, seizing a ship, or exercising control over people or property otherwise.
 
 *Dutch definition:* Iemand krijgt een persoon, groep of zaak in zijn macht, bijvoorbeeld door iemand te arresteren of een schip in beslag te nemen.
 
@@ -510,7 +520,7 @@ People are enslaved: taken and held as property.
 
 `ForceToAct` · Dutch: *Dwang*
 
-Someone forces another party to do, or not do, something, with a stated or implied threat. Ordinary orders do not count.
+Someone forces another party to do, or not do, something, with a stated or implied threat. Ordinary orders are not included in this class.
 
 *Dutch definition:* Iemand dwingt een ander iets te doen of te laten, met een uitgesproken of impliciete dreiging. Gewone bevelen vallen hier niet onder.
 
@@ -544,7 +554,7 @@ Disputes, wars, attacks, sieges, killings, and uprisings and mutinies.
 
 <a id="StartingConflict"></a>
 
-### Outbreak of a conflict
+### Start of a conflict
 
 `StartingConflict` · Dutch: *Ontstaan van een conflict*
 
@@ -564,7 +574,7 @@ A conflict or dispute comes to an end.
 
 <a id="StartingAWar"></a>
 
-### Outbreak of war
+### Start of a war
 
 `StartingAWar` · Dutch: *Uitbreken van een oorlog*
 
@@ -574,11 +584,11 @@ An armed conflict begins between rulers, polities, the Company or other parties.
 
 <a id="ViolentContest"></a>
 
-### Violent confrontation
+### Violent confrontation 61
 
 `ViolentContest` · Dutch: *Gewelddadige confrontatie*
 
-Two parties clash using violence.
+Violence is used. 
 
 *Dutch definition:* Twee partijen treden elkaar met geweld tegemoet.
 
