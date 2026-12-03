@@ -83,10 +83,10 @@ The ontology distinguishes between:
 
 The dynamic events are organised in a taxonomy, and relations between dynamic and static events are formally defined in the computer-readable version of the ontology and on the [ontology page](/pages/research-responsibly/data/event-ontology.md). 
 
-For a more elaborate description of the creation of our ontology, read our papers:
+For a more elaborate description of the creation of our event data, read:
 * [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) for more information on the design of the event ontology;
 * [our paper on the annotation process](https://aclanthology.org/2024.vardial-1.15.pdf) for more information on how we performed human annotations of events;
-* [our paper on the evaluation of our base model], for more information on how we pre-trained the base model used for entity and event detection and a thorough comparison with other models;
+* [our paper on the evaluation of our base model](https://aclanthology.org/2025.findings-acl.1060.pdf), for more information on how we pre-trained the base model used for entity and event detection and a thorough comparison with other models;
 * [our paper on computer annotation](https://ceur-ws.org/Vol-4340/paper21.pdf) to read about the system we used to label all event classes in the data
 
 On the portal, every event annotation is classified with an event type from this ontology. In the data, the type currently links to its definition in the wiki.
