@@ -2,7 +2,7 @@
 title: "Accessibility statement"
 subtitle: ""
 summary: "The accessibility commitments, known limitations and reporting route for the Globalise portal."
-type: "legal"
+type: "page"
 slug: "accessibility"
 status: "planned"
 

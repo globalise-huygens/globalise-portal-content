@@ -8,6 +8,8 @@ The website content is maintained as Markdown files with YAML front matter and c
 
 The navigation bar has four sections. Each corresponds to a folder under `pages/`; Home sits outside them.
 
+The portal's landing page (the homepage) is [`pages/home.md`](pages/home.md). There is no `pages/index.md`. Each section's own landing page is the `index.md` in its folder.
+
 | Navigation | Folder | Contents | Priority |
 | --- | --- | --- | --- |
 | [Home](pages/home.md) | `pages/home.md` | Introduce Globalise and provide entry points into search, the data and research guides | Essential |

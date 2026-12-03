@@ -2,7 +2,7 @@
 title: "Disclaimer"
 subtitle: ""
 summary: "Information about responsibility, accuracy, availability and limitations of the Globalise portal and its data."
-type: "legal"
+type: "page"
 slug: "disclaimer"
 status: "draft"
 

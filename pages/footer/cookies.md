@@ -2,7 +2,7 @@
 title: "Cookies"
 subtitle: ""
 summary: "Information about cookies, analytics and related technologies used by the Globalise portal."
-type: "legal"
+type: "page"
 slug: "cookies"
 status: "planned"
 

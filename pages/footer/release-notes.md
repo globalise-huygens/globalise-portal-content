@@ -2,7 +2,7 @@
 title: "Release notes"
 subtitle: ""
 summary: "A record of major changes to Globalise data, models and platform features."
-type: "utility"
+type: "page"
 slug: "release-notes"
 status: "draft"
 

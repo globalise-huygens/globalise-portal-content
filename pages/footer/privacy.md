@@ -2,7 +2,7 @@
 title: "Privacy"
 subtitle: ""
 summary: "Information about the processing of personal data associated with the Globalise portal."
-type: "legal"
+type: "page"
 slug: "privacy"
 status: "planned"
 
