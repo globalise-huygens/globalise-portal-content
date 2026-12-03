@@ -40,6 +40,8 @@ This page defines the classes of the Globalise **event ontology**: the types of 
 
 The ontology distinguishes **dynamic events**, which change a situation (such as *Arriving* or *Buying*), from **static events**, situations that hold for some time (such as *Being at a place* or *Having in possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label; the name in `code` is the class name in the ontology.
 
+The dynamic events are organised in a taxonomy. This is not visible on this page, but is encoded into the computer-readable version of the ontology. Most of the dynamic events are related to a static event. For example, an *Arrival* leads to a *Presence at a place*. These links are also included in the computer-readable version of the ontology, but are not expressed here for readability.
+
 ## Categories
 
 | Category | Dutch | Description |
