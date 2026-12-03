@@ -38,11 +38,20 @@ related: ["data-model-and-ontologies", "globalise-data", "how-the-data-was-produ
 
 This page defines the classes of the Globalise **event ontology**: the types of events, such as a ship arriving, goods being traded or someone falling ill, that the event detection models recognise in the VOC archives. Each event annotation on the portal is classified with one of these classes. For how the ontology fits into the Globalise data model, see [The event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) on the Data model & ontologies page.
 
-The ontology distinguishes **dynamic events**, which change a situation (such as *Arrival* or *Purchase*), from **static events**, situations that hold for some time (such as *Presence at a place* or *Possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label; the name in `code` is the class name in the ontology.
+The ontology distinguishes **dynamic events**, which change a situation (such as *Arrival* or *Purchase*), from **static events**, situations that hold for some time (such as *Presence at a place* or *Possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label.
 
 The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the end of the page. For each dynamic event on this page, it is listed what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arrival* leads to a *Presence at a place*. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology in Turtle format, go [here]. 
 
 The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company, for example by deleting, adding and adapting event classes, and simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
+
+The grouping of all events in the seven overlapping categories as shown in the portal, and as given [underneath](#Categories), was made to make access to the events more user-friendly. Similarly, we adhere to different labels per event in our portal than in our computer-readable version of the ontology for comprehensibility purposes. The name in `code` is the class name in the ontology.
+
+In general, much more information on the complete process of labelling this complete corpus with references to events can be found in our academic publications.
+* [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) provides more information on the design of the event ontology;
+* [our paper on the annotation process](https://aclanthology.org/2024.vardial-1.15.pdf) provides more information on how we performed human annotations of events;
+* [our paper on the evaluation of our base model](https://aclanthology.org/2025.findings-acl.1060.pdf) provides more information on how we pre-trained the base model used for entity and event detection and a thorough comparison with other models;
+* [our paper on computer annotation](https://ceur-ws.org/Vol-4340/paper21.pdf) provides more information about the system we used to label all event classes in the data
+
 
 ## Categories
 
@@ -1012,4 +1021,5 @@ A person or animal is dead.
 *Dutch definition:* Een mens of dier is dood.
  
 **Type:** Static
+
  
