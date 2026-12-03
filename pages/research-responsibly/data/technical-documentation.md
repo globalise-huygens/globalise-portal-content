@@ -53,15 +53,11 @@ The transcriptions on the portal are those of [*VOC transcriptions v2*](https://
 
 **Character error rate.** The quality of automatic transcriptions is usually expressed as the character error rate (CER). An automatic transcription is compared with a transcription of the same text that was checked by hand. The CER is the number of characters that would have to be added, removed or replaced to make the two match, divided by the number of characters in the checked transcription. A CER of 5% means that on average 5 of every 100 characters are wrong.
 
-In March 2024, the project compared three automatic transcriptions with pages from its ground truth, using the evaluation tool CERberus [@Haverals2024]:
+In March 2024, the project measured the quality of the transcriptions in the portal on pages from its ground truth, using the evaluation tool CERberus [@Haverals2024]. These transcriptions were made with the [GLOBALISE Loghi Handwritten Text Recognition Model – August 2023](https://doi.org/10.34894/HHM4TE). Its CER was 7.57%. When only the letters a to z are compared, so that errors in capitalisation, punctuation and digits are ignored, its CER was 3.31%. A large part of the errors therefore concerns capitals, punctuation and digits rather than the letters themselves. The test pages were part of the ground truth on which the model was trained, so these scores are probably somewhat better than they would be on unseen pages.
 
-| Transcription | Model                                                                                                                    | CER   |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------ | ----- |
-| v2-globalise  | [GLOBALISE Loghi Handwritten Text Recognition Model – August 2023](https://doi.org/10.34894/HHM4TE), used for the portal | 7.57% |
-| v2-generic    | Loghi generic model                                                                                                      | 8.34% |
-| Transkribus   | Transkribus model Dutchess I                                                                                             | 3.07% |
+For comparison, the same pages were also transcribed with Transkribus, a commercial platform, using its model Dutchess I. It made fewer errors, with a CER of 3.07%, but on letters alone the difference was small: 2.67%. The project did not use Transkribus for cost reasons: transcribing almost 5 million pages with it would have been far more expensive. Loghi also has the advantage of being open source, unlike Transkribus: anyone can inspect, run and adapt the software, and the project's models and ground truth are published openly, so that the transcriptions can be reproduced and improved by others.
 
-The test pages were part of the ground truth on which the Globalise model was trained, so its score is probably somewhat better than it would be on unseen pages. Transkribus, a commercial platform, made the fewest errors. The project did not use it for cost reasons: transcribing almost 5 million pages with it would have been far more expensive. Loghi also has the advantage of being open source, unlike Transkribus: anyone can inspect, run and adapt the software, and the project's models and ground truth are published openly, so that the transcriptions can be reproduced and improved by others. 
+The Globalise model was made by training a generic Loghi model further on the project's own ground truth. That generic model had a CER of 8.34%, or 4.12% on letters alone, so the extra training clearly helped, although part of the gain may come from the test pages having been among the training material.
 
 A CER is a way of putting a number on quality, and no more than that. Every error counts the same, whether it is a missing comma or a misread letter in a name, and the number does not tell you whether a text is usable. In practice, the transcriptions of ordinary pages of running text are good enough for a human reader, and for modern language models, to follow. Most problems occur on pages with a more difficult layout: tables, lists and, sometimes, notes in the margin.
 
@@ -333,9 +329,47 @@ Content to be developed.
 
 ## Entity linking
 
-Content to be developed.
+<!-- Source: entity statistics report on inventory_data.parquet and links_data.parquet (entity_statistics.md, dated 2026-11-29). -->
 
-<!-- TODO: document the entity linking method, code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
+<!-- TODO: document the code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
+
+Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
+
+**Totals.** The statistics report gives 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. This total counts the 5,455,158 adjectives derived from location names twice, so the number of distinct annotations is about 125.7 million. 70,218,480 annotations resolve to an entity or concept URI.
+
+<!-- TODO: the per-category counts (108,763,252) + 2 × LOC_ADJ (10,910,316) + dates (11,433,783) = 131,107,351, within 45,704 of the reported total, so the total almost certainly counts LOC_ADJ twice. Check whether the 70,218,480 resolved annotations include LOC_ADJ twice as well (79.81% as Place, 8.54% as PersistentItem would be about 4.8 million), and what the remaining 45,704 annotations are. Then restore a percentage. --> Another 23,951,753 rows have no URI: 11,433,783 are interpreted dates, and the rest are candidates from the automatic pipeline that could not be disambiguated, with the candidates recorded in the comments.
+
+**Linking methods.**
+
+| Method                             | Link rows  | Entity types                                                    | Also found by `nlp-entity-linking` |
+| ---------------------------------- | ---------: | --------------------------------------------------------------- | ---------------------------------: |
+| `nlp-entity-linking`               | 36,656,231 | Persons, places, objects, commodities, organisations            | –                                  |
+| Manual linking (fuzzy cluster)     | 18,191,406 | All except dates                                                | 9,570,193                          |
+| OpenRefine                         | 13,681,366 | Person-related terms only                                       | 11,867,241                         |
+| `gemma-4-12b-it-trained`           | 11,433,782 | Dates only                                                      | –                                  |
+| LenticularLens                     | 9,940,550  | Mainly objects (documents, ships) and commodities               | 9,691,209                          |
+| Manual linking                     | 7,086,696  | Mainly persons and places                                       | 5,876,699                          |
+| Other (three smaller methods)      | 229,502    | Mainly persons                                                  | 125,012                            |
+
+When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement recorded in its comments; it did not add a row.
+
+<!-- TODO: explain the methods "definitive_linking" and "cluster_propagation", and the difference between "Manual linking" and "manual". -->
+
+**Types of match.** Of the 73,267,780 rows with a URI, 98.38% are `la:equivalent`. The remaining rows link to thesaurus concepts with `skos:broadMatch` (906,432), `skos:narrowMatch` (163,828), `skos:closeMatch` (100,424), `skos:relatedMatch` (15,053) or `skos:exactMatch` (3,456).
+
+**Targets.**
+
+| Target type                     | Link rows  | Distinct targets |
+| ------------------------------- | ---------: | ---------------: |
+| Thesaurus concepts              | 53,996,123 | 4,068            |
+| Places                          | 13,538,997 | 1,904            |
+| Organisations (`group:`)        | 2,949,070  | 93               |
+| Persons                         | 2,372,105  | 135,501          |
+| Ships                           | 408,252    | 1,493            |
+| Polities                        | 3,229      | 32               |
+| No URI (dates, unresolved)      | 23,951,753 | –                |
+
+**Coverage per category.** The share of annotations that resolve to a URI, per NER category, is given in [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#coverage).
 
 ## Reference data
 
@@ -369,7 +403,7 @@ Content to be developed.
 **Glossary.** In each request, words whose meaning in the VOC and Asian context may not be obvious are marked, and explained in a glossary with their Dutch and English label and a short definition. The terms come from:
 
 * the [Globalise thesaurus](/pages/research-responsibly/data/reference-data.md), matched against the page text with fuzzy matching that allows for spelling variants, inflection and transcription errors: all ethnic, religious and caste categories, and the unfamiliar terms among commodities, ship types, occupations, units of measure and financial terms;
-* the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026);
+* the entity annotations that link a word to the thesaurus, which add spellings the matcher misses (47.0 million linked annotations in 6,913 inventories, 41.9 million of them to 1,709 distinct concepts; export of 16 November 2026). Most links were made after the translations were generated, so the glossaries draw on far fewer links than the final data contains (see [Entity linking](#entity-linking));
 * lists reviewed by the project: which concepts to explain, corrections of English labels and definitions, links that are often wrong, and terms the thesaurus lacks.
 
 Place names are matched against the [Globalise places dataset](/pages/research-responsibly/data/reference-data.md). A capitalised spelling variant of a known place is glossed with its standard name: the spelling the VOC corpus uses most, not the modern name. Forts, buildings, Dutch town names (in the corpus mostly ship names) and names shared by different places are not used. Person names are never normalised.

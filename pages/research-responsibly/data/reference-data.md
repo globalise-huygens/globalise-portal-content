@@ -295,14 +295,65 @@ The named entity recognition model labels words in the text as, for example, a p
 
 This is difficult. Names are spelled in many different ways, transcriptions contain errors, the same name can refer to different people or places, and many entities that appear in the archive are not in the reference data at all.
 
+<!-- Source for the figures in this section: entity statistics report on inventory_data.parquet and links_data.parquet (entity_statistics.md, dated 2026-11-29). -->
+
 ### Method
 
-Content to be developed.
+The Globalise project linked mentions in two complementary ways.
 
-<!-- TODO: describe the entity linking method(s) used (which entity types, which features, how candidates are selected and ranked, any manual checking). Relevant private repositories: nlp-entity-linking, entity-linking-reference-data. Include how mentions of concepts (e.g. commodities, occupations, ship types) are linked to the thesaurus. -->
+**Links made by historians.** The same word is often written in many ways in the archive, and many words occur thousands of times. Instead of linking every mention separately, the project grouped mentions by their spelling, gathered spelling variants into clusters, and had historians decide which record or concept each spelling or cluster refers to. Tools such as [OpenRefine](https://openrefine.org/) and [Lenticular Lens](https://lenticularlens.org/) were used for this. A decision made this way applies to every mention with that spelling. This method was used above all for concepts, such as occupations and titles, commodities, ship types and types of documents, and for organisations.
+
+**Automatic linking.** An automatic entity linking pipeline developed in the project was then run on all mentions. It linked mentions that the historians had not covered, most of the links to places among them. Where it produced the same link as the historians, this was recorded (see [Evaluation](#evaluation)). Where the pipeline found more than one possible record and could not choose between them, it recorded the candidates but made no link.
+
+<!-- TODO: confirm the description of the links made by historians (are links made per exact spelling, per cluster, and is context ever taken into account?), and describe how the nlp-entity-linking pipeline selects and ranks candidates. Relevant private repositories: nlp-entity-linking, entity-linking-reference-data. -->
+
+Links to persons and ships were checked against dates: a link was kept only if the date of the document fits the period in which the person or ship is known from the reference data.
+
+<!-- TODO: what happened to links to person and ship records without dates (or with only an earliest or latest date)? Were they kept or dropped? State this here, since it affects which people end up linked. -->
+
+Almost all links (98%) state that the mention and the record or concept refer to the same thing. The others, all to concepts in the thesaurus, state that the closest concept is broader, narrower or only related, for example when a word names a kind of textile that is not in the thesaurus, but a more general category is.
+
+Dates are handled separately. A language model fine-tuned by the project interpreted the date expressions recognised in the text. Dates are not linked to reference data.
+
+<!-- TODO: describe what the date model produces (e.g. a normalised calendar date) and how it was trained. The linking_method is recorded as "gemma-4-12b-it-trained". -->
+
+### Coverage
+
+Not every mention could be linked. Leaving dates aside, about six in ten mentions recognised in the text are linked to a record in the reference data or a concept in the thesaurus. The share differs strongly per category:
+
+| Category                                     | Mentions   | Linked |
+| -------------------------------------------- | ---------: | -----: |
+| Ship type                                    | 5,604,308  | 93%    |
+| Profession, title                            | 21,005,385 | 83%    |
+| Ethno-religious designation                  | 910,584    | 77%    |
+| Document                                     | 8,436,572  | 77%    |
+| Name of organisation                         | 6,648,039  | 73%    |
+| Name of location                             | 15,186,485 | 69%    |
+| (Civic) status                               | 1,218,632  | 68%    |
+| Other person attributes                      | 9,261,150  | 65%    |
+| Name of commodity                            | 17,141,484 | 64%    |
+| Name of person                               | 16,437,105 | 14%    |
+| Ship name                                    | 3,769,327  | 11%    |
+| Commodity qualifier                          | 3,144,181  | 3%     |
+
+<!-- TODO: adjectives derived from location names (LOC_ADJ) are left out of this table. The statistics report counts each of these 5,455,158 annotations twice (once as Place, once as PersistentItem), with inconsistent coverage figures (79.81% per class; 8.54% for PersistentItem). Clarify and add a row; the double count also inflates the totals in the statistics report (see the TODO on the technical documentation page), so exact overall totals are left out here until it is resolved. Quantities (CMTY_QUANT) do not appear in the statistics at all: check whether they are not linked, or missing from the export. -->
+
+Words for concepts are linked well: the thesaurus was built with the archive in mind, and a limited number of terms account for most mentions. Names of persons and ships are linked much less often. The reference data covers only part of the people and ships that appear in the archive, and people and ships are harder to tell apart. Links point to 135,501 of the 729,246 person records (about one in five) and to 1,493 ship records. Many people who appear in the VOC records have no record at all. Some 12.5 million mentions, about half of them names of persons, had several possible records that the automatic pipeline could not choose between, and were left unlinked.
+
+A mention without a link therefore does not mean that nothing is known about that person, place or thing. It means that the project could not connect it to its reference data.
 
 ### Evaluation
 
-Content to be developed.
+Coverage says how many mentions are linked, not whether the links are correct. A quantitative evaluation of the accuracy of the links is not yet available.
 
-<!-- TODO: add plain-language evaluation metrics for entity linking (e.g. precision and recall per entity type), and explain how users can tell how reliable a link is. -->
+<!-- TODO: add plain-language evaluation metrics for entity linking (e.g. precision per entity type on a hand-checked sample), and explain how users can see how a link was made in the portal. -->
+
+There is one indication of consistency. About three quarters of the links made by historians (37.1 million of 49.1 million) were also produced by the automatic pipeline. Because the pipeline was trained on part of these links, this agreement mainly shows consistency, not correctness.
+
+The most common sources of errors are:
+
+* **Errors in the transcription and recognition.** A misread name can be linked to the wrong record or not at all, and a word the NER model labelled wrongly can be linked to a record of the wrong kind.
+* **Same name, different referent.** A spelling can refer to different people, places or ships, and the same word can mean different things in different contexts. Where a spelling was linked as a whole, every mention with that spelling receives the same link, even where it means something else.
+* **Gaps in the reference data.** Where the right record does not exist, a mention may be linked to a similar but wrong one.
+
+For research that depends on links, for example counting mentions of a person or place, check a sample of the mentions against the scans.
