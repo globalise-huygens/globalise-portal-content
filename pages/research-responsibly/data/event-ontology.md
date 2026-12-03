@@ -411,7 +411,7 @@ Parties enter into an agreement, contract or treaty.
  
 *Dutch definition:* Partijen sluiten een overeenkomst, contract of verdrag.
  
-**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration)
+**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration) + [HavingContractualAgreement](#HavingContractualAgreement)
  
 <a id="ExtendingContractualAgreement"></a>
  
@@ -423,11 +423,11 @@ An existing agreement is extended or renewed.
  
 *Dutch definition:* Een bestaande overeenkomst wordt verlengd of vernieuwd.
  
-**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration)
+**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration) + [HavingContractualAgreement](#HavingContractualAgreement)
  
 <a id="EndingContractualAgreement"></a>
  
-### Ending or breaking an agreement 40
+### Ending or breaking an agreement 
  
 `EndingContractualAgreement` · Dutch: *Beëindigen of verbreken van een overeenkomst*
  
@@ -435,7 +435,7 @@ An agreement ends, either by mutual consent or because one party breaks it.
  
 *Dutch definition:* Een overeenkomst eindigt, in onderling overleg of doordat een partij haar verbreekt.
  
-**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration)
+**Type:** Dynamic · **Parent class:** [SocialStatusChange](#SocialStatusChange) · **Related state:** [Collaboration](#Collaboration) + [HavingContractualAgreement](#HavingContractualAgreement)
  
 <a id="SocialStatusChange"></a>
  
@@ -683,7 +683,7 @@ An armed conflict begins between rulers, polities, the Company or other parties.
  
 <a id="ViolentContest"></a>
  
-### Violent confrontation 61
+### Violent confrontation 
  
 `ViolentContest` · Dutch: *Gewelddadige confrontatie*
  
