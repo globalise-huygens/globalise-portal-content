@@ -29,7 +29,7 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 <!-- TODO: this page describes the new search: the search bar with suggestions, the + menu and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
 
-<!-- TODO: update when the new documents index is in. Expected to change: document types (now only a few documents have one), the events (the index has the event types of an earlier version of the event ontology, so the search does not have the classes and the seven categories of the Event ontology page yet), `polity:` (now searched through place names), `ship:` (now every object that people made), and persons, ships and organisations picked from the suggestions (now found by their names, not by an identifier). -->
+<!-- TODO: update when the new documents index is in. Expected to change: document types (now only a few documents have one), the events (the index has the event types of an earlier version of the event ontology, grouped in the seven categories of the Event ontology page; the search does not have the classes of that page yet), `polity:` (now searched through place names), `ship:` (now every object that people made), and persons, ships and organisations picked from the suggestions (now found by their names, not by an identifier). -->
 
 <!-- TODO: update when the English translations are in the index: `translation:( … )` and the snippets of the translation. -->
 
@@ -158,7 +158,7 @@ To find payments that are mentioned close to Batavia in the 1680s, without typin
 
 1. Click **+**, then **within N words**. The bar now has `( )~5`.
 2. Click **Place**, type *batavia* and pick *Jakarta* from the suggestions.
-3. Click **Event**. The menu lists the categories of events; open *Trade & finance* and click *Payment*.
+3. Click **Event**. The menu lists the categories of events; open *Possession, trade, finances* and click *Payment*.
 4. Click `year:` and type `1680-1690`. The menu puts it after the brackets.
 5. Press Enter.
 
