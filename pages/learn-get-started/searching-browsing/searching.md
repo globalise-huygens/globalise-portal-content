@@ -61,7 +61,7 @@ Two aids help you write a search.
 
 **Suggestions.** While you type, the bar lists what the reference data knows by that name. Pick a suggestion and it becomes a labelled block in the bar. The block stands for one person, place or concept, and finds it under every name the reference data has for it. *Batavia*, for example, is one of the names of the place *Jakarta*.
 
-**The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example.
+**The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example. Click a kind of mention, such as *Person* or *Event*, to see the ways to search it and the values you can choose from.
 
 ## Words in the text
 
@@ -90,6 +90,7 @@ Write the name of a field, a colon and a value. `place:batavia` finds *batavia* 
 | `identity:` | a person with this ethno-religious appellation | `identity:Chinees` |
 | `role:` | these words inside a mention of a person | `role:koopman` |
 | `place:` | a name marked as a place | `place:batavia` |
+| `origin:` | a word that is named after a place: a people, or where goods come from | `origin:javaan` |
 | `ship:` | a name marked as a ship, or as another object that people made | `ship:mijdrecht` |
 | `organisation:` | a name marked as an organisation | `organisation:compagnie` |
 | `polity:` | a polity, by its own names and those of its dynasties and rulers | `polity:Siam` |
@@ -107,13 +108,14 @@ A field can be used in three ways. They answer different questions, so choose on
 | a word in mentions of one kind | `person:pietersz` or `person:*pietersz*` | every mention of a person with that word in it, whoever it is |
 | any mention of one kind | `person:*`, `place:*`, `event:*` | every word that was marked as a person, a place or an event |
 
-Together with a plain word, which is looked up in all of the text, these are the four ways to search. All four can be combined, as described below.
+Together with a plain word, which is looked up in all of the text, these are the four ways to search. All four can be combined, as described below. The + menu lists the three ways under *Search for* when you click a kind of mention.
 
 Good to know about these fields:
 
 * **Occupations, statuses and concepts include what is below them.** `profession:koopman` also finds more specific occupations, such as *opperkoopman*. After `profession:`, `status:`, `identity:`, `event:` or `concept:` the suggestions show the whole list, level by level.
 * **Appellations are those of the VOC.** `identity:` searches the terms that the VOC used for ethnic and religious groups, such as *Chinees* or *Moor*. They are not how people described themselves. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md).
 * **Polities are not marked in the text.** `polity:Siam` finds the places that are mentioned by one of the names of that polity. A line above the results says so.
+* **Origins are not only people.** `origin:` finds words such as *Javaan*, *Chineesen* and *bengaals*. The data links them to a place, but does not say whether the word is about a person, cloth or a ship. Pick a place after `origin:` to find every such word for that place.
 
 ## Certain documents only
 
@@ -154,8 +156,8 @@ Close together, with `( … )~N`, works for words and for mentions. It does not 
 To find payments that are mentioned close to Batavia in the 1680s, without typing the syntax:
 
 1. Click **+**, then **within N words**. The bar now has `( )~5`.
-2. Click `place:`, type *batavia* and pick *Jakarta* from the suggestions.
-3. Click `event:`, open *Trade & finance* and pick *Payment*.
+2. Click **Place**, type *batavia* and pick *Jakarta* from the suggestions.
+3. Click **Event**. The menu lists the categories of events; open *Trade & finance* and click *Payment*.
 4. Click `year:` and type `1680-1690`. The menu puts it after the brackets.
 5. Press Enter.
 
