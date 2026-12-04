@@ -29,7 +29,7 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 <!-- TODO: this page describes the new search: the search bar with suggestions, the + menu and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
 
-<!-- TODO: update when the new documents index is in. Expected to change: document types (now only a few documents have one), the event categories (provisional; two have no event types yet), `polity:` (now searched through place names), `ship:` (now every object that people made), and persons, ships and organisations picked from the suggestions (now found by their names, not by an identifier). -->
+<!-- TODO: update when the new documents index is in. Expected to change: document types (now only a few documents have one), the events (the index has the event types of an earlier version of the event ontology, so the search does not have the classes and the seven categories of the Event ontology page yet), `polity:` (now searched through place names), `ship:` (now every object that people made), and persons, ships and organisations picked from the suggestions (now found by their names, not by an identifier). -->
 
 <!-- TODO: update when the English translations are in the index: `translation:( … )` and the snippets of the translation. -->
 
@@ -113,6 +113,7 @@ Together with a plain word, which is looked up in all of the text, these are the
 Good to know about these fields:
 
 * **Occupations, statuses and concepts include what is below them.** `profession:koopman` also finds more specific occupations, such as *opperkoopman*. After `profession:`, `status:`, `identity:`, `event:` or `concept:` the suggestions show the whole list, level by level.
+* **Events are dynamic or static.** A dynamic event changes a situation, such as a *Payment*. A static event is a situation that holds for some time, such as a *Possession*. The + menu lists the two kinds apart for each category of events. See the [Event ontology](/pages/research-responsibly/data/event-ontology.md).
 * **Appellations are those of the VOC.** `identity:` searches the terms that the VOC used for ethnic and religious groups, such as *Chinees* or *Moor*. They are not how people described themselves. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md).
 * **Polities are not marked in the text.** `polity:Siam` finds the places that are mentioned by one of the names of that polity. A line above the results says so.
 * **Origins are not only people.** `origin:` finds words such as *Javaan*, *Chineesen* and *bengaals*. The data links them to a place, but does not say whether the word is about a person, cloth or a ship. Pick a place after `origin:` to find every such word for that place.
