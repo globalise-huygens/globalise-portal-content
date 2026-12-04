@@ -58,6 +58,8 @@ After that, use:
 
 > VOC
 
+When referring to the VOC as "the Company", capitalise it: *the Company*, *the Company's settlements*, *Company servants*. Use lower case for generic uses, such as *a trading company*.
+
 
 ## 5. Colonial terminology
 
