@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-03"
 
 featured: false
 
@@ -297,13 +297,107 @@ The labels and examples are taken from the annotation guidelines. Some labels (S
 | Inference model used on the corpus       | <https://huggingface.co/globalise/globalise-NER>                                             |
 | Training dataset (train A+B)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
 
-Publication: Arnoult, Nijman & Van Wissen (2025), *Fine-grained Named-Entity Recognition for the East-India Company domain* (`Arnoult2025`).
+Publication: Arnoult, Nijman & Van Wissen (2025), *Fine-grained Named-Entity Recognition for the East-India Company domain* [@Arnoult2025].
 
-### Evaluation of the NER model
+<!-- Sources for the subsections below: Arnoult, Nijman & Van Wissen 2025 (https://doi.org/10.63744/DRbhWNTzqNzR), sections 2–5 and tables 2–9; for the inference model: README, cfg/train_for_inference.yaml, cfg/inference_invnr.yaml, dvc.yaml and the file lists of data/annotations/*.zip in https://github.com/globalise-huygens/finegrained-hist-ner (commit of 19 January 2026, retrieved 2026-12-03). -->
 
-Content to be developed.
+### The label set
 
-<!-- TODO: add evaluation results for the inference model globalise/globalise-NER (its Hugging Face model card is currently empty apart from the licence). -->
+The label set was developed by historians in the project together with domain experts. It goes beyond the usual categories of person, location and organisation in two ways [@Arnoult2025]:
+
+* **Other things of historical importance.** Commodities (CMTY_NAME, CMTY_QUAL, CMTY_QUANT), ships (SHIP, SHIP_TYPE) and documents (DOC) are labelled as well.
+* **People who are not named.** Colonial subjects are much less often mentioned by name in the VOC sources than Company servants, and more often by their status, title, profession or origin. The labels PRF, STATUS, PER_ATTR and ETH_REL were added so that these people can also be found in the text.
+
+A pilot round with four annotators started from 21 labels. This was reduced to 15 by merging several of the person labels and by dropping the distinction between locations and polities. Whether a place name refers to a place or to a state is decided later, at the [entity linking](#entity-linking) stage.
+
+Each word or phrase gets only one label, and compound expressions are split into their parts:
+
+```text
+[Mousabeeck]PER_NAME, [Ambassadeur]PRF den [Conincks]PRF van [Persia]LOC_NAME
+een [deens]LOC_ADJ [comp„s]ORG [scheepje]SHIP_TYPE
+```
+
+(Musa Beg, Ambassador to the King of Persia; a small Danish Company ship.)
+
+### Annotated data
+
+Historians who already knew the archive or similar sources annotated 26 documents from the OBP, dated 1618 to 1782, in the annotation tool INCEpTION. The documents were chosen from those where the layout and text had been recognised well, so that headings, paragraphs and margin notes were clearly separated. After the pilot, annotators worked in pairs, and a curator checked every document.
+
+Agreement between annotators on the labels rose from about 80% to about 90% after the guidelines had been clarified, even as new annotators joined. Disagreement remained where the right label depends on knowledge that the text itself does not give. *Samarijnsche* (of the Zamorin, the ruler of Calicut) is a title (PRF), but can easily be taken for an adjective derived from a place name (LOC_ADJ). *Tidoorsche* (from Tidore) is LOC_ADJ, whereas *Alfoerese*, a colonially applied ethnic category rather than a place, is ETH_REL. Annotators could consult glossaries and the reference data.
+
+For training, the text was split into tokens with spaCy (`nl_core_news_lg`) and cut into sequences of at most 240 tokens. The punctuation of the sources is too irregular to split them into sentences reliably.
+
+In the paper, the annotations were divided into two sets:
+
+* **Set A** was split at random into training data (*train A*, about 3,900 entity mentions) and validation data.
+* **Set B** was split by document into training data (*train B*) and a test set of three documents with 888 entity mentions.
+
+Together, train A and train B contain about 5,900 entity mentions. Set B contains more person-related and fewer commodity-related mentions than set A.
+
+### Choice of base model
+
+Five pretrained language models were fine-tuned on train A and compared. Validation scores are the mean of three runs. Test scores were measured on the three held-out documents, counting whole entities.
+
+| Base model                        | Parameters | Validation micro-F1 | Test micro-F1 |
+| --------------------------------- | ---------: | ------------------: | ------------: |
+| GloBERTise                        |       125M |                81.8 |          66.6 |
+| Multilingual BERT, distilled      |       135M |                72.3 |          53.6 |
+| Multilingual BERT                 |       177M |                77.6 |          57.4 |
+| XLM-RoBERTa base                  |       277M |                77.1 |          55.1 |
+| XLM-RoBERTa large                 |       558M |                81.1 |          65.9 |
+
+The F1 score combines precision (the share of the entities found by the model that are correct) and recall (the share of the entities in the text that the model found). GloBERTise scored as well as XLM-RoBERTa large on the validation data and slightly better on the test documents, at less than a quarter of its size. It also learned faster (best result after 15 training epochs, against 29 to 40 for the other models). Because a smaller model is much cheaper to run on almost 5 million pages, GloBERTise was used as the basis for the NER models. GysBERT, a model trained on historical Dutch, was not tested, because much of its training data is literary text from outside the domain.
+
+### Adding external training data
+
+The voc-gm-ner corpus [@Arnoult2021] contains about 18,700 annotated entity mentions in the *Generale Missiven*, letters from the Governor-General and Council in Batavia to the Gentlemen Seventeen. Its text comes from OCR of the printed edition rather than from HTR, and part of it consists of 20th-century editorial notes. The corpus uses only six of the 15 Globalise labels: PER_NAME, LOC_NAME, LOC_ADJ, ETH_REL, ORG and SHIP. Simply adding it to the training data would teach the model that commodities, professions, dates and the other nine categories are not entities, because they are unlabelled there.
+
+The authors therefore introduced **class-agnostic co-training**. For sequences from voc-gm-ner, the probability that the model gives to the nine labels that the corpus does not use is added to the probability of "no entity" before the error is computed. In this way, the model is not penalised for recognising, say, a profession in a sentence where voc-gm-ner leaves it unlabelled.
+
+| Training data               | Test precision | Test recall | Test micro-F1 | Test macro-F1 |
+| --------------------------- | -------------: | ----------: | ------------: | ------------: |
+| Train A                     |           72.2 |        61.9 |          66.6 |          60.8 |
+| Train A + B                 |           74.5 |        65.3 |          69.0 |          63.6 |
+| Train A + B + voc-gm-ner    |           77.7 |        63.1 |          69.7 |          64.7 |
+
+More annotated data from the project and the external data both improved the model. The external data mainly increased precision: the model makes fewer false identifications but misses somewhat more entities. On the validation data, the best model reached a micro-F1 of 85.8, much higher than on the test documents. The difference shows how sensitive the scores are to differences between documents.
+
+### Scores per category
+
+Test scores per label for the model trained on train A + B + voc-gm-ner. The first six labels were also present in voc-gm-ner.
+
+| Label      | Test mentions | Precision | Recall |   F1 |
+| ---------- | ------------: | --------: | -----: | ---: |
+| LOC_NAME   |            92 |      91.4 |   92.4 | 91.9 |
+| SHIP       |            14 |      84.6 |   78.6 | 81.5 |
+| ORG        |           110 |      85.7 |   76.4 | 80.8 |
+| PER_NAME   |            46 |      71.4 |   76.1 | 73.7 |
+| LOC_ADJ    |            18 |      58.3 |   77.8 | 66.7 |
+| ETH_REL    |            11 |      75.0 |   27.3 | 40.0 |
+| SHIP_TYPE  |            21 |      86.4 |   90.5 | 88.4 |
+| CMTY_NAME  |            45 |      97.2 |   77.8 | 86.4 |
+| PRF        |           175 |      70.6 |   81.1 | 75.5 |
+| STATUS     |            27 |      69.0 |   74.1 | 71.4 |
+| DATE       |            37 |      61.9 |   72.2 | 66.7 |
+| CMTY_QUANT |            14 |      63.6 |   50.0 | 56.0 |
+| DOC        |            71 |      73.8 |   44.3 | 55.4 |
+| PER_ATTR   |           203 |      85.5 |   23.2 | 36.4 |
+| CMTY_QUAL  |             4 |       0.0 |    0.0 |  0.0 |
+
+Several categories occur only a few times in the test documents, so their scores are uncertain. Place names, ship types, commodities and organisations are recognised best. PER_ATTR (generic words for people, such as *manspersoon* or *juffrouw*, and family relations) has the lowest recall: the model found fewer than one in four of these words. This category is relatively rare in the training data but frequent in the test documents, and its low recall accounts for most of the gap between precision and recall overall. Commodity qualifiers (CMTY_QUAL) were not recognised at all in the test documents. The lower score for ships compared with the model trained without voc-gm-ner (F1 92.3) may be due to the editorial notes in that corpus, from which about three quarters of its ship names come.
+
+### The model used on the corpus
+
+The model applied to the corpus, [globalise/globalise-NER](https://huggingface.co/globalise/globalise-NER), is not one of the models evaluated in the paper. It was trained later, with the same method as the best model above: GloBERTise, fine-tuned for 40 epochs with class-agnostic co-training. Its training data were:
+
+* the annotations of 25 documents. These partly differ from the documents used in the paper, and include the paper's three test documents;
+* the historical text of voc-gm-ner only, without the editorial notes, as the paper suggested in view of the score for ships.
+
+Because all annotated documents were used for training, there is no held-out evaluation of this model. The scores above are the best available indication of its quality. With more training data, the model is likely to perform at least as well as the best model in the paper, but this has not been measured.
+
+For inference, the normalised text of each inventory is split into sequences of at most 200 tokens.
+
+<!-- TODO: Sophie: confirm the above; please make it shorter and make it reflect the actual model used. Also please update HuggingFace model card. -->
 
 ## Event detection
 

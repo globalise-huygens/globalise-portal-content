@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-03"
 
 featured: false
 
@@ -168,13 +168,17 @@ The project also published the hand-segmented inventories as a dataset for train
 
 Named entity recognition (NER) finds words in the text that refer to people, places, commodities, ships, organisations, dates and documents, and labels them with one of 15 categories.
 
-To make this possible, historians in the team first annotated documents by hand, following detailed guidelines. The resulting dataset, described in a [paper by Arnoult, Nijman and Van Wissen (2025)](https://doi.org/10.63744/DRbhWNTzqNzR), contains about 8,000 annotated mentions in 26 documents from 1618 to 1782.
+Standard NER tools recognise only persons, locations and organisations, and are trained on modern texts such as news. The Globalise project therefore developed its own set of categories with domain experts. Besides names of people, places, organisations and ships, it covers commodities, quantities, ship types, dates and documents. It also covers words that describe people without naming them: titles and professions, civic status (for example *slaaf*, enslaved person), and ethnic or religious designations. Many people in the archive, particularly those the VOC colonised or enslaved, appear only in this way. These labels give researchers a way to find them.
 
-Annotations like these were used to train a language model to recognise entities automatically. The NER models developed in the project build on **GloBERTise**, a language model that the Globalise project pre-trained from scratch on the transcriptions of the VOC archives, so that it is adapted to early modern Dutch as written in the archive, including its many spelling variants and the errors introduced by text recognition. The trained NER model was then applied to the transcriptions of the whole corpus.
+To make this possible, historians in the team first annotated documents by hand, following detailed guidelines. They worked in pairs, and a curator checked every document. The resulting dataset, described in a [paper by Arnoult, Nijman and Van Wissen (2025)](https://doi.org/10.63744/DRbhWNTzqNzR), contains about 8,000 annotated mentions in 26 documents from 1618 to 1782. Even trained annotators did not always agree: in about one case in ten they chose a different label. Some words can only be labelled correctly with knowledge that the text does not give. *Samarijnsche* looks like an adjective derived from a place name, but refers to the Zamorin, the ruler of Calicut.
+
+These annotations were used to train a language model to recognise entities automatically. The NER model builds on **GloBERTise**, a language model that the Globalise project pre-trained from scratch on the transcriptions of the VOC archives. It is therefore adapted to early modern Dutch as written in the archive, including its many spelling variants and the errors introduced by text recognition. In tests, GloBERTise worked as well as a multilingual model four times its size, which made it feasible to process the whole corpus. The training data were supplemented with an existing annotated dataset of the *Generale Missiven*, using a method developed in the project that allows a dataset with fewer categories to be used. The trained model was then applied to the transcriptions of the whole corpus.
 
 NER labels describe the form of a word in the text, not what it refers to. A place name is labelled as a location even if it refers to a state, and parts of a compound expression are labelled separately. Working out which person, place or polity a word refers to is a separate step: entity linking (step 6).
 
-<!-- TODO: add plain-language evaluation results of the final NER model used on the portal (the scores in the 2025 paper refer to the experimental models), and confirm which training data and base model the inference model globalise/globalise-NER uses. -->
+<!-- TODO: Sophie: please update the following! -->
+
+**How well does it work?** In a test on documents the models had not seen during training, the best model in the paper found about six in ten of the entities in the text (recall 63%), and about three in four of the entities it marked were correct (precision 78%). Results differ a great deal by category. Place names, ship types, commodities and organisations are recognised well. Generic words for people, such as *manspersoon* or *juffrouw*, are often missed, and commodity qualifiers such as colours and materials were not recognised at all in the test. The test covered only three documents with good transcriptions. On pages that were transcribed less well, results will be worse. The model used on the portal was trained afterwards on all annotated documents, so it has no separate test score of its own. Details are in the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#named-entity-recognition).
 
 ## 5. Recognising events
 

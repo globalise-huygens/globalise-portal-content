@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-24"
+dateUpdated: "2026-12-03"
 
 featured: false
 
@@ -113,9 +113,21 @@ Links can also be wrong, and their accuracy has not yet been measured. A search 
 
 ### Evaluation of entity and event recognition
 
-Content to be developed.
+<!-- TODO: Sophie, please align the text below with the model you actually applied.>
 
-<!-- TODO: add plain-language results of the evaluation of the entity and event recognition models, and describe what kinds of errors are most common. -->
+**Entities.** The entity recognition model was evaluated on three annotated documents that were kept apart from the training data [@Arnoult2025]. The best model found about six in ten of the entities in these documents, and about three in four of the entities it marked were correct. The model used on the portal was trained afterwards on all annotated documents, including these three, so there is no separate test of that model. What this means in practice:
+
+* **Some categories work much better than others.** Names of places, organisations and ships, ship types and commodities are mostly recognised. Dates, quantities and words for documents are missed more often. Generic words for people (such as *manspersoon* or *juffrouw*), ethnic and religious designations, and qualifiers of commodities (colours, materials) are often or always missed.
+* **People without a name are the hardest to find.** The project added categories for titles, professions, status and other descriptions of people, so that people who are not mentioned by name, often non-Europeans and enslaved people, can also be found. Titles, professions and status are recognised reasonably well, but generic descriptions of people are often missed. A search through these categories will therefore find only part of the people who are described this way.
+* **Domain knowledge is sometimes needed.** Some labels cannot be decided from the text alone. Even the annotators disagreed in about one case in ten, for instance on whether a word is a title or derived from a place name. The model makes such mistakes more often.
+* **Poor transcriptions, poor results.** The training and test documents were selected for their good transcriptions. Pages that were transcribed less well, and tables and lists, were barely represented. On such pages the model is likely to miss more entities and to label more words wrongly. This has not been measured.
+* **The test was small.** Three documents with fewer than 900 entities cannot represent the variety of the archive. The scores of the model differed considerably between the validation and the test documents, which shows that results depend on the kind of document.
+
+See the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#named-entity-recognition) for the scores per category.
+
+**Events.**
+
+<!-- TODO: add plain-language results of the evaluation of the event recognition models, and describe what kinds of errors are most common. -->
 
 ### Translation
 
