@@ -74,20 +74,24 @@ Content to be developed.
 
 ## The event ontology
 
-Events are classified according to the Globalise event ontology. It builds on the Circumstantial Event Ontology (CEO). The definitions of all event classes, grouped into the seven categories used on the portal, are on the [Event ontology](/pages/research-responsibly/data/event-ontology.md) page. The [event ontology wiki](https://github.com/globalise-huygens/nlp-event-detection/wiki) contains the guidelines for annotators.
+Events are classified according to the Globalise event ontology. It builds on the Circumstantial Event Ontology (CEO). The definitions of all event classes, grouped into the seven categories used on the portal, are on the [Event ontology](/pages/research-responsibly/data/event-ontology.md) page. The [event ontology wiki](https://github.com/globalise-huygens/nlp-event-detection/wiki) links to the guidelines for annotators.
 
 The ontology distinguishes between:
 
-* **static events**: situations that hold for some time, such as [*being at a place*](/pages/research-responsibly/data/event-ontology.md#BeingAtAPlace), [*having in possession*](/pages/research-responsibly/data/event-ontology.md#HavingInPossession), [*being in a relationship*](/pages/research-responsibly/data/event-ontology.md#BeingInARelationship), [*being leader*](/pages/research-responsibly/data/event-ontology.md#BeingLeader), [*being employed*](/pages/research-responsibly/data/event-ontology.md#BeingEmployed), [*being in conflict*](/pages/research-responsibly/data/event-ontology.md#BeingInConflict), [*being dead*](/pages/research-responsibly/data/event-ontology.md#BeingDead) or [*having a medical condition*](/pages/research-responsibly/data/event-ontology.md#HavingAMedicalCondition);
-* **dynamic events**: events that change such a situation. For example, [*Leaving*](/pages/research-responsibly/data/event-ontology.md#Leaving), [*Arriving*](/pages/research-responsibly/data/event-ontology.md#Arriving), [*Voyage*](/pages/research-responsibly/data/event-ontology.md#Voyage) and [*Transportation*](/pages/research-responsibly/data/event-ontology.md#Transportation) are kinds of [*Translocation*](/pages/research-responsibly/data/event-ontology.md#Translocation), which changes where someone or something is; [*Buying*](/pages/research-responsibly/data/event-ontology.md#Buying), [*Selling*](/pages/research-responsibly/data/event-ontology.md#Selling) and [*Trade*](/pages/research-responsibly/data/event-ontology.md#Trade) change who possesses something.
+* **static events**: situations that hold for some time, such as [*Presence at a place*](/pages/research-responsibly/data/event-ontology.md#BeingAtAPlace), [*Possession*](/pages/research-responsibly/data/event-ontology.md#HavingInPossession), [*Relationship*](/pages/research-responsibly/data/event-ontology.md#BeingInARelationship), [*Leadership*](/pages/research-responsibly/data/event-ontology.md#BeingLeader), [*Employment*](/pages/research-responsibly/data/event-ontology.md#BeingEmployed), [*Conflict*](/pages/research-responsibly/data/event-ontology.md#BeingInConflict), [*Being dead*](/pages/research-responsibly/data/event-ontology.md#BeingDead) or [*Illness or injury*](/pages/research-responsibly/data/event-ontology.md#HavingAMedicalCondition);
+* **dynamic events**: events that change such a situation. For example, [*Departure*](/pages/research-responsibly/data/event-ontology.md#Leaving), [*Arrival*](/pages/research-responsibly/data/event-ontology.md#Arriving), [*Voyage*](/pages/research-responsibly/data/event-ontology.md#Voyage) and [*Transportat*](/pages/research-responsibly/data/event-ontology.md#Transportation), which are kinds of [*Movement*](/pages/research-responsibly/data/event-ontology.md#Translocation), which changes where someone or something is; [*Purchase*](/pages/research-responsibly/data/event-ontology.md#Buying), [*Sale*](/pages/research-responsibly/data/event-ontology.md#Selling) and [*Trade*](/pages/research-responsibly/data/event-ontology.md#Trade) change who possesses something.
 
-Each event type has **arguments**: the roles that people, things and places play in it. A *Translocation*, for example, has a *Patient* (the person or object that moves), an *Agent* (who carries out the movement, such as a ship's captain) and an *Instrument* (such as a ship), and may mention a *Source*, a *Target* and a *Path*.
+The dynamic events are organised in a taxonomy, and relations between dynamic and static events are formally defined in the computer-readable version of the ontology and on the [ontology page](/pages/research-responsibly/data/event-ontology.md). 
+
+For a more elaborate description of the creation of our event data, read:
+* [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) for more information on the design of the event ontology;
+* [our paper on the annotation process](https://aclanthology.org/2024.vardial-1.15.pdf) for more information on how we performed human annotations of events;
+* [our paper on the evaluation of our base model](https://aclanthology.org/2025.findings-acl.1060.pdf), for more information on how we pre-trained the base model used for entity and event detection and a thorough comparison with other models;
+* [our paper on computer annotation](https://ceur-ws.org/Vol-4340/paper21.pdf) to read about the system we used to label all event classes in the data
 
 On the portal, every event annotation is classified with an event type from this ontology. In the data, the type currently links to its definition in the wiki.
 
 <!-- TODO: once the w3id URIs for event classes (e.g. https://w3id.org/globalise/BeingAtAPlace) redirect to the Event ontology page, update this sentence and the event annotations to use them. -->
-
-<!-- TODO: check whether event arguments (participants, places, times) are included in the event annotations on the portal; currently the annotations only contain the event type and the word(s) that evoke the event. -->
 
 <!-- TODO: the event ontology is documented in a GitHub wiki, which is not versioned as a release. Consider publishing a citable, versioned version. -->
 
