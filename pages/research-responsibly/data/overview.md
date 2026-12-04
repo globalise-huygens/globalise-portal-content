@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-03"
 
 featured: false
 
@@ -66,7 +66,9 @@ Words and phrases in the transcription that refer to people, places, commodities
 
 Each entity is labelled with a category, such as *Name of Person*, *Name of Location*, *Profession, title*, *Name of Commodity* or *Quantity*. The labels describe the form of the word in the text: a place name is labelled as a location, even if in context it refers to a state or ruler. The [technical documentation](/pages/research-responsibly/data/technical-documentation.md#named-entity-recognition) lists all categories.
 
-Entity annotations are model output. They will include errors: words that were missed, words that were labelled wrongly, and words that are not entities at all.
+Besides names, the model also labels words that describe people without naming them: titles and professions, civic status and ethnic or religious designations. Many people in the archive appear only in this way, particularly those the VOC colonised or enslaved.
+
+Entity annotations are model output. They will include errors: words that were missed, words that were labelled wrongly, and words that are not entities at all. Place names, organisations, ships and commodities are recognised well, but generic descriptions of people are often missed (see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#evaluation-of-entity-and-event-recognition)).
 
 ## Events
 
