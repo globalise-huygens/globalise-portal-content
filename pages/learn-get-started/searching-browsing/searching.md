@@ -25,7 +25,7 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 # Searching
 
-<!-- Sources: the search of the experimental portal (globalise-huygens/globalise-research-portal-experimental, branch search-vibe, tasks 2 to 9) and its MANUAL.md; glob-portal-infomodel#122 (search design) and #124 (this page). Every example was run against the live index between 2 and 4 December 2026. -->
+<!-- Sources: the search of the experimental portal (globalise-huygens/globalise-research-portal-experimental, branch search-vibe, tasks 2 to 12) and its MANUAL.md; glob-portal-infomodel#122 (search design) and #124 (this page). Every example was run against the live index between 2 and 4 December 2026. -->
 
 <!-- TODO: this page describes the new search: the search bar with suggestions, the + menu and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
 
@@ -41,7 +41,8 @@ Globalise has one search bar for three kinds of data: the transcriptions of the 
 * how to search for words, also in other spellings;
 * how to search for people, places, ships, events and other mentions;
 * how to limit a search to certain documents;
-* how to combine all of these, and what the search can and cannot tell you.
+* how to combine all of these, and what the search can and cannot tell you;
+* how the search bar helps you, also on a phone, with the keyboard and with a screen reader.
 
 ## What you are searching
 
@@ -51,17 +52,19 @@ A search can look in three kinds of data. It helps to keep them apart.
 * **Mentions**: the words in the text that computer models marked as a person, a place, a ship, an organisation or an event, and linked to the [reference data](/pages/research-responsibly/data/reference-data.md) where they could. You search these with a **field**, such as `place:`. The models miss some mentions and mark others wrongly.
 * **Document descriptions**: the title and dates of a document, the settlement it was sent from, and its place in the archive. You search these with a field as well, such as `title:`.
 
-Results are documents. The tabs above the result list show what else your search matches in the reference data: persons, places, ships, organisations, polities and concepts.
+Results are documents. The tabs above the result list show what else your search matches in the reference data: persons, places, ships, organisations, polities, conversions and concepts.
 
 ## A first search
 
 Type a word in the search bar and press Enter. The result list shows the documents that contain the word. Each has snippets of the text with the word marked, and the scan it is on. Click a snippet to open the document at that scan.
 
-Two aids help you write a search.
+Three aids help you write a search.
 
-**Suggestions.** While you type, the bar lists what the reference data knows by that name. Pick a suggestion and it becomes a labelled block in the bar. The block stands for one person, place or concept, and finds it under every name the reference data has for it. *Batavia*, for example, is one of the names of the place *Jakarta*.
+**Suggestions.** While you type, the bar lists what the reference data knows by that name. Pick a suggestion and it becomes a labelled block in the bar. The block stands for one person, place or concept, and finds it under every name the reference data has for it. *Batavia*, for example, is one of the names of the place *Jakarta*. Click a block to see which record it stands for, and to search for every mention with that name instead.
 
 **The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example. Click a kind of mention, such as *Person* or *Event*, to see the ways to search it and the values you can choose from.
+
+**The sentence under the bar.** One line under the bar reads your search back in plain words. `(place:Batavia event:Payment)~5`, for example, reads "Documents with “Batavia” (as a place) within 5 words of a payment". Read it before you search: when it does not say what you meant, the search is not written as you meant it.
 
 ## Words in the text
 
@@ -74,7 +77,8 @@ Two aids help you write a search.
 | `paar*` | words that start with *paar*, such as *paard* and *paarden* |
 | `*paard*` | words with *paard* anywhere in them, such as *rijpaarden* |
 | `p?ard` | `?` stands for exactly one letter: *paard*, *peard* |
-| `paerd~1` | words that differ by one letter from *paerd*; `~2` allows two |
+| `paerd~1` | words that differ by one letter from *paerd*; `~2` allows two, which is the most |
+| `gouverneur-generaal` | the two parts of the word next to each other, as `"gouverneur generaal"` does |
 
 Capitals make no difference. Plain words are also searched in other spellings (see [Spelling variants and query expansion](#spelling-variants-and-query-expansion)). A phrase in quotes and a word with `*`, `?` or `~` are searched as you wrote them.
 
@@ -148,7 +152,9 @@ Everything above can be combined: words, mentions and document fields.
 | `batavia NOT IN place` | *batavia* where it is not marked as a place: a ship, or part of another name |
 | `settlement:Ternate slav* year:1680-1690` | a word that starts with *slav*, in documents sent from Ternate in the 1680s |
 
-Write `AND`, `OR` and `NOT` in capitals. `OR` binds before the space between terms: `paard OR ezel zadel` means `(paard OR ezel) zadel`.
+Write `AND`, `OR` and `NOT` in capitals. In small letters they are ordinary words: `paard or ezel` also searches for the word *or*, and a note under the bar says so. A minus sign does not leave a word out, as it does in some other search engines: write `NOT zadel`, not `-zadel`.
+
+`OR` binds before the space between terms: `paard OR ezel zadel` means `(paard OR ezel) zadel`.
 
 Close together, with `( … )~N`, works for words and for mentions. It does not work for document fields, because a title or a year is not a place in the text. Put those after the brackets: `(place:Batavia event:Payment)~5 year:1680-1690`.
 
@@ -168,10 +174,20 @@ In the + menu, the items under *Combine* also work on a part of your search that
 
 The bar reads your search while you type, and underlines what it cannot read. The message under the bar says what is wrong and how to write it.
 
-* With an **error**, such as a bracket that is not closed, the search is not run until you have corrected it.
-* With a **note**, the search is run in the way the note says. For example, a comma between words is ignored.
+* With an **error**, the search is not run until you have corrected it. Examples are a bracket that is not closed, and `timmerman~5`: a word can differ by two letters at most.
+* With a **note**, the search is run in the way the note says. For example, a comma between words is ignored, and `or` in small letters is searched as a word.
 
-A search that takes too long is stopped. This happens with a very broad wildcard, such as `*a*`. Add more letters.
+A search that takes too long is stopped after a few seconds, with a message that says what to change. This happens with a very broad wildcard, such as `*a*`. Add more letters.
+
+The page does not keep you waiting without a word. When a part of it gets no answer within ten seconds, or a request fails, that part says so. **Try again**, next to the message, sends the request again.
+
+## On a phone, with the keyboard or with a screen reader
+
+* **On a phone** the page is one column. The filters are behind the button next to the search bar, and the buttons of the bar are in one menu, under the magnifying glass.
+* **With the keyboard**, Tab moves from one part of the page to the next, and the arrow keys move within a part. In the suggestions, the down and up arrows choose and Enter picks. In a filter, Space ticks the value that has the focus.
+* **A screen reader** reads the sentence under the bar as the description of the search bar. It reads the messages about a search when they appear, and the number of results when a search is done.
+
+See the [Accessibility statement](/pages/footer/accessibility.md) for Globalise as a whole.
 
 ## Spelling variants and query expansion
 
@@ -220,7 +236,7 @@ A line above the results says which words were expanded, and with how many forms
 
 Switch expansions off when they bring in words with another meaning, as with *kruidnagel* above, or when you are interested in one particular spelling. Leave them on when you want to find as many passages as possible, for example when you explore a subject or count how often something is mentioned.
 
-Only plain words are expanded. A phrase in quotes, such as `"wilde paarden"`, is searched exactly as you wrote it. So is a word with `*`, `?` or `~`, and the value of a field, as in `person:coen`. Put a single word in quotes, `"paard"`, to search that word without its variants. When you search for a person, place or other entity chosen from the reference data, the portal searches for that entity, not for its name as a word.
+Only plain words are expanded, and of a search with more than fifty of them, such as a pasted sentence, the first fifty. A phrase in quotes, such as `"wilde paarden"`, is searched exactly as you wrote it. So is a word with `*`, `?` or `~`, and the value of a field, as in `person:coen`. Put a single word in quotes, `"paard"`, to search that word without its variants. When you search for a person, place or other entity chosen from the reference data, the portal searches for that entity, not for its name as a word.
 
 ### Good to know
 
