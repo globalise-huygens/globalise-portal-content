@@ -38,21 +38,21 @@ related: ["data-model-and-ontologies", "globalise-data", "how-the-data-was-produ
 
 This page defines the classes of the Globalise **event ontology**: the types of events, such as a ship arriving, goods being traded or someone falling ill, that the event detection models recognise in the VOC archives. Each event annotation on the portal is classified with one of these classes. For how the ontology fits into the Globalise data model, see [The event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) on the Data model & ontologies page.
 
-The ontology distinguishes **dynamic events**, which change a situation (such as *Arrival* or *Purchase*), from **static events**, situations that hold for some time (such as *Presence at a place* or *Possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label.
+The ontology distinguishes **dynamic events**, which change a situation (such as *Arriving* or *Buying*), from **static events**, situations that hold for some time (such as *Being at a place* or *Having in possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label. In total, our data features 57 dynamic and 18 static events types.
 
-The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the end of the page. For each dynamic event on this page, it is listed what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arrival* leads to a *Presence at a place*. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology in Turtle format, go [here]. 
+The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the image at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology in Turtle format, go [here]. <!-- Add correct link -->
 
-The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company, for example by deleting, adding and adapting event classes, and simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
+The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company by deleting, adding and adapting event classes, and we simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
 
-The grouping of all events in the seven overlapping categories as shown in the portal, and as given [underneath](#Categories), was made to make access to the events more user-friendly. Similarly, we adhere to different labels per event in our portal than in our computer-readable version of the ontology for comprehensibility purposes. The name in `code` is the class name in the ontology.
+The grouping of all events in the seven broad categories as shown in the portal, and as given [underneath](#eventportalcategories), was made to make access to the events more user-friendly. These categories are not part of the taxonomy but are an independent grouping.
 
-In general, much more information on the complete process of labelling this complete corpus with references to events can be found in our academic publications.
+Much more information on the complete process of labelling this complete corpus with references to events can be found in our academic publications.
 * [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) provides more information on the design of the event ontology;
 * [our paper on the annotation process](https://aclanthology.org/2024.vardial-1.15.pdf) provides more information on how we performed human annotations of events;
 * [our paper on the evaluation of our base model](https://aclanthology.org/2025.findings-acl.1060.pdf) provides more information on how we pre-trained the base model used for entity and event detection and a thorough comparison with other models;
-* [our paper on computer annotation](https://ceur-ws.org/Vol-4340/paper21.pdf) provides more information about the system we used to label all event classes in the data
+* [our paper on computer annotation](https://ceur-ws.org/Vol-4340/paper21.pdf) provides more information about the system we used to label all event classes in the data.
 
-
+<a id="eventportalcategories"></a>
 ## Categories
 
 | Category | Dutch | Description |
@@ -76,9 +76,9 @@ Movement of people, ships and goods (departures, arrivals, voyages, shipments).
  
 <a id="Translocation"></a>
  
-### Movement
+### Translocation
  
-`Translocation` · Dutch: *Verplaatsing*
+· Dutch: *Verplaatsing*
  
 A person, ship or object moves from one place to another.
  
@@ -88,9 +88,9 @@ A person, ship or object moves from one place to another.
  
 <a id="Leaving"></a>
  
-### Departure
- 
-`Leaving` · Dutch: *Vertrek*
+### Leaving
+
+· Dutch: *Vertrek*
  
 Someone or something leaves a place, for example a ship setting sail.
  
@@ -100,9 +100,9 @@ Someone or something leaves a place, for example a ship setting sail.
  
 <a id="Arriving"></a>
  
-### Arrival
- 
-`Arriving` · Dutch: *Aankomst*
+### Arriving
+
+· Dutch: *Aankomst*
  
 Someone or something arrives at a place, for example a ship reaching port.
  
@@ -114,7 +114,7 @@ Someone or something arrives at a place, for example a ship reaching port.
  
 ### Voyage
  
-`Voyage` · Dutch: *Reis*
+· Dutch: *Reis*
  
 A ship or group of ships makes a longer journey.
  
@@ -124,9 +124,9 @@ A ship or group of ships makes a longer journey.
  
 <a id="Transportation"></a>
  
-### Transport
- 
-`Transportation` · Dutch: *Vervoer*
+### Transportation
+
+· Dutch: *Vervoer*
  
 People or goods are carried somewhere, for example cargo being loaded and shipped.
  
@@ -136,9 +136,9 @@ People or goods are carried somewhere, for example cargo being loaded and shippe
  
 <a id="BeingAtAPlace"></a>
  
-### Presence at a place
- 
-`BeingAtAPlace` · Dutch: *Aanwezigheid op een plaats*
+### BeingAtAPlace
+
+· Dutch: *Aanwezigheid op een plaats*
  
 Someone or something is, or stays, at a particular place.
  
@@ -156,9 +156,9 @@ Having something in one's possession and handing it over: giving, receiving, gif
  
 <a id="ChangeOfPossession"></a>
  
-### Change of ownership
- 
-`ChangeOfPossession` · Dutch: *Overgang van bezit*
+### ChangeOfPossession
+
+· Dutch: *Overgang van bezit*
  
 Something or someone passes from one owner or holder to another.
  
@@ -170,7 +170,7 @@ Something or someone passes from one owner or holder to another.
  
 ### Giving
  
-`Giving` · Dutch: *Geven*
+· Dutch: *Geven*
  
 Someone gives something or someone to another person or party, for example a gift.
  
@@ -180,9 +180,9 @@ Someone gives something or someone to another person or party, for example a gif
  
 <a id="Getting"></a>
  
-### Receiving
- 
-`Getting` · Dutch: *Ontvangen*
+### Getting
+
+· Dutch: *Ontvangen*
  
 Someone gets or receives something, for example goods, letters or news.
  
@@ -194,7 +194,7 @@ Someone gets or receives something, for example goods, letters or news.
  
 ### Trade
  
-`Trade` · Dutch: *Handel*
+· Dutch: *Handel*
  
 Goods change owner in exchange for money or other goods.
  
@@ -204,9 +204,9 @@ Goods change owner in exchange for money or other goods.
  
 <a id="Buying"></a>
  
-### Purchase
- 
-`Buying` · Dutch: *Aankoop*
+### Buying
+
+· Dutch: *Aankoop*
  
 Someone buys something or someone, paying with money or goods.
  
@@ -216,9 +216,9 @@ Someone buys something or someone, paying with money or goods.
  
 <a id="Selling"></a>
  
-### Sale
- 
-`Selling` · Dutch: *Verkoop*
+### Selling
+
+· Dutch: *Verkoop*
  
 Someone sells something or someone in exchange for money or goods.
  
@@ -228,9 +228,9 @@ Someone sells something or someone in exchange for money or goods.
  
 <a id="FinancialTransaction"></a>
  
-### Payment
- 
-`FinancialTransaction` · Dutch: *Betaling*
+### FinancialTransaction
+
+· Dutch: *Betaling*
  
 Money is exchanged, for example for a payment, loan or settlement of accounts.
  
@@ -240,9 +240,9 @@ Money is exchanged, for example for a payment, loan or settlement of accounts.
  
 <a id="LosingPossession"></a>
  
-### Loss of possession
- 
-`LosingPossession` · Dutch: *Verlies van bezit*
+### LosingPossession
+
+· Dutch: *Verlies van bezit*
  
 An individual, group of people, organisation, or polity loses something they owned or held.
  
@@ -254,7 +254,7 @@ An individual, group of people, organisation, or polity loses something they own
  
 ### Production
  
-`Production` · Dutch: *Productie*
+· Dutch: *Productie*
  
 A commodity is made, grown or built.
  
@@ -264,9 +264,9 @@ A commodity is made, grown or built.
  
 <a id="HavingInPossession"></a>
  
-### Possession
- 
-`HavingInPossession` · Dutch: *Bezit*
+### HavingInPossession
+
+· Dutch: *Bezit*
  
 Someone holds something or someone for a period of time, for example goods in stock.
  
@@ -276,9 +276,9 @@ Someone holds something or someone for a period of time, for example goods in st
  
 <a id="BeingInDebt"></a>
  
-### Debt
- 
-`BeingInDebt` · Dutch: *Schuld*
+### BeingInDebt
+
+· Dutch: *Schuld*
  
 A person or organisation owes money.
  
@@ -298,7 +298,7 @@ Exchanging information, deliberating and requesting, and people or ships meeting
  
 ### Communication
  
-`Communication` · Dutch: *Communicatie*
+· Dutch: *Communicatie*
  
 Information is exchanged: speaking, writing, reporting, discussing or deciding.
  
@@ -310,7 +310,7 @@ Information is exchanged: speaking, writing, reporting, discussing or deciding.
  
 ### Request
  
-`Request` · Dutch: *Verzoek*
+· Dutch: *Verzoek*
  
 Someone asks for something.
  
@@ -322,7 +322,7 @@ Someone asks for something.
  
 ### Encounter
  
-`Encounter` · Dutch: *Ontmoeting*
+· Dutch: *Ontmoeting*
  
 People, organisations or ships meet, either planned or by chance.
  
@@ -334,7 +334,7 @@ People, organisations or ships meet, either planned or by chance.
  
 ### Visit
  
-`Visit` · Dutch: *Bezoek*
+· Dutch: *Bezoek*
  
 Someone visits a person or organisation. This includes diplomatic visits.
  
@@ -344,9 +344,9 @@ Someone visits a person or organisation. This includes diplomatic visits.
  
 <a id="SocialInteraction"></a>
  
-### Other interaction
- 
-`SocialInteraction` · Dutch: *Overige interactie*
+### SocialInteraction
+
+· Dutch: *Overige interactie*
  
 People interact in a way that fits no more specific class.
  
@@ -364,9 +364,9 @@ Relations between people, groups or polities: alliances, cooperation, contracts 
  
 <a id="BeginningARelationship"></a>
  
-### Start of a relationship
- 
-`BeginningARelationship` · Dutch: *Begin van een relatie*
+### BeginningARelationship
+
+· Dutch: *Begin van een relatie*
  
 People or organisations start a relationship, for example through a marriage or alliance.
  
@@ -376,9 +376,9 @@ People or organisations start a relationship, for example through a marriage or 
  
 <a id="AlteringARelationship"></a>
  
-### Intentional change in a relationship
- 
-`AlteringARelationship` · Dutch: *Opzettelijke verandering in een relatie*
+### AlteringARelationship
+
+· Dutch: *Opzettelijke verandering in een relatie*
  
 An existing relationship changes.
  
@@ -388,9 +388,9 @@ An existing relationship changes.
  
 <a id="RelationshipChange"></a>
  
-### Change in a relationship (general)
- 
-`RelationshipChange` · Dutch: *Verandering in een relatie (algemeen)*
+### RelationshipChange
+
+· Dutch: *Verandering in een relatie (algemeen)*
  
 A relationship begins, changes or ends.
  
@@ -400,9 +400,9 @@ A relationship begins, changes or ends.
  
 <a id="EndingARelationship"></a>
  
-### End of a relationship
- 
-`EndingARelationship` · Dutch: *Einde van een relatie*
+### EndingARelationship
+
+· Dutch: *Einde van een relatie*
  
 People or organisations end a relationship.
  
@@ -412,9 +412,9 @@ People or organisations end a relationship.
  
 <a id="BeginningContractualAgreement"></a>
  
-### Concluding an agreement
- 
-`BeginningContractualAgreement` · Dutch: *Sluiten van een overeenkomst*
+### BeginningContractualAgreement
+
+· Dutch: *Sluiten van een overeenkomst*
  
 Parties enter into an agreement, contract or treaty.
  
@@ -424,9 +424,9 @@ Parties enter into an agreement, contract or treaty.
  
 <a id="ExtendingContractualAgreement"></a>
  
-### Extending an agreement
- 
-`ExtendingContractualAgreement` · Dutch: *Verlengen van een overeenkomst*
+### ExtendingContractualAgreement
+
+· Dutch: *Verlengen van een overeenkomst*
  
 An existing agreement is extended or renewed.
  
@@ -436,9 +436,9 @@ An existing agreement is extended or renewed.
  
 <a id="EndingContractualAgreement"></a>
  
-### Ending or breaking an agreement 
- 
-`EndingContractualAgreement` · Dutch: *Beëindigen of verbreken van een overeenkomst*
+### EndingContractualAgreement
+
+· Dutch: *Beëindigen of verbreken van een overeenkomst*
  
 An agreement ends, either by mutual consent or because one party breaks it.
  
@@ -448,9 +448,9 @@ An agreement ends, either by mutual consent or because one party breaks it.
  
 <a id="SocialStatusChange"></a>
  
-### Change in status
- 
-`SocialStatusChange` · Dutch: *Verandering in status*
+### SocialStatusChange
+
+· Dutch: *Verandering in status*
  
 The social position of a person or organisation changes.
  
@@ -460,9 +460,9 @@ The social position of a person or organisation changes.
  
 <a id="JoiningAnOrganization"></a>
  
-### Entering service
- 
-`JoiningAnOrganization` · Dutch: *In dienst treden*
+### JoiningAnOrganization
+
+· Dutch: *In dienst treden*
  
 Someone starts working for an organisation.
  
@@ -472,9 +472,9 @@ Someone starts working for an organisation.
  
 <a id="LeavingAnOrganization"></a>
  
-### Leaving service
- 
-`LeavingAnOrganization` · Dutch: *Uit dienst treden*
+### LeavingAnOrganization
+
+· Dutch: *Uit dienst treden*
  
 Someone stops working for an organisation.
  
@@ -484,9 +484,9 @@ Someone stops working for an organisation.
  
 <a id="Replacing"></a>
  
-### Replacement
- 
-`Replacing` · Dutch: *Vervanging*
+### Replacing
+
+· Dutch: *Vervanging*
  
 Someone or something is replaced by another in a position or role.
  
@@ -498,7 +498,7 @@ Someone or something is replaced by another in a position or role.
  
 ### Mismanagement
  
-`Mismanagement` · Dutch: *Wanbestuur*
+· Dutch: *Wanbestuur*
  
 A region is badly governed or managed.
  
@@ -508,9 +508,9 @@ A region is badly governed or managed.
  
 <a id="BeingInARelationship"></a>
  
-### Relationship
- 
-`BeingInARelationship` · Dutch: *Relatie*
+### BeingInARelationship
+
+· Dutch: *Relatie*
  
 People or organisations are in some kind of relationship, for example family ties, friendship or alliance.
  
@@ -520,9 +520,9 @@ People or organisations are in some kind of relationship, for example family tie
  
 <a id="Collaboration"></a>
  
-### Cooperation
- 
-`Collaboration` · Dutch: *Samenwerking*
+### Collaboration
+
+· Dutch: *Samenwerking*
  
 People, organisations or polities work together, not always voluntarily.
  
@@ -532,9 +532,9 @@ People, organisations or polities work together, not always voluntarily.
  
 <a id="HavingContractualAgreement"></a>
  
-### Agreement
- 
-`HavingContractualAgreement` · Dutch: *Overeenkomst*
+### HavingContractualAgreement
+
+· Dutch: *Overeenkomst*
  
 Parties are bound by an agreement, contract or treaty.
  
@@ -544,9 +544,9 @@ Parties are bound by an agreement, contract or treaty.
  
 <a id="BeingAtPeace"></a>
  
-### Peace
- 
-`BeingAtPeace` · Dutch: *Vrede*
+### BeingAtPeace
+
+· Dutch: *Vrede*
  
 Two parties are explicitly at peace with each other.
  
@@ -556,9 +556,9 @@ Two parties are explicitly at peace with each other.
  
 <a id="BeingLeader"></a>
  
-### Leadership
- 
-`BeingLeader` · Dutch: *Leiderschap*
+### BeingLeader
+
+· Dutch: *Leiderschap*
  
 Someone leads a group, organisation or territory, for example as ruler or commander.
  
@@ -568,9 +568,9 @@ Someone leads a group, organisation or territory, for example as ruler or comman
  
 <a id="BeingEmployed"></a>
  
-### Employment
- 
-`BeingEmployed` · Dutch: *Dienstverband*
+### BeingEmployed
+
+· Dutch: *Dienstverband*
  
 Someone holds a position and is paid for their work.
  
@@ -588,9 +588,9 @@ Taking control of people or property against their will: arrest, seizure, enslav
  
 <a id="TakingUnderControl"></a>
  
-### Seizure or arrest
- 
-`TakingUnderControl` · Dutch: *Inbeslagname of arrestatie*
+### TakingUnderControl
+
+· Dutch: *Inbeslagname of arrestatie*
  
 Someone takes control of a person, group or thing, for example arresting someone, seizing a ship, or exercising control over people or property otherwise.
  
@@ -600,9 +600,9 @@ Someone takes control of a person, group or thing, for example arresting someone
  
 <a id="Enslaving"></a>
  
-### Enslavement
- 
-`Enslaving` · Dutch: *Tot slaaf maken*
+### Enslaving
+
+· Dutch: *Tot slaaf maken*
  
 People are enslaved: taken and held as property.
  
@@ -612,9 +612,9 @@ People are enslaved: taken and held as property.
  
 <a id="ForceToAct"></a>
  
-### Coercion
- 
-`ForceToAct` · Dutch: *Dwang*
+### ForceToAct
+
+· Dutch: *Dwang*
  
 Someone forces another party to do, or not do, something, with a stated or implied threat. Ordinary orders are not included in this class.
  
@@ -623,10 +623,10 @@ Someone forces another party to do, or not do, something, with a stated or impli
 **Type:** Dynamic · **Parent class:** [SocialInteraction](#SocialInteraction) · **Related state:** none
  
 <a id="Punishing"></a>
- 
-### Punishment
- 
-`Punishing` · Dutch: *Bestraffing*
+
+### Punishing
+
+· Dutch: *Bestraffing*
  
 Someone is punished by an authority, for example by a court sentence or physical punishment.
  
@@ -638,7 +638,7 @@ Someone is punished by an authority, for example by a court sentence or physical
  
 ### Occupation
  
-`Occupation` · Dutch: *Bezetting*
+· Dutch: *Bezetting*
  
 Holding control over (a) person(s) or a territory. For example, an armed group holding control over an area.
  
@@ -656,9 +656,9 @@ Disputes, wars, attacks, sieges, killings, and uprisings and mutinies.
  
 <a id="StartingConflict"></a>
  
-### Start of a conflict
- 
-`StartingConflict` · Dutch: *Ontstaan van een conflict*
+### StartingConflict
+
+· Dutch: *Ontstaan van een conflict*
  
 A conflict or dispute begins.
  
@@ -668,9 +668,9 @@ A conflict or dispute begins.
  
 <a id="EndingConflict"></a>
  
-### End of a conflict
- 
-`EndingConflict` · Dutch: *Einde van een conflict*
+### EndingConflict
+
+· Dutch: *Einde van een conflict*
  
 A conflict or dispute comes to an end.
  
@@ -680,9 +680,9 @@ A conflict or dispute comes to an end.
  
 <a id="StartingAWar"></a>
  
-### Start of a war
- 
-`StartingAWar` · Dutch: *Uitbreken van een oorlog*
+### StartingAWar
+
+· Dutch: *Uitbreken van een oorlog*
  
 An armed conflict begins between rulers, polities, the Company or other parties.
  
@@ -692,9 +692,9 @@ An armed conflict begins between rulers, polities, the Company or other parties.
  
 <a id="ViolentContest"></a>
  
-### Violent confrontation 
- 
-`ViolentContest` · Dutch: *Gewelddadige confrontatie*
+### ViolentContest
+
+· Dutch: *Gewelddadige confrontatie*
  
 Violence is used. 
  
@@ -704,9 +704,9 @@ Violence is used.
  
 <a id="Attacking"></a>
  
-### Attack
- 
-`Attacking` · Dutch: *Aanval*
+### Attacking
+
+· Dutch: *Aanval*
  
 Someone or something is attacked with the intention to cause harm.
  
@@ -716,9 +716,9 @@ Someone or something is attacked with the intention to cause harm.
  
 <a id="Besieging"></a>
  
-### Siege
- 
-`Besieging` · Dutch: *Belegering*
+### Besieging
+
+· Dutch: *Belegering*
  
 A place is surrounded and cut off by enemy forces to make it surrender.
  
@@ -730,7 +730,7 @@ A place is surrounded and cut off by enemy forces to make it surrender.
  
 ### Invasion
  
-`Invasion` · Dutch: *Inval*
+· Dutch: *Inval*
  
 Armed forces enter an area uninvited.
  
@@ -742,7 +742,7 @@ Armed forces enter an area uninvited.
  
 ### Killing
  
-`Killing` · Dutch: *Doden*
+· Dutch: *Doden*
  
 Someone kills a person or animal.
  
@@ -754,7 +754,7 @@ Someone kills a person or animal.
  
 ### Uprising
  
-`Uprising` · Dutch: *Opstand*
+· Dutch: *Opstand*
  
 People rise up against an authority.
  
@@ -766,7 +766,7 @@ People rise up against an authority.
  
 ### Mutiny
  
-`Mutiny` · Dutch: *Muiterij*
+· Dutch: *Muiterij*
  
 A group rises up against its superiors, especially on a ship or in an army.
  
@@ -776,9 +776,9 @@ A group rises up against its superiors, especially on a ship or in an army.
  
 <a id="BeingInConflict"></a>
  
-### Conflict
- 
-`BeingInConflict` · Dutch: *Conflict*
+### BeingInConflict
+
+· Dutch: *Conflict*
  
 Two people or groups are in conflict with each other.
  
@@ -790,7 +790,7 @@ Two people or groups are in conflict with each other.
  
 ### Unrest
  
-`Unrest` · Dutch: *Onrust*
+· Dutch: *Onrust*
  
 Public order is disturbed or authority is resisted.
  
@@ -808,9 +808,9 @@ Illness, injury, recovery and death of people or animals. Damage, destruction, s
  
 <a id="Damaging"></a>
  
-### Damage
- 
-`Damaging` · Dutch: *Beschadiging*
+### Damaging
+
+· Dutch: *Beschadiging*
  
 Something gets damaged.
  
@@ -820,9 +820,9 @@ Something gets damaged.
  
 <a id="Repairing"></a>
  
-### Repair
+### Repairing
  
-`Repairing` · Dutch: *Reparatie*
+· Dutch: *Reparatie*
  
 Something is repaired so that it works or can be used again.
  
@@ -832,9 +832,9 @@ Something is repaired so that it works or can be used again.
  
 <a id="Destroying"></a>
  
-### Destruction
- 
-`Destroying` · Dutch: *Vernieling*
+### Destroying
+
+· Dutch: *Vernieling*
  
 Something gets destroyed, for example by fire or demolition.
  
@@ -846,7 +846,7 @@ Something gets destroyed, for example by fire or demolition.
  
 ### Sinking
  
-`Sinking` · Dutch: *Zinken*
+· Dutch: *Zinken*
  
 A ship sinks.
  
@@ -856,9 +856,9 @@ A ship sinks.
  
 <a id="InternalChange"></a>
  
-### Change of condition
- 
-`InternalChange` · Dutch: *Verandering van toestand*
+### InternalChange
+
+· Dutch: *Verandering van toestand*
  
 The condition or nature of someone or something changes.
  
@@ -868,9 +868,9 @@ The condition or nature of someone or something changes.
  
 <a id="ScalarChange"></a>
  
-### Gradual change
- 
-`ScalarChange` · Dutch: *Geleidelijke verandering*
+### ScalarChange
+
+· Dutch: *Geleidelijke verandering*
  
 Something becomes more or less of something, for example better or worse.
  
@@ -880,9 +880,9 @@ Something becomes more or less of something, for example better or worse.
  
 <a id="QuantityChange"></a>
  
-### Change in quantity or price
- 
-`QuantityChange` · Dutch: *Verandering in hoeveelheid of prijs*
+### QuantityChange
+
+· Dutch: *Verandering in hoeveelheid of prijs*
  
 An amount, price or value changes.
  
@@ -892,9 +892,9 @@ An amount, price or value changes.
  
 <a id="Increasing"></a>
  
-### Increase
+### Increasing
  
-`Increasing` · Dutch: *Toename*
+· Dutch: *Toename*
  
 An amount, price or value goes up.
  
@@ -904,9 +904,9 @@ An amount, price or value goes up.
  
 <a id="Decreasing"></a>
  
-### Decrease
+### Decreasing
  
-`Decreasing` · Dutch: *Afname*
+· Dutch: *Afname*
  
 An amount, price or value goes down.
  
@@ -916,9 +916,9 @@ An amount, price or value goes down.
  
 <a id="FallingIll"></a>
  
-### Falling ill or injured
- 
-`FallingIll` · Dutch: *Ziek of gewond raken*
+### FallingIll
+
+· Dutch: *Ziek of gewond raken*
  
 A person or animal falls ill or gets injured.
  
@@ -928,9 +928,9 @@ A person or animal falls ill or gets injured.
  
 <a id="Healing"></a>
  
-### Recovery
- 
-`Healing` · Dutch: *Genezing*
+### Healing
+
+· Dutch: *Genezing*
  
 A person or animal recovers from illness or injury.
  
@@ -942,7 +942,7 @@ A person or animal recovers from illness or injury.
  
 ### Dying
  
-`Dying` · Dutch: *Overlijden*
+· Dutch: *Overlijden*
  
 A person or animal dies.
  
@@ -952,9 +952,9 @@ A person or animal dies.
  
 <a id="BeingDamaged"></a>
  
-### Damaged state
- 
-`BeingDamaged` · Dutch: *Beschadigde staat*
+### BeingDamaged
+
+· Dutch: *Beschadigde staat*
  
 Something is damaged.
  
@@ -964,9 +964,9 @@ Something is damaged.
  
 <a id="BeingDestroyed"></a>
  
-### Destroyed state
- 
-`BeingDestroyed` · Dutch: *Vernielde staat*
+### BeingDestroyed
+
+· Dutch: *Vernielde staat*
  
 Something is destroyed.
  
@@ -976,9 +976,9 @@ Something is destroyed.
  
 <a id="HavingAMedicalCondition"></a>
  
-### Illness or injury
- 
-`HavingAMedicalCondition` · Dutch: *Ziekte of letsel*
+### HavingAMedicalCondition
+
+· Dutch: *Ziekte of letsel*
  
 A person or animal suffers from an illness, injury or disability.
  
@@ -988,9 +988,9 @@ A person or animal suffers from an illness, injury or disability.
  
 <a id="HavingInternalState+"></a>
  
-### Improved condition
- 
-`HavingInternalState+` · Dutch: *Verbeterde toestand*
+### HavingInternalState+
+
+· Dutch: *Verbeterde toestand*
  
 Someone or something is in a better condition than before.
  
@@ -1000,9 +1000,9 @@ Someone or something is in a better condition than before.
  
 <a id="HavingInternalState-"></a>
  
-### Deteriorated condition
- 
-`HavingInternalState-` · Dutch: *Verslechterde toestand*
+### HavingInternalState-
+
+· Dutch: *Verslechterde toestand*
  
 Someone or something is in a worse condition than before.
  
@@ -1012,9 +1012,9 @@ Someone or something is in a worse condition than before.
  
 <a id="BeingDead"></a>
  
-### Being dead
- 
-`BeingDead` · Dutch: *Overleden zijn*
+### BeingDead
+
+· Dutch: *Overleden zijn*
  
 A person or animal is dead.
  
