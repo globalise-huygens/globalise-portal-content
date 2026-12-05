@@ -56,7 +56,7 @@ But even though the records echo the perspectives of a governor and planter, it 
 
 The missive seems to suggest that Maria had done so not via her owner, but by directly approaching the governor or his clerks. The summary of the governor thus [notes](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1205_0749) that ‘we have made known \[to the burgher Joseph Jacobs\] *the request of a certain Lamey or Golden Lion Island woman*, called Maria Cabbecabbe Poespas, and also have made known Your Honourable directions.’ It is unclear whether she had written a request or visited a servant of the governor in person. But it is clear that this request of Maria – unfortunately lost in the fog of colonial history – stood at the beginning of the investigation, the reporting and the ruling of the governor through which we learn parts of her life story today.
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/echoes-genocidal-erasure-1205_0749.jpeg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/echoes-genocidal-erasure-1205_0749-web.jpeg)
 
 ## **Afterlives of a genocide**
 
@@ -110,7 +110,7 @@ Was this the context to which she herself referred, eighteen years later, when s
 
 After all, the six years of service had long passed. So even according to the Company’s own rulings, Maria should have been free for twelve years. That this had not happened is actually not that strange for two reasons. Firstly, the ‘humane façade’ dressed up by the Council of the Indies after its genocide, namely the policy of ‘civilizing’ and in time ‘freeing’ the conquered Lamey, was likely never intended to be enforced as a practice. Secondly, in the context of commodified (or ‘colonial’) slavery – in which enslaved individuals like Maria could be sold and resold – the background and conditions of enslavement of individuals, including the possibilities to be freed, were easily erased. The case of Maria actually demonstrates [how different regimes of enslavement fed into each other](https://doi.org/10.1017/S0010417521000153). It was Maria herself who, with her request for freedom, challenged a *status quo* that would have otherwise perpetuated her enslavement.
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/echoes-genocidal-erasure-theevisite_brandes-2048x1392.jpeg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/echoes-genocidal-erasure-theevisite_brandes-2048x1392-web.jpeg)
 
 *From the sketchbook of Jan Brandes, dl. 2 (1808), p. 23.* Collection of Rijksmuseum, [NG-1985-7-2-15](https://id.rijksmuseum.nl/200242630). Public domain.
 

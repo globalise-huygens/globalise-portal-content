@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized-web.jpg"
   alt: "Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)."
   caption: "Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)."
   credit: ""
@@ -87,7 +87,7 @@ This bottom-up approach resulted in almost 500 annotations of features that we t
 
 The next step entails interpreting these visuals, organising and standardising their tags, and assigning them specific definitions. For instance, the tag ‘flag’ might indicate a VOC outpost (see image below). This approach aims to condense our tagset, which should, in turn, enhance the consistency of these annotations. By integrating visual details from more early modern maps into this refined dataset, we aim to compile enough verified data to either train or refine a computer vision model that can consistently identify these features across the entire map corpus.
 
-![Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924).](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized.png)
+![Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924).](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-recogito.resized-web.jpg)
 
 *Example annotations in Recogito on land map ‘Kaart van het Eiland Ceylon, een klein gedeelte van de Kust van Malabar, Madure en Cormandel’ (4.VEL, 924)*
 

@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-image.png"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-image-web.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -36,13 +36,13 @@ related: ["archive"]
 
 How can social solidarity thrive in highly mobile, culturally diverse, yet ethnically segregated societies? Port cities, shaped by the constant flux of people due to trade and maritime activity, have long grappled with this challenge. Batavia, the Asian headquarters of the *Vereenigde Oostindische Compagnie* (VOC), is a good example of this social tension. Andries Beeckman’s famous painting *The Castle of Batavia* (c. 1662) portrays a vibrant, multicultural port city where Europeans, Chinese, Indians, and Indonesians engage in lively trade and seemingly coexist harmoniously.
 
-![Andries Beeckman, Het Kasteel Batavia (c. 1662), Rijksmuseum Amsterdam.](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-9328b7714ad3e7e6375d9ef9965d7820.jpg)
+![Andries Beeckman, Het Kasteel Batavia (c. 1662), Rijksmuseum Amsterdam.](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-9328b7714ad3e7e6375d9ef9965d7820-web.jpg)
 
 *Andries Beeckman, Batavia Castle (c. 1662), [Rijksmuseum Amsterdam](https://id.rijksmuseum.nl/200108197), license CCO.*
 
 However, this façade of peaceful cosmopolitanism starkly contrasted with the deep ethnic divisions and rigid social hierarchies. As J.J. Bollee reveals in his plan of Batavia (1667), the VOC meticulously designed the city from scratch to enforce and maintain ethnic boundaries. Each community was assigned its neighbourhood, strictly separated from others by walls and canals (see the map below). This juxtaposition of cosmopolitanism and segregation was not unique to Batavia but was a defining characteristic of many port cities across early modern Asia.
 
-![Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam (image available on Het Geheugen).](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-image.png)
+![Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam (image available on Het Geheugen).](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-image-web.jpg)
 
 *Map of the castle and city of Batavia in the year 1667, Wereldmuseum Amsterdam.\
 (Image available on [Het Geheugen](https://resolver.kb.nl/resolve?urn=urn:gvn:KIT01:153129).)*
@@ -51,7 +51,7 @@ However, this façade of peaceful cosmopolitanism starkly contrasted with the de
 
 In my master’s thesis for the M.A. Global History programme in Berlin, I explored the paradoxical dynamics of port towns in greater depth.[^1] My research was guided by the question of what factors promoted divisions within these societies and, conversely, what fostered solidarity and intimacy between different communities. To explore this, I analysed the interplay between integration and segregation of migrant communities in the port cities of Kochi[^2], Melaka[^3] and Nagasaki[^4]. The three places are comparable not only in terms of their importance in maritime trade and their ethnically diverse, albeit relatively harmonious population but also because they were home to some of Asia’s earliest and longest-standing European communities. Moreover, since all three cities simultaneously underwent changes of rule accompanied by profound social and structural changes, they are particularly well-suited to examining the impact of urban governance on the segregation process. In a similar manner, the Portuguese and Dutch colonial administrations and the Tokugawa shogunate assigned each subject a specific category and associated rights and duties, erected spatial barriers to separate the different communities, and strictly regulated their mutual interactions. For example, colonial and Japanese officials were particularly eager to restrict sexual relations between Christians and non-Christians. A driving force behind such measures was the need of the rather vulnerable authorities to impose a controllable order on the complex social fabric and to foster a loyal population shielded from the harmful influences of the potentially seditious “others.”
 
-![A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), NL-HaNA, 4.VEL_0907, license CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-nl-hana_4.vel_907-groot.jpg)
+![A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), NL-HaNA, 4.VEL_0907, license CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/port-town-paradox-nl-hana_4.vel_907-groot-web.jpg)
 
 *A.A. Buijskes, Map of Cochim (Kochi) (c. 1790), [NL-HaNA, 4.VEL_0907](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL/invnr/907/file/NL-HaNA_4.VEL_907?eadID=4.VEL&unitID=907&query=), license CC0.*
 

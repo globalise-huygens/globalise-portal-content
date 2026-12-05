@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9840-min-2048x1536.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9840-min-2048x1536-web.jpg"
   alt: "Picture of the project presentation during the GLOBALISE kick-off event, May 2022."
   caption: ""
   credit: ""
@@ -36,7 +36,7 @@ related: ["archive"]
 
 On 11 May 2022, the International Institute of Social History hosted the GLOBALISE kickoff for those associated with the project as board and steering committee members and interested researchers and developers working on similar topics. An international group of more than sixty scholars, developers and heritage specialists attended, both on location and online.
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9840-min-2048x1536.jpg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9840-min-2048x1536-web.jpg)
 
 *Getting started!*
 
@@ -76,7 +76,7 @@ To circumvent perpetuating biases originating from the source material, particip
 
 We acknowledge the importance of recognising and challenging existing biases and are committed to reporting our methodology in data curation with transparency. Currently, we are curating datasets on ships, places and polities, because this data was most easily available to develop our pilot with. We will share these datasets as open access files as soon as the project pilot is finalised, which is soon!
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9853-min-2048x1536.jpg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/kickoff-meeting-img_9853-min-2048x1536-web.jpg)
 
 *Session chairs presenting the main takeaways from their thematic tables*
 

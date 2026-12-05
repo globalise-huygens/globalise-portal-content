@@ -107,7 +107,9 @@ scripts/
 ├── import_guides.py         (imports research guides from Google Docs and Drive)
 ├── guides.example.yml       (example list of guides to import)
 ├── media_sync.py            (uploads images and videos to the object store)
-└── render_bibliography.py   (renders the bibliography page from references.bib)
+├── render_bibliography.py   (renders the bibliography page from references.bib)
+├── resize_images.py         (makes images web-sized before they are uploaded)
+└── resize_published_images.py (makes published images web-sized, under new names)
 
 assets/
 ├── images/
