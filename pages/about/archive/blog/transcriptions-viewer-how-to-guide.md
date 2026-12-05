@@ -70,11 +70,11 @@ Because of this, it is not enough to view only the first few pages of search res
 
 On any page, click on the three lines on the sidebar to the left to display metadata for each scan. This shows the year and location from where the document was sent. In the example below, the inventory number **[1616](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1616_0387)** is dated 1700 and comes from Ceylon (present-day Sri Lanka). The permalink leads back to the Nationaal Archief website, where the high-resolution image is available for download.
 
-![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the sidebar, to show metadata of the scan. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-1_metadata-2048x1095.jpg)
+![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the sidebar, to show metadata of the scan. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-1_metadata-2048x1095-web.jpg)
 
 Click on the third icon to browse through all scans in the same inventory number in order.
 
-![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the full list of scans within the same volume. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-2_listvol-2048x1099.jpg)
+![A page from the archives of the Dutch East India Company, describing Sinhalese Grammar, inventory number 1616. The centre of the page shows an image of the record. On the left, an arrow points to the icon needed to display the full list of scans within the same volume. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-2_listvol-2048x1099-web.jpg)
 
 ### Using the image viewer
 
@@ -84,11 +84,11 @@ Instead, click on **\< previous page** or **next page \>** (2) on the navigation
 
 In fact, this disconnect can be useful to browse and locate specific pages in the same volume. First, load the contents page of an inventory number, in this case [**2559**](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2559_0009). Make sure the corresponding transcription is displayed on the right. Next, click the sidebar (3) to display the list of scans in the same inventory number.
 
-![A page from the archives of the Dutch East India Company, the contents page of inventory number 2259. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-11_listscans_1-2048x1135.jpg)
+![A page from the archives of the Dutch East India Company, the contents page of inventory number 2259. The centre of the page shows an image of the record. On the left, the sidebar shows metadata of the scan. On the right, a transcription of the text is shown.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-11_listscans_1-2048x1135-web.jpg)
 
 In this example, we are looking for a list of gifts on folio **1310**. We can click down the list of scans to find the required page. This action does not automatically load corresponding transcriptions on the right. This is a fast way to navigate the volume, while still having the contents page open on the right. In this case, folio **1310** turns out to be scan number **[591](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_2559_0591)**.
 
-![A page from the archives of the Dutch East India Company, inventory number 1130. The folio being displayed is numbered 1130, corresponding to scan number 591 in the URL bar.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-12_listdoc-2048x1133.jpg)
+![A page from the archives of the Dutch East India Company, inventory number 1130. The folio being displayed is numbered 1130, corresponding to scan number 591 in the URL bar.](https://id.globalise.nl/hdl:20.500.14722/static/media/transcriptions-viewer-12_listdoc-2048x1133-web.jpg)
 
 ### **Moving between inventory numbers in search results**
 

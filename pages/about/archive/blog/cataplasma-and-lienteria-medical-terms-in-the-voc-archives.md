@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-2.jpeg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-2-web.jpeg"
   alt: "Jan Brandes, Surgeon’s cabin on the VOC ship Stavenisse, 1785-86. Rijksmuseum, https://id.rijksmuseum.nl/200211281. Public domain."
   caption: "Jan Brandes, Surgeon’s cabin on the VOC ship Stavenisse, 1785-86. Rijksmuseum, https://id.rijksmuseum.nl/200211281. Public domain."
   credit: "Rijksmuseum"
@@ -59,7 +59,7 @@ On the 2<sup>nd</sup> of January 1738, surgeon Hendrick Leuseveld was consulted 
 
 The surgeon diagnosed this patient with *Lienteria* (a medical term that is no longer used, meaning ‘a form of diarrhoea where food is excreted without being digested’) and treated him with several medicinal substances, including rhubarb and cinnamon. He also prescribed ‘a good diet, with as many refreshments as possible’. Although the standard fare for sailors and soldiers aboard a VOC ship was of poor quality, the surgeon would have been able to provide some extras for his patients. However, in this case nothing worked. Leuseveld tried several more things until the end of April, when he ‘heard testimonies from the people that \[the patient\] secretly ate bacon and drank strong liquor’, and decided to no longer treat this man. When the ship arrived at the Cape on the 29<sup>th</sup> of May, the patient was taken to the hospital there. Since the Cape was the midway point on most journeys and ships would anchor here for a few weeks, sick people were admitted to the hospital. Some would come back on board for the next part of the journey, but this patient did not return to the *Karsenhof*.
 
-![Robert Sayer (Publisher), The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-Afrika, 1754 Rijksmuseum Amsterdam, public domain.](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image.jpeg)
+![Robert Sayer (Publisher), The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-Afrika, 1754 Rijksmuseum Amsterdam, public domain.](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-web.jpeg)
 
 *Robert Sayer (Publisher), *The Cape of Good Hope/Gezicht op Kaap de Goede Hoop te Zuid-*Afrika, 1754\
 [Rijksmuseum Amsterdam](https://id.rijksmuseum.nl/200447728), public domain.*
@@ -72,7 +72,7 @@ In the morning I reported to the Captain that there were 36 sick people. And tha
 
 The *Karsenhof* arrived at St. Jago (Santiago in Cape Verde) on the 20<sup>th</sup> of February and stayed there until the 3<sup>rd</sup> of March. The ‘hot fevers’, often accompanied by severe headaches and vomiting, continued until early May. The ship reached the Cape on the 29<sup>th</sup> of May, where 15 sick people were taken to the hospital. In total, 25 people had died during the journey from Texel to the Cape, all except one (the soldier found hidden between decks) from ‘hot fevers’. This means that the mortality rate on this voyage was 8,7%, which is just above the average for the decade 1730-1740.[^1] There were only a few people with scurvy, which is unusual for a ship that left the Netherlands in winter, but this is likely the result of the call at St. Jago, where fresh fruit and vegetables would have been obtained.
 
-![Surgical objects recovered from the wreck of the VOC ship Rooswijk Maritiem muZEEum Zeeland, photograph by the author](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-1.jpeg)
+![Surgical objects recovered from the wreck of the VOC ship Rooswijk Maritiem muZEEum Zeeland, photograph by the author](https://id.globalise.nl/hdl:20.500.14722/static/media/cataplasma-lienteria-image-1-web.jpeg)
 
 *Surgical objects recovered from the wreck of the VOC ship *Rooswijk*\
 Maritiem muZEEum Zeeland, photograph by the author.*

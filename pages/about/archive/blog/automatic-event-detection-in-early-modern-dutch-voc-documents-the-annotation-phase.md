@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/event-detection-annotation-img_20220704_164642541-1-scaled.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/event-detection-annotation-img_20220704_164642541-1-scaled-web.jpg"
   alt: "Images of notes taken on flipover during first GLOBALISE event annotation pilot."
   caption: ""
   credit: ""
@@ -68,7 +68,7 @@ In our event annotation pilot, we annotated 18 scans of reports from the VOC arc
 
 *Scan 1737 of inventory number 9018: one of the scans we annotated. Source: [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/9018/file/NL-HaNA_1.04.02_9018_1737), CC0.*
 
-![Images of notes taken on flipover during first GLOBALISE event annotation pilot.](https://id.globalise.nl/hdl:20.500.14722/static/media/event-detection-annotation-img_20220704_164642541-1-scaled.jpg)
+![Images of notes taken on flipover during first GLOBALISE event annotation pilot.](https://id.globalise.nl/hdl:20.500.14722/static/media/event-detection-annotation-img_20220704_164642541-1-scaled-web.jpg)
 
 *Notes of frames and frame elements we detected during the pilot in some of the scans, including scan 1737 shown to the left.*
 
