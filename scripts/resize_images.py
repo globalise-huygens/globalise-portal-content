@@ -74,15 +74,21 @@ def smallest_version(image, path, keep_png):
     return data, path if same_format else path.with_suffix(suffix)
 
 
-def resize(path, max_side, keep_png, dry_run):
-    """Scale down and re-save one image; returns its new path when it got another extension."""
+def resize(path, max_side, keep_png, dry_run, min_saving=0):
+    """Scale down and re-save one image; returns its path after saving, or None if it was left alone.
+
+    With min_saving (bytes), an image is only re-saved when that makes it at least this much smaller.
+    """
     image = open_image(path)
     old_size, old_bytes = image.size, path.stat().st_size
     scale = max_side / max(image.size)
     if scale < 1:
         image = image.resize((round(image.width * scale), round(image.height * scale)), Image.LANCZOS)
     data, target = smallest_version(image, path, keep_png)
-    if scale >= 1 and len(data) > old_bytes * (1 - MIN_SAVING):
+    saving = old_bytes - len(data)
+    if min_saving and saving < min_saving:
+        return None
+    if scale >= 1 and saving < old_bytes * MIN_SAVING:
         if old_bytes > TARGET_BYTES:
             hint = 'it has transparency, so it stays PNG' if has_transparency(image) else 'consider cropping it'
             print(f'LARGE    {name(path)} ({kb(old_bytes)}): {hint}')
@@ -95,7 +101,7 @@ def resize(path, max_side, keep_png, dry_run):
     if not dry_run:
         target.write_bytes(data)
         if target != path: path.unlink()
-    return target if target != path else None
+    return target
 
 
 def update_paths(renames, dry_run):
@@ -127,6 +133,6 @@ if __name__ == '__main__':
     if any(not p.is_relative_to(ASSETS / 'images') for p in paths):
         sys.exit('Give images under assets/images/')
     files = [p for p in (paths or media_files()) if p.suffix.lower() in IMAGE_EXT]
-    renames = [(p, new) for p in files if (new := resize(p, max_side, keep_png, dry_run))]
+    renames = [(p, new) for p in files if (new := resize(p, max_side, keep_png, dry_run)) and new != p]
     if renames: update_paths(renames, dry_run)
     print(f'{len(files)} images checked' + (' (dry run)' if dry_run else ''))

@@ -235,7 +235,7 @@ python3 scripts/media_sync.py rewrite
 
 This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. Then remove the local copies (`git rm`): media files are not kept in this repository. See the script for details.
 
-These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. Browsers also keep a copy of each image for up to a year, so visitors who have seen the page would not get an overwritten image anyway. To replace a published image, for example one that is too large: download it into the page's folder under `/assets/images/` with a new name, resize it, upload it and point the page at the new URL.
+These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. Browsers also keep a copy of each image for up to a year, so visitors who have seen the page would not get an overwritten image anyway. To replace a published image, for example one that is too large: download it into the page's folder under `/assets/images/` with a new name, resize it, upload it and point the page at the new URL. `scripts/resize_published_images.py` does this for all published images at once, for those where it saves at least 100 KB; see the script for how to run it.
 
 ## 9. External links
 
