@@ -28,7 +28,7 @@ Learn & get started
     ├── Related projects & databases
     └── Videos
 
-About GLOBALISE
+About Globalise
 ├── What is Globalise?
 ├── Ambitions
 ├── Position
@@ -86,9 +86,9 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
     * [Related projects & databases](pages/learn-get-started/resources/related-projects.md) (RES-03)
     * [Videos](pages/learn-get-started/resources/videos.md) (RES-04)
 
-### About GLOBALISE
+### About Globalise
 
-* [About GLOBALISE](pages/about/index.md) (ABOUT-01)
+* [About Globalise](pages/about/index.md) (ABOUT-01)
   * [What is Globalise?](pages/about/what-is-globalise.md) (ABOUT-02)
   * [Ambitions](pages/about/ambitions.md) (ABOUT-03)
   * [Position](pages/about/position.md) (ABOUT-08)
