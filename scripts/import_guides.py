@@ -12,7 +12,9 @@ For each guide it
   3. replaces each image marker in the text, e.g. [INSERT FIG. 1 : fort-frederik-hendrik], by the image
      and its caption, with the alt text, caption and provenance taken from the image table in the Doc
      (or from an image metadata sheet in the image folder, for Docs that do not use the template);
-  4. converts the images to JPEG (max. 1600 px), names them <slug>-<name>.jpg, uploads new and changed
+  4. makes the images web-sized by the rules of resize_images.py (max. 1600 px, JPEG at quality 80, or
+     PNG where that is smaller or the guide's keep_png asks for it; files over 400 KB are reported),
+     names them <slug>-<name>.jpg (or .png), uploads new and changed
      images to the object store (settings in .env, as for media_sync.py) and links them in the page by
      their public URL; a changed image replaces the previous version under the same URL;
   5. writes the provenance of each image from the metadata sheet to assets/images/image-metadata.yml
@@ -412,8 +414,11 @@ def output_name(slug, source_name):
     return stem
 
 
-def convert_image(src, dest_stem, max_size, report):
-    """Return (bytes, extension) of the image as it should be stored in the repository."""
+def convert_image(src, dest_stem, max_size, report, keep_png=False):
+    """Return (bytes, extension) of the image as it should be stored, web-sized by the rules of
+    resize_images.py: JPEG at its quality, or PNG where that is smaller, for transparency, or (keep_png)
+    for a screenshot whose small text would get blurry edges as JPEG."""
+    import resize_images as rs
     ext = src.suffix.lower()
     if ext in AS_IS: return src.read_bytes(), ext
     if ext not in RASTER:
@@ -422,13 +427,13 @@ def convert_image(src, dest_stem, max_size, report):
         if im.format == 'JPEG': im.draft('RGB', (max_size, max_size))
         im = ImageOps.exif_transpose(im)
         im.thumbnail((max_size, max_size), Image.LANCZOS)
-        has_alpha = im.mode in ('RGBA', 'LA') or (im.mode == 'P' and 'transparency' in im.info)
-        if has_alpha and im.convert('RGBA').getextrema()[3][0] < 255:
-            buf = io.BytesIO(); im.save(buf, 'PNG', optimize=True)
-            report.warn(f'{src.name}: has transparency, kept as PNG')
-            return buf.getvalue(), '.png'
-        buf = io.BytesIO(); im.convert('RGB').save(buf, 'JPEG', quality=85, optimize=True, progressive=True)
-        return buf.getvalue(), '.jpg'
+        data, path = rs.smallest_version(im, src, keep_png)
+    ext = '.jpg' if path.suffix.lower() in rs.JPEG_EXT else '.png'
+    if ext == '.png' and rs.has_transparency(im): report.warn(f'{src.name}: has transparency, kept as PNG')
+    if len(data) > rs.TARGET_BYTES:
+        report.warn(f'{src.name}: {len(data) // 1024} KB after resizing (aim for under {rs.TARGET_BYTES // 1024} KB): '
+                    f'crop it, or lower the size with --max-size')
+    return data, ext
 
 
 def read_sheet(drive_files, guide, report):
@@ -457,6 +462,9 @@ def resolve(name, images):
     for p in images:
         if p.name.lower() == low: return p
     hits = [p for p in images if p.stem.lower() == low or p.stem.lower() == Path(low).stem]
+    if hits: return hits[0] if len(hits) == 1 else None
+    # A marker that gives only the start of the filename: [image 1] for "Image 1 - Amock.jpg"
+    hits = [p for p in images if re.match(re.escape(low) + r'(?![a-z0-9])', p.stem.lower())]
     return hits[0] if len(hits) == 1 else None
 
 
@@ -476,10 +484,12 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
     by_name = {p.name.lower(): p for p in images}
     used, outputs = {}, {}   # Drive path -> output filename; output filename -> bytes
     captions = {}            # Drive path -> caption used on the page
+    keep = guide.get('keep_png') or []   # true, or the filenames of screenshots to keep as PNG
+    keep_png = lambda src: keep is True or any(resolve(str(k), [src]) for k in (keep if isinstance(keep, list) else []))
 
     def add(src, stem):
         if src in used: return used[src]
-        data, ext = convert_image(src, stem, max_size, report)
+        data, ext = convert_image(src, stem, max_size, report, keep_png(src))
         if data is None: return None
         used[src] = stem + ext; outputs[stem + ext] = data
         return used[src]

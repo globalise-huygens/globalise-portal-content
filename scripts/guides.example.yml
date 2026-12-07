@@ -11,6 +11,8 @@
 #                   is wrong, e.g. {MS984_131_HI.jpg: 3} (optional)
 #   metadata_sheet  for Docs without the template's image table: name of the metadata sheet (optional)
 #   marker          own pattern for image markers: a regular expression with a group (?P<file>...) (optional)
+#   keep_png        screenshots to keep as PNG (small text gets blurry edges as JPEG): a list of
+#                   filenames, or true for all images; only for PNG originals (optional)
 #   frozen          true once the guide is final and edited in the repository: the import skips it
 
 - slug: example-guide

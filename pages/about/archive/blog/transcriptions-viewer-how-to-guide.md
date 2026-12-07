@@ -52,7 +52,7 @@ These transcriptions have not been individually and manually verified. A search 
 
 Use historical terms and be aware of variant spellings. For example, searching for ‘nootmuskaat’ will not return a single search result, because ‘nootmuskaat’ is a modern Dutch word. Instead, use historical terms such as ‘noten’, ‘muskaat’, or ‘folie’.
 
-Helpful references to have on hand include the [historical dictionary of old Dutch](https://gtb.ivdnt.org/search/) and the [VOC glossarium](https://resources.huygens.knaw.nl/vocglossarium/inleiding). Relevant historical terms may also be found in our [datasets](https://dataverse.nl/dataverse/globalise) and [thesaurus of commodities](https://thesaurus.globalise.huygens.knaw.nl/commodities/en/).
+Helpful references to have on hand include the [historical dictionary of old Dutch](https://gtb.ivdnt.org/search/) and the [VOC glossarium](https://resources.huygens.knaw.nl/vocglossarium/inleiding). Relevant historical terms may also be found in our [datasets](https://dataverse.nl/dataverse/globalise) and [thesaurus of commodities](https://doi.org/10.34894/55LFNA).
 
 ### **Interpreting search results**
 
@@ -274,7 +274,7 @@ To start, click the **play icon**, one at a time, from the top of the page. Each
 
 GLOBALISE guest researcher **Ann Heylen** writes about exploratory searches using the Word2Vec tool, and how this led her down the trail of an unexpected story: [Incognito Royalty on the Princes Roijael](/pages/about/archive/blog/incognito-royalty-on-the-princes-roijael.md).
 
-For more inspiration, browse our [thesaurus of commodities](https://thesaurus.globalise.huygens.knaw.nl/en/) to explore various objects found in the VOC archives. For textiles, the [Dutch Textile Trade Project](https://dutchtextiletrade.org/textiles/) as well as the [Textile Databases](https://warwick.ac.uk/fac/arts/history/ghcc/eac/databases/textiles/) provide useful terminology for search queries in the Transcriptions Viewer.
+For more inspiration, browse our [thesaurus of commodities](https://doi.org/10.34894/55LFNA) to explore various objects found in the VOC archives. For textiles, the [Dutch Textile Trade Project](https://dutchtextiletrade.org/textiles/) as well as the [Textile Databases](https://warwick.ac.uk/fac/arts/history/ghcc/eac/databases/textiles/) provide useful terminology for search queries in the Transcriptions Viewer.
 
 The [Book-Keeper General of Batavia database](https://resources.huygens.knaw.nl/boekhoudergeneraalbatavia/index_html_en) covers 18th-century movement of VOC ships and their cargoes, which can be used to trace the volume of goods and materials transported across different routes.
 
@@ -314,7 +314,7 @@ Loderus, Adries. [Maleische Woord-boek Sameling](https://books.google.nl/books?i
 
 The inventory and description of [1.04.02](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02) is on the Nationaal Archief Den Haag website, including an [introduction in English by F. S. Gaastra](https://www.nationaalarchief.nl/sites/default/files/afbeeldingen/toegangen/NL-HaNA_1.04.02_introduction-VOC.pdf). An [overview](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/overzicht-van-voc-archieven-1594-1814) of archives about the Dutch East India Company is also available.
 
-The [thesaurus of commodities](https://thesaurus.globalise.huygens.knaw.nl/en/), [VOC Glossarium](https://resources.huygens.knaw.nl/vocglossarium/inleiding), and the [historical dictionary](https://ivdnt.org/woordenboeken/historische-woordenboeken/) are useful references for historical terms.
+The [thesaurus of commodities](https://doi.org/10.34894/55LFNA), [VOC Glossarium](https://resources.huygens.knaw.nl/vocglossarium/inleiding), and the [historical dictionary](https://ivdnt.org/woordenboeken/historische-woordenboeken/) are useful references for historical terms.
 
 Datasets are freely accessible and downloadable from the [GLOBALISE collection on Dataverse](https://dataverse.nl/dataverse/globalise).
 
