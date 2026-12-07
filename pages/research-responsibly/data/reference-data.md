@@ -6,9 +6,9 @@ type: "page"
 slug: "reference-data"
 status: "draft"
 
-authors: []
+authors: ["Manjusha Kuruppath", "Kay Pepping", "Brecht Nijman", "Lodewijk Petram"]
 datePublished: ""
-dateUpdated: "2026-10-30"
+dateUpdated: "2026-12-07"
 
 featured: false
 
@@ -29,11 +29,11 @@ related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontolog
 
 <!-- TODO: this page depends on the final datasets (dependency "Final datasets" in CONTENT.md). -->
 
-The VOC archives mention thousands of people, places, states and rulers, and ships, as well as goods, units of measure, occupations and groups of people. A keyword search can find a name, but it cannot tell you who someone was, where a place lay, or that *Bantam*, *Banten* and *Bantamm* are the same place. The Globalise project therefore compiled **reference data**: structured, curated information about the entities and concepts that appear in the archive. **Entity linking** connects the entities and concepts recognised in the text to this reference data.
+The VOC archives mention thousands of people, places, states and rulers, and ships, as well as goods, units of measure, occupations and groups of people. A keyword search can find a name, but it cannot tell you who someone was, where a place lay, or that *Bantam*, *Banten* and *Bantamm* are the same place. The Globalise project therefore compiled **reference data**: structured, curated information about the entities and concepts that appear in the archive. **Entity linking** connects the entities and concepts recognised in the text in the archive to this reference data.
 
 ## What reference data is
 
-Reference data was compiled by historians in the project from source publications, secondary literature and the archive itself, and from existing datasets created by others. It is of two kinds: records about **entities**, and definitions of **concepts**.
+Reference data created by the project is information that supports research in the archive. This was compiled by historians on the project from source publications, secondary literature, the VOC archive, and from existing datasets created by other historians. The project reference data is of two kinds: records about **entities**, and definitions of **concepts**.
 
 ### Entities and concepts
 
@@ -57,168 +57,173 @@ Globalise has reference data on the following types of entities:
 
 The two kinds work together. Entity records use concepts to describe entities: a place has a place type, a person can be described by an occupation, rank or status, a ship by its ship type, and a document by its document type. In the text, the named entity recognition model marks both kinds of words: names of persons, places and ships, which are linked to entity records, and words for commodities, professions, ship types, organisation types or ethnic and religious groups, which are linked to concepts in the thesaurus (see [How the data was produced](/pages/research-responsibly/data/production.md#4-recognising-entities)).
 
-Reference data is curated, but it is not neutral. It reflects the sources it was built from and the choices of the people who made it. Because much of it depends on colonial sources, it tends to record colonial names, categories and perspectives more fully than local ones. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#reference-data) and [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#place-names).
+Reference data is curated, but it is not neutral. It reflects the sources it was built from and the choices and expertise of the people who made it. For example, the language competencies of the researchers have meant that English and Dutch language sources have been extensively used as compared to other language material. Because much of the data has been drawn from the colonial archives, and histories written based on the colonial archives, it tends to record colonial names, categories and perspectives more fully than local ones. The researchers devised ways to address these biases about which more can be read here: [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#reference-data) and [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#place-names).
 
 ### The Globalise thesaurus
 
-The Globalise thesaurus is a set of controlled vocabularies, each covering one domain, compiled by historians in the Globalise project. Each concept has a preferred label in Dutch, often also in English and other languages, and alternative labels for spelling variants and synonyms. Most concepts have a definition with a reference to its source, and concepts are arranged in hierarchies of broader and narrower terms: *pepper* falls under *spices* and, several levels up, under *food and live animals*.
+The Globalise thesaurus is a set of controlled vocabularies, each covering one domain, compiled by historians on the project. The concepts in this thesaurus principally help users comprehend the contents of the VOC archives. Each concept has a preferred label in Dutch, often also in English and other languages, and alternative labels for spelling variants and synonyms. Most concepts have a definition with a reference to its source, and concepts are arranged in hierarchies of broader and narrower terms: *pepper* falls under *spices* and, several levels up, under *food and live animals*. **As numerous concepts in the thesaurus have also been sourced from secondary literature relating more broadly to early modern Asia and southern Africa, not all concepts in the thesaurus appear in the archive.**
 
-In October 2026 the thesaurus contained about 8,700 concepts in the following vocabularies. A concept can belong to more than one vocabulary: more than 100 occupations, for example, also appear in the South Asia glossary.
+The thesaurus contains 9,339 concepts in the following vocabularies. A concept can belong to more than one vocabulary: more than 150 occupations, for example, also appear in the South Asia glossary. Similarly, many castes are also occupations.
 
 | Vocabulary | Concepts | What it contains |
 | --- | --- | --- |
-| Commodities | 3,901 | Goods traded by the VOC, arranged in the categories of the Standard International Trade Classification (SITC), such as food and live animals, crude materials, and manufactured goods. 1,651 concepts are not yet classified. A separate category covers people who appear on VOC lists of goods. |
-| Occupations | 2,278 | Occupations grouped by field of activity (such as administration and government, law, maritime and military occupations), occupations with a VOC-specific meaning, and 965 ranks and titles |
-| Ethnic, religious and caste categories | 577 | Ethnicities, demonyms (names for the inhabitants of a place), castes, religious groups and social strata |
-| Person-related concepts | 546 | Forms of address, legal and social statuses (such as *enslaved* or *banneling*, exile), family and other relationships, and kinds of names (such as a ruler's regnal name) |
-| Units of measure | 427 | Units of weight, volume, length and area, and currencies |
-| Place types | 351 | Kinds of places in the built environment (buildings, settlements, trading posts, plantations), in the natural landscape (bodies of water, landforms), political and administrative divisions, and regions |
-| Organisation-related concepts | 269 | Types of organisations by field (government, commerce, military and others), and relationships between organisations, such as *suborganisation of* or *successor to* |
-| Ship types | 135 | European and Asian kinds of watercraft |
-| Globalise document types | 115 | Types of documents by function (such as letters, reports, orders and daily journals), form, production and provenance, and types of documents from other traditions (such as a *fatwa* or a *cartaz*, a Portuguese shipping licence) |
-| TANAP document classification | 149 | The categories that the TANAP project used to describe documents (in Dutch) |
-| Calendrical systems | 70 | Islamic, Javanese Islamic, Malayalam, Sinhala and Tamil calendars and their months |
-| Financial and monetary terms | 19 | Terms for payments such as wages, interest and tolls |
-| South Asia glossary and Japan glossary | 278 and 237 | Terms from these regions across domains: forms of address, ranks, commodities, coins, measures, documents and others |
-| Necessary Reunions places | 251 | Place types used in the Necessary Reunions gazetteer for Kerala |
-| Not classified | 2,171 | Terms collected from glossaries and other sources that are being placed in a domain vocabulary; all but about 300 already appear in one |
-| Miscellaneous | 73 | Technical terms used in the data, such as the categories of the named entity recognition model, the types of text regions on a page, the two versions of the transcription, the classes of entities, and identifier types |
+| Commodities | 4,100 | Goods primarily traded by the VOC, arranged in the categories of the Standard International Trade Classification (SITC), such as food and live animals, crude materials, and manufactured goods. 1,633 concepts are not yet classified. The vocabulary also includes commodities listed and defined in scholarly historical literature on early modern Asia and southern Africa. A separate category covers people who appear on VOC lists of goods. |
+| Occupations | 2,402 | Occupations grouped by field of activity (such as administration and government, law, maritime and military occupations), occupations with a VOC-specific meaning, and 986 ranks and titles. Arranged into categories primarily drawn from the Getty Art and Architecture thesaurus. |
+| Ethnic, Religious and Caste categories | 599 | Ethnicities, demonyms (names for the inhabitants of a place), castes, religious groups and social strata |
+| Person-related concepts | 564 | Forms of address, legal and social statuses (such as *enslaved* or *banneling*, exile), family and other relationships, and kinds of names (such as a ruler's regnal name) |
+| Units of measure | 631 | Units of weight, volume, length and area, and currencies |
+| Place types | 384 | Kinds of places in the built environment (buildings, settlements, trading posts, plantations), in the natural landscape (bodies of water, landforms), political and administrative divisions, and regions |
+| Concepts related to organisations | 280 | Types of organisations by field (government, commerce, military and others), and relationships between organisations, such as *suborganisation of* or *successor to.* Arranged into categories primarily drawn from the Getty Art and Architecture thesaurus. |
+| Ship types | 143 | European and Asian kinds of watercraft |
+| Globalise document types | 132 | Types of documents by function (such as letters, reports, orders and daily journals), form, production and provenance, and types of documents from other traditions (such as a *fatwa* or a *cartaz*, a Portuguese shipping licence) |
+| TANAP document classification | 149 | The categories that the TANAP (Towards a New Age of Partnership) project used to describe documents (in Dutch) |
+| Calendrical systems | 77 | Islamic, Javanese Islamic, Malayalam, Sinhala and Tamil calendars, their months and some other concepts related to calendrical systems. |
+| South Asia glossary and Japan glossary | 279 and 237 | Terms from these regions across domains: forms of address, ranks, commodities, coins, measures, documents and others |
+| Not otherwise classified in this thesaurus | 484 | Terms collected from glossaries and other sources that do not fit or have not been allocated to the other vocabularies |
+| Miscellaneous | 86 | Technical terms used in the data, such as the categories of the named entity recognition model, the types of text regions on a page, the two versions of the transcription, the classes of entities, and identifier types |
+| Polity related concepts | 4 | Concepts used to create the GLOBALISE polities dataset: rulership, dynasty, elected monarchy and office |
+| Necessary Reunions Places | 250 | Place types used to create a gazetteer of places in Kerala (India) in the Necessary Reunions Project |
 
-* **Languages.** Labels are given in more than 90 languages. Nearly 2,900 concepts have a label in a language other than Dutch or English, most often Japanese, Chinese, Indonesian, Vietnamese, Malay, Persian, Javanese, Korean, Arabic and Sinhala. Definitions are mostly in English and Dutch; where the project translated a definition, this is marked.
+#### Languages
+
+Labels are given in more than 90 languages. Nearly 3,300 concepts have a label in a language other than Dutch or English, most often Japanese, Persian, Chinese, Arabic, Indonesian, Malay, Vietnamese, Javanese, Portuguese and Turkish.
+
+#### Definitions
+
+Definitions are mostly in English and Dutch and are drawn from dictionaries like the Woordenboek der Nederlandsche Taal, and glossaries related to the VOC and/or early modern Asia and southern Africa and external thesauri like the *Getty Art and Architecture Thesaurus*. Where the project has created or translated a definition, this is marked.
+
 * **Sources.** Most definitions cite their source, with a reference to the project's Zotero library.
 * **Links to other vocabularies.** Many concepts are linked to matching concepts in the Getty *Art & Architecture Thesaurus*, the *Cultuurhistorische Thesaurus* of the Rijksdienst voor het Cultureel Erfgoed, Wikidata and, for commodities, the SITC.
-* **Offensive and contested terms.** Terms are recorded as they appear in the sources, including terms that are now offensive. Labels of 79 concepts are marked *[PROBLEMATIC TERM]*. Gendered concepts, such as titles and statuses specific to women, are grouped in collections so that they can be found together. See [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#colonial-terminology-and-categories).
+* **Offensive and contested terms.** Terms are recorded as they appear in the sources, including terms that are now offensive. Labels of 78 concepts are marked *[PROBLEMATIC TERM]*. For an extended discussion on the theme, see [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#colonial-terminology-and-categories).
 
-The thesaurus can be browsed in the [Globalise thesaurus browser](https://thesaurus.globalise.huygens.knaw.nl/). Versions of some vocabularies have been published as datasets: commodities, ethnic, religious and caste categories, and document types (see below). See also [Data model & ontologies](/pages/research-responsibly/data/data-model.md#thesauri-and-vocabularies).
+The thesaurus also groups types of concepts, from the vocabularies above, to form three collections:
 
-<!-- TODO: update the figures for the final version of the thesaurus, and add where the complete thesaurus can be downloaded (version, date, licence). The thesaurus browser showed an error page on 2026-10-01; see the TODO on the data model page. -->
+| Collection | Concepts | What it contains |
+| --- | --- | --- |
+| Gendered concepts (female) | 38 | Concepts from the thesaurus that imply that they apply to people of the female gender |
+| Gendered concepts (other) | 7 | Concepts which reference people whose genders go beyond, or do not fit into categorisations that are exclusively male or female |
+| Commodities with ritual uses | 11 | Commodities that for some communities have uses related to faith and belief. This collection is incomplete and is chiefly intended as an example of alternative classifications possible with our thesaurus, that work beyond the Company’s paradigms and worldviews. |
+
+You can [browse the thesaurus on the Globalise website](https://globalise.nl/thesaurus) and [download it from DataverseNL](https://doi.org/10.34894/55LFNA). Versions of some vocabularies have been published as datasets: commodities, ethnic, religious and caste categories, and document types (see below). See also [Data model & ontologies](/pages/research-responsibly/data/data-model.md#thesauri-and-vocabularies).
 
 ### Which name is shown: preferred labels
 
-Every entity and concept has one **preferred label** per language, the name under which it is shown, and any number of **alternative labels**: other names, spellings and translations. The archive, the scholarly literature and present-day usage often name the same thing differently, so choosing the preferred label is an editorial decision. The Globalise project made it differently for places and for concepts. Alternative labels are kept in both cases, so a search for a name that is not the preferred label still finds the entity or concept.
+Every entity and concept has one **preferred label** per language, the name under which it is shown, and any number of **alternative labels**: other names, spellings and translations. The archive, the scholarly literature and present-day usage often name the same thing differently, so choosing the preferred label is an editorial decision. Alternative labels are recorded where possible so a search for a name that is not the preferred label still finds the entity or concept. This is important because entities in the VOC archives can be referenced by numerous labels that vary in spelling and name.
 
-**Places: the modern name.** The preferred label of a place is the name by which it is known today, so that users can find it on present-day maps and in current literature. *Batavia* is therefore listed as *Jakarta*, *Ceylon* as *Sri Lanka*, *Formosa* as *Taiwan* and *Bantam* as *Banten*. The names the VOC used, and other historical and local names, are alternative labels. Following the project's ethics policy, the preferred label was chosen for findability, clarity and ethical considerations.
+**Places: the modern name.** The preferred label of a place is usually the name by which it is known today, so that users can find it on present-day maps and in current literature. *Batavia* is therefore listed as *Jakarta*, *Ceylon* as *Sri Lanka*, *Formosa* as *Taiwan* and *Bantam* as *Banten*. The names the VOC used, and other historical and local names, are alternative labels. Following the project's ethics policy, the preferred label was chosen for findability, clarity and ethical considerations.
 
-* **Sources.** Most preferred labels (about two thirds) were taken from GeoNames, a widely used online gazetteer. Others come from Wikidata, the Getty *Thesaurus of Geographic Names*, the World Historical Gazetteer or the scholarly literature.
+* **Sources.** Most preferred labels were taken from GeoNames, a widely used online gazetteer. Others come from Wikidata, the Getty *Thesaurus of Geographic Names*, the World Historical Gazetteer or scholarly literature on early modern Asia and southern Africa.
 * **No modern name.** For places that no longer exist, or for which no modern name was found, the preferred label is taken from historical sources, such as the VOC archive or eighteenth-century Dutch maps. A remark in the dataset says so.
 * **Places with the same name.** A short addition distinguishes them, such as a country, a type of place, or the years in which a fort existed: *Madura (Indonesia)*, as distinct from Madurai in India.
-* **Limitations.** GeoNames is edited by its users, and it is not always clear where its information comes from or how far it reflects a Western view. To include other perspectives, researchers from India, Indonesia and Taiwan reviewed and added to the places data.
+* **Limitations.** GeoNames is edited by its users, and it is not always clear where its information comes from or how far it reflects a Western view. To include other perspectives, researchers from India, Indonesia and Taiwan reviewed and added to the dataset on [places](#places).
 
-**Concepts: the term in the sources.** Every concept in the thesaurus has a preferred label in Dutch. This is usually the term as the VOC sources use it, in one standardised spelling: *fluit* (a type of ship), *vrijman* (a freed person, or an Asian Christian citizen), *opperkoopman*. The spellings found in the sources are alternative labels (*fluijtschip*, *fluitschip*).
+**Polities**: name used in scholarly literature. Most preferred labels are the accepted names among historians for the polity in question. The preferred label is usually the name and spelling used by most recent historiography to refer to the polity. For creators of the dataset, this meant using the label used by the source that we employed to fill in the dataset.
 
-* **English.** About 40% of the concepts also have an English preferred label. This is either a translation (*huurling*, *mercenary*) or the form usual in English-language scholarship (*fluit*, *fluyt*).
-* **Terms from other languages.** Where a term comes from another language, such as Japanese, Tamil, Sinhala, Malay or Persian, it also has a preferred label in that language, in Latin script (*tsūshin*, *Valankai*), often with the original script as an alternative label. The Dutch and English labels are then usually the same term.
+**All other datasets** have used similar guidelines where the choice of preferred label has been source led, based on the first encountered name for the entity (in the archive, existing datasets or other sources), or the label by which the entity is best known in the present day. For more detailed information about how preferred and alternative labels were chosen, please consult the documentation of the respective datasets. Links to the datasets are in the table of [final reference datasets](#the-final-reference-datasets).
+
+**Concepts: the term in the sources.** Every concept in the thesaurus has a preferred label in Dutch. This is usually the term as the VOC sources use it, in one standardised spelling: *fluit* (a type of ship), *vrijman* (a freed person, or an Asian Christian citizen), *opperkoopman*. At times, these labels are from the glossaries in the scholarly literature that were consulted. The other spellings or names for the same concept found in the sources are alternative labels (*fluijtschip*, *fluitschip*).
+
+* **English.** About 73.5% of the concepts also have an English preferred label. This is either a translation (*huurling*, *mercenary*) or the form usual in English-language scholarship (*fluit*, *fluyt*).
+* **Terms from other languages.** Where a term comes from another language, such as Japanese, Tamil, Sinhala, Malay or Persian, it also has a preferred label in that language, in Latin script (*tsūshin*, *Valankai*), occasionally with the original script as an alternative label. The Dutch and English labels are then usually the same term.
 * **Terms with more than one meaning.** An addition in brackets distinguishes them. Square brackets give the domain (*mendelika [status]* and *mendelika [beroepen]*, occupations), round brackets the place or context to which a unit or office belongs (*fanam (Sacaram)*, *fiscal (Formosa)*).
 * **Offensive terms.** The preferred label keeps the term from the sources, marked *[PROBLEMATIC TERM]* where it is offensive (see above).
 
-<!-- Sources for this section: places, Labels Detail sheet of "GLOBALISE - Places in the Dutch East India Company Archives (1602-1799)" v3.0 (label_type, label_source and label_remarks of the 2,372 PREF labels; 1,601 from GeoNames); Globalise Ethics Policy v2.0, ethics report on the Places Dataset; concepts, thesaurus export of October 2026 (concepts.trig): one prefLabel per language for every concept, Dutch for all, English for 3,449 of about 8,700; 65 concepts record the source of their preferred label in a scope note. -->
-
-<!-- TODO: add how preferred labels were chosen for polities and rulers, persons, ships and organisations. State which language's label the portal shows (e.g. English where available, otherwise Dutch). The ethics policy refers to a "workflow for standard name selection (see 3.C)", which is not part of the policy text; add or link it if it is available. -->
-
 ## The final reference datasets
 
-<!-- TODO: add a description of the final reference datasets as used on the portal: per type of reference data, what a record contains, the number of records, the version and date, how the dataset was compiled from the datasets listed below, and where it can be downloaded. -->
+| Reference data | Kind | Final dataset | Number of records | Version and date | Download |
+| --- | --- | --- | --- | --- | --- |
+| Places | Entities | GLOBALISE - Places in the Dutch East India Company Archives (1602-1799) | 7,207 places | Version 4, December 2026 | [DataverseNL](https://doi.org/10.34894/UFFFNO) |
+| Polities and rulers | Entities | GLOBALISE - Early Modern Polities in the Dutch East India Company Archives (1600-1815) | 277 polities and 3,121 rulers | Version 3, December 2026 | [DataverseNL](https://doi.org/10.34894/SIAUPO) |
+| Persons | Entities | GLOBALISE - Person Reconstructions Dataset | 729,246 unique reconstructed persons. | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/IVLA0S) |
+| Ships | Entities | GLOBALISE – Ships and Shipping in the Dutch East India Company Records | 24,525 (partially) reconstructed ships | Version 1, December 2026 | [DataverseNL](https://doi.org/10.34894/QYC3WM) |
+| Organisations | Entities | GLOBALISE - Organisations in the Dutch East India Company Archive | 270 organisational units | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/2VNEUG) |
+| Ethnicities, religious groups and castes | Concepts | *To be added* | 599 concepts | *To be added* | *To be added* |
+| Commodities | Concepts | *To be added* | 4,100 concepts | *To be added* | *To be added* |
+| Weights, measures and currencies | Concepts | GLOBALISE - Weights, Measures and Currencies in the 17th and 18th-century Indian Ocean World | 2,069 unit conversions, 444 currency observations | Version 3, December 2026 | [DataverseNL](https://doi.org/10.34894/GDEPNF) |
+| Thesaurus (all vocabularies) | Concepts | *To be added* | 9,339 concepts | Version 1, December 2026 | [DataverseNL](https://doi.org/10.34894/55LFNA) |
 
-| Reference data                           | Kind     | Final dataset                                                     | Number of records                     | Version and date         | Download                                       |
-| ---------------------------------------- | -------- | ----------------------------------------------------------------- | ------------------------------------- | ------------------------ | ---------------------------------------------- |
-| Places                                   | Entities | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Polities and rulers                      | Entities | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Persons                                  | Entities | GLOBALISE - Person Reconstructions Dataset                        | 729,246 unique reconstructed persons. | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/IVLA0S) |
-| Ships                                    | Entities | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Organisations                            | Entities | GLOBALISE - Organisations in the Dutch East India Company Archive | 270 organisational units              | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/2VNEUG) |
-| Ethnicities, religious groups and castes | Concepts | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Commodities                              | Concepts | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Weights, measures and currencies         | Concepts | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-| Thesaurus (all vocabularies)             | Concepts | *To be added*                                                     | *To be added*                         | *To be added*            | *To be added*                                  |
-
-<!-- TODO: fill in this table and the "Final reference data" notes in the sections below. The datasets are converted into RDF knowledge graphs and JSON-LD with the reference-data-pipeline (https://github.com/globalise-huygens/reference-data-pipeline), which has pipelines for places, persons, organisations, polities, ships, measurements and the thesaurus. Remove the "To be added" placeholders before publication. -->
+<!-- TODO: fill in the remaining "To be added" cells in this table, and remove the placeholders before publication. The datasets are converted into RDF knowledge graphs and JSON-LD with the reference-data-pipeline (https://github.com/globalise-huygens/reference-data-pipeline), which has pipelines for places, persons, organisations, polities, ships, measurements and the thesaurus. -->
 
 ## The datasets they are based on
 
-The final reference data is built from datasets that the Globalise project and its collaborators published while the project was under way. Each of these is available on [DataverseNL](https://dataverse.nl/dataverse/globalise) with detailed documentation: a description of the sources and methods, and a *data envelope* that sets out the dataset's scope, known biases and sensitive content. This page summarises what each type of reference data is based on and what you can expect from it. For details, consult the documentation of the individual datasets.
-
-<!-- Source for this section: descriptions, data envelopes and documentation of the datasets on DataverseNL, downloaded 2026-10-01. -->
-
-<!-- TODO: confirm that every dataset listed below feeds into the final reference data. -->
+The final reference data is built from datasets that the Globalise project and its collaborators published while the project was under way. Each of these is available on [DataverseNL](https://dataverse.nl/dataverse/globalise) with detailed documentation: a description of the sources and methods, and a *data envelope* that sets out the dataset's scope, known biases and sensitive content. For details, consult the documentation of the individual datasets that can be accessed following the links to the datasets in the table above.
 
 ### What all reference datasets have in common
 
 The documentation of the datasets points to a number of limitations that apply to almost all of them:
 
-* **They reflect the VOC's view.** Most of the information comes from the VOC archives, from published selections of those archives such as the *Generale Missiven*, and from other sources concerned with the VOC. People, places and groups therefore appear mainly as far as they mattered to the company, and descriptions (of place types, occupations, ethnic or religious groups) often reflect how company personnel saw them, not how people saw themselves.
+* **They reflect the VOC's view.** Most of the information comes from the VOC archives, from published selections of those archives such as the *Generale Missiven*, and from other sources concerned with the VOC. People, places and groups therefore appear mainly as far as they mattered to the Company, and descriptions (of place types, occupations, ethnic or religious groups) often reflect how Company personnel saw them, not how people saw themselves.
 * **They are not complete.** None of the datasets lists all people, places, polities or commodities mentioned in the archive, let alone all those that existed in the regions where the VOC was active.
 * **They rely on European-language sources.** Almost all sources used are in Dutch or English, and the creators preferred sources that were easily accessible.
+* **Their definitions are not all-encompassing.** Where concepts have definitions, they are derived from the contexts of the source material they featured in. Concepts therefore can be understood in more varied and expansive ways than their definitions propose.
 * **They contain sensitive and offensive content.** Names, place names and categories can be contested, and some labels and descriptions taken from the sources are offensive.
 
 ### Entities
 
 #### Places
 
-<!-- TODO: add a description of the final places reference data, the number of records, and how it was compiled from the datasets listed below. -->
+The dataset features places that have a high likelihood of being mentioned in the VOC archives. It gives the names by which places were and are known, the place coordinates, and type (such as a town, fort, river or island), taken from the place types in the thesaurus. The dataset features over 7000 unique places with around 14,800 spellings and variants.
 
-Place records give the names by which a place was and is known, its coordinates, and its type (such as a town, fort, river or island), taken from the place types in the thesaurus.
+**Based on:** the place names in the indexes of the published *Generale Missiven*, supplemented with information from the VOC archives, the online gazetteers GeoNames and the Atlas of Mutual Heritage, the multi-volume *Grote Atlas van de Verenigde Oost-Indische Compagnie*, other datasets such as the Exploring Slave Trade in Asia database and the Necessary Reunions gazetteer, early modern maps, secondary literature and place information generated from the project’s other datasets.
 
-**Based on:** the place names in the indexes of the published *Generale Missiven*, supplemented with information from the VOC archives, the online gazetteers GeoNames and the Atlas of Mutual Heritage, other datasets (such as the Exploring Slave Trade in Asia database), early modern maps and secondary literature. For Kerala, a gazetteer created in the Necessary Reunions project adds information from fifteen VOC maps.
+**What to expect:** Over 85% of the places in the dataset are in Asia, but the dataset also features places in Africa, Europe, Oceania and South America. Places that had little contact with the Company, or were of little interest to it, are likely to be missing. Place types often reflect a place's function for the VOC: a *residentie*, for instance, is a place where the Company had a trading office. 6,488 places in the dataset carry place type information. Some coordinates were filled in semi-automatically and have not all been checked by hand. Additionally, the coordinates present in sources like the Grote Atlas were converted to adhere to the present day conventions of recording coordinates.
 
-**What to expect:** mainly places in Asia and Africa where the VOC was active, and a few in Europe, the Americas and Oceania. Places that had little contact with the company, or were of little interest to it, are likely to be missing. Place types often reflect a place's function for the VOC: a *residentie*, for instance, is a place where the company had a trading office. Some coordinates were filled in semi-automatically and have not all been checked by hand.
-
-* GLOBALISE – Places in the Dutch East India Company Archives (1602-1799). <https://doi.org/10.34894/UFFFNO>
-* GLOBALISE Geographical Indices of the RGP General Missives. <https://doi.org/10.34894/PAHO7Q>
-* Necessary Reunions: Gazetteer of Place Names in Kerala (India) from Dutch Maps and Textual Archives of the Seventeenth and Eighteenth Centuries. <https://doi.org/10.34894/FN1DBL>
+* GLOBALISE – Places in the Dutch East India Company Archives (1602-1799). <https://doi.org/10.34894/UFFFNO> (the final version of the dataset)
+* GLOBALISE Geographical Indices of the RGP General Missives. <https://doi.org/10.34894/PAHO7Q> (converts the indices of the General Missives into structured form which formed the basis of the creation of the Globalise Places Dataset)
+* Necessary Reunions: Gazetteer of Place Names in Kerala (India) from Dutch Maps and Textual Archives of the Seventeenth and Eighteenth Centuries. <https://doi.org/10.34894/FN1DBL> (a source dataset for the Globalise places dataset)
 
 #### Polities and rulers
 
-<!-- TODO: add a description of the final polities and rulers reference data, the number of records, and how it was compiled from the datasets listed below. -->
+The dataset records information about states and other political entities that chiefly existed between 1600 and 1815, with data about their rulerships and rulers, and the dates and locations associated with them. Polities in this dataset range from the well known ones like the Qing, Ottoman and Mughal empires to a profusion of lesser known polities from the Indonesian archipelago. This dataset will help to highlight and even redress the conspicuous gaps that exist in our historical awareness of the political landscape, principally of early modern Asia.
 
-Polity records describe states and other political entities that existed between 1600 and 1815, with their rulerships and rulers, and the dates and locations associated with them.
+The dataset carries information about 277 polities (of which 259 are Asian, 10 European, 7 European companies and 1 African), 429 rulerships, and 3,121 rulers. Additionally, maritime Asia is better represented in the dataset as compared to mainland Asia, partly reflecting the VOC’s interaction with Asia in the period, and partly because of the nature of sources used to create the dataset.
 
-**Based on:** existing datasets and secondary literature, not on original research. The principal basis is Hans Hägerdal's *Kerajaan2 Indonesia*, a set of genealogies of more than 200 former princely states in present-day Indonesia, which he compiled from archival research and literature since the 1990s.
+**Based on:** existing datasets and secondary literature, not on original research. The principal basis is Hans Hägerdal's *Kerajaan2 Indonesia*, a set of genealogies of more than 200 former princely states in present-day Indonesia, which Hägerdal compiled from archival research and literature since the 1990s.
 
-**What to expect:** some polities are well documented, but for most of them even the specialist literature gives no complete list of rulers or precise dates. The dates when polities, rulerships and rulers began and ended can be uncertain or contested, and are often given as ranges. The genealogies in Kerajaan2 Indonesia are simplified and not always complete.
+**What to expect:** some polities are well documented, but for most of them even the specialist literature gives no complete list of rulers or precise dates. The dates when polities, rulerships and rulers began and ended can be uncertain or contested, and are often given as ranges. As can be expected, users can harvest significantly more information about early modern polities in the region than the dataset presently contains.
 
-* GLOBALISE – Early Modern Polities in the Dutch East India Company Archives (1600-1815). <https://doi.org/10.34894/SIAUPO>
-* Kerajaan2 Indonesia (Hans Hägerdal). <https://doi.org/10.34894/CBO80N>
-
-<!-- TODO: check whether coverage of polities differs strongly by region (e.g. because Kerajaan2 Indonesia is the principal basis), and if so, say so here. -->
+* GLOBALISE – Early Modern Polities in the Dutch East India Company Archives (1600-1815). <https://doi.org/10.34894/SIAUPO> (the final version of the dataset)
+* Kerajaan2 Indonesia (Hans Hägerdal). <https://doi.org/10.34894/CBO80N> (the principal source for the GLOBALISE polities dataset).
 
 #### Persons
 
-<!-- TODO: add a description of the final persons reference data, the number of records, and how it was compiled from the datasets listed below. -->
-
 The project aimed to describe the people who appear in the archive of the Dutch East India Company (VOC), so that researchers can identify them, link them to other datasets and place them in context. Where relevant, the data also includes people who were not Company employees but lived under its control or dealt with it, such as rulers, enslaved people, free burghers, ship captains and traders. In practice, it is built from a number of separate sources, each of which covers a specific group of people:
 
-| Dataset                                                                                                   | Who is included                                                                                                                    | Main limitations                                                                                                                                                               |
-| --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [VOC Opvarenden (Enriched Workforce)](https://doi.org/10.5281/zenodo.10599527)                            | Company employees on muster records, 1633–1794, including soldiers and sailors                                                     | Only people who were employed by the Company; records lack names or dates in some cases; some observations lack a source link                                                  |
-| [Namebooks of the Dutch East India Company (1730-1794)](https://doi.org/10.34894/MD59SC)                  | Higher-ranking VOC employees, from six printed lists of personnel (1730, 1738, 1751, 1760, 1779, 1794)                             | Only higher ranks, so no soldiers, sailors or other lower-ranking staff, who were more often non-European; only men; no employees in Batavia; the printed lists contain errors |
-| [Non-Western people described in the General Missive footnotes](https://doi.org/10.34894/CGQ4J1)          | Non-European individuals described in the editorial footnotes of the published *Generale Missiven*                                 | Mainly rulers and officeholders; depends on the editors' choices of whom to annotate                                                                                           |
-| [Japanese Individuals relevant to the Dutch East India Company Archives](https://doi.org/10.34894/PPUJZB) | Japanese people of the Tokugawa period, from interpreters at Deshima to shoguns                                                    | Biographies are fragmentary                                                                                                                                                    |
-| [Overview of People in the TEPC Inventories (1673-1844)](https://doi.org/10.34894/K5BYMN)                 | Deceased people, their partners and the people they enslaved, in estate inventories of the Orphan Chamber at the Cape of Good Hope | Enslaved people are often grouped together and unnamed; other people in the inventories are not included; some volumes are missing                                             |
-| [Ministers in Ambon, Ternate & Banda, 1605-1791](https://doi.org/10.34894/TKHSH2)                         | Ministers (*predikanten*) employed by the VOC in the Moluccas, from biographies in a published source edition                      | Structured with the help of an AI tool, then checked by hand                                                                                                                   |
-| [VOC Census Records of Cochin (1700-1775)](https://doi.org/10.34894/O12KME)                               | Heads of household in ten census years                                                                                             | Only heads of household; a selection of the census records                                                                                                                     |
-| [VOC Census Records of Banda (1683-1742)](https://doi.org/10.34894/NQILHT)                                | People in four census years                                                                                                        | A selection of the census records; transcription errors may remain                                                                                                             |
-| [Early Modern Polities (1600–1815)](https://doi.org/10.34894/SIAUPO)                                      | Rulers of Asian, African and European polities in the VOC archives                                                                 | Rulers only; regnal and posthumous names are not always marked as such                                                                                                         |
-| [European Trading Company Personnel](https://doi.org/10.34894/RRFRDB)                                     | Individuals added from literature and primary sources to fill gaps                                                                 |                                                                                                                                                                                |
-| [Mozambique Slave Traders (1750–1897)](https://doi.org/10.34894/P1RERM)                                   | People active in the slave trade at the Mozambique ports                                                                           | Based on one compiled list (Capela), partially covers the 19th century                                                                                                         |
-| [Vrijburgers Kaap de Goede Hoop 1716](https://doi.org/10.34894/KGV6MB)                                    | Civil and military VOC servants and their spouses at the Cape                                                                      | One year; spouse relations and deaths are interpretations                                                                                                                      |
-| [Monsoon Traders](https://doi.org/10.34894/SAENX2)                                                        | Captains and owners of non-European ships calling at Makassar                                                                      | Only captains and owners; selection of years.                                                                                                                                  |
+| Dataset | Who is included | Main limitations |
+| --- | --- | --- |
+| [VOC Opvarenden (Enriched Workforce)](https://doi.org/10.5281/zenodo.10599527) | Company employees on muster records, 1633–1794, including soldiers and sailors | Only people who were employed by the Company; records lack names or dates in some cases; some observations lack a source link |
+| [Namebooks of the Dutch East India Company (1730-1794)](https://doi.org/10.34894/MD59SC) | Higher-ranking VOC employees, from six printed lists of personnel (1730, 1738, 1751, 1760, 1779, 1794) | Only higher ranks, so no soldiers, sailors or other lower-ranking staff, who were more often non-European; only men; no employees in Batavia; the printed lists contain errors |
+| [Non-Western people described in the General Missive footnotes](https://doi.org/10.34894/CGQ4J1) | Non-European individuals described in the editorial footnotes of the published *Generale Missiven* | Mainly rulers and officeholders; depends on the editors' choices of whom to annotate |
+| [Japanese Individuals relevant to the Dutch East India Company Archives](https://doi.org/10.34894/PPUJZB) | Japanese people of the Tokugawa period, from interpreters at Deshima to shoguns | Biographies are fragmentary |
+| [Overview of People in the TEPC Inventories (1673-1844)](https://doi.org/10.34894/K5BYMN) | Deceased people, their partners and the people they enslaved, in estate inventories of the Orphan Chamber at the Cape of Good Hope | Enslaved people are often grouped together and unnamed; other people in the inventories are not included; some volumes are missing |
+| [Ministers in Ambon, Ternate & Banda, 1605-1791](https://doi.org/10.34894/TKHSH2) | Ministers (*predikanten*) employed by the VOC in the Moluccas, from biographies in a published source edition | Structured with the help of an AI tool, then checked by hand |
+| [VOC Census Records of Cochin (1700-1775)](https://doi.org/10.34894/O12KME) | Heads of household in ten census years | Only heads of household; a selection of the census records |
+| [VOC Census Records of Banda (1683-1742)](https://doi.org/10.34894/NQILHT) | People in four census years | A selection of the census records; transcription errors may remain |
+| [Early Modern Polities (1600–1815)](https://doi.org/10.34894/SIAUPO) | Rulers of Asian, African and European polities in the VOC archives | Rulers only; regnal and posthumous names are not always marked as such |
+| [European Trading Company Personnel](https://doi.org/10.34894/RRFRDB) | Individuals added from literature and primary sources to fill gaps |  |
+| [Mozambique Slave Traders (1750–1897)](https://doi.org/10.34894/P1RERM) | People active in the slave trade at the Mozambique ports | Based on one compiled list (Capela), partially covers the 19th century |
+| [Vrijburgers Kaap de Goede Hoop 1716](https://doi.org/10.34894/KGV6MB) | Civil and military VOC servants and their spouses at the Cape | One year; spouse relations and deaths are interpretations |
+| [Monsoon Traders](https://doi.org/10.34894/SAENX2) | Captains and owners of non-European ships calling at Makassar | Only captains and owners; selection of years. |
 
 Occupations, ranks, statuses and forms of address of persons are concepts in the thesaurus.
 
-**What to expect:**
-The dataset contains 729,246 reconstructed persons, each represented by a unique URI that stands for the hypothesis that a set of observations refers to the same individual. 98.9% of persons come from a single source; 1.1% combine observations from two or more datasets. The level of detail varies a great deal: some persons have only a name and a date, while others have occupations, statuses, relations, births, deaths and links to external databases. Dates are exact where the source gives them, and otherwise given as earliest and latest possible dates. Links between datasets are hypotheses, so two observations under one URI may be different people, and one person may appear under several URIs. The data is uneven. Some groups, such as higher-ranking VOC officials and employees in the muster rolls, are covered systematically, while others appear only where a specific source happened to record them. In the sources used, enslaved people, women and people of lower status are often absent or recorded without a name.
+**What to expect:** The dataset contains 729,246 reconstructed persons, each represented by a unique URI that stands for the hypothesis that a set of observations refers to the same individual. 98.9% of persons come from a single source; 1.1% combine observations from two or more datasets. The level of detail varies a great deal: some persons have only a name and a date, while others have occupations, statuses, relations, births, deaths and links to external databases. Dates are exact where the source gives them, and otherwise given as earliest and latest possible dates. Links between datasets are hypotheses, so two observations under one URI may be different people, and one person may appear under several URIs. The data is uneven. Some groups, such as higher-ranking VOC officials and employees in the muster rolls, are covered systematically, while others appear only where a specific source happened to record them. In the sources used, enslaved people, women and people of lower status are often absent or recorded without a name.
 
 #### Ships
 
-<!-- TODO: add a description of the final ships reference data, the number of records, and how it was compiled from the datasets listed below. -->
+**Based on:** the shipping dataset is built on a combination of existing datasets on ships and shipping related to the Dutch East India Company.
 
-**Based on:** the Dutch-Asiatic Shipping (DAS) database, which records the voyages of VOC ships (and those of its predecessors) between the Netherlands and Asia from 1595 to 1795: 4,722 outbound and 3,359 homebound voyages. The Globalise project published an enriched version in which individual ships are identified.
+| Dataset | What is included | Main limitations |
+| --- | --- | --- |
+| [Dutch-Asiatic Shipping (DAS) – Enriched Dataset](https://doi.org/10.34894/RJ7UEA) | A dataset of return voyages (voyages between Europe and Asia) of the VOC and its predecessors. Additional information about the ships was extracted from the remarks in the original data. | Only records ships involved in intercontinental voyages. |
+| [Monsoon Traders](https://doi.org/10.34894/SAENX2) | Private shipping calling at Makassar in the eighteenth century. | Ships have only been partially resolved using ship type and the names of shipmasters and owners. |
+| [Bookkeeper General Batavia (BGB)](https://bgb.huygens.knaw.nl/) |  | A strong bias towards shipping that comes through Batavia. Documentation is at the transportation level, ships have only been resolved where they link to DAS. |
+| [Dutch Ships in Asian Waters in the 17th Century](https://doi.org/10.34894/5HGTCD) | Records ‘Dutch’ ships and voyages within the Indian Ocean as well as intercontinental voyages. |  |
+| [General Seamuster Rolls VOC, 1691-1791](http://dutchshipsandsailors.nl/wp-content/uploads/2013/12/Database-Zeemonsterrollen-Schepenlijst-publieke-versie-1.0-Van-Rossum-2014.xlsx) | Records of musterings of VOC ships in Asia in the eighteenth century. | Ships have only been resolved where they link to DAS. |
 
-**What to expect:** ships that sailed between the Netherlands and Asia. Ships that only sailed within Asia are not covered by this source. Uncertain dates and gaps in the original database are inherited. Kinds of ships are concepts in the thesaurus (*Ship types*).
+**What to expect:** The dataset covers 24,525 partially resolved ships, representing 52,782 (sub-)voyages. It additionally covers name variations, limited information on ownership, and information regarding the building and destruction of the ships. The data is not fully resolved, as a result many ships will appear in the data in duplicate. Uncertain dates and gaps in the original databases are inherited. Kinds of ships are concepts in the thesaurus (*Ship types*).
 
-* Dutch-Asiatic Shipping (DAS) – Enriched Dataset. <https://doi.org/10.34894/RJ7UEA>
-
-<!-- TODO: confirm that the DAS dataset is the basis of the ship reference data, and whether ships sailing within Asia are covered by other sources. -->
+The data has a strong bias towards ships of the VOC or ships sailing in their service, whereas the archive contains a much more diverse (though still biased) range of ships, including ships by other European trading companies, ships related to local polities and private ships belonging to merchants residing in the Indian Ocean world. Even within VOC shipping, intercontinental shipping and shipping around Batavia are likely overrepresented in this dataset.
 
 #### Organisations
 
@@ -228,58 +233,53 @@ The project aimed to describe organisations and organisational units that struct
 
 **What to expect:** the dataset contains 270 organisational units. The level of detail varies: some units refer to individual settlements, while others cover broader geographical areas. The dataset includes names and some name variants, classifications, locations, relationships between organisations and references to external databases. Some information, particularly for organisations outside the VOC, is less comprehensive. For more name variants, it is recommended to make use of the connections to the GLOBALISE places dataset, WikiData and the Atlas of Mutual heritage. All these sources contain additional labels and information for the organisations.
 
-* Pepping, Kay; Joseph, Lija; Kuruppath, Manjusha; Nijman, Brecht (2026). *GLOBALISE - Organisations in the Dutch East India Company Archive*. [https://doi.org/10.34894/2VNEUG](https://doi.org/10.34894/2VNEUG)
+* Pepping, Kay; Joseph, Lija; Kuruppath, Manjusha; Nijman, Brecht (2026). *GLOBALISE - Organisations in the Dutch East India Company Archive*. <https://doi.org/10.34894/2VNEUG>
+
 ### Concepts
 
 #### Ethnicities, religious groups and castes
 
-<!-- TODO: add a description of the final ethnicities, religious groups and castes reference data, the number of records, and how it was compiled from the datasets listed below. -->
+These concepts define and contextualise the ethnic, religious and caste categories that appear in the VOC archives. In the thesaurus they form the vocabulary *Ethnic, religious and caste categories* which comprises 599 concepts. Of these, 255 are classified as ethnicities, 122 as castes, and 110 as religious groups. The vocabulary also comprises 137 demonyms (social groups whose names bear relation to places), and 25 concepts related to social strata (indicative of levels in a social hierarchy).
 
-These concepts define and contextualise the ethnic, religious and caste categories that appear in the VOC archives. In the thesaurus they form the vocabulary *Ethnic, religious and caste categories* (577 concepts in October 2026).
+**Based on:** labels from the VOC archives, from other datasets based on these archives from indexes of source publications, and glossaries of secondary works; definitions are mostly drawn from the glossaries of secondary works on the Indian Ocean world in the seventeenth and eighteenth centuries.
 
-**Based on:** labels from the VOC archives, from other datasets based on these archives and from indexes of source publications; definitions mostly from the glossaries of secondary works on the Indian Ocean world in the seventeenth and eighteenth centuries.
-
-**What to expect:** most categories were assigned to people by the VOC, and rarely correspond to how people identified themselves. Many are linked to histories of colonial violence, enslavement and racism, and some are derogatory. The dataset is meant to help users understand these categories in the archive; its creators advise against using it for other purposes. See also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#people-and-groups).
+**What to expect:** most categories were assigned to people by the VOC, and rarely correspond to how people identified themselves. Many are linked to histories of colonial violence, enslavement and racism, and some are derogatory. The dataset is meant to help users understand these categories in the archive; the project advises against using it for other purposes. See also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#people-and-groups).
 
 * GLOBALISE – Ethnicities, Religious Groups and Castes in the Archives of the Dutch East India Company (1602-1799). <https://doi.org/10.34894/RI0KGV>
 
 #### Commodities
 
-<!-- TODO: add a description of the final commodities reference data, the number of records, and how it was compiled from the datasets listed below. -->
+The commodities thesaurus defines goods traded by the VOC, and goods whose information was drawn from scholarly literature relevant to the period. It arranges them in a hierarchy of broader and narrower categories, based on the Standard International Trade Classification (SITC). The thesaurus features 4,100 concepts of which over 50% are classified and defined.
 
-The commodities thesaurus defines goods traded by the VOC and arranges them in a hierarchy of broader and narrower categories, based on the Standard International Trade Classification (SITC).
+**Based on:** physical items in the shipping lists of the Bookkeeper-General in Batavia and the Monsoon Traders database, with definitions from secondary literature and broader categories from existing classifications. In addition, commodities listed in the glossaries of secondary sources relating to the histories of the early modern Indian Ocean World and their definitions also feature in the dataset.
 
-**Based on:** all physical items in the shipping lists of the Bookkeeper-General in Batavia and the Monsoon Traders database, with definitions from secondary literature and broader categories from existing classifications.
-
-**What to expect:** the thesaurus is mainly based on eighteenth-century shipping lists, so goods that were rarely shipped, or mainly traded in the seventeenth century, may be missing. The first published version contained 3,787 concepts, of which 2,294 were not yet classified; in October 2026 the thesaurus contained 3,901, of which 1,651 were not yet classified. Some definitions in the sources use outdated or offensive language; where possible, these were not adopted or were edited. Because the VOC also recorded people on its lists of goods, in some cases with a monetary value, the vocabulary has a separate category for them.
+**What to expect:** the thesaurus is mainly based on the VOC’s eighteenth-century shipping lists, so goods that were rarely shipped, were mainly traded in the seventeenth century, or fell outside the purview of the Dutch East India Company are missing. Some definitions in the sources use outdated or offensive language; where possible, these were not adopted or were edited. Because the VOC also recorded people on its lists of goods, in some cases with a monetary value, the vocabulary has a separate category for them.
 
 * GLOBALISE Thesaurus – Commodities. <https://doi.org/10.34894/5PZPPK>
 
-<!-- TODO: update the number of concepts and unclassified concepts for the final version. -->
-
 #### Weights, measures and currencies
 
-<!-- TODO: add a description of the final weights, measures and currencies reference data, the number of records, and how it was compiled from the datasets listed below. -->
+Weights, measures and currencies are described within the thesaurus as concepts as well as in an accompanying dataset of conversions and occurrences documented by the VOC. This was done in order to better represent the variety and variability of these concepts across space and time. It is recommended to not rely solely on the definitions within the thesaurus for calculating conversions.
 
-These concepts define units of weight, measure and currency used in VOC settlements in Asia, and how they converted into each other. In the thesaurus they form the vocabulary *Units of measure* (427 concepts in October 2026, among them 171 units of weight and 133 currencies).
+The dataset contains 2,069 unit conversions (the size or value of measurement units according to the VOC), and 444 currency observations (what currencies were used where according to the VOC).
 
-**Based on:** the *Memoriën van Munten, Maaten, en Gewigten*, an eighteenth-century VOC compilation (1764–1771) on the units in use in Batavia and other settlements, supplemented with the VOC Glossarium.
+In the thesaurus they form the vocabulary *Units of measure* (631 concepts, 545 of which originated from the reference data. The others were included from secondary literature).
 
-**What to expect:** units as the VOC defined and understood them, in the eighteenth century, for the places covered by the source. The names are Dutch renderings of local terms, and for many lesser-known units the local name is unknown. The list is not exhaustive, and the conversions in the source may contain errors.
+**Based on:** the *Uytrekening van de Goude en Silvere Munts Waardye*, documentation on currencies, weights and measures by the VOC, first published in 1689, as well as the *Memoriën van Munten, Maaten, en Gewigten*, an eighteenth-century VOC compilation (1764–1771) on the units in use in Batavia and other settlements, supplemented with the VOC Glossarium and other secondary literature.
 
-* GLOBALISE – Weights and Measures in the 18th-Century Indian Ocean World. <https://doi.org/10.34894/GDEPNF>
+**What to expect:** units as the VOC defined and understood them, in the eighteenth century, for the places covered by the source. The names are Dutch renderings of local terms, and for many lesser-known units the local name remains unknown. The list is not exhaustive, and the conversions in the source may contain errors. The VOC was likely to define units only within the narrow domain that was relevant for its own operations.
+
+* GLOBALISE - Weights , Measures and Currencies in the 17th and 18th-century Indian Ocean World. <https://doi.org/10.34894/GDEPNF>
 
 ### Documents
 
-Document descriptions and document types (see [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents)) are based on the following datasets. Individual documents are described in the indexes; document types are concepts in the thesaurus (*Globalise document types* and *TANAP document classification*).
+Document descriptions and document types (see [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents)) are based on the following datasets. Individual documents are described in the indexes; document types are concepts in the thesaurus (*GLOBALISE document types* and *TANAP document classification*).
 
 * GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799): document-level index entries from the [TANAP index](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/) and from typescript indexes in the Nationaal Archief. The indexes do not cover all inventory numbers. <https://doi.org/10.34894/OP20NM>
-* SKOS Thesauri for VOC Archival Document Classification: the TANAP document classification and a simplified Globalise classification. <https://doi.org/10.34894/B2WBZZ>
+* SKOS Thesauri for VOC Archival Document Classification: the TANAP document classification and a simplified GLOBALISE classification. <https://doi.org/10.34894/B2WBZZ>
 * Overzicht van Generale Missiven in het archief van de VOC, 1.04.02: the *Generale Missiven* identified in the archive, 1618–1793. <https://doi.org/10.34894/SRDMFU>
 * GLOBALISE – VOC Document Segmentation Dataset: manually segmented inventories, for training and evaluating document segmentation. <https://doi.org/10.34894/XAJ12C>
-* Early Modern Dutch Colonial Court Records (Resilient Diversity project): court cases of the Councils of Justice of Batavia and the Cape of Good Hope, used as documents, with their titles, in volumes without an index.
-
-<!-- TODO: add the DOI or URL of the Early Modern Dutch Colonial Court Records dataset. -->
+* Early Modern Dutch Colonial Court Records (Resilient Diversity project): court cases of the Councils of Justice of Batavia and the Cape of Good Hope, used as documents, with their titles, in volumes without an index. <https://doi.org/10.34894/S1BIHJ>
 
 ## How reference data appears on the portal
 

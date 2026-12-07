@@ -6,7 +6,7 @@ type: "page"
 slug: "globalise-data"
 status: "draft"
 
-authors: []
+authors: ["Lodewijk Petram", "Stella Verkijk"]
 datePublished: ""
 dateUpdated: "2026-11-23"
 
