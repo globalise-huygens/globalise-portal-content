@@ -4,11 +4,11 @@ subtitle: ""
 summary: "An introduction to how scans of handwritten documents were turned into searchable, annotated text."
 type: "page"
 slug: "methods"
-status: "draft"
+status: "approved"
 
-authors: []
+authors: ["Lodewijk Petram"]
 datePublished: ""
-dateUpdated: "2026-11-29"
+dateUpdated: "2026-12-08"
 
 featured: false
 

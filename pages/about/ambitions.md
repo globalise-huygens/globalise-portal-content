@@ -4,11 +4,11 @@ subtitle: ""
 summary: "What the Globalise project set out to do, how it went about it, and what it achieved."
 type: "page"
 slug: "ambitions"
-status: "draft"
+status: "approved"
 
-authors: []
+authors: ["Manjusha Kuruppath, Lodewijk Petram, Matthias van Rossum"]
 datePublished: ""
-dateUpdated: "2026-11-13"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -79,8 +79,41 @@ The full statement of the project's mission and research themes, including the d
 
 ## What the project achieved, and what it did not
 
-Content to be developed.
+How far did the project get with the three ambitions it set out with?
 
-<!-- TODO: reflect on how the ambitions above worked out: what the project achieved and what it did not, and why. For example: which thematic domains have reference data (political, economic, social) and which do not (environmental and cultural?); what became of the planned ontology-based infrastructure, the guiding questions and the research queries per domain. Link to Outputs, Methods and Reference data rather than repeating them. Sources to reflect on include the archived Mission statement, and Petram & Van Rossum (2022) in the International Journal of Maritime History (https://doi.org/10.1177/08438714221112873) and the Tijdschrift voor Zeegeschiedenis. Once written, shorten "Thematic choices" on the Bias & limitations page to a summary with a link here (see #19). -->
+### From searchability to researchability
+
+The portal lets users search the full text, search for kinds of entities and events, and narrow or widen their searches by inventory number and by the Company settlement the correspondence was sent from. The project created reference data on persons, places, organisations, polities and ships, and on weights and measures, together with a thesaurus of related concepts, such as occupations, place types, units of measure, and ethnic, caste and social categories. This data has been linked to part of the archive, so that users can see the context of what they are reading.
+
+Researchability depends not only on knowing what is written on the pages of the archive, but also on knowing which documents these pages belong to. The project therefore compiled document descriptions for the entire series it worked on, tried to identify where each document starts and ends within an inventory, and generated descriptions for documents that had none. This supports responsible research in the archive.
+
+### Open and inclusive access
+
+The project built a portal that it hopes will be accessible to all users, whatever their digital skills and whatever their reasons for consulting the archive. It has been open about how its data and the underlying technology were made, and has prepared them to be preserved for the long term and, where necessary, re-created. Because the portal may be the first point of access to the VOC archives for many users, it includes pages that introduce the Company and its archive, explain how to research it, and give examples of searches based on real research questions. These pages also discuss bias, and the reference data was prepared with care for the challenges of working with a colonial archive. Finally, the project provides AI-generated English translations of the series, so that a far wider public can read the documents and engage with them.
+
+### A different history of the VOC
+
+In line with its original ambitions, the project has tried to make the archive transparent and to make complex searches of its contents possible. The reference data is meant to guide, prompt and inspire new research, and to produce new answers to old questions. Existing datasets were integrated into the reference data so as to build on existing knowledge while trying not to replicate their biases. New datasets were created for subjects that are less visible in the archive, such as non-European persons. The project also created a thesaurus with a rich representation of non-European concepts, drawing on scholarly literature and on the archive itself. It can be of considerable value for exploring and understanding the VOC archive, and early modern Asia and southern Africa more generally.
+
+### The guiding questions and research themes
+
+How do these efforts help to answer the guiding questions and research themes described above? Looking back at the domains that were meant to benefit, the main beneficiaries are political, economic, social and cultural history. Users can pose political questions about diplomacy and war, economic questions about trade and production, social questions about enslavement, circulation and gender, and socio-cultural questions about religious groups and practices. Questions that cross the boundaries of these sometimes narrowly drawn categories can be asked as well, for example about the role of specific social groups in empire building.
+
+The project's work supports thematic research at two levels.
+
+**Entities and reference data.** Entity recognition, linking and the creation of reference data focused on political, social and economic themes. Environmental history gets little support at this level: natural disasters, for example, are not recognised in the text, and there is no reference data on them.
+
+**General features of the portal.** Four more general features also support research in other domains, such as environmental history, and in fields that have gained ground in recent years, such as the history of restitution:
+
+1. the transcriptions, and search functions that include full-text and wildcard searches;
+2. archival metadata and reference data on places, built into the search: users can set the geographical and chronological limits of a query, search by inventory number, and ask targeted questions that return precise answers;
+3. the reference data itself, which, although focused on the core themes, also helps to answer other questions: environmental historians studying flora and fauna, for example, can use the commodities thesaurus, which lists plants and animals;
+4. the [Globalise MCP server](/pages/learn-get-started/ai-assistant.md), with which users can let an AI assistant query the whole portal and its underlying data (transcriptions, document metadata, reference data), combining these to answer questions on any theme.
+
+### What the project could not do
+
+All layers of technical and contextual access to the archive can be inaccurate, incomplete and biased. The transcriptions are not fully accurate, and work better for running text than for tables. The same holds for entity recognition and linking, and not every recognised entity has been linked to reference data. Given the size of the series, the project always knew that its reference data would cover only part of the archive, and the reference data is more extensive for some kinds of entities than for others. The project has tried to be transparent about these shortcomings wherever possible: see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md).
+
+<!-- TODO: once this section is final, shorten "Thematic choices" on the Bias & limitations page to a summary with a link here (see #19). -->
 
 <!-- TODO: the section "Building responsibly" overlaps with the new Position page (/pages/about/position.md). Move or shorten it once that page is written. -->

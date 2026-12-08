@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Information about responsibility, accuracy, availability and limitations of the Globalise portal and its data."
 type: "page"
 slug: "disclaimer"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-01"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -31,7 +31,7 @@ The information on this website has been compiled with care. Nevertheless, it is
 
 ## Automatically generated content
 
-A large part of the content of this website was generated with automated methods and has not been checked by hand. This applies to the transcriptions, the division of the archive into documents and their titles, dates and document types, the recognition of entities and events, the links to reference data, and the English translations of transcriptions. This content contains errors and can reproduce the biases of the sources and of the models. Always check what you find against the scan of the original document.
+A large part of the content of this website was generated with automated methods and has not been checked by hand. This applies to the transcriptions, the division of the archive into documents and their titles, dates and document types, the recognition of entities and events, the links to reference data, and the English translations of transcriptions. Apart from the translations, all methods were trained specifically within the context of the Globalise project for the purpose of processing the archives of the Dutch East India Company. Nevertheless, this content contains errors and can reproduce the biases of the sources and of the models. Always check what you find against the scan of the original document.
 
 For more information, see:
 
