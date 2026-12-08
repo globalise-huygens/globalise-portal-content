@@ -47,8 +47,8 @@ The documents cover trade, war, diplomacy, slavery, religion and much more, almo
 
 ## Where to start
 
-**[Explore the data](/pages/explore/index.md)**
-Browse the archive by inventory, or start from the people, places, ships, polities and concepts recorded in it.
+**[Browse the Catalogue](/catalog)**
+Browse the archive by inventory, or start from the people, places, ships, polities and organisations recorded in it. Concepts such as commodities and occupations are in the [Thesaurus](/thesaurus).
 
 **[Research guides](/pages/explore/research-guides/README.md)**
 Follow researchers as they trace a place, a group of people or a question through the archive, such as [Mauritius in the VOC world](/pages/explore/research-guides/mauritius.md).
