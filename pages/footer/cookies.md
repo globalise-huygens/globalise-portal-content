@@ -4,7 +4,7 @@ subtitle: ""
 summary: "Which cookies and other browser storage the Globalise portal uses, and which other services your browser contacts."
 type: "page"
 slug: "cookies"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
