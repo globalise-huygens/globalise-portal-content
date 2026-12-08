@@ -36,7 +36,7 @@ Explore offers two routes into the material: tiles that open the data (the archi
 | ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EXPLORE-01 | Explore | `pages/explore/index.md` | Orient users to the data entry points and the research guides | 100–300 | Editorial team | Recommended | draft | Final UI; guide selection |
-| EXPLORE-02 | Explore the data | Component on `pages/explore/index.md` | Tiles linking to the Catalogue (the archive) and directly to the results tabs in Search for Places, Persons, Ships, Polities & rulers, Organisations and Thesaurus | One line per tile | Editorial team + development team | Essential | draft | Search URLs per entity type |
+| EXPLORE-02 | Explore the data | Component on `pages/explore/index.md` | Tiles linking to the sections of the Catalogue: the archive, Places, Persons, Ships, Polities & rulers, Organisations and Thesaurus | One line per tile | Editorial team + development team | Essential | draft | Catalogue URLs per section |
 
 ### 2.1 Research guides
 

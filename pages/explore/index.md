@@ -31,7 +31,7 @@ Looking for something specific? [Search all documents](/search).
 
 ## Explore the data
 
-<!-- Implementation note: each tile below is rendered as a tile and links directly to the matching results tab in Search (the archive tile links to the Catalogue). URLs to be added by the development team. -->
+<!-- Implementation note: each tile below is rendered as a tile and links to the matching section of the Catalogue. URLs still to be added. -->
 
 **The archive**
 Browse the VOC archives by inventory, series and document.

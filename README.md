@@ -6,18 +6,19 @@ The website content is maintained as Markdown files with YAML front matter and c
 
 ## Portal structure
 
-The navigation bar has four sections. Each corresponds to a folder under `pages/`; Home sits outside them.
+The navigation bar has one level: Search, followed by four sections. Each section corresponds to a folder under `pages/` and leads to that section's landing page. Home (reached via the logo) and Search (part of the portal application) sit outside them. The footer is a single line of links. See [SITEMAP.md](SITEMAP.md).
 
 The portal's landing page (the homepage) is [`pages/home.md`](pages/home.md). There is no `pages/index.md`. Each section's own landing page is the `index.md` in its folder.
 
 | Navigation | Folder | Contents | Priority |
 | --- | --- | --- | --- |
 | [Home](pages/home.md) | `pages/home.md` | Introduce Globalise and provide entry points into search, the data and research guides | Essential |
+| Search | — | Search of the archive, part of the portal application, not of this repository | Essential |
 | [Explore](pages/explore/index.md) | `pages/explore/` | Entry points into the archive and the reference data, and [Research guides](pages/explore/research-guides/README.md) by researchers | Essential |
 | [Learn & get started](pages/learn-get-started/index.md) | `pages/learn-get-started/` | How to use the portal (searching and browsing, using an AI assistant via the MCP server, research workflow, citation guide, licences and reuse), plus [Resources](pages/learn-get-started/resources/index.md): bibliography, related projects, and videos | Essential |
-| [About Globalise](pages/about/index.md) | `pages/about/` | What Globalise is, its ambitions and position, methods, outputs, team & partners, and an [Archive](pages/about/archive/index.md) of project documents and blog posts | Essential |
 | [Research responsibly](pages/research-responsibly/index.md) | `pages/research-responsibly/` | [Ethics & colonial context](pages/research-responsibly/ethics/index.md), the [guide to the VOC archives](pages/research-responsibly/voc-archives-guide.md) and [Data & documentation](pages/research-responsibly/data/index.md) | Essential |
-| Footer | `pages/footer/` | Contact, release notes, privacy, cookies, accessibility, disclaimer and colophon | Essential |
+| [About Globalise](pages/about/index.md) | `pages/about/` | What Globalise is, its ambitions and position, methods, outputs, team & partners, and an [Archive](pages/about/archive/index.md) of project documents and blog posts | Essential |
+| Footer | `pages/footer/` | Contact, accessibility, privacy, cookies, disclaimer, colophon and release notes, in one line on every page | Essential |
 
 Folder names determine where a file lives, not necessarily the final URL. Navigation labels may change; keep URLs short and topic-based (e.g. `/ethics/policy`, `/data/overview`) so that renaming a navigation item does not break links.
 

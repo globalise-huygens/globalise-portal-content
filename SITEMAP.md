@@ -2,7 +2,19 @@
 
 The navigation structure of the Globalise research portal. Each page links to its source file; IDs refer to the production plan in [CONTENT.md](CONTENT.md).
 
-The navigation bar has four sections: Explore, Learn & get started, About GLOBALISE and Research responsibly. Home is reached via the logo; the remaining pages are linked from the footer.
+The navigation bar has one level and appears on every page of the portal, including Search, the Catalogue and the viewer:
+
+```text
+[Logo]  Search   Explore   Learn & get started   Research responsibly   About Globalise   [Search this website]
+```
+
+The logo leads to Home and Search to the search of the archive. Each of the four sections leads to its landing page, which links to the pages in it; there are no drop-down menus. On a narrow screen the items move into a menu.
+
+The footer is one line and also appears on every page:
+
+```text
+Globalise 2026 · Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
+```
 
 ## Overview
 
@@ -28,15 +40,6 @@ Learn & get started
     ├── Related projects & databases
     └── Videos
 
-About Globalise
-├── What is Globalise?
-├── Ambitions
-├── Position
-├── Methods
-├── Outputs
-├── Team & partners
-└── Archive (project documents and blog posts)
-
 Research responsibly
 ├── Ethics & colonial context
 │   ├── Ethics policy
@@ -53,8 +56,17 @@ Research responsibly
     ├── Technical documentation
     └── Accessing the data
 
-Footer
-Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer · Colophon
+About Globalise
+├── What is Globalise?
+├── Ambitions
+├── Position
+├── Methods
+├── Outputs
+├── Team & partners
+└── Archive (project documents and blog posts)
+
+Footer (one line)
+Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
 ```
 
 ## Pages and files
@@ -66,7 +78,7 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
 ### Explore
 
 * [Explore](pages/explore/index.md) (EXPLORE-01)
-  * Explore the data: tiles on the Explore page linking to the Catalogue (the archive) and to the results tabs in Search for places, persons, ships, polities & rulers, organisations and the thesaurus (EXPLORE-02)
+  * Explore the data: tiles on the Explore page linking to the sections of the Catalogue: the archive, places, persons, ships, polities & rulers, organisations and the thesaurus (EXPLORE-02). Links still to be added.
   * [Research guides](pages/explore/research-guides/README.md) (GUIDE-01), with one page per guide (GUIDE-02)
 
 ### Learn & get started
@@ -86,17 +98,6 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
     * [Related projects & databases](pages/learn-get-started/resources/related-projects.md) (RES-03)
     * [Videos](pages/learn-get-started/resources/videos.md) (RES-04)
 
-### About Globalise
-
-* [About Globalise](pages/about/index.md) (ABOUT-01)
-  * [What is Globalise?](pages/about/what-is-globalise.md) (ABOUT-02)
-  * [Ambitions](pages/about/ambitions.md) (ABOUT-03)
-  * [Position](pages/about/position.md) (ABOUT-08)
-  * [Methods](pages/about/methods.md) (ABOUT-06)
-  * [Outputs](pages/about/outputs.md) (ABOUT-07)
-  * [Team & partners](pages/about/team.md) (ABOUT-04)
-  * [Archive](pages/about/archive/index.md) (ABOUT-05), with the archived project documents and blog posts (ARCH-01 to ARCH-29)
-
 ### Research responsibly
 
 * [Research responsibly](pages/research-responsibly/index.md) (RR-01)
@@ -114,6 +115,17 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
     * [Event ontology](pages/research-responsibly/data/event-ontology.md) (DATA-08)
     * [Technical documentation](pages/research-responsibly/data/technical-documentation.md) (DATA-06)
     * [Accessing the data](pages/research-responsibly/data/access.md) (DATA-07)
+
+### About Globalise
+
+* [About Globalise](pages/about/index.md) (ABOUT-01)
+  * [What is Globalise?](pages/about/what-is-globalise.md) (ABOUT-02)
+  * [Ambitions](pages/about/ambitions.md) (ABOUT-03)
+  * [Position](pages/about/position.md) (ABOUT-08)
+  * [Methods](pages/about/methods.md) (ABOUT-06)
+  * [Outputs](pages/about/outputs.md) (ABOUT-07)
+  * [Team & partners](pages/about/team.md) (ABOUT-04)
+  * [Archive](pages/about/archive/index.md) (ABOUT-05), with the archived project documents and blog posts (ARCH-01 to ARCH-29)
 
 ### Footer
 
