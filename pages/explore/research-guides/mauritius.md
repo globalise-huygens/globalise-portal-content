@@ -6,7 +6,7 @@ type: "theme"
 slug: "theme-mauritius"
 status: "draft"
 
-authors: [Thalia Rossouw]
+authors: ["Thalia Rossouw"]
 datePublished: ""
 dateUpdated: "2026-09-15"
 

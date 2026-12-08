@@ -6,7 +6,7 @@ type: "page"
 slug: "bias-and-limitations"
 status: "draft"
 
-authors: [Lodewijk Petram, Manjusha Kuruppath, Stella Verkijk]
+authors: ["Lodewijk Petram", "Manjusha Kuruppath", "Stella Verkijk"]
 datePublished: ""
 dateUpdated: "2026-12-04"
 

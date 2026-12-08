@@ -6,7 +6,7 @@ type: "page"
 slug: "voc-archives-guide"
 status: "draft"
 
-authors: [manjusha]
+authors: ["Manjusha Kuruppath"]
 datePublished: ""
 dateUpdated: "2026-09-11"
 
