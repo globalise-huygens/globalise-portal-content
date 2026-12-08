@@ -27,9 +27,7 @@ related: []
 
 <!-- TODO (Huygens/KNAW): review this text. It describes what the portal did on 8 December 2026, checked in the code and by visiting every part of globalise.nl in a browser. If analytics (for example Matomo) are added later, this page needs a new section, and possibly a consent banner. -->
 
-Globalise does not use cookies to follow you, to collect statistics or to show advertisements. Globalise itself sets no cookies at all. That is why you are not asked for permission when you visit the portal.
-
-A cookie is a small text file that a website stores in your browser. This page lists the cookie that another service sets while you use Globalise, the one setting that Globalise stores in your browser, and the other services your browser contacts to show the portal.
+Globalise does not use cookies to follow you or to collect statistics. Globalise itself sets no cookies at all. That is why you are not asked for permission when you visit the portal. This page lists the cookie that another service sets while you use Globalise, the one setting that Globalise stores in your browser, and the other services your browser contacts to show the portal.
 
 ## A cookie of the Nationaal Archief
 
@@ -62,10 +60,6 @@ To show the portal, your browser also fetches files and data from other services
 | Google Fonts (`fonts.googleapis.com`, `fonts.gstatic.com`) | The typefaces of the portal |
 | SURF object store (`objectstore.surf.nl`) | Data of the documents and the catalogue |
 | Nationaal Archief (`service.archief.nl`) | The scans (see above) |
-| Getty Vocabularies (`vocab.getty.edu`) | Names of terms from the Getty vocabularies, on the pages of persons, places and other objects |
-| GeoNames (`sws.geonames.org`, `www.geonames.org`) | Information about places, on the pages of objects and in the search |
-| Zotero (`www.zotero.org`) | The sources of information about a person or another object |
-| W3ID (`w3id.org`) | Names of the types of events in the Globalise data model |
 
 <!-- TODO: Google Fonts. Loading fonts from Google gives Google the IP addresses of visitors; several Dutch and European public bodies host fonts themselves for this reason. Consider serving the fonts from globalise.nl (a change in packages/design), after which the row can go. Also describe these services in the privacy statement. -->
 
