@@ -29,6 +29,9 @@ This section provides practical guidance for using Globalise.
 
 ## In this section
 
+**[Research guides](/pages/explore/research-guides/README.md)**
+Follow researchers as they trace a place, a group of people or a question through the archive.
+
 **[Searching & browsing](/pages/learn-get-started/searching-browsing/index.md)**
 How to search and browse the portal, use filters, and understand the results.
 

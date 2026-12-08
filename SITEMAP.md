@@ -5,27 +5,33 @@ The navigation structure of the Globalise research portal. Each page links to it
 The navigation bar has one level and appears on every page of the portal, including Search, the Catalogue and the viewer:
 
 ```text
-[Logo]  Search   Explore   Learn & get started   Research responsibly   About Globalise   [Search this website]
+[Logo]  Search   Catalogue   Thesaurus   |   Learn & get started   Research responsibly   About Globalise   [Search this website]
 ```
 
-The logo leads to Home and Search to the search of the archive. Each of the four sections leads to its landing page, which links to the pages in it; there are no drop-down menus. On a narrow screen the items move into a menu.
+The logo leads to Home. Search, Catalogue and Thesaurus open those parts of the portal application; the manifest viewer is reached from them, not from the bar. Each of the three sections leads to its landing page, which links to the pages in it; there are no drop-down menus. If the full labels do not fit, the bar uses "Learn" and "About". On a narrow screen the items move into a menu.
 
-The footer is one line and also appears on every page:
+The footer depends on the page:
 
-```text
-Globalise 2026 · Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
-```
+* **Home and content pages:** a sitemap footer, with the pages of Learn & get started, Research responsibly and About Globalise, and the footer pages.
+* **Search, the Catalogue, the Thesaurus and entity and concept cards:** one line:
+
+  ```text
+  Globalise 2026 · Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
+  ```
+
+* **Manifest viewer:** no footer.
+
+The navigation was agreed in [globalise-research-portal#311](https://github.com/globalise-huygens/globalise-research-portal/issues/311).
 
 ## Overview
 
 ```text
 Home
 
-Explore
-├── Explore the data (tiles: The archive · Places · Persons · Ships · Polities & rulers · Organisations · Thesaurus)
-└── Research guides
+Search · Catalogue · Thesaurus (portal application)
 
 Learn & get started
+├── Research guides
 ├── Searching & browsing
 │   ├── Searching
 │   ├── Filters & facets
@@ -65,7 +71,7 @@ About Globalise
 ├── Team & partners
 └── Archive (project documents and blog posts)
 
-Footer (one line)
+Footer
 Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
 ```
 
@@ -75,15 +81,10 @@ Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Rele
 
 * [Home](pages/home.md) (HOME-01)
 
-### Explore
-
-* [Explore](pages/explore/index.md) (EXPLORE-01)
-  * Explore the data: tiles on the Explore page linking to the sections of the Catalogue: the archive, places, persons, ships, polities & rulers, organisations and the thesaurus (EXPLORE-02). Links still to be added.
-  * [Research guides](pages/explore/research-guides/README.md) (GUIDE-01), with one page per guide (GUIDE-02)
-
 ### Learn & get started
 
 * [Learn & get started](pages/learn-get-started/index.md) (LEARN-01)
+  * [Research guides](pages/explore/research-guides/README.md) (GUIDE-01), with one page per guide (GUIDE-02). The files stay in `pages/explore/research-guides/`.
   * [Searching & browsing](pages/learn-get-started/searching-browsing/index.md) (LEARN-02)
     * [Searching](pages/learn-get-started/searching-browsing/searching.md) (LEARN-03)
     * [Filters & facets](pages/learn-get-started/searching-browsing/facets.md) (LEARN-04)
