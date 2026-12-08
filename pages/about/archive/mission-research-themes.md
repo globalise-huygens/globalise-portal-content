@@ -4,11 +4,11 @@ subtitle: ""
 summary: "The Globalise project's statement of its mission, research themes and guiding research questions (version 1.0, 2024), archived from the Globalise documentation website."
 type: "archived-post"
 slug: "mission-research-themes"
-status: "draft"
+status: "approved"
 
 authors: ["Matthias van Rossum", "Manjusha Kuruppath"]
 datePublished: ""
-dateUpdated: "2026-10-01"
+dateUpdated: "2026-12-08"
 
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/"

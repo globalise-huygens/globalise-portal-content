@@ -4,11 +4,11 @@ subtitle: ""
 summary: "An introduction to Globalise, its purpose, ambitions and research context."
 type: "page"
 slug: "what-is-globalise"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-29"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -50,7 +50,8 @@ Even so, most of the OBP could only be read page by page, in the original handwr
 Building on the earlier work, the Globalise project:
 
 * **transcribed** the almost 5 million pages of the OBP using handwritten text recognition (HTR) software;
-* **recognised** people, places, polities (states and other political entities), ships and and other entities in the text, as well as concepts such as commodities, ethnicities and professions, and events such as voyages and conflicts, using computational methods trained on manual annotations;
+* **translated** the transcriptions into modern English with a large language model, so that people who do not read early modern Dutch can follow the text;
+* **recognised** people, places, polities (states and other political entities), ships and other entities in the text, as well as concepts such as commodities, ethnicities and professions, and events such as voyages and conflicts, using computational methods trained on manual annotations;
 * **created reference data**: curated datasets and a thesaurus on entities (such as people, places, polities, rulers, ships) and concepts that appear in the archive;
 * **linked** these elements together, so that a mention in a document can be connected to what is known about that entity elsewhere.
 

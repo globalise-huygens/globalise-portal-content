@@ -4,11 +4,11 @@ subtitle: ""
 summary: "The ethics policy of the Globalise project (version 2.0, 2025), archived from the Globalise documentation website."
 type: "archived-post"
 slug: "ethics-policy-archived"
-status: "draft"
+status: "approved"
 
 authors: ["Mrinalini Luthra", "Amber Zijlma"]
 datePublished: ""
-dateUpdated: "2026-11-13"
+dateUpdated: "2026-12-08"
 
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/ethics/policy/"

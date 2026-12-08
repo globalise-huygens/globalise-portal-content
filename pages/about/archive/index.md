@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Project documents and blog posts that record how Globalise developed between 2022 and 2026."
 type: "section"
 slug: "archive"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-29"
+dateUpdated: "2026-12-08"
 
 featured: false
 
