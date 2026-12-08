@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-10-01"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -77,6 +77,7 @@ The Globalise MCP server lets AI assistants and other clients that support the [
 | Transport | Streamable HTTP; stateless |
 | Access | Read-only; no authentication |
 | Rate limit | 60 requests per minute per client |
+| Usage log | Tool calls are kept for twelve months, without who made them; see the [privacy statement](/pages/footer/privacy.md#what-is-kept-when-you-use-an-ai-assistant) |
 | Source code | <https://github.com/globalise-huygens/globalise-mcp> |
 | Status | Prototype (version 0.1.0) |
 
