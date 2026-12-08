@@ -31,7 +31,7 @@ Institutional privacy text to be supplied/reviewed by Huygens/KNAW.
 
 ## What is kept of your searches
 
-Globalise keeps the searches that are run on the portal, to learn what people look for and what the search does not find yet, so that we can use them for possible future improvements of Globalise. For each search it keeps:
+Globalise keeps the searches that are run on the portal, to learn what people look for and what the search does not find yet, so that they can be used for possible future improvements of Globalise. For each search it keeps:
 
 * the text of the search bar, as you typed it (up to 500 characters);
 * the tab you searched in, such as Documents or Persons, and its number of results;
@@ -44,7 +44,7 @@ Globalise keeps nothing that says who searched: no IP address, browser, cookie, 
 
 The [Globalise MCP server](/pages/learn-get-started/ai-assistant.md) lets AI assistants search the Globalise data. Your questions and the assistant's answers are processed by the company that provides your AI assistant, under its own terms and privacy policy. The MCP server receives only the requests the assistant sends to it, such as search terms and identifiers, not your conversation.
 
-Globalise keeps the requests the server receives, to learn what it is used for and what it does not find, so that we can use them for possible future improvements of Globalise. For each request it keeps:
+Globalise keeps the requests the server receives, to learn what it is used for and what it does not find, so that they can be used for possible future improvements of Globalise. For each request it keeps:
 
 * the tool the assistant used, such as `search_documents`, and what it asked for, such as the search terms (up to 1,000 characters);
 * the number of results, whether the request failed, and how long it took;
