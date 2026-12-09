@@ -68,17 +68,39 @@ Each entity is labelled with a category, such as *Name of Person*, *Name of Loca
 
 Entity annotations are model output. They will include errors: words that were missed, words that were labelled wrongly, and words that are not entities at all.
 
+Across **6,914** inventories (nearly **4.4 million** scans), the corpus contains **131,153,055** entity annotations across the NER categories (note that adjectival location forms are represented twice in the data, once as a place and once as a derived item):
+
+| Category | Annotations | Share |
+| --- | ---: | ---: |
+| Profession, title | 21,005,385 | 16.0% |
+| Name of commodity | 17,141,484 | 13.1% |
+| Name of person | 16,437,105 | 12.5% |
+| Name of location | 15,186,485 | 11.6% |
+| Date | 11,479,487 | 8.8% |
+| Other person attributes | 9,261,150 | 7.1% |
+| Document | 8,436,572 | 6.4% |
+| Organisation name | 6,648,039 | 5.1% |
+| Ship type | 5,604,308 | 4.3% |
+| Derived (adjectival) form of location name (item) | 5,455,158 | 4.2% |
+| Derived (adjectival) form of location name (place) | 5,455,158 | 4.2% |
+| Ship name | 3,769,327 | 2.9% |
+| Commodity qualifier (colours, processing) | 3,144,181 | 2.4% |
+| (Civic) status | 1,218,632 | 0.9% |
+| Ethno-religious appellation or attribute | 910,584 | 0.7% |
+
 ## Events
 
 Some words are highlighted as **events**: actions and situations, such as a ship arriving, goods being traded, a letter being written, or someone being killed. These were also recognised by a language model. Each event is classified according to the Globalise event ontology, a structured list of event types, such as *Arriving*, *Trade*, *Communication* or *Attacking*. See [Data model & ontologies](/pages/research-responsibly/data/data-model.md).
 
 Event detection was one of the most difficult tasks in the project, because events can be described in many different ways, and many are only implied. Treat event annotations with particular care.
 
+Across **6,912** inventories (over **4.1 million** scans), the models identified about **51.7 million** event mentions across 75 event types in seven broad categories. Nearly 60% of all detected events fall into two themes: *Movement & transport* (about 17.5 million, or 34%) and *Possession, trade, finances* (about 13.1 million, or 25%), followed by *Communication & meetings* (9.8 million, or 19%) and *Relations, employment, leadership* (4.9 million, or 10%).
+
 ## Links to reference data
 
 Many entities are **linked** to a record in the Globalise reference data or to a concept in the Globalise thesaurus. A place name may be linked to a record of that place with its location and other spellings, a name to a person, a ship's name to a ship, and a word such as *peper* or *opperkoopman* to its definition in the thesaurus. Links make it possible to find mentions of the same place or thing, however it is spelled.
 
-Not every entity is linked. Words for concepts, such as occupations, ship types and commodities, are linked most often, and names of places and organisations often. Names of persons and ships are rarely linked, because the reference data covers only part of the people and ships in the archive. An entity without a link is not necessarily unknown; it could not be connected to the reference data.
+Not every entity is linked. Words for concepts, such as ship types (93% linked), professions and titles (83%), documents (77%), places (76%) and organisations (73%), are linked most often. Names of persons (14% linked to a specific person record) and ships (11% linked to a specific ship record) are linked less often, because the reference data covers only part of the people and ships in the archive. Overall, about **70%** of entity mentions (91.8 million) carry a link or normalised date, and **54%** (70.2 million) resolve directly to a canonical record in the reference data or thesaurus. An entity without a link is not necessarily unknown; it could not be connected to the reference data.
 
 Links were made partly by historians, who decided which record a spelling refers to, and partly by an automatic pipeline. In both cases, they can be wrong: a misread name can be linked to the wrong record, and a spelling linked as a whole receives the same link everywhere, even where it means something else. See [Reference data & entity linking](/pages/research-responsibly/data/reference-data.md#entity-linking).
 
@@ -106,6 +128,16 @@ Documents are classified by type in two ways. Globalise shows its own classifica
 <!-- TODO: check how the TANAP id and OBP NT id are labelled and displayed on the portal, and link to the NT once the Nationaal Archief has published it. -->
 
 <!-- TODO: the segmentation has not yet been integrated into the portal (issue #24). Once it has, check this paragraph against the interface: how parts of documents, title sources and pages outside documents are shown. -->
+
+## The data in numbers
+
+| What | Scale |
+| --- | --- |
+| Inventories | ~6,900 volumes (6,914 with entity annotations) |
+| Digitised scans | ~4.4 million pages |
+| Entity mentions | ~131 million |
+| Linked entity mentions | ~91.8 million (70%), of which ~70.2 million (54%) resolve to a reference or thesaurus record |
+| Event mentions | ~51.7 million across 75 event types |
 
 ## What the data is based on
 

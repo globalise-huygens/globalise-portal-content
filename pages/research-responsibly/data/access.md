@@ -33,10 +33,11 @@ Everything you see on the portal is also available as open data. This page expla
 
 ## Data per page, inventory and collection
 
-All data on the portal is published as linked open data at `https://id.globalise.nl/`, using persistent identifiers. Every resource can be retrieved as JSON(-LD) with a simple web request, without registration.
+All data on the portal is published as linked open data at `https://id.globalise.nl/`, using persistent identifiers. Every resource can be retrieved as JSON(-LD) with a simple web request, without registration, by appending `.json` to the URL or sending an `Accept: application/ld+json` (or `Accept: application/json`) header.
 
 | What | Format | Example |
 | --- | --- | --- |
+| The dataset catalog: entry point to all collections | Hydra Collection (JSON-LD) | <https://id.globalise.nl/hdl:20.500.14722/catalog.json> |
 | The collection: a list of all inventories | IIIF Collection | <https://id.globalise.nl/hdl:20.500.14722/inventory:collection> |
 | An inventory, with all its pages and documents | IIIF Manifest | <https://id.globalise.nl/hdl:20.500.14722/inventory:1056.manifest> |
 | Description of an inventory | Linked Art (JSON-LD) | <https://id.globalise.nl/hdl:20.500.14722/inventory:1056> |
