@@ -84,7 +84,7 @@ Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Rele
 ### Learn & get started
 
 * [Learn & get started](pages/learn-get-started/index.md) (LEARN-01)
-  * [Research guides](pages/explore/research-guides/README.md) (GUIDE-01), with one page per guide (GUIDE-02). The files stay in `pages/explore/research-guides/`.
+  * [Research guides](pages/explore/research-guides/index.md) (GUIDE-01), with one page per guide (GUIDE-02). The files stay in `pages/explore/research-guides/`.
   * [Searching & browsing](pages/learn-get-started/searching-browsing/index.md) (LEARN-02)
     * [Searching](pages/learn-get-started/searching-browsing/searching.md) (LEARN-03)
     * [Filters & facets](pages/learn-get-started/searching-browsing/facets.md) (LEARN-04)

@@ -29,7 +29,7 @@ This section provides practical guidance for using Globalise.
 
 ## In this section
 
-**[Research guides](/pages/explore/research-guides/README.md)**
+**[Research guides](/pages/explore/research-guides/index.md)**
 Follow researchers as they trace a place, a group of people or a question through the archive.
 
 **[Searching & browsing](/pages/learn-get-started/searching-browsing/index.md)**
