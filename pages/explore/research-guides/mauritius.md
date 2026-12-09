@@ -4,7 +4,7 @@ subtitle: "Mauritius in the VOC world"
 summary: "Introduction to Mauritius in the VOC world"
 type: "theme"
 slug: "theme-mauritius"
-status: "draft"
+status: "approved"
 
 authors: ["Thalia Rossouw"]
 datePublished: ""

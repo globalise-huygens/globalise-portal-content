@@ -4,13 +4,13 @@ subtitle: "Tracing Hoquanko, an 18th-Century Chinese Exile from Batavia to the C
 summary: "By tracing the life of Hoquanko, an 18th-century Chinese exile, this page demonstrates how the GLOBALISE portal enables historians to successfully reconstruct the narratives of marginalized individuals from the vast VOC archives."
 type: "theme"
 slug: "theme-asian-subjects-tried-company-rule"
-status: "draft"
+status: "approved"
 
 authors: ["Chun-Ting Yeh"]
 datePublished: ""
 dateUpdated: "2026-12-09"
 
-featured: false
+featured: true
 
 hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-2-hero-page-nl-hana-4-topo-15-86-groot.jpg"

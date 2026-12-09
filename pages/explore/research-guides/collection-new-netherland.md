@@ -4,7 +4,7 @@ subtitle: ""
 summary: "The VOC archives contain some information about the WIC-colony of New Netherland, mostly related to news and information about Atlantic events."
 type: "collection"
 slug: "collection-new-netherland"
-status: "draft"
+status: "approved"
 
 authors: ["Johan Visser"]
 datePublished: ""

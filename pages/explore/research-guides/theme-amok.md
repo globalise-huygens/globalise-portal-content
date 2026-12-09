@@ -4,7 +4,7 @@ subtitle: ""
 summary: "Amok has a long history in South-East Asia as an explosive form of violence linked to honour and political allegiance. In the VOC records, it frequently emerges in the context of enslaved and indigenous resistance, but in depictions by European authors it took on connotations of madness and substance abuse."
 type: "theme"
 slug: "theme-amok"
-status: "draft"
+status: "approved"
 
 authors: ["Sophie Rose"]
 datePublished: ""

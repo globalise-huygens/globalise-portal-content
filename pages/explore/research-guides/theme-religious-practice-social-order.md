@@ -4,7 +4,7 @@ subtitle: "Religious Practice and Social Order in VOC Cochin (1670)"
 summary: "This page demonstrates how the Globalise portal can be used to explore religious practices and social relations in VOC territories through historical documents. It also highlights the opportunities and limitations of digital archival research, particularly in uncovering colonial perspectives and the voices that remain largely absent from the historical record."
 type: "theme"
 slug: "theme-religious-practice-social-order"
-status: "draft"
+status: "approved"
 
 authors: ["Arlette Verdonk"]
 datePublished: ""

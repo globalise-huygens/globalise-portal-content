@@ -4,7 +4,7 @@ subtitle: "Globalise and the Dutch Atlantic world"
 summary: "The VOC archives contain a lot of information on the Dutch Atlantic world and the Dutch West India Company, showing the importance both for the study of the Atlantic world and for understanding of the relevance of Atlantic events in the Indian Ocean world."
 type: "theme"
 slug: "theme-new-netherland"
-status: "draft"
+status: "approved"
 
 authors: ["Johan Visser"]
 datePublished: ""

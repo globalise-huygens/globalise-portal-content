@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2024-12-09"
+dateUpdated: "2026-12-09"
 
 featured: false
 

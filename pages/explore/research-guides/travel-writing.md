@@ -4,13 +4,13 @@ subtitle: "From voyage to visit"
 summary: "Reading the VOC archives as travel writing can help to uncover different travels and travellers, furthering our understanding of the reality of living in the colonial world."
 type: "theme"
 slug: "theme-travel-writing"
-status: "draft"
+status: "approved"
 
 authors: ["Anna Bruins"]
 datePublished: ""
 dateUpdated: "2026-12-09"
 
-featured: false
+featured: true
 
 hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-1-nieuhof.jpg"

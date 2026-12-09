@@ -4,7 +4,7 @@ subtitle: "Local history and the Globalise project"
 summary: "This theme page explores how local historians may use the Globalise project to research the ties between their local communities and the global history of the VOC"
 type: "theme"
 slug: "theme-twente"
-status: "draft"
+status: "approved"
 
 authors: ["Christian Rijnberg"]
 datePublished: ""

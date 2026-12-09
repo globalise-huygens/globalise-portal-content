@@ -4,7 +4,7 @@ subtitle: "Descriptions of conflicts concerning religion, language, and origin"
 summary: "A collection of excerpts from letters describing the situation in the former Cochin, in Kerala, India, in 1670. Recorded by an official in the service of the VOC."
 type: "collection"
 slug: "collection-religious-practice"
-status: "draft"
+status: "approved"
 
 authors: ["Arlette Verdonk"]
 datePublished: ""
