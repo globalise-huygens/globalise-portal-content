@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Documentation of Globalise data, methods, access, models and technical infrastructure."
 type: "section"
 slug: "data-and-documentation"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-09"
 
 featured: false
 
@@ -52,7 +52,7 @@ Definitions of all event types that are recognised in the archives, grouped into
 Software, models, training data, code and publications for each step.
 
 **[Accessing the data](/pages/research-responsibly/data/access.md)**
-Where to find the data, models and code, and how to retrieve them. For the conditions under which you can reuse them, see [Licences & reuse](/pages/learn-get-started/licences.md) under Learn & get started.
+Where to find the data, models and code, and how to retrieve them.
 
 **[Release notes](/pages/footer/release-notes.md)**
 Changes to the data, models and portal.
