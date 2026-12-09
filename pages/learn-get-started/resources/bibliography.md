@@ -4,7 +4,7 @@ subtitle: "A VOC reading list"
 summary: "A curated bibliography for researching the VOC, colonial history and related topics."
 type: "resource-list"
 slug: "bibliography"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
@@ -27,7 +27,7 @@ related: ["voc-archives-guide", "related-projects-and-databases", "colonial-cont
 
 <!-- Source: selected from the Globalise contributors' Zotero library (Globalise-contributors.bib, exported 2026-10-01), with four additional titles on Taiwan (see the East Asia section) and Boxer 1965. All entries are in /assets/references/references.bib; the key of each entry is given in an HTML comment. The lists are generated with scripts/render_bibliography.py (see CONTRIBUTING.md, section 10); do not edit the formatted references by hand. -->
 
-This reading list brings together works that can help you place what you find on the portal in context: introductions to the Dutch East India Company (VOC) and its archives, studies of the regions where the company was active, studies of particular themes, and published editions of sources. It is a selection, not a complete bibliography. It was compiled from the literature used by members of the Globalise project during their work.
+This reading list brings together works that can help you place what you find on the portal in context: introductions to the Dutch East India Company (VOC) and its archives, studies of the regions where the Company was active, studies of particular themes, and published editions of sources. It is a selection, not a complete bibliography. It was compiled from the literature used by members of the Globalise project during their work.
 
 Most of the works listed are in English or Dutch. This reflects the literature the project worked with, not the state of scholarship: there is important work in many other languages, including Indonesian, Chinese, Japanese and the languages of South Asia. See also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md) and the [guide to the VOC archives](/pages/research-responsibly/voc-archives-guide.md), which recommends further reading.
 

@@ -35,7 +35,7 @@ Every step combines computational methods with the work of historians, and every
 
 ## 1. The scans
 
-The process starts with the scans of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives): inventory numbers 1053–4454 and 7527–11024 of the VOC archive (series 1.04.02). The Nationaal Archief also provides the descriptive information about each inventory, such as its title, dates and the settlements it concerns.
+The process starts with the scans of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) made by the Nationaal Archief (Dutch National Archives): inventory numbers 1053–4454 and 7527–11024 of the archive of the Dutch East India Company (VOC), series 1.04.02. The Nationaal Archief also provides the descriptive information about each inventory, such as its title, dates and the settlements it concerns.
 
 ## 2. Recognising the layout and the text
 

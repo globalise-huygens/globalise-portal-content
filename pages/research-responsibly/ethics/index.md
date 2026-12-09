@@ -27,7 +27,7 @@ related: ["ethics-policy", "colonial-context", "bias-and-limitations", "responsi
 
 <!-- Sources: pages/research-responsibly/voc-archives-guide.md; Globalise Ethics Policy v2.0 (https://docs.globalise.huygens.knaw.nl/ethics/policy/); "Mission, Research Themes and Guiding Questions" v1.0 (pages/about/archive/mission-research-themes.md). -->
 
-The documents on this portal come from the archives of the Dutch East India Company (VOC), a trading company that was also a colonial power. They were written by and for the company, by people with their own political, religious and racial prejudices and agendas. They are an invaluable source for the history of Asia, Africa and the Indian Ocean world, but they cannot be read at face value.
+The documents on this portal come from the archives of the Dutch East India Company (VOC), a trading company that was also a colonial power. They were written by and for the Company, by people with their own political, religious and racial prejudices and agendas. They are an invaluable source for the history of Asia, Africa and the Indian Ocean world, but they cannot be read at face value.
 
 Much of what you find on the portal has also been produced by computational methods: automatic transcriptions, entities and events recognised by language models, and links to reference data. These methods make mistakes, and they can repeat or strengthen the biases of the sources.
 

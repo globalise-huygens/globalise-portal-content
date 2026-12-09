@@ -27,7 +27,7 @@ related: ["explore", "research-guides", "searching", "bias-and-limitations", "co
 
 <!-- HOME-01 · Hero. The heading is the page title; the line below is the hero text. TO DO: check period range. -->
 
-Explore almost 5 million handwritten pages from the archives of the Dutch East India Company (VOC), written between 1605 and 1794. They document not only the VOC itself but also the societies of Asia and Africa with which the company traded, negotiated and fought, and which it colonised.
+Explore almost 5 million handwritten pages from the archives of the Dutch East India Company (VOC), written between 1605 and 1794. They document not only the VOC itself but also the societies of Asia and Africa with which the Company traded, negotiated and fought, and which it colonised.
 
 <!-- Search bar. Suggested placeholder text: "Search for a word, a person, a place or a ship" -->
 
@@ -50,7 +50,7 @@ The documents cover trade, war, diplomacy, slavery, religion and much more, almo
 **[Browse the Catalogue](/catalog)**
 Browse the archive by inventory, or start from the people, places, ships, polities and organisations recorded in it. Concepts such as commodities and occupations are in the [Thesaurus](/thesaurus).
 
-**[Research guides](/pages/explore/research-guides/README.md)**
+**[Research guides](/pages/explore/research-guides/index.md)**
 Follow researchers as they trace a place, a group of people or a question through the archive, such as [Mauritius in the VOC world](/pages/explore/research-guides/mauritius.md).
 
 **[Learn & get started](/pages/learn-get-started/index.md)**

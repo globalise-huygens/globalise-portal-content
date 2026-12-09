@@ -25,7 +25,7 @@ related: ["data-model-and-ontologies", "licences-and-reuse", "technical-document
 
 # Accessing the data
 
-<!-- Sources: live endpoints at https://data.globalise.huygens.knaw.nl/ (collection, manifests, annotation pages, inventory and document records), tested 2026-10-01; README of https://github.com/globalise-huygens/documents; Globalise datasets on DataverseNL; Hugging Face organisation https://huggingface.co/globalise. -->
+<!-- Sources: live endpoints at https://id.globalise.nl/ (collection, manifests, annotation pages, inventory and document records), tested 2026-10-01; README of https://github.com/globalise-huygens/documents; Globalise datasets on DataverseNL; Hugging Face organisation https://huggingface.co/globalise. -->
 
 <!-- TODO: this page depends on the final infrastructure (dependency for DATA-07 in CONTENT.md). Check all endpoints before publication. -->
 
@@ -33,17 +33,17 @@ Everything you see on the portal is also available as open data. This page expla
 
 ## Data per page, inventory and collection
 
-All data on the portal is published as linked open data at `https://data.globalise.huygens.knaw.nl/`, using persistent identifiers. Every resource can be retrieved as JSON(-LD) with a simple web request, without registration.
+All data on the portal is published as linked open data at `https://id.globalise.nl/`, using persistent identifiers. Every resource can be retrieved as JSON(-LD) with a simple web request, without registration.
 
 | What | Format | Example |
 | --- | --- | --- |
-| The collection: a list of all inventories | IIIF Collection | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:collection> |
-| An inventory, with all its pages and documents | IIIF Manifest | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056.manifest> |
-| Description of an inventory | Linked Art (JSON-LD) | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056> |
-| Description of a document | Linked Art (JSON-LD) | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013> |
-| Transcription of a page | W3C Web Annotation page | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125> |
-| Entities on a page | W3C Web Annotation page | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125> |
-| Events on a page | W3C Web Annotation page | <https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125> |
+| The collection: a list of all inventories | IIIF Collection | <https://id.globalise.nl/hdl:20.500.14722/inventory:collection> |
+| An inventory, with all its pages and documents | IIIF Manifest | <https://id.globalise.nl/hdl:20.500.14722/inventory:1056.manifest> |
+| Description of an inventory | Linked Art (JSON-LD) | <https://id.globalise.nl/hdl:20.500.14722/inventory:1056> |
+| Description of a document | Linked Art (JSON-LD) | <https://id.globalise.nl/hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013> |
+| Transcription of a page | W3C Web Annotation page | <https://id.globalise.nl/hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125> |
+| Entities on a page | W3C Web Annotation page | <https://id.globalise.nl/hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125> |
+| Events on a page | W3C Web Annotation page | <https://id.globalise.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125> |
 
 To find the data for another page, replace the scan name (`NL-HaNA_1.04.02_1056_0125`) or the inventory number (`1056`). The IIIF manifest of an inventory lists all its pages and links to their annotation pages, so you can start there and follow the links. Annotation pages also link to the previous and next page.
 
@@ -51,13 +51,13 @@ Because the collection and manifests follow the IIIF standard, you can open them
 
 Responses are compressed (gzip). Web browsers and most programming libraries handle this automatically; with `curl`, use the `--compressed` option.
 
-<!-- TODO: there are currently two manifests per inventory: https://data.globalise.huygens.knaw.nl/manifests/inventories/1056.json (without documents; rights statement Public Domain Mark) and https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056.manifest (with documents as ranges; CC0). Decide which is canonical and document only that one. -->
+<!-- TODO: there are currently two manifests per inventory: https://id.globalise.nl/manifests/inventories/1056.json (without documents; rights statement Public Domain Mark) and https://id.globalise.nl/hdl:20.500.14722/inventory:1056.manifest (with documents as ranges; CC0). Decide which is canonical and document only that one. -->
 
 <!-- TODO: each inventory also has a text file (e.g. hdl:20.500.14722/inventory:1056.txt), referenced from the manifest, which is currently served as text/plain but is a gzip archive. Fix, then document it here as a way to download all text of an inventory. -->
 
 ## The scans
 
-The scans are not hosted by Globalise. They are served by the Nationaal Archief through its IIIF image server; the manifests contain the address of each image. The Nationaal Archief's own website also gives access to the scans, through the inventory of the [VOC archive (1.04.02)](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02).
+The scans are not hosted by Globalise. They are served by the Nationaal Archief (Dutch National Archives) through its IIIF image server; the manifests contain the address of each image. The Nationaal Archief's own website also gives access to the scans, through the inventory of the [archive of the Dutch East India Company (VOC), 1.04.02](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02).
 
 ## Search API
 
@@ -102,7 +102,7 @@ The same background texts are also available as MCP resources (`globalise://docs
 
 **Provenance.** Every response includes a `provenance` block with the services queried, the dated version of the search index (for example `annotated-documents.2026.11.05`) and the caveats that apply to that query, such as "names matched by spelling, not by id". Search responses also show how names in the query were resolved to identifiers. Cite the index version together with document and scan identifiers: the search indices are rebuilt from time to time, and results can change.
 
-**Data.** The server reads the same search indices as the portal and the persistent data at `data.globalise.huygens.knaw.nl`. The images come from the Nationaal Archief's IIIF image server. All limitations of the data apply; see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md). An AI assistant adds its own errors and interpretation, so check every claim against the scans and transcriptions.
+**Data.** The server reads the same search indices as the portal and the persistent data at `id.globalise.nl`. The images come from the Nationaal Archief's IIIF image server. All limitations of the data apply; see [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md). An AI assistant adds its own errors and interpretation, so check every claim against the scans and transcriptions.
 
 **Running it yourself.** The server can also run locally over stdio, for example in Claude Desktop, Claude Code, Cursor or VS Code. It needs Node 26. See the [README](https://github.com/globalise-huygens/globalise-mcp#readme) for instructions.
 

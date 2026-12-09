@@ -25,13 +25,13 @@ related: ["how-the-data-was-produced", "data-model-and-ontologies", "accessing-t
 
 # What's in the data
 
-<!-- Sources: live data for inventory 1056 and scan NL-HaNA_1.04.02_1056_0125 (IIIF manifest https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056.manifest, annotation pages for transcriptions, entities and events), retrieved 2026-10-01; README of https://github.com/globalise-huygens/documents. -->
+<!-- Sources: live data for inventory 1056 and scan NL-HaNA_1.04.02_1056_0125 (IIIF manifest https://id.globalise.nl/hdl:20.500.14722/inventory:1056.manifest, annotation pages for transcriptions, entities and events), retrieved 2026-10-01; README of https://github.com/globalise-huygens/documents. -->
 
 <!-- TODO: check this page against the final portal interface (dependency "Final data model" in CONTENT.md), in particular the names of interface elements such as "right panel". -->
 
 When you open a page on the Globalise portal, you see several kinds of information side by side: an image of the original page, a transcription of its text, an English translation, and highlighted words that have been recognised as people, places, commodities or events. These come from different sources and were produced in different ways. This page explains what each of them is.
 
-As an example, we use one page from the archive: scan [NL-HaNA_1.04.02_1056_0125](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/canvas:NL-HaNA_1.04.02_1056_0125), a page from inventory number 1056 of the VOC archive, which the archive's inventory dates to 1614.
+As an example, we use one page from the archive: scan [NL-HaNA_1.04.02_1056_0125](https://id.globalise.nl/hdl:20.500.14722/canvas:NL-HaNA_1.04.02_1056_0125), a page from inventory number 1056 of the archive of the Dutch East India Company (VOC), which the archive's inventory dates to 1614.
 
 ## The scan
 

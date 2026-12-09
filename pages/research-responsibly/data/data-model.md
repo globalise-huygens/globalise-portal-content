@@ -33,20 +33,20 @@ An **ontology** is a formal description of the kinds of things a dataset talks a
 
 ## Identifiers
 
-Every inventory, document, page and annotation page in Globalise has a persistent identifier, based on the Handle system (prefix `20.500.14722`). These identifiers resolve to the data via `https://data.globalise.huygens.knaw.nl/`. For example:
+Every inventory, document, page and annotation page in Globalise has a persistent identifier, based on the Handle system (prefix `20.500.14722`). These identifiers resolve to the data via `https://id.globalise.nl/`. For example:
 
 | Resource | Identifier |
 | --- | --- |
-| The collection | [`hdl:20.500.14722/inventory:collection`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:collection) |
-| An inventory (IIIF manifest) | [`hdl:20.500.14722/inventory:1056.manifest`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056.manifest) |
-| An inventory (description) | [`hdl:20.500.14722/inventory:1056`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056) |
-| A document (description) | [`hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013) |
+| The collection | [`hdl:20.500.14722/inventory:collection`](https://id.globalise.nl/hdl:20.500.14722/inventory:collection) |
+| An inventory (IIIF manifest) | [`hdl:20.500.14722/inventory:1056.manifest`](https://id.globalise.nl/hdl:20.500.14722/inventory:1056.manifest) |
+| An inventory (description) | [`hdl:20.500.14722/inventory:1056`](https://id.globalise.nl/hdl:20.500.14722/inventory:1056) |
+| A document (description) | [`hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013`](https://id.globalise.nl/hdl:20.500.14722/document:NL-HaNA_1.04.02_1056_0011-0013) |
 | A page (IIIF canvas) | `hdl:20.500.14722/canvas:NL-HaNA_1.04.02_1056_0125` |
-| Transcription of a page | [`hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125) |
-| Entities on a page | [`hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125) |
-| Events on a page | [`hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125`](https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125) |
+| Transcription of a page | [`hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125`](https://id.globalise.nl/hdl:20.500.14722/annotations:transcriptions:NL-HaNA_1.04.02_1056_0125) |
+| Entities on a page | [`hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125`](https://id.globalise.nl/hdl:20.500.14722/annotations:entities:NL-HaNA_1.04.02_1056_0125) |
+| Events on a page | [`hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125`](https://id.globalise.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125) |
 
-Pages are identified by the file name of the Nationaal Archief scan: `NL-HaNA_1.04.02_1056_0125` is scan 0125 of inventory number 1056 in archive 1.04.02 of the Nationaal Archief (NL-HaNA). Documents are identified by their first and last scan.
+Pages are identified by the file name of the scan made by the Nationaal Archief (Dutch National Archives): `NL-HaNA_1.04.02_1056_0125` is scan 0125 of inventory number 1056 in archive 1.04.02 of the Nationaal Archief (NL-HaNA). Documents are identified by their first and last scan.
 
 <!-- TODO: confirm that the hdl: identifiers are registered as persistent Handles (and how they resolve via hdl.handle.net), and how long they are guaranteed to remain resolvable (handover to Huygens Data & Collections). -->
 
@@ -60,7 +60,7 @@ Globalise data follows established international standards, so that it can be us
 
 ## The Globalise ontology (GLOBo)
 
-Standard ontologies do not cover everything that the VOC archives talk about. The Globalise ontology, GLOBo, extends [CIDOC CRM](https://www.cidoc-crm.org) and the related [PWRo](https://ontology.swissartresearch.net/pwro/) and [AAAo](https://ontology.swissartresearch.net/aaao/) ontologies to represent historical information that these cannot express on their own. It includes, for example, classes for commodities, financial exchanges, payments and purchases, units and values of exchange, internal states and changes, and attestations.
+Standard ontologies do not cover everything that the archives of the Dutch East India Company (VOC) talk about. The Globalise ontology, GLOBo, extends [CIDOC CRM](https://www.cidoc-crm.org) and the related [PWRo](https://ontology.swissartresearch.net/pwro/) and [AAAo](https://ontology.swissartresearch.net/aaao/) ontologies to represent historical information that these cannot express on their own. It includes, for example, classes for commodities, financial exchanges, payments and purchases, units and values of exchange, internal states and changes, and attestations.
 
 GLOBo was developed by the Globalise project together with Takin.solutions, using the OntoME tool. Its namespace is `https://w3id.org/globalise/ontology/` (prefix `globo`). Version 1.0 is the current stable release.
 
