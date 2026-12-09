@@ -14,40 +14,56 @@ For each guide it
      (or from an image metadata sheet in the image folder, for Docs that do not use the template);
   4. makes the images web-sized by the rules of resize_images.py (max. 1600 px, JPEG at quality 80, or
      PNG where that is smaller or the guide's keep_png asks for it; files over 400 KB are reported),
-     names them <slug>-<name>.jpg (or .png), uploads new and changed
+     names them <template>-<slug>-<name>.jpg (or .png), uploads new and changed
      images to the object store (settings in .env, as for media_sync.py) and links them in the page by
      their public URL; a changed image replaces the previous version under the same URL;
   5. writes the provenance of each image from the metadata sheet to assets/images/image-metadata.yml
-     (the entries of a guide are marked with a comment `# research guide: <slug>`; other entries are
+     (the entries of a guide are marked with a comment `# research guide: <template>-<slug>`; other entries are
      left alone);
-  6. writes pages/explore/research-guides/<slug>.md, with the author's bio at the end. In the front
-     matter, the fields contributors fill in (title, subtitle, summary, type, authors, hero) come from
-     the metadata table in the Doc; the editorial fields (slug, status, datePublished, featured,
-     related) are kept as they are in the repository;
+  6. writes pages/explore/research-guides/<template>-<slug>.md (e.g. theme-mauritius.md; a page that is
+     already in the repository, found by its slug <template>-<slug>, keeps its filename), with the author's bio at the end. In the front
+     matter, the fields contributors fill in (title, subtitle, summary, authors, hero) come from
+     the metadata table in the Doc; the type comes from the guide's template in guides.yml (a
+     different type in the Doc is reported); the editorial fields (slug, status, datePublished,
+     featured, related) are kept as they are in the repository, except that a theme and a collection
+     with the same slug are added to each other's related;
   7. reports what needs an editor's attention: markers that match no image, missing alt text,
      credit or licence, unresolved suggestions and comments in the Doc, references that are not yet
-     citation keys, the first mention of VOC and OBP, bare URLs and "click here" links.
+     citation keys, the first mention of VOC, OBP and Nationaal Archief (see STYLEGUIDE.md), bare URLs and "click here" links.
 
 The Doc is a copy of the Globalise Theme/Collection Page Template: the text of the guide, a table with
 the page metadata, the author's bio, a table of example images and the table of the contributor's
 images (No., source, alt, caption, credit, archival_reference, rights_note). The rows of the image
-table are paired with the files in the Drive folder by the identifiers they share (inventory, scan and
+table are paired with the files in the Drive folder by number first (row No. 3 = the file whose name
+starts with 3, e.g. 3_NL-HaNA_1.04.02_10882_0213-groot.jpg or 3.jpg; reported when the file's
+identifiers point to another row), and otherwise by the identifiers they share (inventory, scan and
 manuscript numbers in the source and archival reference, e.g. 10882_0213); the pairs are printed so
 they can be checked, and can be fixed in guides.yml with image_rows. The licence is read from
 rights_note (CC0, CC BY 4.0, ...). The hero image is the row whose source is the hero's src in the
 metadata table.
 
 The Google Doc is the source of the text until the guide is final. Do not edit the body of an imported
-page in the repository: ask the contributor to change the Doc, or set `frozen: true` for the guide in
-guides.yml first; frozen guides are skipped.
+page in the repository: the next import replaces it. Ask the contributor to change the Doc, or set
+`frozen: true` for the guide in guides.yml first; frozen guides are skipped. Editorial changes for
+consistency with STYLEGUIDE.md (first mentions of VOC, OBP and Nationaal Archief, "the Company") go in
+scripts/guide-edits.yml: replacements of text that the import applies after converting the Doc, and
+reports when they are already in the Doc or no longer apply.
+
+The import also tidies up headings: empty paragraphs in a heading style are left out, a paragraph in a
+heading style (long, or more than one sentence) is imported as text, and a colon at the end of the
+title (continued by the subtitle) is left out.
 
 Images are uploaded with Cache-Control "public, max-age=300", because they may still be replaced
 (set GUIDES_CACHE_CONTROL in .env to change this). Images that are no longer used stay on the object
-store. With --no-upload the images are saved in assets/images/explore/research-guides/<slug>/ instead
+store. With --no-upload the images are saved in assets/images/explore/research-guides/<template>-<slug>/ instead
 and linked by that path (e.g. without object store credentials); a later run without --no-upload
 uploads them and removes the local copies.
 
-Image marker: a paragraph consisting of only a marker in square, curly or angle brackets, optionally
+Image marker: the template's figure marker, [FIG 3 PLACEHOLDER], places the image whose filename starts
+with that number (3_x.jpg, 3.jpg); a "Fig. N." at the start of its caption gets the marker's number. In a
+collection, the images without a marker follow the text, in the order of the image table. The hero in the
+metadata table may be given by its source, its row in the image table ("No. 2") or its filename.
+Headings and paragraphs wholly in curly brackets (the template's placeholders) lose the brackets. Otherwise a paragraph consisting of only a marker in square, curly or angle brackets, optionally
 starting with image/figure/afbeelding and a colon, containing the image's filename in the Drive
 folder (the extension may be left out), optionally followed by | and a caption:
   [image: fort-frederik-hendrik.jpg]   {fort-frederik-hendrik}   <<Image: map.png | Map of Mauritius>>
@@ -68,7 +84,8 @@ Requirements:
 
 Usage:
   python3 scripts/import_guides.py                 import all guides in guides.yml that are not frozen
-  python3 scripts/import_guides.py mauritius       import one guide (by slug)
+  python3 scripts/import_guides.py mauritius       import the guides with this slug (theme and collection)
+  python3 scripts/import_guides.py theme-mauritius import one guide (by template and slug)
 Options:
   --offline              do not download; use the copies from the previous run (in .cache/guides/)
   --dry-run              show what would change, write and upload nothing
@@ -91,6 +108,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / 'scripts' / 'guides.yml'
+EDITS = ROOT / 'scripts' / 'guide-edits.yml'
 CACHE = ROOT / '.cache' / 'guides'
 PAGES = ROOT / 'pages' / 'explore' / 'research-guides'
 IMAGES = ROOT / 'assets' / 'images' / 'explore' / 'research-guides'
@@ -102,6 +120,8 @@ METADATA_FIELDS = ['title', 'credit', 'source', 'licence', 'creator', 'date', 'a
                    'collection', 'rights_note', 'notes']
 DEFAULT_MARKER = (r'^\s*(?:\[+|\{+|<<|<)\s*(?:(?:insert|add|image|img|figure|fig|afbeelding|foto|picture)\.?\s*)*'
                   r'(?:\d+[a-z]?\s*[:.]\s*|:\s*)?(?P<file>[^|\]}>]+?)\s*(?:\|\s*(?P<caption>[^\]}>]*?)\s*)?(?:\]+|\}+|>>|>)\s*$')
+# The template's figure marker, [FIG 1 PLACEHOLDER]: the image whose filename starts with the number (1_x.jpg, 1.jpg)
+FIG_MARKER = re.compile(r'^\s*\[\s*fig(?:ure)?\.?\s*(?P<file>\d+[a-z]?)\s+placeholder\s*\]\s*$', re.I)
 
 
 class Report:
@@ -235,6 +255,12 @@ def clean_markup(blocks, report):
             inl = c[2]
             while len(inl) == 1 and inl[0]['t'] in ('Strong', 'Emph'): inl = inl[0]['c']
             c[2] = inl
+            text = stringify(inl).strip()
+            if not text: return []                                # empty paragraphs in a heading style
+            if len(text) > 150 or (text.endswith('.') and re.search(r'\.\s+[A-Z]', text)):   # a paragraph in a heading style
+                report.warn(f'paragraph in a heading style in the Doc, imported as text: "{text[:60]}..." '
+                            f'(ask the contributor to use the Normal text style)')
+                return {'t': 'Para', 'c': inl}
         if t in ('Para', 'Plain'):                                # drop trailing line breaks and empty paragraphs
             while c and c[-1]['t'] in ('LineBreak', 'SoftBreak', 'Space'): c.pop()
             if not stringify(c).strip() and not any(i['t'] in ('Image', 'Note') for i in c): return []
@@ -262,6 +288,25 @@ def take_title(doc, report):
         title = stringify(blocks[0]).strip(); blocks = blocks[1:]
     if not title: report.warn('no title found in the Doc (use the Title style, or one Heading 1 at the top)')
     return title, subtitle, blocks
+
+
+def unwrap_braces(blocks):
+    """Headings and paragraphs wholly in curly brackets (the template's placeholders, filled in): without them."""
+    def strs(x):
+        if isinstance(x, dict):
+            if x.get('t') == 'Str': yield x
+            else: yield from strs(x.get('c'))
+        elif isinstance(x, list):
+            for i in x: yield from strs(i)
+    for b in blocks:
+        if b['t'] not in ('Header', 'Para', 'Plain'): continue
+        text = stringify(b).strip()
+        if not (text.startswith('{') and text.endswith('}')) or '{' in text[1:-1] or '}' in text[1:-1]: continue
+        found = list(strs(b['c'][2] if b['t'] == 'Header' else b['c']))
+        if not found or not found[0]['c'].startswith('{') or not found[-1]['c'].endswith('}'): continue
+        found[0]['c'] = found[0]['c'][1:]
+        found[-1]['c'] = found[-1]['c'][:-1]
+    return blocks
 
 
 def fix_headings(blocks):
@@ -312,9 +357,12 @@ def is_image_table(b):
 
 
 BLANK = re.compile(r'^(leave (this|it) blank|n/?a|-|–)?$', re.I)
+# The sources of the template's example images: a table after "these ... are examples" that still holds
+# one of them is the template's; otherwise the contributor filled in the examples table
+TEMPLATE_EXAMPLES = re.compile(r'inventory:4000/0650|4\.VELH_112\b|rijksmuseum\.nl/200229767', re.I)
 
 
-def parse_template(blocks, report):
+def parse_template(blocks, report, authors=()):
     """Split a Doc made from the template into its parts; None if the Doc does not use the template."""
     i = next((i for i, b in enumerate(blocks) if is_metadata_table(b)), None)
     if i is None: return None
@@ -339,17 +387,27 @@ def parse_template(blocks, report):
         body = body[j:]
     if body and body[0]['t'] == 'Header' and body[0]['c'][0] == 1:
         h = stringify(body[0]).strip()
+        if h.startswith('{') and h.endswith('}'): h = h[1:-1].strip()   # a template placeholder, filled in
         if not fields.get('title'): fields['title'] = h
         elif h.lower() != fields['title'].lower():
             report.warn(f'first heading "{h}" differs from the title in the metadata table ("{fields["title"]}")')
         body = body[1:]
+    # The author's name under the title (the collection template): it is in the front matter, as for themes
+    names = [a.strip() for a in re.split(r',|;|\band\b|&', fields.get('authors', ''))] if fields.get('authors') else list(authors)
+    norm = lambda t: re.sub(r'[^a-z]', '', t.lower())
+    if body and body[0]['t'] in ('Header', 'Para', 'Plain'):
+        line = norm(stringify(body[0]))
+        if line and line in {norm(a) for a in names} | {norm(' '.join(names))}: body = body[1:]
 
     # After it: the author's bio, then the image tables (the one after "these ... are examples" is skipped)
     bio, rows, prev = [], [], None
     instructions = re.compile(r'^(author.?s bio|please provide|these .*examples|fill in)', re.I)
     for b in blocks[i + 1:]:
         if is_image_table(b):
-            if not (prev and re.search(r'example', stringify(prev), re.I)):
+            after_examples = prev and re.search(r'example', stringify(prev), re.I)
+            if after_examples and not TEMPLATE_EXAMPLES.search(stringify(b)):
+                report.warn('the image details are in the table of examples; read from there')
+            if not after_examples or not TEMPLATE_EXAMPLES.search(stringify(b)):
                 t = table_rows(b)
                 keys = [key_of(cell_text(c)) for c in t[0]]
                 for r in t[1:]:
@@ -373,22 +431,35 @@ def parse_template(blocks, report):
 
 
 def match_rows(rows, images, guide, hero_source, report):
-    """Pair image table rows with Drive files by the identifiers they share (inventory and scan
+    """Pair image table rows with Drive files: first by figure number (row No. 3 = the file whose name
+    starts with 3, e.g. 3_x.jpg or 3.jpg), then by the identifiers they share (inventory and scan
     numbers, manuscript and catalogue IDs). guides.yml can fix pairs with image_rows: {filename: No.}."""
     norm = lambda t: re.sub(r'[^a-z0-9]', '', t.lower())
     def tokens(row):
         text = row.get('source', '') + ' ' + row.get('archival_reference', '')
         return {t.lower() for t in re.findall(r'[A-Za-z0-9]+', text) if len(t) >= 3 and any(ch.isdigit() for ch in t)}
+    score = lambda r, f: sum(len(t) for t in tokens(rows[r]) if t in norm(f.stem))
+    number = lambda text: (re.match(r'\s*(?:fig(?:ure)?\.?\s*)?(\d+)(?![0-9a-z])', text or '', re.I) or [None, None])[1]
     pairs, free_rows, free_files = {}, list(range(len(rows))), list(images)
     for fname, no in (guide.get('image_rows') or {}).items():
         f = resolve(str(fname), images)
         r = next((k for k in free_rows if rows[k].get('no') == str(no).rstrip('.')), None)
         if f is None or r is None: report.warn(f'image_rows in guides.yml: {fname} or row {no} not found'); continue
         pairs[f] = rows[r]; free_rows.remove(r); free_files.remove(f)
-    scored = sorted(((sum(len(t) for t in tokens(rows[r]) if t in norm(f.stem)), r, f.name, f)
-                     for r in free_rows for f in free_files), reverse=True)
-    for score, r, _, f in scored:
-        if score and r in free_rows and f in free_files:
+    for r in list(free_rows):
+        n = number(rows[r].get('no'))
+        hits = [f for f in free_files if number(f.stem) == n] if n else []
+        if len(hits) != 1: continue
+        f = hits[0]
+        best = max(range(len(rows)), key=lambda k: score(k, f))
+        if best != r and score(best, f) > score(r, f):
+            report.warn(f'{f.name} is paired with image table row {rows[r].get("no")} by its number, but its identifiers '
+                        f'match row {rows[best].get("no")} ("{rows[best].get("caption", "")[:50]}"): check the image table '
+                        f'(or fix the pair with image_rows in guides.yml)')
+        pairs[f] = rows[r]; free_rows.remove(r); free_files.remove(f)
+    scored = sorted(((score(r, f), r, f.name, f) for r in free_rows for f in free_files), reverse=True)
+    for points, r, _, f in scored:
+        if points and r in free_rows and f in free_files:
             pairs[f] = rows[r]; free_rows.remove(r); free_files.remove(f)
     for f, row in pairs.items():
         print(f'[{guide["slug"]}] image {f.name}  =  table row {row.get("no", "?")}: {row.get("caption", "")[:70]}')
@@ -396,6 +467,10 @@ def match_rows(rows, images, guide, hero_source, report):
     hero = None
     if hero_source:
         hero = next((f for f, row in pairs.items() if norm(row.get('source', '')) == norm(hero_source)), None)
+        if hero is None:   # a row of the image table ("2", "No. 2", "[No.2] ...") or a filename
+            n = re.match(r'\s*\[?\s*(?:no\.?\s*|fig(?:ure)?\.?\s*)?(\d+)\b', hero_source, re.I)
+            if n: hero = next((f for f, row in pairs.items() if number(row.get('no')) == n.group(1)), None)
+        if hero is None: hero = resolve(re.sub(r'^\s*\[[^\]]*\]\s*', '', hero_source), images)
         if hero is None: report.warn('hero image: no file in the image folder matches the hero source in the metadata table')
     return {f.name.lower(): row for f, row in pairs.items()}, hero
 
@@ -494,11 +569,13 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
         used[src] = stem + ext; outputs[stem + ext] = data
         return used[src]
 
-    def image_blocks(src, row, marker_caption):
+    def image_blocks(src, row, marker_caption, fig=None, show_caption=True):
         fname = add(src, output_name(slug, src.name))
         if not fname: return None
         alt = row.get('alt', '')
         caption = row.get('caption') or (marker_caption or '').strip()
+        if fig:   # the caption's figure number is the marker's: "Fig. 3." under [FIG 2 PLACEHOLDER] becomes "Fig. 2."
+            caption = re.sub(r'^(\s*fig(?:ure)?\.?\s*)\d+[a-z]?', lambda m: m.group(1) + fig, caption, flags=re.I)
         captions[src] = caption
         if not alt: report.warn(f'{src.name}: no alt text (column alt in the metadata sheet)')
         if not row: report.warn(f'{src.name}: not in the metadata sheet (credit, licence and source are required)')
@@ -507,24 +584,48 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
                 if not row.get(k): report.warn(f'{src.name}: no {k} in the metadata sheet')
         img = {'t': 'Image', 'c': [['', [], []], inlines_from_text(alt), [f'{base}/{fname}', '']]}
         out = [{'t': 'Para', 'c': [img]}]
-        if caption: out.append({'t': 'Para', 'c': [{'t': 'Emph', 'c': inlines_from_text(caption)}]})
+        if caption and show_caption: out.append({'t': 'Para', 'c': [{'t': 'Emph', 'c': inlines_from_text(caption)}]})
         return out
 
     new = []
     for b in blocks:
         if b['t'] in ('Para', 'Plain') and not any(i['t'] in ('Image', 'Note') for i in b['c']):
             text = stringify(b).strip()
-            m = marker.match(text) if len(text) < 300 else None
+            fig = FIG_MARKER.match(text) if len(text) < 300 else None
+            m = fig or (marker.match(text) if len(text) < 300 else None)
             name = m.group('file') if m else (text if text.lower() in by_name else None)
             if name:
                 src = resolve(name, images)
                 if src:
                     row = sheet.get(src.name.lower()) or sheet.get(src.stem.lower()) or {}
-                    out = image_blocks(src, row, m.groupdict().get('caption') if m else None)
+                    out = image_blocks(src, row, m.groupdict().get('caption') if m else None, fig and fig.group('file'))
                     if out: new.extend(out); continue
-                elif m:
+                elif m and not (text.startswith('{') and text.endswith('}')):   # {text}: a template placeholder, unwrapped below
                     report.warn(f'image marker "{text}" matches no file in the image folder; left in the text')
         new.append(b)
+
+    # A collection shows its images: those without a marker go at the end of the text, in the order of the image
+    # table. Pages of one item (2a_x.jpg, 2b_x.jpg) go together under their row, with the caption after the last.
+    if guide.get('template') == 'collection':
+        item = lambda p: (re.match(r'(\d+)[a-z]?(?![0-9a-z])', p.stem.lower()) or [None, None])[1]
+        groups = {}
+        for p in images:
+            if p in used: continue
+            row = sheet.get(p.name.lower())
+            if row: groups.setdefault(('row', row.get('no', '')), {'row': row, 'files': []})['files'].append(p)
+        for g in groups.values():   # the other pages of an item that is in the table
+            n = item(g['files'][0])
+            if n: g['files'] += [p for p in images if p not in used and item(p) == n and p not in g['files']
+                                 and p.name.lower() not in sheet]
+        def order(g):
+            n = re.match(r'\d+', g['row'].get('no', ''))
+            return int(n.group(0)) if n else 10**6
+        for g in sorted(groups.values(), key=order):
+            files = sorted(g['files'], key=lambda p: p.name)
+            for k, src in enumerate(files):
+                sheet.setdefault(src.name.lower(), g['row'])
+                out = image_blocks(src, g['row'], None, show_caption=k == len(files) - 1)
+                if out: new.extend(out)
 
     # Images pasted into the Doc itself (not via a marker)
     n = 0
@@ -533,6 +634,7 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
         if el['t'] != 'Image' or el['c'][2][0].startswith(base): return None
         src = Path(el['c'][2][0])
         if not src.is_file(): return None
+        if guide.get('ignore_embedded'): return []
         n += 1
         fname = add(src, f'{slug}-embedded-{n:02d}')
         if not fname: return None
@@ -542,6 +644,7 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
         return el
     new = walk(new, embedded)
 
+    new = [b for b in new if not (b['t'] in ('Para', 'Plain') and not b['c'])]   # paragraphs left empty by ignore_embedded
     for p in images:
         if p not in used and p != hero: report.warn(f'{p.name} is in the image folder but not used in the text (no marker)')
     hero_url = None
@@ -638,12 +741,61 @@ def update_image_metadata(slug, entries, dry_run):
 
 # ---------------------------------------------------------------- checks on the text
 
+def apply_edits(name, markdown, report):
+    """The editorial changes for this page in guide-edits.yml, applied to the text of the Doc."""
+    edits = (yaml.safe_load(EDITS.read_text()) or {}).get(name) or [] if EDITS.exists() else []
+    applied = 0
+    for e in edits:
+        old, new = e['old'], e['new']
+        n = markdown.count(old)
+        if n == 1:
+            markdown = markdown.replace(old, new); applied += 1
+        elif n > 1:
+            report.warn(f'{EDITS.name}: "{old[:60]}" occurs {n}× on the page; not applied (give more context)')
+        elif new in markdown:
+            report.warn(f'{EDITS.name}: "{new[:60]}" is already in the Doc; this edit can be removed')
+        else:
+            report.warn(f'{EDITS.name}: "{old[:60]}" is no longer in the Doc; check the page and update the edit')
+    if applied: print(f'[{name}] applied {applied} of {len(edits)} edits from {EDITS.relative_to(ROOT)}')
+    return markdown
+
+
+def running_text(markdown):
+    """The running text of a page, as STYLEGUIDE.md counts first mentions: without headings, images,
+    captions, footnotes, the literature section, comments, URLs and archival references (NL-HaNA, VOC, ...)."""
+    lines, skip = [], False
+    for line in markdown.splitlines():
+        if line.startswith('#'):
+            skip = bool(re.search(r'literature|reading|references|bibliograph|archives$|about the author', line, re.I))
+            continue
+        if skip or line.startswith(('![', '[^', '    ')) or re.fullmatch(r'\*[^*].*\*', line.strip()): continue
+        lines.append(line)
+    text = re.sub(r'<!--.*?-->', '', '\n'.join(lines), flags=re.S)
+    text = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', text)            # links: their label only
+    text = re.sub(r'<https?://[^>]*>|https?://\S+|\*', '', text)
+    return re.sub(r'NL-HaNA[,_ ]+VOC', 'NL-HaNA', text)
+
+
+def check_names(markdown, report):
+    """The names that STYLEGUIDE.md fixes: the OBP, the VOC and the Nationaal Archief, in full at first mention."""
+    text = running_text(markdown)
+    names = (('VOC', r'\bVOC\b|Dutch East India Company', r'Dutch East India Company \(VOC\)', 'Dutch East India Company (VOC)'),
+             ('OBP', r'\bOBP\b|Overgekomen [Bb]rieven', r'Overgekomen Brieven en Papieren \(OBP; in English the Copied Letters series\)',
+              '*Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series)'),
+             ('Nationaal Archief', r'Nationaal Archief|Dutch National Archives|National Archives of the Netherlands',
+              r'Nationaal Archief \(Dutch National Archives[);]', 'Nationaal Archief (Dutch National Archives)'))
+    for name, pattern, ok, full in names:
+        m = re.search(pattern, text)
+        if name == 'VOC' and not re.search(r'\bVOC\b', text): continue   # "Dutch East India Company" alone is fine
+        if m and not re.match(ok, text[m.start():]):
+            report.warn(f'first mention of {name} should read "{full}" (style guide): "...{text[m.start():m.start() + 60]}..."')
+    for m in re.finditer(r'(?<!\()Dutch National Archives(?!\))|National Archives of the Netherlands|[Oo]vergekomen brieven en papieren'
+                         r'|\bthe company\b|\bVOC-(?!related)(?=[a-z])', text):
+        report.warn(f'style guide: "{m.group(0)}" in "...{text[max(0, m.start() - 30):m.end() + 30]}..."')
+
+
 def check_text(blocks, markdown, report):
-    text = stringify(blocks)
-    for abbr, full in (('VOC', 'Dutch East India Company (VOC)'), ('OBP', 'Overgekomen Brieven en Papieren')):
-        i = re.search(rf'\b{abbr}\b', text)
-        if i and full not in text[:i.end() + 60]:
-            report.warn(f'first mention of {abbr} should read "{full}" (style guide)')
+    check_names(markdown, report)
 
     def links(x):   # in running text only: not in notes, and not in the literature section (see below)
         if isinstance(x, list):
@@ -716,26 +868,33 @@ def render_front_matter(v):
     return '\n'.join(lines + ['---', ''])
 
 
-def front_matter_values(guide, existing, doc, hero_url):
-    """Fields that contributors fill in (title, subtitle, summary, type, authors, hero) come from the Doc;
-    the editorial fields (slug, status, dates, featured, related) from the page in the repository."""
+def front_matter_values(guide, existing, doc, hero_url, report):
+    """Fields that contributors fill in (title, subtitle, summary, authors, hero) come from the Doc;
+    the type from the template in guides.yml (default theme), whatever the Doc says; the editorial
+    fields (slug, status, dates, featured, related) from the page in the repository."""
     fields, hero = doc.get('fields', {}), doc.get('hero', {})
-    kind = fields.get('type', '').lower()
-    kind = kind if kind in TEMPLATES else existing.get('type') or guide.get('template', 'theme')
+    kind = guide.get('template', 'theme')
+    doc_kind = fields.get('type', '').strip().lower()
+    if doc_kind and doc_kind != kind:
+        report.warn(f'the Doc gives type "{doc_kind}"; the page is a {kind} (template in guides.yml)')
     _, template = front_matter_of(TEMPLATES[kind].read_text())
     authors = [a.strip() for a in re.split(r',|;|\band\b|&', fields['authors'])] if fields.get('authors') else None
+    title = fields.get('title') or existing.get('title') or ''
+    if title.rstrip().endswith(':'):   # "Between Church and Colony:", continued by the subtitle
+        title = title.rstrip().rstrip(':').rstrip()
+        report.warn(f'the colon at the end of the title is left out ("{title}"); the subtitle follows it on the page')
     v = dict(existing)
     v.update({
-        'title': fields.get('title') or existing.get('title') or '',
+        'title': title,
         'subtitle': fields.get('subtitle') or existing.get('subtitle') or '',
         'summary': fields.get('summary') or existing.get('summary') or guide.get('summary') or template.get('summary', ''),
         'type': kind,
-        'slug': existing.get('slug') or f'{kind}-{guide["slug"]}',
+        'slug': existing.get('slug') or guide['slug'],
         'status': existing.get('status') or 'draft',
         'authors': [a for a in authors if a] if authors else existing.get('authors') or guide.get('authors') or [],
         'datePublished': existing.get('datePublished') or '',
         'featured': existing.get('featured', fields.get('featured', '').lower() == 'true'),
-        'related': existing.get('related') or [],
+        'related': (existing.get('related') or []) + [s for s in guide.get('partners', []) if s not in (existing.get('related') or [])],
     })
     old_hero = existing.get('hero') or {}
     v['hero'] = {k: (hero_url if k == 'src' else hero.get(k)) or old_hero.get(k, '') for k in HERO_KEYS}
@@ -768,7 +927,7 @@ def import_guide(guide, pandoc, args):
     if pending['comment-start']: report.warn(f'{pending["comment-start"]} comments in the Doc (not imported)')
 
     doc = to_ast('accept' if args['accept'] else 'reject')
-    template = parse_template(doc['blocks'], report)
+    template = parse_template(doc['blocks'], report, guide.get('authors') or ())
     if template:
         blocks, docmeta = template['body'], template
         if not template['fields'].get('title'): report.warn('no title in the metadata table of the Doc')
@@ -780,6 +939,7 @@ def import_guide(guide, pandoc, args):
     if args['upload']: base = media_sync().setting('PUBLIC_BASE_URL').rstrip('/')
     else: base = '/' + (IMAGES / slug).relative_to(ROOT).as_posix()
     blocks, outputs, entries, hero_url = place_images(blocks, guide, drive_files, args['max_size'], base, report, template)
+    blocks = unwrap_braces(blocks)
     if template and template['bio']:
         bio = clean_markup(template['bio'], report)
         for b in bio:   # a bio in bold only: plain text
@@ -794,6 +954,7 @@ def import_guide(guide, pandoc, args):
     body = re.sub(r'\\\[([^\]\n]*?@[A-Za-z][^\]\n]*?)\\\]', r'[\1]', body)   # citation keys typed in the Doc: [@Key]
     body = re.sub(r'[ \t]+$', '', body, flags=re.M)
     body = re.sub(r'\n{3,}', '\n\n', body).strip() + '\n'
+    body = apply_edits(slug, body, report)
     check_text(blocks, body, report)
 
     page = PAGES / f'{slug}.md'
@@ -801,7 +962,7 @@ def import_guide(guide, pandoc, args):
     old = page.read_text() if page.exists() else ''
     fm_text, existing = front_matter_of(old)
     if old and not fm_text: sys.exit(f'{page.relative_to(ROOT)} has no front matter; fix it first')
-    values = front_matter_values(guide, existing, docmeta, hero_url)
+    values = front_matter_values(guide, existing, docmeta, hero_url, report)
     values['dateUpdated'] = existing.get('dateUpdated') or today
     text = f'{render_front_matter(values)}\n# {values["title"]}\n\n{body}'
     if old and text != old:   # something changed: update the date
@@ -833,13 +994,29 @@ def main():
 
     if not MANIFEST.exists(): sys.exit(f'{MANIFEST.relative_to(ROOT)} not found; copy scripts/guides.example.yml to start')
     guides = yaml.safe_load(MANIFEST.read_text()) or []
+    existing_pages = {front_matter_of(f.read_text())[1].get('slug'): f.stem for f in PAGES.glob('*.md')}
     for g in guides:
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', str(g.get('slug', ''))): sys.exit(f'Invalid slug: {g.get("slug")!r}')
         if g.get('template', 'theme') not in TEMPLATES: sys.exit(f'[{g["slug"]}] template must be theme or collection')
         if not g.get('doc'): sys.exit(f'[{g["slug"]}] no doc')
-    unknown = set(slugs) - {g['slug'] for g in guides}
+        # From here on the guide is known by the name of its page: the filename of the page in the repository
+        # whose slug is <template>-<slug> (pages that are already published keep their name), else
+        # <template>-<slug> (theme-mauritius, collection-mauritius). It is also the prefix of its images and the
+        # name of its cache folder.
+        g['name'], g['slug'] = g['slug'], existing_pages.get(f'{g.get("template", "theme")}-{g["slug"]}',
+                                                             f'{g.get("template", "theme")}-{g["slug"]}')
+    # A theme and a collection with the same slug link to each other (in related)
+    known = set(existing_pages) | {f'{g.get("template", "theme")}-{g["name"]}' for g in guides}
+    for g in guides:
+        g['partners'] = [f'{t}-{g["name"]}' for t in TEMPLATES
+                         if t != g.get('template', 'theme') and f'{t}-{g["name"]}' in known]
+    seen = set()
+    for g in guides:
+        if g['slug'] in seen: sys.exit(f'{g["slug"]} is in guides.yml twice (the same slug and template)')
+        seen.add(g['slug'])
+    unknown = set(slugs) - {g['slug'] for g in guides} - {g['name'] for g in guides}
     if unknown: sys.exit('Not in guides.yml: ' + ', '.join(sorted(unknown)))
-    selected = [g for g in guides if not slugs or g['slug'] in slugs]
+    selected = [g for g in guides if not slugs or g['slug'] in slugs or g['name'] in slugs]
 
     pandoc = find_tool('pandoc', ['/opt/homebrew/bin/pandoc', '/usr/local/bin/pandoc'])
     rclone = None if args['offline'] else find_tool('rclone', ['/opt/homebrew/bin/rclone', '/usr/local/bin/rclone'])

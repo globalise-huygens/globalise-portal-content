@@ -2,10 +2,12 @@
 # Copy this file to scripts/guides.yml (not committed: the repository is public and the IDs give
 # access to drafts that are shared by link) and add one entry per guide.
 #
-#   slug            filename of the page (pages/explore/research-guides/<slug>.md) and prefix of its images
+#   slug            with the template, the page's name: pages/explore/research-guides/<template>-<slug>.md,
+#                   also its slug and the prefix of its images (a theme and a collection can share a slug);
+#                   a page already in the repository with the slug <template>-<slug> keeps its filename
 #   doc             the Google Doc: its URL or ID
 #   images          the Drive folder with the images: URL or ID
-#   template        theme or collection; only used if the Doc's metadata table does not give the type
+#   template        theme or collection (default theme); decides the page's type, whatever the Doc says
 #   authors         only used if the Doc's metadata table gives none
 #   image_rows      fixes pairs of image file and row in the Doc's image table, if the automatic pairing
 #                   is wrong, e.g. {MS984_131_HI.jpg: 3} (optional)
@@ -13,6 +15,7 @@
 #   marker          own pattern for image markers: a regular expression with a group (?P<file>...) (optional)
 #   keep_png        screenshots to keep as PNG (small text gets blurry edges as JPEG): a list of
 #                   filenames, or true for all images; only for PNG originals (optional)
+#   ignore_embedded true: leave out images pasted into the Doc (optional)
 #   frozen          true once the guide is final and edited in the repository: the import skips it
 
 - slug: example-guide

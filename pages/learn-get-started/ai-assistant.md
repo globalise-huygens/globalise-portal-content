@@ -42,7 +42,7 @@ This can save time, especially when you are exploring a subject or need to try m
 
 ## What the MCP server is
 
-An AI assistant does not know the VOC archives. Without help, it answers from what it picked up during training, which may be incomplete, outdated or wrong. The **Globalise MCP server** lets it look things up in the Globalise data instead. MCP (Model Context Protocol) is an open standard for connecting AI assistants to external sources of information.
+An AI assistant does not know the archives of the Dutch East India Company (VOC). Without help, it answers from what it picked up during training, which may be incomplete, outdated or wrong. The **Globalise MCP server** lets it look things up in the Globalise data instead. MCP (Model Context Protocol) is an open standard for connecting AI assistants to external sources of information.
 
 Once connected, the assistant can:
 

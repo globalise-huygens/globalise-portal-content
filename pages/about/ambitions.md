@@ -45,7 +45,7 @@ The project's name reflects this ambition. Originally an acronym for the technic
 
 ## A different history of the VOC
 
-The VOC has long been remembered in the Netherlands mainly as a merchant company focused on trade and shipping. This picture leaves out much of what the company did: it waged war and conducted diplomacy, governed territories and subject populations, organised plantation agriculture and mining, and was deeply involved in slavery and the slave trade. It was a colonial power as much as a trading company.
+The VOC has long been remembered in the Netherlands mainly as a merchant company focused on trade and shipping. This picture leaves out much of what the Company did: it waged war and conducted diplomacy, governed territories and subject populations, organised plantation agriculture and mining, and was deeply involved in slavery and the slave trade. It was a colonial power as much as a trading company.
 
 The Globalise project aimed to support research that takes this fuller picture seriously. Above all, it aimed to move the VOC away from the centre of attention and to make it easier to study the polities and societies of the Indian Ocean world as historical subjects in their own right: how they interacted with the VOC and with each other, and how they were changed by those interactions. To support this, the project invested in reference data on non-European polities, rulers, people, commodities and communities.
 

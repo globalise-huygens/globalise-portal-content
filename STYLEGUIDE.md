@@ -60,6 +60,22 @@ After that, use:
 
 When referring to the VOC as "the Company", capitalise it: *the Company*, *the Company's settlements*, *Company servants*. Use lower case for generic uses, such as *a trading company*.
 
+### The Nationaal Archief
+
+At first mention on a page, write:
+
+> Nationaal Archief (Dutch National Archives)
+
+After that, use:
+
+> Nationaal Archief
+
+Do not use other names, such as "National Archives", "Dutch National Archives" or "National Archives of the Netherlands", on their own. Titles of publications that contain such a name (for example *Bibliography and Archival Guide to the National Archives at The Hague*) are left as they are. Other national archives, such as the National Archives of Sri Lanka, keep their own names.
+
+### What counts as a first mention
+
+For the OBP, the VOC and the Nationaal Archief, the first mention is the first one in the running text of the page. Frontmatter (title, subtitle, summary), headings, and titles of datasets and publications do not count, and neither do archival references such as `NL-HaNA, VOC, 1.04.02, inv. 1221`.
+
 
 ## 5. Colonial terminology
 

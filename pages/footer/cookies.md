@@ -31,7 +31,7 @@ Globalise does not use cookies to follow you or to collect statistics. Globalise
 
 ## A cookie of the Nationaal Archief
 
-The scans of the archive are loaded from the image server of the [Nationaal Archief](https://www.nationaalarchief.nl/) (`service.archief.nl`), which keeps the original documents. When you open a scan, this server sets one cookie.
+The scans of the archive are loaded from the image server of the [Nationaal Archief](https://www.nationaalarchief.nl/) (Dutch National Archives; `service.archief.nl`), which keeps the original documents. When you open a scan, this server sets one cookie.
 
 | Name | Set by | Purpose | Kept |
 | --- | --- | --- | --- |

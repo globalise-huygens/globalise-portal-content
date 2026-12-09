@@ -4,7 +4,7 @@ subtitle: "Mauritius in the VOC world"
 summary: "Introduction to Mauritius in the VOC world"
 type: "theme"
 slug: "theme-mauritius"
-status: "draft"
+status: "approved"
 
 authors: ["Thalia Rossouw"]
 datePublished: ""
@@ -25,7 +25,7 @@ related: []
 
 ## Introduction to Mauritius 
 
-To the east of the African continent sits the island nation of Mauritius. Dutch sailors first encountered the island in 1598 and named it Mauritius, after the Prince Maurice of Nassau. In the years that followed, it was visited by ships en-route to Asia. In 1637, it was decided that a formal settlement should be established on the island. From 1638 until 1658, the island was a site for various VOC activities including the building of Fort Hendrik, the extraction of resources like ebony, and agricultural activities such as the cultivation of sugar. These endeavours were met with various obstacles, and gradually the population of the island decreased until 1658, when it was essentially abandoned. A possible explanation for the declining interest during this time is the success of the Cape Colony which had been founded in 1652\. A second attempt at colonisation occurred in 1664, however adverse conditions led to the formal abandonment of the colony by 1710\. 
+To the east of the African continent sits the island nation of Mauritius. Dutch sailors first encountered the island in 1598 and named it Mauritius, after the Prince Maurice of Nassau. In the years that followed, it was visited by ships en-route to Asia. In 1637, it was decided that a formal settlement should be established on the island. From 1638 until 1658, the island was a site for various activities of the Dutch East India Company (VOC) including the building of Fort Hendrik, the extraction of resources like ebony, and agricultural activities such as the cultivation of sugar. These endeavours were met with various obstacles, and gradually the population of the island decreased until 1658, when it was essentially abandoned. A possible explanation for the declining interest during this time is the success of the Cape Colony which had been founded in 1652\. A second attempt at colonisation occurred in 1664, however adverse conditions led to the formal abandonment of the colony by 1710\. 
 
 The Dutch period in Mauritius has remained relatively understudied in relation to French and British occupation. The early years of Dutch settlement resulted in several crucial events that have had lasting effects on the island in the present. VOC archives offer the opportunity to investigate important events such as the slave uprising in 1695, the ecological impact of deforestation and effects on the local flora and fauna of the island. Additionally, VOC archives reveal the connections between Mauritius, Asia and continental Africa, which can provide crucial insight into the early activities of what would become a VOC empire. 
 
@@ -43,13 +43,13 @@ In addition to the digitally available VOC archives, other useful sources includ
 * [The National Archives of Mauritius (Mauritius)](https://nationalarchives.govmu.org/nationalarchives/)   
 * [The National Library of Australia (Mauritius Collection, Australia)](https://www.library.gov.au/research/guides-and-resources/guides-selected-collections/mauritius-collection)   
 * Western Cape Archives (South Africa)  
-* [The National Archives of the Netherlands (The Netherlands)](https://www.nationaalarchief.nl/)
+* [Nationaal Archief, Dutch National Archives (The Netherlands)](https://www.nationaalarchief.nl/)
 
 \*These refer to the physical archives, however, digital research may be possible and details can be found by clicking on the link to suggested archives above. 
 
 ## Visualising Mauritius 
 
-Accessible through the National Archives of the Netherlands, there are several archive collections which can contextualise VOC activities particularly through maps created during the occupation of the island. Some suggestions include: 
+Accessible through the Nationaal Archief, there are several archive collections which can contextualise VOC activities particularly through maps created during the occupation of the island. Some suggestions include: 
 
 * [4\. VELH Inventory of the collection of foreign maps Leupe, supplement, 1621- 1813 (1925)](https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/B.2).    
 * [HEK Inventory of the collection of maps, prints and books collected by the couple Hans and Eva Kok, ca.1350-2024](https://www.nationaalarchief.nl/onderzoeken/archief/4.HEK/invnr/1~2~1167~1207~1222~1260~1297~1323~1417~1418~MC636A-B~MC636B?searchTerm=HEK&searchField=all). 

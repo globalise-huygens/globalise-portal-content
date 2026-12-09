@@ -25,11 +25,11 @@ related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontolog
 
 # Reference data & entity linking
 
-<!-- Sources: Globalise datasets on DataverseNL (https://dataverse.nl/dataverse/globalise): descriptions, data envelopes and documentation, downloaded 2026-10-01; README of https://github.com/globalise-huygens/reference-data-pipeline; inventory record https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/inventory:1056; "Mission, Research Themes and Guiding Questions" v1.0; Globalise Ethics Policy v2.0 (ethics report on the Places Dataset); export of the Globalise thesaurus from PoolParty (concepts.trig in the documents repository, file dated 2026-10-27, last concept scheme modified 2026-10-20). -->
+<!-- Sources: Globalise datasets on DataverseNL (https://dataverse.nl/dataverse/globalise): descriptions, data envelopes and documentation, downloaded 2026-10-01; README of https://github.com/globalise-huygens/reference-data-pipeline; inventory record https://id.globalise.nl/hdl:20.500.14722/inventory:1056; "Mission, Research Themes and Guiding Questions" v1.0; Globalise Ethics Policy v2.0 (ethics report on the Places Dataset); export of the Globalise thesaurus from PoolParty (concepts.trig in the documents repository, file dated 2026-10-27, last concept scheme modified 2026-10-20). -->
 
 <!-- TODO: this page depends on the final datasets (dependency "Final datasets" in CONTENT.md). -->
 
-The VOC archives mention thousands of people, places, states and rulers, and ships, as well as goods, units of measure, occupations and groups of people. A keyword search can find a name, but it cannot tell you who someone was, where a place lay, or that *Bantam*, *Banten* and *Bantamm* are the same place. The Globalise project therefore compiled **reference data**: structured, curated information about the entities and concepts that appear in the archive. **Entity linking** connects the entities and concepts recognised in the text in the archive to this reference data.
+The archives of the Dutch East India Company (VOC) mention thousands of people, places, states and rulers, and ships, as well as goods, units of measure, occupations and groups of people. A keyword search can find a name, but it cannot tell you who someone was, where a place lay, or that *Bantam*, *Banten* and *Bantamm* are the same place. The Globalise project therefore compiled **reference data**: structured, curated information about the entities and concepts that appear in the archive. **Entity linking** connects the entities and concepts recognised in the text in the archive to this reference data.
 
 ## What reference data is
 
@@ -187,7 +187,7 @@ The dataset carries information about 277 polities (of which 259 are Asian, 10 E
 
 #### Persons
 
-The project aimed to describe the people who appear in the archive of the Dutch East India Company (VOC), so that researchers can identify them, link them to other datasets and place them in context. Where relevant, the data also includes people who were not Company employees but lived under its control or dealt with it, such as rulers, enslaved people, free burghers, ship captains and traders. In practice, it is built from a number of separate sources, each of which covers a specific group of people:
+The project aimed to describe the people who appear in the VOC archive, so that researchers can identify them, link them to other datasets and place them in context. Where relevant, the data also includes people who were not Company employees but lived under its control or dealt with it, such as rulers, enslaved people, free burghers, ship captains and traders. In practice, it is built from a number of separate sources, each of which covers a specific group of people:
 
 | Dataset | Who is included | Main limitations |
 | --- | --- | --- |
@@ -211,7 +211,7 @@ Occupations, ranks, statuses and forms of address of persons are concepts in the
 
 #### Ships
 
-**Based on:** the shipping dataset is built on a combination of existing datasets on ships and shipping related to the Dutch East India Company.
+**Based on:** the shipping dataset is built on a combination of existing datasets on ships and shipping related to the VOC.
 
 | Dataset | What is included | Main limitations |
 | --- | --- | --- |
@@ -227,7 +227,7 @@ The data has a strong bias towards ships of the VOC or ships sailing in their se
 
 #### Organisations
 
-The project aimed to describe organisations and organisational units that structured the archive of the Dutch East India Company (VOC). Where relevant to the Person reconstructions, the data also includes other organisations that appear in its archives. They include VOC settlements, administrative areas and governing bodies, as well as organisations such as the English East India Company in Bengal and the States-General.
+The project aimed to describe organisations and organisational units that structured the VOC archive. Where relevant to the Person reconstructions, the data also includes other organisations that appear in its archives. They include VOC settlements, administrative areas and governing bodies, as well as organisations such as the English East India Company in Bengal and the States-General.
 
 **Based on:** the organisation of records in the VOC archives, the [GLOBALISE Namebooks dataset](https://doi.org/10.34894/MD59SC), the [GLOBALISE places dataset](https://doi.org/10.34894/UFFFNO), the [Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/), and historical studies of the VOC and its administrative institutions. The latter includes *De Archieven van de Verenigde Oostindische Compagnie, 1602–1795* (Meilink-Roelofsz et al., 1992) and Niemeijer's introduction to *The Central Administration of the VOC Government and the Local Institutions of Batavia (1619–1811)*. Classifications, locations and relationships are documented using historical and archival sources.
 
@@ -253,7 +253,7 @@ The commodities thesaurus defines goods traded by the VOC, and goods whose infor
 
 **Based on:** physical items in the shipping lists of the Bookkeeper-General in Batavia and the Monsoon Traders database, with definitions from secondary literature and broader categories from existing classifications. In addition, commodities listed in the glossaries of secondary sources relating to the histories of the early modern Indian Ocean World and their definitions also feature in the dataset.
 
-**What to expect:** the thesaurus is mainly based on the VOC’s eighteenth-century shipping lists, so goods that were rarely shipped, were mainly traded in the seventeenth century, or fell outside the purview of the Dutch East India Company are missing. Some definitions in the sources use outdated or offensive language; where possible, these were not adopted or were edited. Because the VOC also recorded people on its lists of goods, in some cases with a monetary value, the vocabulary has a separate category for them.
+**What to expect:** the thesaurus is mainly based on the VOC’s eighteenth-century shipping lists, so goods that were rarely shipped, were mainly traded in the seventeenth century, or fell outside the purview of the VOC are missing. Some definitions in the sources use outdated or offensive language; where possible, these were not adopted or were edited. Because the VOC also recorded people on its lists of goods, in some cases with a monetary value, the vocabulary has a separate category for them.
 
 * GLOBALISE Thesaurus – Commodities. <https://doi.org/10.34894/5PZPPK>
 
@@ -275,7 +275,7 @@ In the thesaurus they form the vocabulary *Units of measure* (631 concepts, 545 
 
 Document descriptions and document types (see [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents)) are based on the following datasets. Individual documents are described in the indexes; document types are concepts in the thesaurus (*GLOBALISE document types* and *TANAP document classification*).
 
-* GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799): document-level index entries from the [TANAP index](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/) and from typescript indexes in the Nationaal Archief. The indexes do not cover all inventory numbers. <https://doi.org/10.34894/OP20NM>
+* GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799): document-level index entries from the [TANAP index](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/) and from typescript indexes in the Nationaal Archief (Dutch National Archives). The indexes do not cover all inventory numbers. <https://doi.org/10.34894/OP20NM>
 * SKOS Thesauri for VOC Archival Document Classification: the TANAP document classification and a simplified GLOBALISE classification. <https://doi.org/10.34894/B2WBZZ>
 * Overzicht van Generale Missiven in het archief van de VOC, 1.04.02: the *Generale Missiven* identified in the archive, 1618–1793. <https://doi.org/10.34894/SRDMFU>
 * GLOBALISE – VOC Document Segmentation Dataset: manually segmented inventories, for training and evaluating document segmentation. <https://doi.org/10.34894/XAJ12C>

@@ -31,7 +31,7 @@ Globalise is the research portal of the Globalise project. The project focused o
 
 ## The archive
 
-Between 1602 and 1799, the VOC built a network of trading posts, fortifications and colonies stretching from the Cape of Good Hope and the Red Sea to Japan. Officials throughout this network reported to the company's Asian headquarters in Batavia (present-day Jakarta), which regularly sent copies of these letters, reports, journals and other documents. The OBP is the collection of these documents as they arrived in the Netherlands.
+Between 1602 and 1799, the Dutch East India Company (VOC) built a network of trading posts, fortifications and colonies stretching from the Cape of Good Hope and the Red Sea to Japan. Officials throughout this network reported to the Company's Asian headquarters in Batavia (present-day Jakarta), which regularly sent copies of these letters, reports, journals and other documents. The OBP is the collection of these documents as they arrived in the Netherlands.
 
 The series is now held by the Nationaal Archief (Dutch National Archives) in The Hague and runs to almost 5 million handwritten pages. It covers a region that includes present-day Yemen, Iran, India, Sri Lanka, Myanmar, Thailand, Indonesia, Taiwan, Japan and parts of China, as well as Madagascar, Mauritius, parts of the east coast of Africa and the area around Cape Town. For some of these regions, the OBP contains some of the earliest surviving written sources.
 
@@ -41,7 +41,7 @@ For a fuller introduction to the VOC, its archives and their structure, see the 
 
 ## Building on earlier work
 
-The importance of the OBP has long been recognised, and earlier projects have made parts of it more accessible. Between 1960 and 2017, the Huygens Institute and its predecessors published annotated selections of the *Generale Missiven* (General Letters), the summarising reports sent from Batavia to the company's directors, which are part of the OBP. These fill 14 volumes but cover only a small part of the material. The TANAP project ("Towards a New Age of Partnership", 2000–2007) produced an index covering a large part of the OBP and an overview of VOC archives held by archival institutions around the world. Finally, the Nationaal Archief digitised the OBP series and made the high resolution scans publicly available.
+The importance of the OBP has long been recognised, and earlier projects have made parts of it more accessible. Between 1960 and 2017, the Huygens Institute and its predecessors published annotated selections of the *Generale Missiven* (General Letters), the summarising reports sent from Batavia to the Company's directors, which are part of the OBP. These fill 14 volumes but cover only a small part of the material. The TANAP project ("Towards a New Age of Partnership", 2000–2007) produced an index covering a large part of the OBP and an overview of VOC archives held by archival institutions around the world. Finally, the Nationaal Archief digitised the OBP series and made the high resolution scans publicly available.
 
 Even so, most of the OBP could only be read page by page, in the original handwriting, in seventeenth- and eighteenth-century Dutch. Finding every mention of a particular ruler, place, commodity or group of people across millions of pages was practically impossible. This has shaped which histories have been written from these archives, and which have not.
 

@@ -4,13 +4,13 @@ subtitle: ""
 summary: "Short videos introducing the VOC, Globalise and the portal."
 type: "resource-list"
 slug: "videos"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
 dateUpdated: "2026-11-30"
 
-featured: false
+featured: true
 
 hero:
   src: ""
@@ -25,11 +25,11 @@ related: []
 
 # Videos
 
-Short videos introducing the VOC archives, the Globalise project and the portal.
+Short videos introducing the archives of the Dutch East India Company (VOC), the Globalise project and the portal.
 
 ## Introduction to the VOC archives and the Globalise project
 
-In this eight-minute video, Manjusha Kuruppath, team lead of the historical contextualisation work package in Globalise, explains what the Dutch East India Company (VOC) was, what its archives contain, and why reading them requires attention to the colonial context in which they were created. She then explains how Globalise makes the archives searchable and how the portal provides background information on the places, people and events you encounter in the documents. The video has English subtitles.
+In this eight-minute video, Manjusha Kuruppath, team lead of the historical contextualisation work package in Globalise, explains what the VOC was, what its archives contain, and why reading them requires attention to the colonial context in which they were created. She then explains how Globalise makes the archives searchable and how the portal provides background information on the places, people and events you encounter in the documents. The video has English subtitles.
 
 *Please note: this is not yet the final version of the video. Near the end (from 7:39), the screen recordings of the portal are marked "placeholder"; they will be replaced in an updated version.*
 

@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Other archives, databases and research projects that complement Globalise."
 type: "resource-list"
 slug: "related-projects-and-databases"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-10-01"
+dateUpdated: "2026-12-09"
 
 featured: false
 
@@ -25,13 +25,13 @@ related: ["voc-archives-guide", "how-the-data-was-produced", "reference-data"]
 
 # Related projects and databases
 
-The Globalise project built on the work of many earlier projects, and Globalise covers only part of the VOC archives. This page points to projects, databases and resources that complement the portal.
+The Globalise project built on the work of many earlier projects, and Globalise covers only part of the archives of the Dutch East India Company (VOC). This page points to projects, databases and resources that complement the portal.
 
 ## TANAP: Towards a New Age of Partnership
 
 <!-- Source: https://docs.globalise.huygens.knaw.nl/tanap/ and its source repository https://github.com/globalise-huygens/tanap.docs.globalise.huygens.knaw.nl (consulted 2026-10-01). -->
 
-TANAP (Towards a New Age of Partnership) was an international programme, launched in the late 1990s, to preserve the archives of the Dutch East India Company (VOC) and make them more accessible. It was led by the Nationaal Archief (Dutch National Archives) and Leiden University, and worked with archival institutions in Asia and South Africa. Besides creating finding aids and transcriptions, TANAP provided scholarships, supported archival training, and organised workshops and conferences. It also contributed to the successful nomination of the VOC archives to UNESCO's Memory of the World Register.
+TANAP (Towards a New Age of Partnership) was an international programme, launched in the late 1990s, to preserve the VOC archives and make them more accessible. It was led by the Nationaal Archief (Dutch National Archives) and Leiden University, and worked with archival institutions in Asia and South Africa. Besides creating finding aids and transcriptions, TANAP provided scholarships, supported archival training, and organised workshops and conferences. It also contributed to the successful nomination of the VOC archives to UNESCO's Memory of the World Register.
 
 The TANAP website is no longer online. The Globalise project made a selection of its materials available again on the [TANAP resources website](https://docs.globalise.huygens.knaw.nl/tanap/).
 
@@ -82,6 +82,58 @@ A [snapshot of the TANAP website from 2018](https://github.com/globalise-huygens
 
 ## Other projects and databases
 
-Content to be developed.
+<!-- Sources: project websites consulted 2026-12-09: resources.huygens.knaw.nl/vocgeneralemissiven; bgb.huygens.knaw.nl; atlasofmutualheritage.nl; huygens.knaw.nl/en/projecten/enduring-empire/; necessaryreunions.org; combattingbias.huygens.knaw.nl; trifecta.dhlab.nl; research-software-directory.org/projects/lahter; sites.eui.eu/capasia; iisg.amsterdam blog posts on Chains of the Past (18 Dec 2025), The Global Business of Slave Trade (26 May 2023) and Resisting Enslavement (11 Jul 2022). Relations to Globalise from pages/research-responsibly/data/reference-data.md and pages/about/team.md. Number of Generale Missiven volumes (14, 1960–2017) as in the Globalise places dataset blog post; the Huygens resource page lists 13 volumes (1960–2007). -->
 
-<!-- TODO: add other related projects and databases. Candidates mentioned elsewhere in this repository: the published Generale Missiven (resources.huygens.knaw.nl/vocgeneralemissiven), Dutch-Asiatic Shipping, VOC Opvarenden, Bookkeeper-General Batavia, Monsoon Traders, Exploring Slave Trade in Asia (ESTA), Atlas of Mutual Heritage, the Combatting Bias project, Necessary Reunions, and the institutional and project collaborations listed on /pages/about/team.md. -->
+Many other projects have made the VOC archives and related sources accessible, and several were built alongside Globalise or on top of it. Some of these datasets were used to create the Globalise [reference data](/pages/research-responsibly/data/reference-data.md); other projects use the Globalise transcriptions and data in their own research.
+
+### Published sources and databases
+
+**[Generale Missiven](https://resources.huygens.knaw.nl/vocgeneralemissiven)**
+A fourteen-volume edition (1960–2017) of the general letters that the Governor-General and Council in Batavia sent to the Heren XVII, the VOC's directors in the Dutch Republic, from 1610 onwards. The letters summarise the Company's affairs across Asia and South Africa. The original letters are part of the series Globalise covers.
+
+**[Dutch-Asiatic Shipping (DAS)](https://resources.huygens.knaw.nl/das)**
+A database of the voyages of VOC ships between the Dutch Republic and Asia, 1595–1795, compiled by Jaap Bruijn, Femme Gaastra and Ivo Schöffer. Globalise published an [enriched version of the dataset](https://doi.org/10.34894/RJ7UEA) and used it as one of the sources of its ships dataset.
+
+**[VOC Opvarenden](https://www.nationaalarchief.nl/onderzoeken/index/nt00444)**
+An index of the Nationaal Archief to the people who sailed to Asia in the service of the VOC, 1633–1794, from the Company's pay ledgers. An [enriched version](https://doi.org/10.5281/zenodo.10599527) of this data is part of the Globalise persons dataset.
+
+**[Bookkeeper-General Batavia (BGB)](https://bgb.huygens.knaw.nl/)**
+A database of the goods the VOC shipped within Asia and to Europe in the eighteenth century, based on the records of the Company's Bookkeeper-General in Batavia. Globalise used it for its ships and commodities datasets.
+
+**[Monsoon Traders](https://doi.org/10.34894/SAENX2)**
+A dataset of Asian ships, skippers and cargoes calling at Makassar in the eighteenth century, from the research of Gerrit Knaap and Heather Sutherland. It shows the trade that went on alongside, and outside, the Company. Globalise used it for its persons, ships and commodities datasets.
+
+**[Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/)**
+An image database of maps, drawings and prints of places where the VOC and the West India Company were active, created by the Nationaal Archief, the Cultural Heritage Agency of the Netherlands, the Rijksmuseum and the Koninklijke Bibliotheek. It was one of the sources of the Globalise places dataset.
+
+### Research projects
+
+**[Chains of the Past](https://iisg.amsterdam/en/blog/chains-past-enables-reconstruction-lives-enslaved-people)** (from 2025)
+A three-year project of the IISH, Radboud University and KITLV that brings together ESTA and the Historical Database of Suriname and the Caribbean. It is building an open infrastructure to trace enslaved people across Dutch archives in Asia and the Atlantic world, including the VOC archives, with the help of entity recognition and citizen science. 
+
+**[Exploring Slave Trade in Asia (ESTA)](https://exploringslavetradeinasia.com/)**
+A project at the International Institute of Social History (IISH) that has been building a database of the trade in enslaved people in the Indian Ocean world and maritime Asia, 16th–19th centuries, since 2016. The VOC archives are one of its main sources. The ESTA data was one of the sources of the Globalise places dataset.
+
+**[Enduring Empire](https://www.huygens.knaw.nl/en/projecten/enduring-empire/)** (2025–2029)
+A project of the Huygens Institute and the Erasmus School of Economics on the long-term effects of VOC rule. It combines data from the VOC archives and historical maps with present-day Indonesian statistics to study how the Company's presence still shapes infrastructure, population and land use. The project builds directly on the Globalise transcriptions and data.
+
+**[Necessary Reunions](https://necessaryreunions.org/)** (2025)
+A Huygens Institute project that brings VOC maps of Kerala (India) together with the written archives. It georeferenced and annotated thirty maps from the Nationaal Archief and created a gazetteer of places in early modern Kerala, which is one of the sources of the Globalise places dataset.
+
+**[The Global Business of Slave Trade](https://iisg.amsterdam/en/blog/filipa-ribeiro-da-silva-has-been-awarded-nwo-open-competition-ssh-funding)**
+An IISH project led by Filipa Ribeiro da Silva on the Dutch and Iberian slave trade in Asia, from South and East Africa to the South China Sea and the Indonesian archipelago. Its data will be made available through the ESTA database. <!-- TODO: confirm the relation to Globalise. -->
+
+**[Resisting Enslavement](https://iisg.amsterdam/nl/node/1105)**
+An IISH project on slavery and resistance in the Dutch Atlantic and Asian empires, 1620–1815. It compares court cases from across the Dutch colonial world, including the VOC archives.
+
+**[Combatting Bias](https://combattingbias.huygens.knaw.nl/)** (2024–2025)
+A Huygens Institute project that developed a framework, toolkit and vocabulary to help researchers identify and document bias in historical data, particularly data from colonial archives. Globalise was one of its partner projects, and the Globalise [ethics policy](/pages/research-responsibly/ethics/policy.md) was written to be read together with its ethical commitments.
+
+**[LAHTeR: Leveraging AI for HTR post-correction](https://research-software-directory.org/projects/lahter)** (2023–2024)
+A project of the Huygens Institute and the Netherlands eScience Center, carried out with Globalise, to improve automatic transcriptions of VOC documents. Its transcription quality classifier was used to assess the quality of the Globalise transcriptions (see [Technical documentation](/pages/research-responsibly/data/technical-documentation.md)).
+
+**[TRIFECTA](https://trifecta.dhlab.nl/)**
+A project of the DHLab of the KNAW Humanities Cluster, funded by the European Research Council, that develops knowledge graphs which can capture how the meaning of entities and concepts changes over time. One of its case studies concerns contested entities and concepts in maritime history. 
+
+**[CAPASIA: The Asian Origins of Global Capitalism](https://sites.eui.eu/capasia)**
+A project at the European University Institute in Florence, funded by the European Research Council, on the European trading posts in maritime Asia, 1500–1800, as places where goods and information were exchanged.

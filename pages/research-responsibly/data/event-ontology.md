@@ -25,7 +25,7 @@ related: ["data-model-and-ontologies", "globalise-data", "how-the-data-was-produ
 
 # Event ontology
 
-<!-- Sources: categories, class labels and definitions from draft v3 in https://github.com/globalise-huygens/glob-portal-infomodel/issues/149 (comments of 2026-11-12 by Stella Verkijk); event type identifiers in the live event annotations (e.g. https://data.globalise.huygens.knaw.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125), retrieved 2026-11-16. -->
+<!-- Sources: categories, class labels and definitions from draft v3 in https://github.com/globalise-huygens/glob-portal-infomodel/issues/149 (comments of 2026-11-12 by Stella Verkijk); event type identifiers in the live event annotations (e.g. https://id.globalise.nl/hdl:20.500.14722/annotations:events:NL-HaNA_1.04.02_1056_0125), retrieved 2026-11-16. -->
 
 <!-- TODO: anchors and identifiers. Every class has an explicit anchor (<a id="..."></a>) on the line before its heading, so that persistent URIs such as https://w3id.org/globalise/BeingAtAPlace can redirect to this page (…/event-ontology#BeingAtAPlace). Rules:
   * The anchor must be exactly the local name of the class as used in the ontology's .ttl file. Anchors are case-sensitive: BeingAtAPlace and beingAtAPlace are different anchors.
@@ -36,13 +36,13 @@ related: ["data-model-and-ontologies", "globalise-data", "how-the-data-was-produ
   * Check that the portal's markdown renderer keeps raw <a id> elements (some renderers strip HTML).
   * If the categories also get URIs, give them explicit anchors in the same way. -->
 
-This page defines the classes of the Globalise **event ontology**: the types of events, such as a ship arriving, goods being traded or someone falling ill, that the event detection models recognise in the VOC archives. Each event annotation on the portal is classified with one of these classes. For how the ontology fits into the Globalise data model, see [The event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) on the Data model & ontologies page.
+This page defines the classes of the Globalise **event ontology**: the types of events, such as a ship arriving, goods being traded or someone falling ill, that the event detection models recognise in the archives of the Dutch East India Company (VOC). Each event annotation on the portal is classified with one of these classes. For how the ontology fits into the Globalise data model, see [The event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) on the Data model & ontologies page.
 
 The ontology distinguishes **dynamic events**, which change a situation (such as *Arriving* or *Buying*), from **static events**, situations that hold for some time (such as *Being at a place* or *Having in possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label. In total, our data features 57 dynamic and 18 static events types.
 
 The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the image at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology in Turtle format, go [here]. <!-- Add correct link -->
 
-The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the Dutch East India Company by deleting, adding and adapting event classes, and we simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
+The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the VOC by deleting, adding and adapting event classes, and we simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
 
 The grouping of all events in the seven broad categories as shown in the portal, and as given [underneath](#eventportalcategories), was made to make access to the events more user-friendly. These categories are not part of the taxonomy but are an independent grouping.
 
