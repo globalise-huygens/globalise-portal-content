@@ -1,7 +1,7 @@
 ---
-title: "Globalise ontology"
+title: "Globalise Ontology"
 subtitle: ""
-summary: "Definitions of the classes and properties in the Globalise ontology (GLOBo), extending CIDOC CRM, AAAo and PWRo for the VOC archives."
+summary: "Definitions of the classes and properties in the Globalise Ontology (GLOBo), extending CIDOC CRM, AAAo and PWRo for the VOC archives."
 type: "page"
 slug: "ontology"
 status: "draft"
@@ -20,66 +20,75 @@ hero:
   source: ""
   licence: ""
 
-related: ["data-model-and-ontologies", "event-ontology", "globalise-data", "how-the-data-was-produced", "technical-documentation"]
+related:
+  [
+    "data-model-and-ontologies",
+    "event-ontology",
+    "globalise-data",
+    "how-the-data-was-produced",
+    "technical-documentation",
+  ]
 ---
 
-# Globalise ontology
+# Globalise Ontology (GLOBo)
 
-<!-- Source: https://objectstore.surf.nl/87435b768620494e8e911c83d1997f24:globalise-data/ontology/globalise-ontology-v1.1.ttl, retrieved 2026-12-08. -->
 <!-- Every class and property has an explicit anchor (<a id="..."></a>) matching its exact local name in the .ttl file so persistent w3id.org URIs can redirect to this page. -->
 
-This page defines the classes and properties of the **Globalise ontology (GLOBo)** (version 1.1). GLOBo extends [CIDOC CRM](https://www.cidoc-crm.org/) (`crm`), [AAAo](https://ontology.swissartresearch.net/aaao/) (`aaao`) and [PWRo](https://ontology.swissartresearch.net/pwro/) (`pwro`) to represent historical information from the VOC archives that standard ontologies cannot express on their own, such as financial exchanges, exchange values, commodities, exchange units, payments, purchases, internal states and changes, attestations and successor statuses.
+This page defines the classes and properties of the **Globalise Ontology (GLOBo)** (version 1.1). GLOBo extends [CIDOC CRM](https://www.cidoc-crm.org/) (`crm`), [AAAo](https://ontology.swissartresearch.net/aaao/) (`aaao`) and [PWRo](https://ontology.swissartresearch.net/pwro/) (`pwro`) to represent historical information from the VOC archives that standard ontologies cannot express on their own, such as financial exchanges, exchange values, commodities, exchange units, payments, purchases, internal states and changes, attestations and successor statuses.
 
-The ontology namespace is `https://w3id.org/globalise/ontology/` (prefix `globo`), and GLOBo was developed by [Takin solutions](https://www.takinsolutions.com/). It defines **10 classes** (`G1`–`G10`) and **26 properties** (`GR1`–`GR13` and their inverses `GR1i`–`GR13i`). To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-ontology-v1.1.json) version.
+The ontology namespace is `https://w3id.org/globalise/ontology/` (prefix `globo`) and was developed by [Takin.solutions](https://www.takinsolutions.com/) for the Globalise project. It defines **10 classes** (`G1`–`G10`) and **26 properties** (`GR1`–`GR13` and their inverses `GR1i`–`GR13i`).
+
+To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-ontology-v1.1.json) version.
 
 <a id="overview"></a>
+
 ## Overview
 
 ### Classes
 
-| Notation | Class | Subclass of |
-| --- | --- | --- |
-| G1 | [Financial Exchange](#G1_Financial_Exchange) | [`aaao:ZE13_Speech_Act`](https://ontology.swissartresearch.net/aaao/ZE13_Speech_Act) |
-| G2 | [Exchange Value](#G2_Exchange_Value) | [`aaao:ZE1_Institutional_Fact`](https://ontology.swissartresearch.net/aaao/ZE1_Institutional_Fact) |
-| G3 | [Commodity](#G3_Commodity) | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type) |
-| G4 | [Exchange Unit](#G4_Exchange_Unit) | [`crm:E58_Measurement_Unit`](http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit) |
-| G5 | [Payment](#G5_Payment) | [`crm:E7_Activity`](http://www.cidoc-crm.org/cidoc-crm/E7_Activity) |
-| G6 | [Purchase](#G6_Purchase) | [G5 Payment](#G5_Payment), [`aaao:ZE20_Declarative_Acquisition`](https://ontology.swissartresearch.net/aaao/ZE20_Declarative_Acquisition) |
-| G7 | [Internal State](#G7_Internal_State) | [`crm:E2_Temporal_Entity`](http://www.cidoc-crm.org/cidoc-crm/E2_Temporal_Entity) |
-| G8 | [Internal Change](#G8_Internal_Change) | [`crm:E5_Event`](http://www.cidoc-crm.org/cidoc-crm/E5_Event) |
-| G9 | [Attestation](#G9_Attestation) | [`crm:E13_Attribute_Assignment`](http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment) |
-| G10 | [Successor Status](#G10_Successor_Status) | [`aaao:ZE1_Institutional_Fact`](https://ontology.swissartresearch.net/aaao/ZE1_Institutional_Fact) |
+| Notation | Class                                        | Subclass of                                                                                                                               |
+| -------- | -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| G1       | [Financial Exchange](#G1_Financial_Exchange) | [`aaao:ZE13_Speech_Act`](https://ontology.swissartresearch.net/aaao/ZE13_Speech_Act)                                                      |
+| G2       | [Exchange Value](#G2_Exchange_Value)         | [`aaao:ZE1_Institutional_Fact`](https://ontology.swissartresearch.net/aaao/ZE1_Institutional_Fact)                                        |
+| G3       | [Commodity](#G3_Commodity)                   | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type)                                                                             |
+| G4       | [Exchange Unit](#G4_Exchange_Unit)           | [`crm:E58_Measurement_Unit`](http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit)                                                     |
+| G5       | [Payment](#G5_Payment)                       | [`crm:E7_Activity`](http://www.cidoc-crm.org/cidoc-crm/E7_Activity)                                                                       |
+| G6       | [Purchase](#G6_Purchase)                     | [G5 Payment](#G5_Payment), [`aaao:ZE20_Declarative_Acquisition`](https://ontology.swissartresearch.net/aaao/ZE20_Declarative_Acquisition) |
+| G7       | [Internal State](#G7_Internal_State)         | [`crm:E2_Temporal_Entity`](http://www.cidoc-crm.org/cidoc-crm/E2_Temporal_Entity)                                                         |
+| G8       | [Internal Change](#G8_Internal_Change)       | [`crm:E5_Event`](http://www.cidoc-crm.org/cidoc-crm/E5_Event)                                                                             |
+| G9       | [Attestation](#G9_Attestation)               | [`crm:E13_Attribute_Assignment`](http://www.cidoc-crm.org/cidoc-crm/E13_Attribute_Assignment)                                             |
+| G10      | [Successor Status](#G10_Successor_Status)    | [`aaao:ZE1_Institutional_Fact`](https://ontology.swissartresearch.net/aaao/ZE1_Institutional_Fact)                                        |
 
 ### Properties
 
-| Notation | Property | Domain | Range |
-| --- | --- | --- | --- |
-| GR1 | [has exchange value subject](#GR1_has_exchange_value_subject) | [G2 Exchange Value](#G2_Exchange_Value) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) |
-| GR2 | [ascribes exchange value equivalent](#GR2_ascribes_exchange_value_equivalent) | [G2 Exchange Value](#G2_Exchange_Value) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) |
-| GR3 | [ascribes exchange value relation](#GR3_ascribes_exchange_value_relation) | [G2 Exchange Value](#G2_Exchange_Value) | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type) |
-| GR4 | [is dimension of commodity type](#GR4_is_dimension_of_commodity_type) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) | [G3 Commodity](#G3_Commodity) |
-| GR5 | [paid amount to](#GR5_paid_amount_to) | [G5 Payment](#G5_Payment) | [`crm:E39_Actor`](http://www.cidoc-crm.org/cidoc-crm/E39_Actor) |
-| GR6 | [paid amount](#GR6_paid_amount) | [G5 Payment](#G5_Payment) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) |
-| GR7 | [changed internal state](#GR7_changed_internal_state) | [G8 Internal Change](#G8_Internal_Change) | [G7 Internal State](#G7_Internal_State) |
-| GR8 | [is internal state of](#GR8_is_internal_state_of) | [G7 Internal State](#G7_Internal_State) | [`crm:E18_Physical_Thing`](http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing) |
-| GR9 | [attested to](#GR9_attested_to) | [G9 Attestation](#G9_Attestation) | [`crm:E1_CRM_Entity`](http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity) |
-| GR10 | [has successor status subject](#GR10_has_successor_status_subject) | [G10 Successor Status](#G10_Successor_Status) | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty) |
-| GR11 | [ascribes succeeded sovereignty](#GR11_ascribes_succeeded_sovereignty) | [G10 Successor Status](#G10_Successor_Status) | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty) |
-| GR12 | [ascribes succession relation](#GR12_ascribes_successon_relation) | [G10 Successor Status](#G10_Successor_Status) | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type) |
-| GR13 | [is witnessed by](#GR13_is_witnessed_by) | [G9 Attestation](#G9_Attestation) | [`crm:E89_Propositional_Object`](http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object) |
-| GR1i | [is exchange value subject of](#GR1i_is_exchange_value_subject_of) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) | [G2 Exchange Value](#G2_Exchange_Value) |
-| GR2i | [is exchange value equivalent ascribed by](#GR2i_is_exchange_value_equivalent_ascribed_by) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) | [G2 Exchange Value](#G2_Exchange_Value) |
-| GR3i | [is exchange value relation ascribed by](#GR3i_is_exchange_value_relation_ascribed_by) | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type) | [G2 Exchange Value](#G2_Exchange_Value) |
-| GR4i | [has commodity type dimension](#GR4i_has_commodity_type_dimension) | [G3 Commodity](#G3_Commodity) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) |
-| GR5i | [received amount from](#GR5i_received_amount_from) | [`crm:E39_Actor`](http://www.cidoc-crm.org/cidoc-crm/E39_Actor) | [G5 Payment](#G5_Payment) |
-| GR6i | [was amount paid](#GR6i_was_amount_paid) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension) | [G5 Payment](#G5_Payment) |
-| GR7i | [was internal state changed by](#GR7i_was_internal_state_changed_by) | [G7 Internal State](#G7_Internal_State) | [G8 Internal Change](#G8_Internal_Change) |
-| GR8i | [has internal state](#GR8i_has_internal_state) | [`crm:E18_Physical_Thing`](http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing) | [G7 Internal State](#G7_Internal_State) |
-| GR9i | [was attested to by](#GR9i_was_attested_to_by) | [`crm:E1_CRM_Entity`](http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity) | [G9 Attestation](#G9_Attestation) |
-| GR10i | [is successor status subject of](#GR10i_is_successor_status_subject_of) | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty) | [G10 Successor Status](#G10_Successor_Status) |
-| GR11i | [is succeeded sovereignty ascribed by](#GR11i_is_succeeded_sovereignty_ascribed_by) | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty) | [G10 Successor Status](#G10_Successor_Status) |
-| GR12i | [is succession relation ascribed by](#GR12i_is_succession_relation_ascribed_by) | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type) | [G10 Successor Status](#G10_Successor_Status) |
-| GR13i | [witnesses](#GR13i_witnesses) | [`crm:E89_Propositional_Object`](http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object) | [G9 Attestation](#G9_Attestation) |
+| Notation | Property                                                                                   | Domain                                                                                        | Range                                                                                         |
+| -------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| GR1      | [has exchange value subject](#GR1_has_exchange_value_subject)                              | [G2 Exchange Value](#G2_Exchange_Value)                                                       | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       |
+| GR2      | [ascribes exchange value equivalent](#GR2_ascribes_exchange_value_equivalent)              | [G2 Exchange Value](#G2_Exchange_Value)                                                       | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       |
+| GR3      | [ascribes exchange value relation](#GR3_ascribes_exchange_value_relation)                  | [G2 Exchange Value](#G2_Exchange_Value)                                                       | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type)                                 |
+| GR4      | [is dimension of commodity type](#GR4_is_dimension_of_commodity_type)                      | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       | [G3 Commodity](#G3_Commodity)                                                                 |
+| GR5      | [paid amount to](#GR5_paid_amount_to)                                                      | [G5 Payment](#G5_Payment)                                                                     | [`crm:E39_Actor`](http://www.cidoc-crm.org/cidoc-crm/E39_Actor)                               |
+| GR6      | [paid amount](#GR6_paid_amount)                                                            | [G5 Payment](#G5_Payment)                                                                     | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       |
+| GR7      | [changed internal state](#GR7_changed_internal_state)                                      | [G8 Internal Change](#G8_Internal_Change)                                                     | [G7 Internal State](#G7_Internal_State)                                                       |
+| GR8      | [is internal state of](#GR8_is_internal_state_of)                                          | [G7 Internal State](#G7_Internal_State)                                                       | [`crm:E18_Physical_Thing`](http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing)             |
+| GR9      | [attested to](#GR9_attested_to)                                                            | [G9 Attestation](#G9_Attestation)                                                             | [`crm:E1_CRM_Entity`](http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity)                       |
+| GR10     | [has successor status subject](#GR10_has_successor_status_subject)                         | [G10 Successor Status](#G10_Successor_Status)                                                 | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty)          |
+| GR11     | [ascribes succeeded sovereignty](#GR11_ascribes_succeeded_sovereignty)                     | [G10 Successor Status](#G10_Successor_Status)                                                 | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty)          |
+| GR12     | [ascribes succession relation](#GR12_ascribes_successon_relation)                          | [G10 Successor Status](#G10_Successor_Status)                                                 | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type)                                 |
+| GR13     | [is witnessed by](#GR13_is_witnessed_by)                                                   | [G9 Attestation](#G9_Attestation)                                                             | [`crm:E89_Propositional_Object`](http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object) |
+| GR1i     | [is exchange value subject of](#GR1i_is_exchange_value_subject_of)                         | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       | [G2 Exchange Value](#G2_Exchange_Value)                                                       |
+| GR2i     | [is exchange value equivalent ascribed by](#GR2i_is_exchange_value_equivalent_ascribed_by) | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       | [G2 Exchange Value](#G2_Exchange_Value)                                                       |
+| GR3i     | [is exchange value relation ascribed by](#GR3i_is_exchange_value_relation_ascribed_by)     | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type)                                 | [G2 Exchange Value](#G2_Exchange_Value)                                                       |
+| GR4i     | [has commodity type dimension](#GR4i_has_commodity_type_dimension)                         | [G3 Commodity](#G3_Commodity)                                                                 | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       |
+| GR5i     | [received amount from](#GR5i_received_amount_from)                                         | [`crm:E39_Actor`](http://www.cidoc-crm.org/cidoc-crm/E39_Actor)                               | [G5 Payment](#G5_Payment)                                                                     |
+| GR6i     | [was amount paid](#GR6i_was_amount_paid)                                                   | [`crm:E54_Dimension`](http://www.cidoc-crm.org/cidoc-crm/E54_Dimension)                       | [G5 Payment](#G5_Payment)                                                                     |
+| GR7i     | [was internal state changed by](#GR7i_was_internal_state_changed_by)                       | [G7 Internal State](#G7_Internal_State)                                                       | [G8 Internal Change](#G8_Internal_Change)                                                     |
+| GR8i     | [has internal state](#GR8i_has_internal_state)                                             | [`crm:E18_Physical_Thing`](http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing)             | [G7 Internal State](#G7_Internal_State)                                                       |
+| GR9i     | [was attested to by](#GR9i_was_attested_to_by)                                             | [`crm:E1_CRM_Entity`](http://www.cidoc-crm.org/cidoc-crm/E1_CRM_Entity)                       | [G9 Attestation](#G9_Attestation)                                                             |
+| GR10i    | [is successor status subject of](#GR10i_is_successor_status_subject_of)                    | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty)          | [G10 Successor Status](#G10_Successor_Status)                                                 |
+| GR11i    | [is succeeded sovereignty ascribed by](#GR11i_is_succeeded_sovereignty_ascribed_by)        | [`pwro:WE2_Sovereignty`](https://ontology.swissartresearch.net/pwro/WE2_Sovereignty)          | [G10 Successor Status](#G10_Successor_Status)                                                 |
+| GR12i    | [is succession relation ascribed by](#GR12i_is_succession_relation_ascribed_by)            | [`crm:E55_Type`](http://www.cidoc-crm.org/cidoc-crm/E55_Type)                                 | [G10 Successor Status](#G10_Successor_Status)                                                 |
+| GR13i    | [witnesses](#GR13i_witnesses)                                                              | [`crm:E89_Propositional_Object`](http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object) | [G9 Attestation](#G9_Attestation)                                                             |
 
 <a id="classes"></a>
 
