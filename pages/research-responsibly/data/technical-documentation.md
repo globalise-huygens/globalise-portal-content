@@ -256,7 +256,7 @@ Run from the deposit and two published datasets on 6 November 2026, the code rep
 
 ## GloBERTise
 
-GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained from scratch on transcriptions of the VOC archives, and therefore specialised in early modern Dutch as used in the archive. It is the basis for the entity and event recognition models.
+We created our own encoder: GloBERTise. GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained from scratch on transcriptions of the VOC archives, and therefore specialised in early modern Dutch as used in the archive. It is the basis for the entity and event recognition models, and produced text embeddings for the document segmentation module.
 
 | Component         | Link                                                   |
 | ----------------- | ------------------------------------------------------ |
@@ -264,7 +264,9 @@ GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained
 | Pre-training code | <https://github.com/globalise-huygens/GloBERTise>      |
 | Evaluation code   | <https://github.com/globalise-huygens/GloBERTise-eval> |
 
-Publications: Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalization and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *Out-Of-Tune rather than Fine-Tuned* (`Verkijk2026`).
+Publications: Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalization and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *Out-Of-Tune rather than Fine-Tuned* (`Verkijk2026a`).
+
+Different than from some other historical encoder models, we did not filter out any noisy data from the pre-training dataset. We wanted the model to be familiar with the kind of noise it can come across in downstream tasks. Specific information on the paramater settings can be found in our pre-training code GitHub repo. There are several advantages of working with a domain-specific encoder model like GloBERTise. Firstly, it showed to perform better on our downstream tasks than any other models we tested. We show this in [our publication on event detection](https://aclanthology.org/2025.findings-acl.1060.pdf), [our publication on named entity recognition](https://anthology.ach.org/volumes/vol0003/fine-grained-named-entity-recognition-for-east/10.63744@DRbhWNTzqNzR.pdf), [our publication on embedding evaluation](https://aclanthology.org/2026.loreslm-1.45.pdf) and our intern's [master's thesis on Semantic Role Labelling](https://home.cltl.labs.vu.nl/static/data/theses/thesis_Hannah_Goossens_2025.pdf)). Secondly, it is much more lightweight than larger multilingual encoder models (and, of course, then generative LLMs), which is relevant when running inference with a model on five million scans. Thirdly, only using the archival texts as pre-training data ensures that we know for certain that any biases the model adopted from the data come from the archives. For more information about this, read the [page on Bias & Limitations](/pages/research-responsibly/ethics/bias-and-limitations.md). Creating GloBERTise allowed us to create completely sovereign technology for our event and entity recognition. 
 
 ## Named entity recognition
 
@@ -305,23 +307,45 @@ Content to be developed.
 
 <!-- TODO: add evaluation results for the inference model globalise/globalise-NER (its Hugging Face model card is currently empty apart from the licence). -->
 
-## Event detection
+## Event detection & classification
 
-Event detection is done in two steps, both with models fine-tuned from GloBERTise: a detection model marks the words that refer to an event, and a classification model assigns an event type from the [event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology).
+Event detection and classification is done with nine models fine-tuned on GloBERTise. Each fine-tuned model has jointly learned to detect and classify. We use nine different models where each model is an expert on a subset of the event categories defined for this task (since there are 75 in total). This combination of classifiers detect which words refer to an event and assign an event type from the [event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) to them.
 
-| Component                                         | Link                                                                                |
-| ------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Event ontology and annotation guidelines          | <https://github.com/globalise-huygens/nlp-event-detection/wiki>                     |
-| Event detection model                             | <https://huggingface.co/globalise/GloBERTise-event-detector-general>                |
-| Event classification model                        | <https://huggingface.co/globalise/GloBERTise-event-classifier-general>              |
-| Pilot code                                        | <https://github.com/globalise-huygens/nlp-event-detection>                          |
-| Lexical approach to event detection               | <https://github.com/globalise-huygens/nlp-event-lexical-approach>                   |
-| Evaluation of event classifiers                   | <https://github.com/globalise-huygens/nlp-event-classifier-evaluation>              |
-| Validation of model output by external historians | <https://github.com/globalise-huygens/nlp-event-external-machine-output-validation> |
+| Component                                         | Link                                                                                            |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Event ontology and annotation guidelines          | <https://github.com/globalise-huygens/nlp-event-detection/wiki>                                 |
+| Collection of event classifier models             | <https://huggingface.co/collections/StellaVerkijk/robe-event-classifiers-for-globalise>         |
+| Pilot code                                        | <https://github.com/globalise-huygens/nlp-event-detection>                                      |
+| Lexical approach to event detection               | <https://github.com/globalise-huygens/nlp-event-lexical-approach>                               |
+| Evaluation of event classifiers                   | <https://github.com/globalise-huygens/nlp-event-classifier-evaluation>                          |
+| Validation of model output by external historians | <https://github.com/globalise-huygens/nlp-event-external-machine-output-validation>             |
 
-Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives* (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), *Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text* (`Verkijk2024`).
+Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives* (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), *Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text* (`Verkijk2024`); Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalisation and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *ROBE: Reversed-Order-Biased-Experts for Extracting Extreme Long-tail Events from Historical Texts* (`Verkijk2026b`).
 
 ### Methodology and evaluation
+
+The event extraction models were developed in three main steps: collecting training data through human-annotation, pre-training and fine-tuning models, evaluation, and inference. We will elaborate on each step in the following subsections
+
+#### Annotation
+
+Human-annotation was a process of several years. We first defined the event classes we wanted to extract and formulated a 12-page annotation guideline. This guideline was sharpened at different moments in the annotation process. The event classes we defined were gathered in an ontology that allows for automatic inference between event classes. Annotation was done in teams of two expert historians. We calculated inter-annotator-agreement (IAA) on event detection & classification at three different moments in the annotation process. We used the following metric to calculate IAA:
+
+Ā = ½ (A^xy / S^x + A^xy / S^y)
+
+where _A^xy_ is the number of spans both teams labeled with the same event class (using span overlap, not exact span matching), _S^x_ is the total number of spans annotated with an event class by one annotator team and _S^y_ is the total number of spans annotated with an event class by the other annotator team. We calculate the ratio of agreed upon annotations for both teams. The average of these two ratios is our final agreement score. See the Table underneath for the average agreement scores on event detection + classification (Det. + Class.) and class agreement scores (Class.) between teams in different annotation rounds (R = Round). Agreement was based on partial span overlap. _Before Resolution_ means we apply strict event type matching (if one team annotates _Translocation_ and the other _Transportation_ we count it as no agreement) and _After Resolution_ means we apply the relationships between events as defined as the ontology as a less strict event type matching scheme (we count _Translocation_ and _Transportation_ as a case of agreement because they are only one step away from each other in the taxonomic relations as defined in the ontology). For more elaborate information on our annotation process, we refer to [our paper](https://aclanthology.org/2024.vardial-1.15.pdf)
+
+
+|                   | **Det. + Class.** |         | **Class.** |     |
+|-------------------|-------------------|---------|------------|-----|
+|                   | R2                | R3      | R2         | R3  |
+| Before Resolution | .49               | .57     | .70        | .68 |
+| After Resolution  | .55               | .72     | .78        | .86 |
+
+
+#### pre-training and fine-tuning models
+
+We pre-trained our own bespoke encoder model that served as the basis for our event extraction module: GloBERTise. This model has [its own dedicated section on this page](##GloBERTise).
+
 
 Content to be developed.
 
