@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-30"
+dateUpdated: "2026-12-10"
 
 featured: true
 
@@ -35,4 +35,4 @@ In this eight-minute video, Manjusha Kuruppath, team lead of the historical cont
 
 <video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
 
-*Video: Poorvi Garag (videography and editing), with  Manjusha Kuruppath (Globalise). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Download the video](https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4) (MP4, 117 MB).*
+*Video: Poorvi Garag (videography and editing), with  Manjusha Kuruppath (Globalise). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Download the video](https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4) (MP4, 95 MB).*
