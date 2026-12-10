@@ -49,7 +49,7 @@ The Globalise portal makes these historical perspectives accessible, while its s
 
 Mini case study
 
-For my search for traces of religious practice in the VOC territories, I started with the search query [‘gereformeerde\* AND roomsche\*’](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*) in the [Globalise search](https://globalise.nl/search), without entering an inventory number. The result was 652 documents (December 2026) in which both terms, and their variants, appear (fig. 2). For help with keyword filters, see the [search help](https://globalise.nl/content/searching-and-browsing) function.
+For my search for traces of religious practice in the VOC territories, I started with the search query [‘gereformeerde\* AND roomsche\*’](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*) in the [Globalise search](https://globalise.nl/search), without entering an inventory number. The result was 652 documents in which both terms, and their variants, appear (fig. 2). For help with keyword filters, see the [search help](https://globalise.nl/content/searching-and-browsing) function.
 
 [![Screenshot of the Globalise search for ‘gereformeerde* AND roomsche*’, with 652 documents. The first results are a journal of Governor-General Van Diemen’s voyage to Ambon and Banda (1638) and a copy book of letters sent from Batavia (1625), with the matching words highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-2-search-gereformeerde-roomsche.jpg)](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*)
 
