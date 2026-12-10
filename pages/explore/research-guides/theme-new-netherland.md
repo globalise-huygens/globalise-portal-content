@@ -10,7 +10,7 @@ authors: ["Johan Visser"]
 datePublished: ""
 dateUpdated: "2026-12-09"
 
-featured: false
+featured: true
 
 hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-new-netherland-3-sk-a-4273.jpg"

@@ -1456,7 +1456,7 @@
   # research guide: travel-writing
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-1-nieuhof.jpg"
   title: "Fig. 1. Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1659)."
-  credit: "Bibliothèque nationale de France Gallica, Société de géographie"
+  credit: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
   source: "https://gallica.bnf.fr/ark:/12148/btv1b525015659/f43.item"
   licence: ""
   creator: ""
@@ -1470,7 +1470,7 @@
   # research guide: travel-writing
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-2-ms984-131-hi.jpg"
   title: "Fig. 3. Sketch from journal of an expedition through Namaqualand led by Simon van der Stel (South Africa, 1685-6)."
-  credit: "Trinity College Dublin"
+  credit: "Trinity College Dublin, IE TCD MS 984, fols. 60r/730r"
   source: "https://digitalcollections.tcd.ie/concern/works/h415pn03s"
   licence: "CC BY 4.0"
   creator: ""
@@ -1791,8 +1791,8 @@
 - id: "theme-malukan-history-1-hs-bf-6-c"
   # research guide: theme-malukan-history
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-1-hs-bf-6-c.jpg"
-  title: "Fig. 1. The hongi fleet off the village of Sawai on the Seramese coast, c. 1700."
-  credit: "Allard Pierson, Amsterdam"
+  title: "Hero. The hongi fleet off the village of Sawai on the Seramese coast, c. 1700."
+  credit: "Allard Pierson, Amsterdam Hs. Bf. 76 C (3)"
   source: "https://www.atlasofmutualheritage.nl/page/11181/hongi-near-the-village-of-sawai-north-seram"
   licence: "CC BY 4.0"
   creator: ""
@@ -1805,7 +1805,7 @@
 - id: "theme-malukan-history-2-nl-hana-1-04-02-1181-0348-groot"
   # research guide: theme-malukan-history
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-2-nl-hana-1-04-02-1181-0348-groot.jpg"
-  title: "Fig. 2. One of the water-damaged pages in De Vlaming’s papers."
+  title: "Fig. 1. One of the water-damaged pages in De Vlaming’s papers."
   credit: "Nationaal Archief, Den Haag"
   source: "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1181/file/NL-HaNA_1.04.02_1181_0348"
   licence: "CC0"
@@ -1819,7 +1819,7 @@
 - id: "theme-malukan-history-3-return"
   # research guide: theme-malukan-history
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-3-return.jpg"
-  title: "Fig. 3. Rumour of Rijali having come to Buru, as noted in a letter by Ambon governor Jacob Hustaert to the Governor-General and Council in Batavia, dated 23 April 1658."
+  title: "Fig. 2. Rumour of Rijali having come to Buru, as noted in a letter by Ambon governor Jacob Hustaert to the Governor-General and Council in Batavia, dated 23 April 1658."
   credit: "Nationaal Archief, Den Haag"
   source: "https://globalise.nl/hdl:20.500.14722/inventory:1225/0592"
   licence: "CC0"
@@ -1833,7 +1833,7 @@
 - id: "theme-malukan-history-4-nl-hana-4-vel-1325-groot"
   # research guide: theme-malukan-history
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-4-nl-hana-4-vel-1325-groot.jpg"
-  title: "Fig. 4. Map of Ambon, Seram, Buru and the adjacent islands. According to the Leupe catalogue, this map belongs with Rumphius’s Ambonse Landbeschrijving."
+  title: "Fig. 3. Map of Ambon, Seram, Buru and the adjacent islands. According to the Leupe catalogue, this map belongs with Rumphius’s Ambonse Landbeschrijving."
   credit: "Nationaal Archief, Den Haag"
   source: "https://www.atlasofmutualheritage.nl/page/2379/map-of-the-moluccas"
   licence: "CC0"
@@ -1847,8 +1847,8 @@
 - id: "theme-malukan-history-5-kb-cropped"
   # research guide: theme-malukan-history
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-5-kb-cropped.jpg"
-  title: "Fig. 5. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649"
-  credit: "KB Nationale Bibliotheek, Den Haag."
+  title: "Fig. 4. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649"
+  credit: "KB Nationale Bibliotheek, Den Haag. KW 75 D 23, na fol 50v"
   source: "https://www.atlasofmutualheritage.nl/page/10579/conquest-of-rarakit-15-october-1649"
   licence: "CC BY 4.0"
   creator: ""
