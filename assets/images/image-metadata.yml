@@ -1774,6 +1774,20 @@
   rights_note: ""
   notes: ""
 
+- id: "theme-asian-subjects-tried-company-rule-6-nl-hana-1-04-02-4081-0526-groot"
+  # research guide: theme-asian-subjects-tried-company-rule
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-6-nl-hana-1-04-02-4081-0526-groot.jpg"
+  title: "Fig. 6. Page from the 1719 Cape burgher list (opgaafrollen). Hoquanko's name was initially spelled 'Hoquanco' here."
+  credit: "Nationaal Archief, Den Haag"
+  source: "https://globalise.nl/hdl:20.500.14722/inventory:4081/0526"
+  licence: "CC0"
+  creator: ""
+  date: ""
+  archival_reference: "NL-HaNA, 1.04.02, inv nmr. 4081, folio 19, scan 526."
+  collection: ""
+  rights_note: ""
+  notes: ""
+
 - id: "theme-asian-subjects-tried-company-rule-7-screenshot-hoguanko"
   # research guide: theme-asian-subjects-tried-company-rule
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-7-screenshot-hoguanko.jpg"
@@ -1928,19 +1942,19 @@
   rights_note: ""
   notes: ""
 
-- id: "theme-amok-6"
+- id: "theme-amok-6-search-amok-amock-2026"
   # research guide: theme-amok
-  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-amok-6.jpg"
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-amok-6-search-amok-amock-2026.jpg"
   title: "Fig. 6. Example search for amok in the GLOBALISE portal."
   credit: "Globalise"
-  source: "https://globalise.nl/search"
+  source: "https://globalise.nl/search?q=amok%20OR%20amock"
   licence: ""
   creator: ""
-  date: ""
+  date: "2026-12-10"
   archival_reference: ""
   collection: ""
   rights_note: ""
-  notes: ""
+  notes: "Screenshot of globalise.nl/search, 10 December 2026; replaces theme-amok-6.jpg (search in the former transcriptions viewer)."
 
 - id: "collection-religious-practice-1-nl-hana-1-04-02-1274-0005-groot"
   # research guide: collection-religious-practice
@@ -2333,6 +2347,34 @@
   collection: ""
   rights_note: ""
   notes: ""
+
+- id: "theme-religious-practice-social-order-2-search-gereformeerde-roomsche"
+  # research guide: theme-religious-practice-social-order
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-2-search-gereformeerde-roomsche.jpg"
+  title: "Fig. 2. Search results for ‘gereformeerde* AND roomsche*’ in the Globalise search."
+  credit: "Globalise"
+  source: "https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*"
+  licence: ""
+  creator: ""
+  date: "2026-12-10"
+  archival_reference: ""
+  collection: ""
+  rights_note: ""
+  notes: "Screenshot of globalise.nl/search, 10 December 2026."
+
+- id: "theme-religious-practice-social-order-3-search-inventory-1274"
+  # research guide: theme-religious-practice-social-order
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-3-search-inventory-1274.jpg"
+  title: "Fig. 3. The same search, limited to inventory number 1274."
+  credit: "Globalise"
+  source: "https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*%20AND%20inventory%3A1274"
+  licence: ""
+  creator: ""
+  date: "2026-12-10"
+  archival_reference: ""
+  collection: ""
+  rights_note: ""
+  notes: "Screenshot of globalise.nl/search, 10 December 2026."
 
 - id: "theme-religious-practice-social-order-4-1274-0306-gereformeerden"
   # research guide: theme-religious-practice-social-order
