@@ -18,16 +18,12 @@ hero:
   caption: "Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1659)."
   credit: "Bibliothèque nationale de France Gallica, Société de géographie"
   source: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
-  licence: "Permission from Bibliothèque nationale de France (see email), approval Société de géographie pending. See also: https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica"
+  licence: ""
 
 related: ["collection-travel-writing"]
 ---
 
 # The VOC archives as travel writing
-
-![Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1655-7). It depicts steep mountainsides, as seen from the water. The manuscript was produced in 1659.](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-1-nieuhof.jpg)
-
-*Fig. 1. Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1659).*
 
 ## The path untrod?
 
@@ -41,35 +37,35 @@ For a long time, our understanding of what it was like to travel under the VOC w
 
 The contents of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series), the collection forming the source base for the Globalise portal, is exceptionally varied: daily registers, journals, reports, and letters are all contained within a single corpus. Yet travel permeates them all, root and branch. From Governor-General to ‘simple’ soldier: as strangers in foreign lands, the lives of virtually all Company members were marked by their mobility. The archives that they left behind serve as a testament to how they chose to document the world they traversed.
 
-However, the wealth of the Globalise portal should not obscure the fact that it provides access only to a portion of the VOC archives. Fittingly, travel journals have been particularly prone to archival scattering. For example, while Jacob Keijser’s account of the Dutch embassy to the Chinese emperor (1655-1657) is included in the portal as part of the OBP \<!-- TODO: (link to collection page) --\>, his travel companion Johan Nieuhof’s manuscript journal is not (see fig. 1 above), and neither is his best-selling publication *Het Gezantschap* (1665). These sources only reach their full analytical potential when read together and against others – and when acknowledging that even then, archival biases remain.
+However, the wealth of the Globalise portal should not obscure the fact that it provides access only to a portion of the VOC archives. Fittingly, travel journals have been particularly prone to archival scattering. For example, while Jacob Keijser’s account of the Dutch embassy to the Chinese emperor (1655-1657) is included in the portal as part of the OBP [link to collection page](https://globalise.nl/content/collection-travel-writing), his travel companion Johan Nieuhof’s manuscript journal is not (see header image above), and neither is his best-selling publication *Het Gezantschap* (1665). These sources only reach their full analytical potential when read together and against others – and when acknowledging that even then, archival biases remain.
 
-Even in cases where travel accounts have been isolated from the corpus, the Globalise portal can serve as an effective tool to reconstruct their afterlife. For example, the journal of Simon van der Stel’s expedition to Namaqualand (1685-6) has ended up in Dublin (fig. 2), with some sketches allegedly kept in Berlin and Cape Town.[^2] Still, the journey has left significant ripples throughout the OBP, with company officials making reference all the way up to at least 1762 (fig. 3). Studying these references will shed a light on the impact these kinds of expeditions had on the VOC’s operations.
+Even in cases where travel accounts have been isolated from the corpus, the Globalise portal can serve as an effective tool to reconstruct their afterlife. For example, the journal of Simon van der Stel’s expedition to Namaqualand (1685-6) has ended up in Dublin (fig. 1), with some sketches allegedly kept in Berlin and Cape Town.[^2] Still, the journey has left significant ripples throughout the OBP, with company officials making reference all the way up to at least 1762 (fig. 2). Studying these references will shed a light on the impact these kinds of expeditions had on the VOC’s operations.
 
 ![Sketch from manuscript journal of an expedition through Namaqualand, led by Governor Simon van der Stel (1685-6). Depicted are plains surrounded by hillsides. Provided with manuscript description and alphabetic annotation.](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-2-ms984-131-hi.jpg)
 
-*Fig. 2. Sketch from journal of an expedition through Namaqualand led by Simon van der Stel (South Africa, 1685-6).*
+*Fig. 1. Sketch from journal of an expedition through Namaqualand led by Simon van der Stel (South Africa, 1685-6).*
 
 ![Page from a letter from the Cape (1762), referencing Simon van der Stel’s journey undertaken to the Coperbergen (Namaqualand) in 1685-6.](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-3-nl-hana-1-04-02-10882-0213-groot.jpg)
 
-*Fig. 3. Page from a letter from the Cape (1762), referencing Simon van der Stel’s journey undertaken to the Coperbergen (Namaqualand) in 1685-6.*
+*Fig. 2. Page from a letter from the Cape (1762), referencing Simon van der Stel’s journey undertaken to the Coperbergen (Namaqualand) in 1685-6.*
 
 ## Chinese wanderers and unfortunate labourers
 
 Contrary to what the available scholarship suggests, as an analytical framework, travel in the colonial world is not confined to grand embassies and voyages of discovery. The Globalise portal can help uncover new layers of travel, often gone unnoticed before, and therefore all the more worthwhile of our attention: local travels, informal visits, and everyday encounters. How to unearth these hidden forms of travel?
 
-One way to go about it is to adopt a slightly more creative approach to the search bar. While they will often provide fewer results, experimenting with slightly more unorthodox search terms may just lead you to compelling reports otherwise gone unnoticed. For example, while *“reis”* and its different spelling variations generates no less than \<!-- TODO: 248,511 results --\>, the search command *avontuur OR avonture* provides only \<!-- TODO: 282 --\>. Many of these direct you to particularly intriguing instances of travel. For example, browsing through these results will eventually lead you to the story of Tsingh, a Chinese merchant whose verbal account will have certainly raised the eyebrows of the Company officials who documented it (fig.4). One day, realising he has everything he needs in life, he decides to ‘pursue adventure elsewhere’, out of ‘a desire for something more’.[^3] What follows is a ten-year long journey through the mountains of Ankola (Sumatra) by foot. When Tsingh’s brother traces him down after years of separation, he finds him living alongside his two local wives, two slaves, and daughter. A seemingly peaceful life, albeit not for long: his daughter dies, one of his wives runs away (but is later ‘found’ again), and Tsingh loses both slaves.
+One way to go about it is to adopt a slightly more creative approach to the search bar. While they will often provide fewer results, experimenting with slightly more unorthodox search terms may just lead you to compelling reports otherwise gone unnoticed. For example, while *“reis”* and its different spelling variations generates no less than 115,102 results, the search command *avontuur OR avonture* provides only 922. Many of these direct you to particularly intriguing instances of travel. For example, browsing through these results will eventually lead you to the story of Tsingh, a Chinese merchant whose verbal account will have certainly raised the eyebrows of the Company officials who documented it (fig.3). One day, realising he has everything he needs in life, he decides to ‘pursue adventure elsewhere’, out of ‘a desire for something more’.[^3] What follows is a ten-year long journey through the mountains of Ankola (Sumatra) by foot. When Tsingh’s brother traces him down after years of separation, he finds him living alongside his two local wives, two slaves, and daughter. A seemingly peaceful life, albeit not for long: his daughter dies, one of his wives runs away (but is later ‘found’ again), and Tsingh loses both slaves.
 
 ![Screenshot of the second page of a short account detailing the travels of a Chinese man named Tsingh, conveyed verbally to commander Anthoni Ducam (1701).](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-4-1648.jpg)
 
-*Fig. 4. Searching ‘avontuur’ directs to this account, detailing the ten-year wandering of the Chinese “adventurer” Tsingh through Ankola (Sumatra, 1701).*
+*Fig. 3. Searching ‘avontuur’ directs to this account, detailing the ten-year wandering of the Chinese “adventurer” Tsingh through Ankola (Sumatra, 1701).*
 
-Another way to find more quotidian forms of travel is to combine different search terms. This is a useful approach for those who take an interest in specific locations, actors, or modes of transportation. For example, one of the first results for the search command *reijs AND vrouw* is a rather unusual complaint (fig. 5), detailing the unfortunate journey of a labourer (*koelie*) who went to visit his friends in Thanjavur, but got mixed up in controversy around his travel companions, a woman and a one-armed man.
+Another way to find more quotidian forms of travel is to combine different search terms. This is a useful approach for those who take an interest in specific locations, actors, or modes of transportation. For example, one of the first results for the search command *reijs AND vrouw* is a rather unusual complaint (fig. 4), detailing the unfortunate journey of a labourer (*koelie*) who went to visit his friends in Thanjavur, but got mixed up in controversy around his travel companions, a woman and a one-armed man.
 
 ![Second page of a complaint to governor Laurens Pit by Carrieenra (?), inhabitant of Nagapattinam, regarding his wrongful imprisonment (1690).](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-5-nl-hana-1-04-02-1508-0765-groot.jpg)
 
-*Fig. 5. Complaint by a koelie, who travelled to see his friends, but found his journey interrupted by a one-armed man (Nagapattinam, 1690).*
+*Fig. 4. Complaint by a koelie, who travelled to see his friends, but found his journey interrupted by a one-armed man (Nagapattinam, 1690).*
 
-For more tips on how to find travel writing in the Globalise portal, see our collection on the subject \<!-- TODO: (link to collection page) --\>.
+For more tips on how to find travel writing in the Globalise portal, see our [collection](https://globalise.nl/content/collection-travel-writing) on the subject.
 
 ## From voyage to visit: new ventures into the archives
 
