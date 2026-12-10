@@ -85,7 +85,7 @@ The foregoing overview is just the beginning of an analysis of the many finds th
 
 ## Example searches
 
-> 1\. Obvious general search terms are those directly relating to the WIC. A search for “West Indische Comp” \<!-- TODO: (82 results) --\> brings up Coen’s response, as well as various sources concerning the proposed merger of the VOC and the WIC in the 1640s. ‘West Indische’ yields \<!-- TODO: (210 results) --\>. Searching without a space can also be useful: ‘WestIndische Compe’ returns \<!-- TODO: (43 results) --\>. It is also possible to search more specifically by region, for example ‘Brasil’ \<!-- TODO: (545 hits) --\>, where the record of the treaty between the Republic and Portugal in 1641 appears, VOC sailors travelling via Pernambuco to Batavia, and Catholic worship in Malacca modelled on the WIC. ‘Brasiel’ takes you to a reference to Brazilian synod records on Ambon. But be careful with ‘Guinea’, which usually refers to New Guinea.
+> 1\. Obvious general search terms are those directly relating to the WIC. A search for “West Indische Comp” (68 results) --\> brings up Coen’s response, as well as various sources concerning the proposed merger of the VOC and the WIC in the 1640s. "West Indische" yields 168 results. Searching without a space can also be useful: "WestIndische Compe" returns 42 results. It is also possible to search more specifically by region, for example 'Brasil' (757 results), where the record of the treaty between the Republic and Portugal in 1641 appears, VOC sailors travelling via Pernambuco to Batavia, and Catholic worship in Malacca modelled on the WIC. 'Brasiel' takes you to a reference to Brazilian synod records on Ambon. But be careful with 'Guinea’, which usually refers to New Guinea.
 
 ## References
 
