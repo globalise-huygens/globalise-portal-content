@@ -16,7 +16,7 @@ hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-1-nieuhof.jpg"
   alt: "Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1655-7). It depicts steep mountainsides, as seen from the water. The manuscript was produced in 1659."
   caption: "Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1659)."
-  credit: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
+  credit: "Bibliothèque nationale de France Gallica, Société de géographie"
   source: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
   licence: ""
 
@@ -43,7 +43,7 @@ Even in cases where travel accounts have been isolated from the corpus, the Glob
 
 ![Sketch from manuscript journal of an expedition through Namaqualand, led by Governor Simon van der Stel (1685-6). Depicted are plains surrounded by hillsides. Provided with manuscript description and alphabetic annotation.](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-2-ms984-131-hi.jpg)
 
-*Fig. 1. Sketch from journal of an expedition through Namaqualand led by Simon van der Stel (South Africa, 1685-6).*
+*Fig. 1. Sketch from journal of an expedition through Namaqualand led by Simon van der Stel (South Africa, 1685-6). Trinity College Dublin, IE TCD MS 984, fols. 60r/730r*
 
 ![Page from a letter from the Cape (1762), referencing Simon van der Stel’s journey undertaken to the Coperbergen (Namaqualand) in 1685-6.](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-3-nl-hana-1-04-02-10882-0213-groot.jpg)
 
