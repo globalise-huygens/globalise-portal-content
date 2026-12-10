@@ -40,13 +40,13 @@ This page defines the classes of the Globalise **event ontology**: the types of 
 
 The ontology distinguishes **dynamic events**, which change a situation (such as *Arriving* or *Buying*), from **static events**, situations that hold for some time (such as *Being at a place* or *Having in possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label. In total, our data features 57 dynamic and 18 static events types.
 
-The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, see Figure 1 at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.json) version.
+The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, see [Figure 1](#figures) at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.json) version.
 
 The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the VOC by deleting, adding and adapting event classes, and we simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
 
 The grouping of all events in the seven broad categories as shown in the portal was made to make access to the events more user-friendly. These categories are not part of the taxonomy but are an independent grouping.
 
-Some events are represented much more than others, see Figures 2 and 3 at the end of the page.
+Some events are recognised much more often than others: see [Figures 2 and 3](#figures) at the end of the page.
 
 Much more information on the complete process of labelling this complete corpus with references to events can be found in our academic publications.
 * [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) provides more information on the design of the event ontology;
@@ -1025,15 +1025,14 @@ A person or animal is dead.
 **Type:** Static
 
 
-![Taxonomy of events](https://id.globalise.nl/hdl:20.500.14722/static/media/taxonomy_event_portal.png)
-*Figure 1: Taxonomy of dynamic events with static events in colours. Underlined events are events that are not in CEO*
+<a id="figures"></a>
+## Figures
 
+![Tree diagram of the dynamic event classes, branching from DynamicEvent into SocialStatusChange, SocialInteraction, InternalChange and other classes. Coloured ellipses group the dynamic events that lead to the same static event, whose name is given in the same colour.](https://id.globalise.nl/hdl:20.500.14722/static/media/event-ontology-taxonomy-dynamic-events.png)
+*Figure 1: Taxonomy of the dynamic events. Static events are shown in colour, with an ellipse around the dynamic events that lead to them. Underlined events are not in the Circumstantial Event Ontology (CEO).*
 
-![Top 20 event classes](https://id.globalise.nl/hdl:20.500.14722/static/media/events_by_classified_as.png)
-*Figure 2: Top 20 event classes and the amount of times they were recognised in the archive. Note that the remaining 55 event classes are not featured in this figure*
+![Horizontal bar chart of the 20 most frequent event classes. Communication is the largest with 6.8 million annotations (13.2%), followed by Translocation (4.8 million), Being at a place (4.4 million), Giving and Getting (3.5 million each). Selling, in 20th place, has 0.55 million (1.1%).](https://id.globalise.nl/hdl:20.500.14722/static/media/event-ontology-top-20-event-classes.png)
+*Figure 2: The 20 event classes recognised most often in the archive, with the number of event annotations for each. The remaining 55 event classes are not shown.*
 
-
-![Representation of events per category](https://id.globalise.nl/hdl:20.500.14722/static/media/events_by_category.png)
-*Figure 3: Event representation by category
-
- 
+![Horizontal bar chart of event annotations per category: Movement & transport 17.5 million (33.9%), Possession, trade, finances 13.1 million (25.3%), Communication & meetings 9.8 million (18.9%), Relations, employment, leadership 4.9 million (9.5%), Improvement & deterioration 3.2 million (6.1%), Conflict & violence 1.9 million (3.7%), Coercion, control, punishment 1.3 million (2.5%), and 9,855 uncategorised.](https://id.globalise.nl/hdl:20.500.14722/static/media/event-ontology-events-by-category.png)
+*Figure 3: Number of event annotations in each of the seven categories.*
