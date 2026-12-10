@@ -2460,6 +2460,20 @@
   rights_note: ""
   notes: ""
 
+- id: "theme-new-netherland-1-screenshot-1074-0061"
+  # research guide: theme-new-netherland
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-new-netherland-1-screenshot-1074-0061.jpg"
+  title: "Fig. 1. Screenshot of Globalise inv. nmr. 1074 scan 61."
+  credit: "Nationaal Archief, Den Haag"
+  source: "https://globalise.nl/hdl:20.500.14722/inventory:1074/0061"
+  licence: "CC0"
+  creator: ""
+  date: "2026-12-10"
+  archival_reference: "NL-HaNA, VOC, 1.04.02, inventory number 1074, fol. 23r, scan 61."
+  collection: ""
+  rights_note: ""
+  notes: "Screenshot of the Globalise viewer, 10 December 2026, with the search term highlighted."
+
 - id: "theme-new-netherland-2"
   # research guide: theme-new-netherland
   file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-new-netherland-2.jpg"
@@ -2529,3 +2543,17 @@
   collection: ""
   rights_note: ""
   notes: ""
+
+- id: "theme-new-netherland-7-screenshot-3988-0108"
+  # research guide: theme-new-netherland
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-new-netherland-7-screenshot-3988-0108.jpg"
+  title: "Fig. 7. Screenshot of Globalise inv. nmr. 3988 scan 108."
+  credit: "Nationaal Archief, Den Haag"
+  source: "https://globalise.nl/hdl:20.500.14722/inventory:3988/0108"
+  licence: "CC0"
+  creator: ""
+  date: "2026-12-10"
+  archival_reference: "NL-HaNA, VOC, 1.04.02, inventory number 3988, fol. 47v, scan 108."
+  collection: ""
+  rights_note: ""
+  notes: "Screenshot of the Globalise viewer, 10 December 2026, with the search term highlighted."
