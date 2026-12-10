@@ -63,7 +63,7 @@ Reference data was curated and checked by people, but it is not neutral. It refl
 
 ## 5. Bringing it together
 
-Finally, entities and events recognised in the text were **linked** to the reference data, so that a mention of a ruler in a document can be connected to what is known about that ruler. The project used an **ontology**, a formal model of the kinds of entities and events and the relationships between them, to structure this information so that it can be queried in combination.
+Finally, entities and events recognised in the text were **linked** to the reference data, so that a mention of a ruler in a document can be connected to what is known about that ruler. The project used an [**ontology**](/pages/research-responsibly/data/data-model.md), a formal model of the kinds of entities and events and the relationships between them, to structure this information so that it can be queried in combination.
 
 <!-- TODO: confirm if (/how) provenance (manual / model / user) is visible in the portal interface, and add info on this if needed. -->
 
