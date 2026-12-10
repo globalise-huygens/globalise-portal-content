@@ -150,9 +150,9 @@ The documents identified by the Globalise project are available in the deposit [
 
 Content to be developed.
 
-- The code and the fitted model of the document segmentation are in the [deposit](https://doi.org/10.34894/P826UY) described under _Bulk downloads_.
-- Models (text recognition, named entity recognition, event detection) are available on [DataverseNL](https://dataverse.nl/dataverse/globalise) and [Hugging Face](https://huggingface.co/globalise).
-- Code is available on GitHub, in the [globalise-huygens](https://github.com/globalise-huygens) organisation and, for text recognition and annotation conversion, the [knaw-huc](https://github.com/knaw-huc) organisation.
+* The code and the fitted model of the document segmentation are in the [deposit](https://doi.org/10.34894/P826UY) described under _Bulk downloads_.
+* Models (text recognition, named entity recognition, event detection) are available on [DataverseNL](https://dataverse.nl/dataverse/globalise) and [Hugging Face](https://huggingface.co/globalise).
+* Code is available on GitHub, in the [globalise-huygens](https://github.com/globalise-huygens) organisation and, for text recognition and annotation conversion, the [knaw-huc](https://github.com/knaw-huc) organisation.
 
 See [Technical documentation](/pages/research-responsibly/data/technical-documentation.md) for an overview per component.
 
