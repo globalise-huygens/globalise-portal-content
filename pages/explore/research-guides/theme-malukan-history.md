@@ -10,15 +10,15 @@ authors: ["Tristan Mostert"]
 datePublished: ""
 dateUpdated: "2026-12-09"
 
-featured: false
+featured: true
 
 hero:
-  src: ""
-  alt: ""
-  caption: ""
-  credit: ""
-  source: ""
-  licence: ""
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-1-hs-bf-6-c.jpg"
+  alt: "Large fleet of indigenous kora-kora vessels and one VOC vessel in front of a hilly, forested coastline. An indigenous village towards the left."
+  caption: "The hongi fleet off the village of Sawai on the Seramese coast, c. 1700."
+  credit: "Allard Pierson, Amsterdam Hs. Bf. 76 C (3)"
+  source: "https://www.atlasofmutualheritage.nl/page/11181/hongi-near-the-village-of-sawai-north-seram"
+  licence: "CC BY 4.0"
 
 related: []
 ---
@@ -29,17 +29,13 @@ related: []
 
 In recent years, the early modern history of Maluku – and particularly the 1621 invasion of the nutmeg-producing Banda Islands by the Dutch East India Company (VOC) – has become a much-discussed topic, both in the Netherlands and internationally. The history of what has sometimes been called the first global corporation, which sought a monopoly on the commodities of Maluku by depopulating islands and waging environmental warfare, resonates strongly with present-day interest in the environment, capitalism and genocide. So far, however, this interest has produced only a modest amount of new original research, even though the material for such research is readily available – and Globalise has made it far easier to use.
 
-![Large fleet of indigenous kora-kora vessels and one VOC vessel in front of a hilly, forested coastline. An indigenous village towards the left.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-1-hs-bf-6-c.jpg)
-
-*Fig. 1. The hongi fleet off the village of Sawai on the Seramese coast, c. 1700.*
-
 ## Past the "red stickers"
 
 While the story of the genocide in the Banda Islands in 1621 has often been told, the wider dynamics of the VOC's attempts to establish political and economic power in Maluku had, until recently, been studied only to a limited degree. The Great Hoamoal War (c. 1651–1656), the showdown for control over the Ambon region and the cloves it produced, for instance, had never been the subject of a dedicated study. When writing my own dissertation chapters on the topic, I discovered that one of the reasons, at least, was quite prosaic: most of the reports on the conflict preserved in the Nationaal Archief (Dutch National Archives) had suffered water damage, and the archive boxes therefore carried "red stickers": they could not be consulted in the reading room. Their digitisation, online publication and subsequent inclusion in Globalise over the past few years, however, mean that they are now readily available to scholars.
 
 ![Written page, largely illegible due to water damage.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-2-nl-hana-1-04-02-1181-0348-groot.jpg)
 
-*Fig. 2. One of the water-damaged pages in De Vlaming’s papers.*
+*Fig. 1. One of the water-damaged pages in De Vlaming’s papers.*
 
 ## Globalise and the interconnected nature of Maluku
 
@@ -57,7 +53,7 @@ Unsurprisingly, most of the results are in the Ambon correspondence, but Rijali 
 
 ![Detail of written page](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-3-return.jpg)
 
-*Fig. 3. Rumour of Rijali having come to Buru, as noted in a letter by Ambon governor Jacob Hustaert to the Governor-General and Council in Batavia, dated 23 April 1658.*
+*Fig. 2. Rumour of Rijali having come to Buru, as noted in a letter by Ambon governor Jacob Hustaert to the Governor-General and Council in Batavia, dated 23 April 1658.*
 
 ## Beyond Globalise: other archives and sources
 
@@ -69,13 +65,13 @@ The maps and drawings that were once part of the OBP were moved to a separate co
 
 ![Pen-drawn, partially coloured map showing various islands, including Ambon, Seram and Buru](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-4-nl-hana-4-vel-1325-groot.jpg)
 
-*Fig. 4. Map of Ambon, Seram, Buru and the adjacent islands. According to the Leupe catalogue, this map belongs with Rumphius’s Ambonse Landbeschrijving.*
+*Fig. 3. Map of Ambon, Seram, Buru and the adjacent islands. According to the Leupe catalogue, this map belongs with Rumphius’s Ambonse Landbeschrijving.*
 
 Outside the Nationaal Archief, many other collections offer important additional insights, including other colonial archives – most prominently those of the English East India Company, in the British Library and The National Archives at Kew. Some collections elsewhere in Europe contain interesting material on specific periods and places, such as the Gijsels papers in the Badische Landesbibliothek in Karlsruhe, or the manuscript travel account of Johann Heinrich Sulger in Basel University Library. And, last but not least, there is the Arsip Nasional Republik Indonesia (ANRI) in Jakarta. Comparatively little seventeenth-century material survives there, but the regional archives of Ternate, Ambon, Banda and Makassar are rich in eighteenth-century material and still largely untapped. Particularly for the late seventeenth and eighteenth centuries, there is still a great deal of work to do on Malukan history – and Globalise, in combination with other sources, is a fantastic resource for doing it.
 
 ![Indigenous war-ships (kora-kora), in front of a coastline](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-5-kb-cropped.jpg)
 
-*Fig. 5. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649*
+*Fig. 4. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649*
 
 ### References and source guide
 

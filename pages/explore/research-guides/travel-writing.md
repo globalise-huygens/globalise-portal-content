@@ -16,7 +16,7 @@ hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-1-nieuhof.jpg"
   alt: "Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1655-7). It depicts steep mountainsides, as seen from the water. The manuscript was produced in 1659."
   caption: "Sketch from Johan Nieuhof’s manuscript journal detailing the Dutch embassy to the Chinese emperor (1659)."
-  credit: "Bibliothèque nationale de France Gallica, Société de géographie"
+  credit: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
   source: "BnF Gallica, SG MS8-17 (1271), folio 35, scan 43"
   licence: ""
 
