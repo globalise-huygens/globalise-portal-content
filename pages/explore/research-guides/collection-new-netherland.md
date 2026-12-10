@@ -15,7 +15,7 @@ featured: false
 hero:
   src: "https://id.globalise.nl/hdl:20.500.14722/static/media/collection-new-netherland-1-nl-hana-4-velh-619-14-groot.jpg"
   alt: "Vieuw of New Amsterdam and Manhattan."
-  caption: "Johannes Vingboons, Nieuw Amsterdam ofte nue Nieuw Iorx opt't Eylant Man, 1664, watercolor on paper."
+  caption: "Johannes Vingboons, Nieuw Amsterdam ofte nue Nieuw Iorx opt't Eylant Man, 1664, watercolour on paper."
   credit: "Nationaal Archief, Den Haag"
   source: "NL-HaNA, 4.VELH inv. nmr. 619.14."
   licence: "CC 0"
@@ -25,17 +25,11 @@ related: ["theme-new-netherland"]
 
 # The colony of New Netherland
 
-References to New Netherland (located in present-day New York State and surrounding areas), a colony of the Dutch West India Company (WIC) between 1625-1664/1674, in the archives of the Dutch East India Company (VOC) are relatively rare, but nonetheless worth exploring. Search terms include, for example, ‘Nieuw Nederlant’ \<!-- TODO: (13) --\>, ‘Nieuw Nederlandt’ \<!-- TODO: (11) --\> and ‘nieu nederlant’ \<!-- TODO: (5) --\>. Many of the hits relate to news. They reveal how information about the colony, many thousands of kilometres away, was relevant to the VOC, for example in the context of the Second Anglo-Dutch War (1665-1667). Reports of the capture of New Amsterdam (1664) reached Persia, India and China. They also show how people and ships travelled across both oceans. This collection page focuses on reports concerning the end of the WIC’s rule over New Netherland and illustrates how a distant colony was relevant on the other side of the globe.
+References to New Netherland (located in present-day New York State and surrounding areas), a colony of the Dutch West India Company (WIC) between 1625-1664/1674, in the archives of the Dutch East India Company (VOC) are relatively rare, but nonetheless worth exploring. Search terms include, for example, ‘Nieuw Nederlant’(14), ‘Nieuw Nederlandt’(10) and ‘nieu nederlant’(5). Many of the hits relate to news. They reveal how information about the colony, many thousands of kilometres away, was relevant to the VOC, for example in the context of the Second Anglo-Dutch War (1665-1667). Reports of the capture of New Amsterdam (1664) reached Persia, India and China. They also show how people and ships travelled across both oceans. This collection page focuses on reports concerning the end of the WIC’s rule over New Netherland and illustrates how a distant colony was relevant on the other side of the globe.
 
 1.  “Nieu nederlant” brings up the story of an anonymous woman who left New Amsterdam for the East Indies after being ruined by the English take-over in 1664, but died on the way.
 
-2.  Be aware: “Nieu Amsterdam” will give many results \<!-- TODO: (84) --\>, all related to a ship with the same name.
-
-![View of New Amsterdam and Manhattan.](https://id.globalise.nl/hdl:20.500.14722/static/media/collection-new-netherland-1-nl-hana-4-velh-619-14-groot.jpg)
-
-*Johannes Vingboons, Nieuw Amsterdam ofte nue Nieuw Iorx opt't Eylant Man, 1664, watercolor on paper.*
-
-<https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/619.14/file/NL-HaNA_4.VELH_619.14>
+2.  Be aware: “Nieu Amsterdam” will give many results (25), all related to a ship with the same name.
 
 ## Tips for using this collection
 
