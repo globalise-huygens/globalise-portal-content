@@ -71,7 +71,7 @@ Outside the Nationaal Archief, many other collections offer important additional
 
 ![Indigenous war-ships (kora-kora), in front of a coastline](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malukan-history-5-kb-cropped.jpg)
 
-*Fig. 4. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649*
+*Fig. 4. Kora-kora (Malukan warship) off the coast during a VOC attack on Rarakit, Eastern Seram, in 1649. KB Nationale Bibliotheek, Den Haag. KW 75 D 23, na fol 50v.*
 
 ### References and source guide
 
