@@ -178,16 +178,11 @@ NER labels describe the form of a word in the text, not what it refers to. A pla
 
 ## 5. Recognising events
 
-Event detection finds words that describe actions and situations, such as a ship arriving, goods being traded or a war beginning, and classifies them according to the Globalise **event ontology** (see [Data model & ontologies](/pages/research-responsibly/data/data-model.md#the-event-ontology)). As with entities, historians and computational linguists first annotated documents by hand, and these annotations were used to train event detection models. The models are trained to classify any mention of an event, regardless of how certain we are of whether the event actually happened or not (in "the ship left", "the ship did not leave" and "they said the ship might have left", we label "left" and "leave" in every sentence as a _Leaving_ event). 
+Event detection finds words that describe actions and situations, such as a ship arriving, goods being traded or a war beginning, and classifies them according to the Globalise **event ontology** (see [Data model & ontologies](/pages/research-responsibly/data/data-model.md#the-event-ontology)). As with entities, historians and computational linguists first annotated documents by hand, and these annotations were used to train event detection models. The models are trained to classify any mention of an event, regardless of how certain we are of whether the event actually happened or not (in "the ship left", "the ship did not leave" and "they said the ship might have left", we label "left" and "leave" in every sentence as a _Leaving_ event).
 
 The project tested many different language models for this task. Models pre-trained on modern or general text turned out to perform worse on early modern Dutch than a model pre-trained on the archive itself ([Verkijk, Vossen & Sommerauer 2025](https://doi.org/10.18653/v1/2025.findings-acl.1060)). Model output was also evaluated by external historians in workshops.
 
-The recognised events that we showcase in the portal were labelled by a collection of nine machine learning models trained on top of our bespoke language model. The paper describing this collection of classifiers can be found [here](https://ceur-ws.org/Vol-4340/paper21.pdf). For more information on the event recognition process, go to the [Technical Documentation page](/pages/research-responsibly/data/technical-documentation.md).
-
-
-<!--### Event detection methodology-->
-
-<!-- Content to be developed.-->
+The recognised events that we showcase in the portal were labelled by a collection of nine machine learning models trained on top of our bespoke language model. These classifiers are described in [Verkijk & Vossen 2026](https://ceur-ws.org/Vol-4340/paper21.pdf). For more information on the event recognition process, see the [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#event-detection--classification).
 
 <!-- TODO: describe the event detection methodology (annotation, model training, inference, evaluation) once documentation is available. Relevant repositories: nlp-event-detection, nlp-event-lexical-approach, nlp-event-classifier-evaluation, nlp-event-external-machine-output-validation, nlp-event-inference (private). -->
 

@@ -324,7 +324,7 @@ Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Desig
 
 ### Methodology and evaluation
 
-The event extraction models were developed in three main steps: collecting training data through human-annotation, pre-training and fine-tuning models, evaluation, and inference. We will elaborate on each step in the following subsections
+The event extraction models were developed in four main steps: collecting training data through human-annotation, pre-training and fine-tuning models, evaluation, and inference. We will elaborate on each step in the following subsections.
 
 #### Annotation
 
@@ -342,13 +342,14 @@ where _A^xy_ is the number of spans both teams labeled with the same event class
 | After Resolution  | .55               | .72     | .78        | .86 |
 
 
-In total, we annotated 280 scans by hand that served as training data. We annotated 18 scans that served as test data. For the test data, two to four different teams annotated each scan independently from each other. We then adjudicated the annotations by taking the majority vote where possible, and otherwise by reconsidering the annotation guidelines and consulting historians once again. 
+In total, we annotated 280 scans by hand that served as training data. We annotated 18 scans that served as test data. For the test data, two to four different teams annotated each scan independently from each other. We then adjudicated the annotations by taking the majority vote where possible, and otherwise by reconsidering the annotation guidelines and consulting historians once again.
 
 
-#### pre-training and fine-tuning models
+#### Pre-training and fine-tuning models
 
-We pre-trained our own bespoke encoder model that served as the basis for our event extraction module: GloBERTise. This model has its own dedicated section on this page: go there for more information.
-We then fine-tuned GloBERTise with the human-annotated data. This was done by adopting a new methodology that we developed to protect the long-tail, which we call _Reversed Order Biased Experts_. Our data has an extremely large long-tail. Of the 76 classes that are featured in the training data, 62 have a representation of less than 100 tokens, while the top class (Communication) has a representation of 794 tokens. Therefore, we decided to train 9 different classifiers. 8 of them are experts trained only on a subset of the total group of event classes. We have five experts that were trained on subsets of events that were grouped according to their representation in the training data. For example, we have an expert on the least frequent classes in the training data (with a representation of 10-30 tokens), an expert for the events with a representation of 30-100, etcetera. We also have three experts that were trained on events that were grouped on semantically similar events, because some events might have very different representations but might still be semantically similar. This semantic similarity might help the model find the less represented events in that category. As such, we have an expert for events related to possession, an expert for events related to translocation and an expert for events related to violence, conflict and oppression. We then write a heuristic rule that defines which classifier gets priority over which other classifiers. The classifier (expert) trained on the events that have the least amount of representation in the training data get priority over all others. The expert trained on events related to violence, conflict and oppression gets the second highest priority. The classifier with the lowest priority was one fine-tuned on all events simultaneously. More about this method can be found in [our paper](https://ceur-ws.org/Vol-4340/paper21.pdf). 
+We pre-trained our own bespoke encoder model that served as the basis for our event extraction module: GloBERTise. This model is described in [its own section](#globertise) on this page.
+
+We then fine-tuned GloBERTise with the human-annotated data. This was done by adopting a new methodology that we developed to protect the long-tail, which we call _Reversed-Order-Biased Experts_ (ROBE). Our data has an extremely large long-tail. Of the 76 classes that are featured in the training data, 62 have a representation of less than 100 tokens, while the top class (Communication) has a representation of 794 tokens. Therefore, we decided to train 9 different classifiers. 8 of them are experts trained only on a subset of the total group of event classes. We have five experts that were trained on subsets of events that were grouped according to their representation in the training data. For example, we have an expert on the least frequent classes in the training data (with a representation of 10-30 tokens), an expert for the events with a representation of 30-100, etcetera. We also have three experts that were trained on events that were grouped on semantically similar events, because some events might have very different representations but might still be semantically similar. This semantic similarity might help the model find the less represented events in that category. As such, we have an expert for events related to possession, an expert for events related to translocation and an expert for events related to violence, conflict and oppression. We then write a heuristic rule that defines which classifier gets priority over which other classifiers. The classifier (expert) trained on the events that have the least amount of representation in the training data get priority over all others. The expert trained on events related to violence, conflict and oppression gets the second highest priority. The classifier with the lowest priority was one fine-tuned on all events simultaneously. More about this method can be found in [our paper](https://ceur-ws.org/Vol-4340/paper21.pdf).
 
 #### Evaluation
 
@@ -361,25 +362,25 @@ Before testing our final implementation, we also tested different pre-trained mo
 | F1-event     | 0.49   | 0.48       | 0.46  | 0.45   | 0.45    | 0.50  | **0.56**   | 0.39 | 0.34     |
 | mention acc. | 0.55   | 0.53       | 0.52  | 0.47   | 0.50    | 0.57  | **0.64**   | 0.40 | 0.34     |
 
-*Scores on detecting events averaged over data folds and seeds. Original table in [Verkijk, Sommerauer & Vossen, 2025](https://aclanthology.org/2025.findings-acl.1060.pdf)*
+*Scores on detecting events, averaged over data folds and seeds. The best score in each row is in bold. Original table in [@Verkijk2025].*
 
-We also tested different implementations of ROBE. These models were trained with all available training data (280 scans) and tested on the dedicated test data (18 scans). We recognise this test sample is very small, and therefore might not be conclusive. The ROBE+ implementation performed best, which is the one we applied to the complete archive. 
+We also tested different implementations of ROBE. These models were trained with all available training data (280 scans) and tested on the dedicated test data (18 scans). We recognise this test sample is very small, and therefore might not be conclusive. The ROBE+ implementation performed best, which is the one we applied to the complete archive.
 
 |     |**Lexicon** | | | **EtE** | | | **EtE+synth** | | | **ROBE** | | | **ROBE+** | | | |
 |-----|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |     | P | R | F1 | P | R | F1 | P | R | F1 | P | R | F1 | P | R | F1 | Supp. |
-| overall | **0.69** | 0.14 | 0.23 | 0.29 | <u>0.20</u> | 0.24 | 0.42 | 0.19 | 0.26 | <u>0.45</u> | <u>0.20</u> | **0.28** | 0.31 | **0.25** | 0.27 | 626 |
-| translocation | **0.77** | 0.25 | 0.38 | 0.66 | 0.59 | 0.62 | <u>0.75</u> | 0.49 | 0.59 | 0.74 | 0.51 | 0.60 | 0.66 | **0.65** | **0.65** | 208 |
-| violence | **1.00** | 0.03 | 0.05 | 0.20 | 0.04 | 0.07 | <u>0.40</u> | <u>0.08</u> | <u>0.14</u> | 0.38 | <u>0.08</u> | 0.13 | 0.31 | **0.12** | **0.18** | 73 |
+| overall | **0.69** | 0.14 | 0.23 | 0.29 | *0.20* | 0.24 | 0.42 | 0.19 | 0.26 | *0.45* | *0.20* | **0.28** | 0.31 | **0.25** | 0.27 | 626 |
+| translocation | **0.77** | 0.25 | 0.38 | 0.66 | 0.59 | 0.62 | *0.75* | 0.49 | 0.59 | 0.74 | 0.51 | 0.60 | 0.66 | **0.65** | **0.65** | 208 |
+| violence | **1.00** | 0.03 | 0.05 | 0.20 | 0.04 | 0.07 | *0.40* | *0.08* | *0.14* | 0.38 | *0.08* | 0.13 | 0.31 | **0.12** | **0.18** | 73 |
 
-*Scores on classifying events Original table in [Verkijk, Sommerauer & Vossen, 2026]([https://aclanthology.org/2025.findings-acl.1060.pdf](https://ceur-ws.org/Vol-4340/paper21.pdf)*
+*Scores on classifying events (P = precision, R = recall, Supp. = support, the number of events in the test data). The best score in each row is in bold, the second best in italics. Original table in [Verkijk & Vossen 2026](https://ceur-ws.org/Vol-4340/paper21.pdf).*
 
 
-We also asked external historians to evaluate our event labels in two iterations of a workshop we hosted. A total of 15 people validated 907 non-unique predictions, and found them to be useful 77% of the time. 
+We also asked external historians to evaluate our event labels in two iterations of a workshop we hosted. A total of 15 people validated 907 non-unique predictions, and found them to be useful 77% of the time.
 
 #### Inference
 
-We ran the ROBE+ classifiers on all 5 million scans on the Snellius national supercomputer, hosted by SURF. We were given compute under grant numbers EINF-11854 and EINF-18858. 
+We ran the ROBE+ classifiers on all 5 million scans on the Snellius national supercomputer, hosted by SURF. We were given compute under grant numbers EINF-11854 and EINF-18858.
 
 <!-- TODO: document the full event detection methodology (annotation, training data, models used for the portal data, inference, evaluation). Confirm which models produced the event annotations on the portal. -->
 
