@@ -40,11 +40,13 @@ This page defines the classes of the Globalise **event ontology**: the types of 
 
 The ontology distinguishes **dynamic events**, which change a situation (such as *Arriving* or *Buying*), from **static events**, situations that hold for some time (such as *Being at a place* or *Having in possession*). On the portal, the classes are grouped into seven categories. Each class has an English and a Dutch label. In total, our data features 57 dynamic and 18 static events types.
 
-The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, we refer to the image at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.json) version.
+The dynamic events are organised in a taxonomy. For a visualisation of the complete taxonomy, see Figure 1 at the end of the page. On this page, we indicate for each dynamic event what its parent class is. Most of the dynamic events are related to a state (or static event). For example, an *Arriving* event leads to a *Being at a place* state. For each dynamic event that has one or more related state(s), it is indicated which one(s). To download the complete ontology, see the [Turtle](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.ttl) or [JSON-LD](https://id.globalise.nl/hdl:20.500.14722/ontology/globalise-event-ontology-v1.1.json) version.
 
 The framework of our ontology was based on the [Circumstantial Event Ontology](https://aclanthology.org/W17-2706/). We have adapted it to fit the domain of the VOC by deleting, adding and adapting event classes, and we simplified its structure to allow for human annotations of references to classes of our ontology in the Early Modern Dutch texts. To read more about the creation of the event ontology, read [our paper](https://ceur-ws.org/Vol-3558/paper3332.pdf).
 
-The grouping of all events in the seven broad categories as shown in the portal, and as given [underneath](#eventportalcategories), was made to make access to the events more user-friendly. These categories are not part of the taxonomy but are an independent grouping.
+The grouping of all events in the seven broad categories as shown in the portal was made to make access to the events more user-friendly. These categories are not part of the taxonomy but are an independent grouping.
+
+Some events are represented much more than others, see Figures 2 and 3 at the end of the page.
 
 Much more information on the complete process of labelling this complete corpus with references to events can be found in our academic publications.
 * [our paper on the event ontology design](https://ceur-ws.org/Vol-3558/paper3332.pdf) provides more information on the design of the event ontology;
@@ -1021,5 +1023,17 @@ A person or animal is dead.
 *Dutch definition:* Een mens of dier is dood.
  
 **Type:** Static
+
+
+![Taxonomy of events](https://id.globalise.nl/hdl:20.500.14722/static/media/taxonomy_event_portal.png)
+*Figure 1: Taxonomy of dynamic events with static events in colours. Underlined events are events that are not in CEO*
+
+
+![Top 20 event classes](https://id.globalise.nl/hdl:20.500.14722/static/media/events_by_classified_as.png)
+*Figure 2: Top 20 event classes and the amount of times they were recognised in the archive. Note that the remaining 55 event classes are not featured in this figure*
+
+
+![Representation of events per category](https://id.globalise.nl/hdl:20.500.14722/static/media/events_by_category.png)
+*Figure 3: Event representation by category
 
  
