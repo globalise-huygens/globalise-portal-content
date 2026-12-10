@@ -14,7 +14,7 @@ featured: false
 
 hero:
   src: ""
-  alt: "Papers found through the Globalise ‘transcriptions viewer’, revealing more personal information about Gijsbert Pennink, including the names of the sons he fathered in the Dutch East Indies."
+  alt: "Papers found through the Globalise portal, revealing more personal information about Gijsbert Pennink, including the names of the sons he fathered in the Dutch East Indies."
   caption: "Gijsbert Pennink and his sons Jeronimus en Anthonij, aboard VOC-ship Ketel."
   credit: "Nationaal Archief, Den Haag"
   source: "NL-HaNA_1.04.02_2144_1987"

@@ -49,11 +49,11 @@ As a historian, I am interested in the history of marginalised individuals shado
 
 *Fig. 2. Cape Valley landscape drawn by E.V. Stade in 1710. Hoquanko was exiled here from February 1715 to April 1735.*
 
-During my research, the Globalise portal proved to be extremely helpful in tracing the names of marginalised people. For example, typing 'Hoquanko' into the portal yields seven results, coming from copies (*copia*) of three different sources. The earliest of these sent from the Cape on November 30th, 1734, was clearly copied from an earlier instruction sent from the High Government in Batavia. The message states that: “We found it suitable on the request of Chinese Hohieseeng, to allow his banished brother, Chinese Hoquanko, to come here from the Cape, and may go from here to China with the first junk that departs.”[^2]
+During my research, the Globalise portal proved to be extremely helpful in tracing the names of marginalised people. For example, typing [“Hoquanko”](https://globalise.nl/search?q=%22Hoquanko%22) into the portal, in double quotation marks so that it does not also search for similar spellings, yields eight documents, coming from copies (*copia*) of three different sources. The earliest of these sent from the Cape on November 30th, 1734, was clearly copied from an earlier instruction sent from the High Government in Batavia. The message states that: “We found it suitable on the request of Chinese Hohieseeng, to allow his banished brother, Chinese Hoquanko, to come here from the Cape, and may go from here to China with the first junk that departs.”[^2]
 
 The second result shows Hoquanko pleading with the officials at the Cape to leave with his wife and two children on March 15th, 1735,[^3] while the third one shows that Hoquanko and his family were approved to board the ship *Venenburg* heading to Batavia on April 15th of the same year (fig. 3, fig. 4).[^4] According to records of passengers compiled in *Dutch-Asiatic Shipping in the 17th and 18th Centuries*, he and his family made their way safely to Batavia, though further sources on their intended departure to China have yet to be found.[^5]
 
-![Screenshot of a digital viewer displaying an old manuscript alongside its typed text, where the word 'hoquanko' is highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-3-screenshot-hoquanko.jpg)
+[![Screenshot of a digital viewer displaying an old manuscript alongside its typed text, where the word 'hoquanko' is highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-3-screenshot-hoquanko.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:4127/0236-0517?q=%22hoquanko%22&snippet=gelijk%20ook%20aen%20den%20Chinees%20hoquanko%20het%20selfde%20voor%20sijne%20vrouw)
 
 *Fig. 3. One of the search results for the keyword 'Hoquanko.' This states that his wife and two children were all approved to board the ship.*
 
@@ -61,15 +61,21 @@ The second result shows Hoquanko pleading with the officials at the Cape to leav
 
 *Fig. 4. On April 15th, 1735, the Chinese Hoquanko, his wife, and their two children were approved to board the ship Venenburg bound for Batavia.*
 
-Another great example is a name taken from the letters of pardon. Among the six requests related to Hoquanko, three of them have his father Hotsinko (alias Hotsinsay) living at Batavia as the petitioner. Typing 'Hotsinko' into the Globalise search yields \<!-- TODO: three results --\>, revealing that in 1706, prior to his son's tragic banishment, Hotsinko was a ship master (*nakhoda*) working for the Chinese lieutenant Holianko (alias Holienko). Economic aid from his family connection might be the key reason Hoquanko lived a relatively prosperous life even during his exile at the Cape (fig. 5).
+Another great example is a name taken from the letters of pardon. Among the six requests related to Hoquanko, three of them have his father Hotsinko (alias Hotsinsay) living at Batavia as the petitioner. Typing [“Hotsinko”](https://globalise.nl/search?q=%22Hotsinko%22) into the Globalise search, again in quotation marks, yields three documents, revealing that in 1706, prior to his son's tragic banishment, Hotsinko was a ship master (*nakhoda*) working for the Chinese lieutenant Holianko (alias Holienko). Economic aid from his family connection might be the key reason Hoquanko lived a relatively prosperous life even during his exile at the Cape (fig. 5).
 
-![Screenshot of a digital viewer showing a handwritten manuscript on the left and typed text on the right, with the word 'Hotsinko' highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-5-screenshot-hotsinko.jpg)
+[![Screenshot of a digital viewer showing a handwritten manuscript on the left and typed text on the right, with the word 'Hotsinko' highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-5-screenshot-hotsinko.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:8370/0378-0380?q=%22Hotsinko%22&snippet=dewijle%20den%20chinees%20Hotsinko)
 
 *Fig. 5. A search result of the keyword 'Hotsinko'. The archive shows that he worked under Chinese Holianko in 1706.*
 
-When navigating the portal, experimenting with different spelling variations may lead to new findings. For instance, in the Cape *burger rolls* (*opgaafrollen*) integrated into the Globalise portal, the name of Hoquanko was first recorded as 'Hoquanco’, and later on as ‘Oquanko’ (fig. 6). Furthermore, one must account for text recognition errors, especially when it comes to names. In Hoquanko's case, the letter 'q' in his name is often mistakenly read as 'g'. Thus, deliberately searching for the incorrect spelling 'Hoguanko' actually yields more hits (fig. 7).
+When navigating the portal, experimenting with different spelling variations may lead to new findings. For instance, in the Cape *burger rolls* (*opgaafrollen*) integrated into the Globalise portal, the name of Hoquanko was first recorded as 'Hoquanco’, and later on as [‘Oquanko’](https://globalise.nl/search?q=%22Oquanko%22) (fig. 6).
 
-![Screenshot of a digital viewer showing a manuscript page and its typed transcription, with the misspelled word 'Hoguanko' highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-7-screenshot-hoguanko.jpg)
+![A two-page spread of a historical ledger. The top row features various categories, and the leftmost column lists handwritten names. The intersecting cells are filled with numbers or short dashes.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-6-nl-hana-1-04-02-4081-0526-groot.jpg)
+
+*Fig. 6. Page from the 1719 Cape burgher list (opgaafrollen). Hoquanko's name was initially spelled 'Hoquanco' here.*
+
+Furthermore, one must account for text recognition errors, especially when it comes to names. In Hoquanko's case, the letter 'q' in his name is often mistakenly read as 'g'. Thus, deliberately searching for the incorrect spelling [‘Hoguanko’](https://globalise.nl/search?q=%22Hoguanko%22) actually yields more hits (fig. 7).
+
+[![Screenshot of a digital viewer showing a manuscript page and its typed transcription, with the misspelled word 'Hoguanko' highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-asian-subjects-tried-company-rule-7-screenshot-hoguanko.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:4128/0552-0559?q=%22Hoguanko%22&snippet=herwaarts%20sendinge%2C%20van%20den%20Chinees%20Hoguanko)
 
 *Fig. 7. One of the search results for the misspelled keyword 'Hoguanko'. Notice that the text recognition misreads the letter 'q' as a 'g'.*
 

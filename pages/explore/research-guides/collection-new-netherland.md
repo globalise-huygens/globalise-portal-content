@@ -25,11 +25,11 @@ related: ["theme-new-netherland"]
 
 # The colony of New Netherland
 
-References to New Netherland (located in present-day New York State and surrounding areas), a colony of the Dutch West India Company (WIC) between 1625-1664/1674, in the archives of the Dutch East India Company (VOC) are relatively rare, but nonetheless worth exploring. Search terms include, for example, "Nieuw Nederlant" (14), "Nieuw Nederlandt" (10) and "nieu nederlant" (5). Many of the hits relate to news. They reveal how information about the colony, many thousands of kilometres away, was relevant to the VOC, for example in the context of the Second Anglo-Dutch War (1665-1667). Reports of the capture of New Amsterdam (1664) reached Persia, India and China. They also show how people and ships travelled across both oceans. This collection page focuses on reports concerning the end of the WIC’s rule over New Netherland and illustrates how a distant colony was relevant on the other side of the globe.
+References to New Netherland (located in present-day New York State and surrounding areas), a colony of the Dutch West India Company (WIC) between 1625-1664/1674, in the archives of the Dutch East India Company (VOC) are relatively rare, but nonetheless worth exploring. Search terms include, for example, ["Nieuw Nederlant"](https://globalise.nl/search?q=%22Nieuw%20Nederlant%22) (14 documents), ["Nieuw Nederlandt"](https://globalise.nl/search?q=%22Nieuw%20Nederlandt%22) (10) and ["nieu nederlant"](https://globalise.nl/search?q=%22nieu%20nederlant%22) (5). Many of the hits relate to news. They reveal how information about the colony, many thousands of kilometres away, was relevant to the VOC, for example in the context of the Second Anglo-Dutch War (1665-1667). Reports of the capture of New Amsterdam (1664) reached Persia, India and China. They also show how people and ships travelled across both oceans. This collection page focuses on reports concerning the end of the WIC’s rule over New Netherland and illustrates how a distant colony was relevant on the other side of the globe.
 
-1.  "Nieu nederlant" brings up the story of an anonymous woman who left New Amsterdam for the East Indies after being ruined by the English take-over in 1664, but died on the way.
+1.  ["Nieu nederlant"](https://globalise.nl/search?q=%22Nieu%20nederlant%22) brings up the story of an anonymous woman who left New Amsterdam for the East Indies after being ruined by the English take-over in 1664, but died on the way.
 
-2.  Be aware: "Nieu Amsterdam" will give many results (25), all related to a ship with the same name.
+2.  Be aware: ["Nieu Amsterdam"](https://globalise.nl/search?q=%22Nieu%20Amsterdam%22) will give many results (25 documents), all related to a ship with the same name.
 
 ## Tips for using this collection
 

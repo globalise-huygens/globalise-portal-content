@@ -49,21 +49,25 @@ The Globalise portal makes these historical perspectives accessible, while its s
 
 Mini case study
 
-For my search for traces of religious practice in the VOC territories, I started with the search query ‘gereformeerde\* AND roomsche\*’ in the [Globalise search](https://globalise.nl/search), without entering an inventory number. The result was 356 documents in which both terms, and their variants, appear (fig. 2). For help with keyword filters, see the [search help](https://globalise.nl/content/searching-and-browsing) function.
+For my search for traces of religious practice in the VOC territories, I started with the search query [‘gereformeerde\* AND roomsche\*’](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*) in the [Globalise search](https://globalise.nl/search), without entering an inventory number. The result was 652 documents in which both terms, and their variants, appear (fig. 2). For help with keyword filters, see the [search help](https://globalise.nl/content/searching-and-browsing) function.
 
-\[FIG 2 PLACEHOLDER\]
+[![Screenshot of the Globalise search for ‘gereformeerde* AND roomsche*’, with 652 documents. The first results are a journal of Governor-General Van Diemen’s voyage to Ambon and Banda (1638) and a copy book of letters sent from Batavia (1625), with the matching words highlighted.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-2-search-gereformeerde-roomsche.jpg)](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*)
+
+*Fig. 2. Search results for ‘gereformeerde\* AND roomsche\*’ in the Globalise search.*
 
 From these results, I selected documents from inventory number 1274 by clicking on them and reading the accompanying text. (fig. 3)
 
-\[FIG 3 PLACEHOLDER\]
+[![Screenshot of the Globalise search for ‘gereformeerde* AND roomsche* AND inventory:1274’, with one document: a copy of a letter from the commander and council of Malabar to Batavia, 14 and 15 August 1670, with snippets from scans 306 and 308.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-3-search-inventory-1274.jpg)](https://globalise.nl/search?q=gereformeerde*%20AND%20roomsche*%20AND%20inventory%3A1274)
 
-![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-4-1274-0306-gereformeerden.jpg)
+*Fig. 3. The same search, limited to inventory number 1274.*
+
+[![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-4-1274-0306-gereformeerden.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:1274/0221-0361?q=%22gereformeerden%22&snippet=te%20verstaen%20g%20Den%20gereformeerden)
 
 *Fig.4 Screenshot result 1274-0306, ‘gereformeerden’.*
 
 The words of the stand-out sentence in the text of inventory number 1274-0306 (fig.4) are interesting: ‘Den gereformeerden Godtsdienst Inde portugeesche taele en dienvolgens deeser ingeseetenen die geen andere spraecke verstaen moeten wij tot ons leetwesen seggen dat tot heden weijnich, of niet is gevordert’. From the text, it can be deduced that the Reformed sermons read aloud in the Portuguese language attract little audience, and the author attributes this to the ‘roomsche paepen’ (fig. 5) and ‘inlandse vrouwen’.
 
-![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-5-1274-0306-roomsche.jpg)
+[![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-5-1274-0306-roomsche.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:1274/0221-0361?q=%22roomsche%22&snippet=afgeschrickt%20door%20de%20roomsche%20paepen)
 
 *Fig.5 Screenshot result 1274-0306, ‘roomsche’.*
 
@@ -71,23 +75,23 @@ The text of inventory number 1274-0314 (fig. 6) includes a table regarding the n
 
 vaders’. The categorization by VOC officials of people without proper names provides insight into the manner in which the institution operated, both economically and socially.
 
-![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-6-1274-0314-gereformeerde.jpg)
+[![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-6-1274-0314-gereformeerde.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:1274/0221-0361?q=%22gereformeerde%22&snippet=het%20overcoomen%20tot%20de%20gereformeerde%20religie)
 
 *Fig.6 Screenshot result 1274-0314, ‘gereformeerde’.*
 
 Example searches:
 
-Search query ‘predicant\*’ yields:
+Search query [‘predicant\*’](https://globalise.nl/search?q=predicant*) yields:
 
-![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-7-1274-0308-predicanten.jpg)
+[![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-7-1274-0308-predicanten.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:1274/0221-0361?q=%22predicanten%22&snippet=noch%20onse%20predicanten%20met%20deselve%20spreeken)
 
 *Fig.7 Screenshot result 1274-0308, ‘predicanten’.*
 
 This result (fig. 7) does not concern a minister, but a translator named Hans Buckner who can assist the minister in interpreting for both the faithful and the ministers. The interpreter made communication possible, and this finding makes a practical dependency visible.
 
-Search query ‘kerck\*’ yields:
+Search query [‘kerck\*’](https://globalise.nl/search?q=kerck*) yields:
 
-![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-8-1274-0312-kerck.jpg)
+[![A letter addressed to Batavia, governor-general Ioan Maetsuyker, and d' Ed.le heeren Raaden van India.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-religious-practice-social-order-8-1274-0312-kerck.jpg)](https://globalise.nl/hdl:20.500.14722/inventory:1274/0221-0361?q=%22kerck%22&snippet=het%20maken%20van%20een%20kerck%20tot%20haeren%20godlsdienst)
 
 *Fig.8 Screenshot result 1274-0312, ‘kerck’.*
 
