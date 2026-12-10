@@ -89,7 +89,7 @@ The foregoing overview is just the beginning of an analysis of the many finds th
 
 ## Example searches
 
-> Put a search of more than one word in double quotation marks to find the words as a phrase. The numbers below are numbers of documents found in December 2026; a document can contain the search terms more than once.
+> Put a search of more than one word in double quotation marks to find the words as a phrase. The numbers below are numbers of documents; a document can contain the search terms more than once.
 >
 > 1\. Obvious general search terms are those directly relating to the WIC. A search for [“West Indische Comp”](https://globalise.nl/search?q=%22West%20Indische%20Comp%22) (68 documents) brings up Coen’s response, as well as various sources concerning the proposed merger of the VOC and the WIC in the 1640s. [“West Indische”](https://globalise.nl/search?q=%22West%20Indische%22) yields 169 documents. Searching without a space can also be useful: [“WestIndische Compe”](https://globalise.nl/search?q=%22WestIndische%20Compe%22) returns 42 documents. It is also possible to search more specifically by region, for example [‘Brasil’](https://globalise.nl/search?q=Brasil) (757 documents), where the record of the treaty between the Republic and Portugal in 1641 appears, VOC sailors travelling via Pernambuco to Batavia, and Catholic worship in Malacca modelled on the WIC. [‘Brasiel’](https://globalise.nl/search?q=Brasiel) takes you to a reference to Brazilian synod records on Ambon. But be careful with [‘Guinea’](https://globalise.nl/search?q=Guinea), which usually refers to New Guinea.
 
