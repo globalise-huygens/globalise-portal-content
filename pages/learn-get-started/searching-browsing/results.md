@@ -108,6 +108,10 @@ Click a snippet to open the document in the viewer at that scan, with the marked
 
 **← Search results**, at the start of the bottom bar, takes you back to the result list from wherever you are in the viewer, also after other scans or hits. The list opens where you left it, with the snippet you opened in the middle of the page and marked with a bar. The back button of the browser does the same. With the keyboard, the first stops of Tab in the viewer are **Back to search results**, **Skip to the scan navigation** and **Skip to the next search hit**.
 
+<video controls preload="metadata" poster="/assets/images/learn-get-started/understanding-results/results-viewer-and-back-poster.jpg" src="/assets/videos/learn-get-started/understanding-results/results-viewer-and-back.mp4"></video>
+
+*Screencast (22 seconds, no sound): in the results for Hendrick Swaardecroon, the snippet of scan 97 is clicked. The viewer opens the document at that scan, with the name marked in the transcription and “Search hits 4 of 384” in the bottom bar. **← Search results** brings back the list where it was, with the opened snippet marked with a bar.*
+
 ## When there are no results, or something goes wrong
 
 * **"No documents found."** (or persons, ships, …): the search ran and found nothing. Use fewer words or a wildcard, or look at the numbers on the other tabs.

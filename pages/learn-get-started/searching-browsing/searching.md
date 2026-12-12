@@ -120,10 +120,14 @@ A field can be used in three ways. They answer different questions, so choose on
 | a name, whoever it is | `person:swaardecroon`, or `person:swaard*` for every name with a word starting with *swaard* | the word wherever it is tagged as a name of a person, linked to a record or not, in this spelling only |
 | any mention of one kind | `person:*`, `place:*`, `event:*` | every word that is tagged as a person, a place or an event |
 
-A picked person, for example, reads "the person “Hendrick Swaardecroon” (linked mentions)" under the bar, and finds him also where he is written *Zwaardecroon* or *Swaerdekroon*. A mention of him that the data did not link is not found that way. Click the pill and choose **Any person whose name contains …** to search his name as words instead.
+A picked person, for example, reads "the person “Hendrick Swaardecroon” (linked mentions)" under the bar, and finds him also where he is written *Zwaardecroon* or *Swaerdekroon*. A mention of him that the data did not link is not found that way. Click the pill and choose **Any person whose name contains …** to search his name as words instead. The card writes the new search in the bar; press Enter to run it.
 
 ![The pill “Hendrick Swaardecroon” in the search bar, with its card open: Person, Hendricus Zwaardecroon, also called Henricus Zwaardecroon, Hendrik Swaardecroon, Hendrick Swaardecroon. Two choices: This person (selected) and Any person whose name contains “Hendrick Swaardecroon”. Under the bar: Documents with the person “Hendrick Swaardecroon” (linked mentions); 8,466 documents.](/assets/images/learn-get-started/searching/searching-pill-card.png)
 *The card of a picked person: the record it stands for, and the two ways to search it. As one known record (This person) the search finds 8,466 documents; by name it finds only the documents that write the name in this spelling.*
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-pick-a-record-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-pick-a-record.mp4"></video>
+
+*Screencast (24 seconds, no sound): “hendrick swaard” is typed and Hendrick Swaardecroon is picked from the suggestions. Enter searches the person as one known record: 8,466 documents, with his name in any spelling. In the card of the pill, Any person whose name contains “Hendrick Swaardecroon” turns the pill into `person:"Hendrick Swaardecroon"`; after Enter, 132 documents remain, all with the name in this spelling.*
 
 Together with a plain word, which is looked up in all of the text, these are the four ways to search. All four can be combined, as described below. The + menu lists the three ways under *Search for* when you click a thing.
 

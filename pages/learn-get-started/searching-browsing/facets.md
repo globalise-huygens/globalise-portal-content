@@ -79,6 +79,10 @@ Tick a value to keep only the results with that value. The number behind a value
 ![The Ships tab without a search. In the filters, Any place has Melaka and Andaman and Nicobar ticked; the other filters are folded, and the Place map at the bottom shows a globe with dots in Asia and Africa. Above the results, the chips “Any place: Melaka” and “Any place: Andaman Islands”; the tab shows 609 ships.](/assets/images/learn-get-started/filters-and-facets/filters-any-place-globe.png)
 *Two places ticked in the filter Any place on the Ships tab: the 609 ships with either place. The chips above the results show what is filtered on, and the globe shows the other places of these ships.*
 
+<video controls preload="metadata" poster="/assets/images/learn-get-started/filters-and-facets/filters-tick-values-poster.jpg" src="/assets/videos/learn-get-started/filters-and-facets/filters-tick-values.mp4"></video>
+
+*Screencast (30 seconds, no sound): on the Ships tab, values are found with the search field of the filters and ticked. Makassar in Any place leaves 6,297 of the 23,395 ships. Ambon in the same filter is an alternative: 6,988 ships, those of either place. The ship type sloop is another filter and narrows down: 456 ships. Every tick adds a chip above the results.*
+
 ### Trees
 
 Most filters are trees: Archive, Document type, and every filter whose values are places or concepts of the thesaurus. Open a level with its arrow to see what is below it: *Central Java* has *Semarang*, *watercraft* has *sailing vessels*. The number of a level counts everything below it, and ticking a level filters on all of it.
