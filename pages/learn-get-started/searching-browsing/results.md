@@ -44,7 +44,7 @@ One search in Globalise looks in the documents and in the reference data at once
 
 The tabs above the results show what your search found in each kind of data, with the number of results. A search opens on **Documents**; click another tab to see its results. The search stays the same, and the open tab is part of the address of the page, so a link opens the same tab.
 
-![The row of tabs above the results of a search for the person Hendrick Swaardecroon: Documents (8,466) is open; the Persons tab has 1, Ships 0, Polities & rulers 1, and the other tabs a dash. Below, the first document, a resolution of Surat of 1700–1701, with three snippets in which Hendrik Zwaardecroon, Hendrik Zwaar „decroon and Hendrik Swaardecroon are marked.](/assets/images/learn-get-started/understanding-results/results-tabs-and-snippets.png)
+![The row of tabs above the results of a search for the person Hendrick Swaardecroon: Documents (8,466) is open; the Persons tab has 1, Ships 0, Polities & rulers 1, and the other tabs a dash. Below, the first document, a resolution of Surat of 1700–1701, with three snippets in which Hendrik Zwaardecroon, Hendrik Zwaar „decroon and Hendrik Swaardecroon are marked.](https://id.globalise.nl/hdl:20.500.14722/static/media/results-tabs-and-snippets.png)
 *The results of a search for the person Hendrick Swaardecroon, picked from the suggestions. The tabs show where else the search found something: his record on the Persons tab, a polity he ruled, no ships, and a dash where a tab cannot search a person. The snippets mark his name in the spellings that the data links to him.*
 
 | Tab | What it lists | What a search finds there |
@@ -109,7 +109,7 @@ Click a snippet to open the document in the viewer at that scan, with the marked
 
 **← Search results**, at the start of the bottom bar, takes you back to the result list from wherever you are in the viewer, also after other scans or hits. The list opens where you left it, with the snippet you opened in the middle of the page and marked with a bar. The back button of the browser does the same. With the keyboard, the first stops of Tab in the viewer are **Back to search results**, **Skip to the scan navigation** and **Skip to the next search hit**.
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/understanding-results/results-viewer-and-back-poster.jpg" src="/assets/videos/learn-get-started/understanding-results/results-viewer-and-back.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/results-viewer-and-back-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/results-viewer-and-back.mp4"></video>
 
 *Screencast (19 seconds, no sound): in the results for Hendrick Swaardecroon, the snippet of scan 97 is clicked. The viewer opens the document at that scan, with the name marked in the transcription and “Search hits 4 of 384” in the bottom bar. **← Search results** brings back the list where it was, with the opened snippet marked with a bar. The second or so that the viewer takes to load is cut from the video.*
 
@@ -121,7 +121,7 @@ On a wide screen the viewer has the scan and its text side by side; in a window 
 * **Swap scan and text** (the arrows next to them) puts the text on the left and the scan on the right, or back.
 * Above the text, three buttons choose how to read it: **Line by line** (the default, easy to read, with the tagged words coloured), **Page layout** (the lines placed as on the page) and **Translation** (the English translation of the scan, made by a language model and not checked).
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/understanding-results/results-viewer-panes-poster.jpg" src="/assets/videos/learn-get-started/understanding-results/results-viewer-panes.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/results-viewer-panes-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/results-viewer-panes.mp4"></video>
 
 *Screencast (31 seconds, no sound): scan 97 of inventory 1659 in the viewer. **Text** hides the text and the scan fills the viewer; **Scan** does the same the other way round. **Swap scan and text** puts the text on the left and back. Above the text, **Page layout** places the lines as on the page, **Translation** shows the English translation, and **Line by line** goes back to the transcription.*
 

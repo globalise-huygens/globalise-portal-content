@@ -58,17 +58,17 @@ Three aids help you write a search.
 
 **Suggestions.** While you type, the bar lists what the reference data knows by that name, with the number of documents for each. Pick a suggestion and it becomes a labelled block in the bar, a *pill*. The pill stands for that one person, place, ship or concept, and finds the words of the texts that are linked to it, in any spelling. *Batavia*, for example, is one of the names of the place *Jakarta*. Click a pill to see which record it stands for, and to search for its name as words instead.
 
-![The search bar with “swaard” typed in it. A list under the bar offers to search for the word itself, three persons with their numbers of documents (Hendrick Swaardecroon, 8,466 documents, first), a search for any person whose name has a word starting with “swaard”, and document titles.](/assets/images/learn-get-started/searching/searching-suggestions.png)
+![The search bar with “swaard” typed in it. A list under the bar offers to search for the word itself, three persons with their numbers of documents (Hendrick Swaardecroon, 8,466 documents, first), a search for any person whose name has a word starting with “swaard”, and document titles.](https://id.globalise.nl/hdl:20.500.14722/static/media/searching-suggestions.png)
 *Suggestions for “swaard”: the word itself, persons from the reference data, a search by name, and document titles.*
 
 **The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example. Under *Mentions & records*, click a thing, such as *Person* or *Event*, to see its fields, the ways to search it and the values you can choose from.
 
-![The + menu open under the search bar. Its rows are Keywords, Combine, Mentions & records, Document metadata and Translation. Event is selected under Mentions & records; below, the seven categories of events, with Movement & transport open: its dynamic events Translocation, Leaving, Arriving, Voyage and Transportation, and its static event Being at a place.](/assets/images/learn-get-started/searching/searching-plus-menu.png)
+![The + menu open under the search bar. Its rows are Keywords, Combine, Mentions & records, Document metadata and Translation. Event is selected under Mentions & records; below, the seven categories of events, with Movement & transport open: its dynamic events Translocation, Leaving, Arriving, Voyage and Transportation, and its static event Being at a place.](https://id.globalise.nl/hdl:20.500.14722/static/media/searching-plus-menu.png)
 *The + menu, with Event clicked and the category Movement & transport open. The line at the bottom explains the item under the pointer.*
 
 **The sentence under the bar.** One line under the bar reads your search back in plain words. `(place:Batavia event:Arriving)~5`, for example, reads "Documents with “Batavia” (as a place) within 5 words of the event “Arriving”". Read it before you search: when it does not say what you meant, the search is not written as you meant it.
 
-![The search bar with the pill “Jakarta”, the word NEAR, event:Arriving, ~5, AND and year:1680-1690. Under the bar the line reads: Documents with the place “Jakarta” (linked mentions) within 5 words of the event “Arriving”, from 1680–1690.](/assets/images/learn-get-started/searching/searching-query-read-back.png)
+![The search bar with the pill “Jakarta”, the word NEAR, event:Arriving, ~5, AND and year:1680-1690. Under the bar the line reads: Documents with the place “Jakarta” (linked mentions) within 5 words of the event “Arriving”, from 1680–1690.](https://id.globalise.nl/hdl:20.500.14722/static/media/searching-query-read-back.png)
 *A search with a picked place, an event and a year, and the sentence under the bar that reads it back. The faint NEAR and AND show how the bar reads the terms; they are not part of the search.*
 
 ## Words in the text
@@ -122,10 +122,10 @@ A field can be used in three ways. They answer different questions, so choose on
 
 A picked person, for example, reads "the person “Hendrick Swaardecroon” (linked mentions)" under the bar, and finds him also where he is written *Zwaardecroon* or *Swaerdekroon*. A mention of him that the data did not link is not found that way. Click the pill and choose **Any person whose name contains …** to search his name as words instead. The card writes the new search in the bar; press Enter to run it.
 
-![The pill “Hendrick Swaardecroon” in the search bar, with its card open: Person, Hendricus Zwaardecroon, also called Henricus Zwaardecroon, Hendrik Swaardecroon, Hendrick Swaardecroon. Two choices: This person (selected) and Any person whose name contains “Hendrick Swaardecroon”. Under the bar: Documents with the person “Hendrick Swaardecroon” (linked mentions); 8,466 documents.](/assets/images/learn-get-started/searching/searching-pill-card.png)
+![The pill “Hendrick Swaardecroon” in the search bar, with its card open: Person, Hendricus Zwaardecroon, also called Henricus Zwaardecroon, Hendrik Swaardecroon, Hendrick Swaardecroon. Two choices: This person (selected) and Any person whose name contains “Hendrick Swaardecroon”. Under the bar: Documents with the person “Hendrick Swaardecroon” (linked mentions); 8,466 documents.](https://id.globalise.nl/hdl:20.500.14722/static/media/searching-pill-card.png)
 *The card of a picked person: the record it stands for, and the two ways to search it. As one known record (This person) the search finds 8,466 documents; by name it finds only the documents that write the name in this spelling.*
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-pick-a-record-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-pick-a-record.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-pick-a-record-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-pick-a-record.mp4"></video>
 
 *Screencast (24 seconds, no sound): “hendrick swaard” is typed and Hendrick Swaardecroon is picked from the suggestions. Enter searches the person as one known record: 8,466 documents, with his name in any spelling. In the card of the pill, Any person whose name contains “Hendrick Swaardecroon” turns the pill into `person:"Hendrick Swaardecroon"`; after Enter, 132 documents remain, all with the name in this spelling.*
 
@@ -166,7 +166,7 @@ Every document has an English translation, made by a language model and not chec
 * The words are searched as they are written, without spelling variants and without English word endings: `translation:(pepper)` does not find *peppers*. Write `translation:(pepper*)` for both.
 * A snippet of the translation says so ("English translation · scan 12"), and opens the viewer with the translation next to the scan.
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-translation-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-translation.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-translation-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-translation.mp4"></video>
 
 *Screencast (22 seconds, no sound): in the + menu, **translation:( … )** writes the brackets, and *pepper cloves* is typed between them. Enter finds 17,388 documents whose translation has both words. The snippets of the first document say "English translation · scan 385"; a click on one opens the viewer at scan 385, with the English translation next to the scan.*
 
@@ -202,7 +202,7 @@ To find arrivals that are mentioned close to Batavia in the 1680s, without typin
 4. Click `year:` and type `1680-1690`. The menu puts it after the brackets.
 5. Press Enter.
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-plus-menu-example-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-plus-menu-example.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-plus-menu-example-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/searching-plus-menu-example.mp4"></video>
 
 *Screencast (31 seconds, no sound): the five steps above. **within N words** writes `( )~5`; **Place**, *batavia* and the suggestion *Jakarta* put a pill between the brackets; **Event**, *Movement & transport* and *Arriving* add `event:Arriving`; **year:** and *1680-1690* go after the brackets. Until there are two terms between the brackets the bar marks an error, which goes away by itself. The line under the bar reads the search back, and Enter finds 3,774 documents.*
 
