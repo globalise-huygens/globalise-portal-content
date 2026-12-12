@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-13"
+dateUpdated: "2026-12-12"
 
 featured: false
 
@@ -20,12 +20,212 @@ hero:
   source: ""
   licence: ""
 
-related: []
+related: ["filters-and-facets", "understanding-results", "bias-and-limitations", "reference-data"]
 ---
 
 # Searching
 
-<!-- TODO: describe full-text search and search syntax, searching metadata, and searching by entities from the reference data. -->
+<!-- Sources: the search of the experimental portal (globalise-huygens/globalise-research-portal-experimental, branch search-vibe, version 1.0.1-e of 12 December 2026) and its MANUAL.md; glob-portal-infomodel#122 (search design) and #124 (this page). The search runs on the documents index annotated-documents.2026.12.10 (337,872 documents). The numbers on this page were counted on that index on 12 December 2026, without spelling variants. -->
+
+<!-- TODO: this page describes the new search: the search bar with suggestions, the + menu, the tabs and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
+
+Globalise has one search bar for the transcriptions of the archives of the Dutch East India Company (VOC), the people, places, events and other things that were recognised in them, the descriptions and English translations of the documents, and the reference data. This page explains how to write a search, from a single word to a combination such as *arrivals mentioned close to Batavia in the 1680s*. [Understanding results](/pages/learn-get-started/searching-browsing/results.md) explains the tabs and the result list, and [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md) how to narrow the results down.
+
+## What you will learn
+
+* what the search bar searches;
+* how to search for words, also in other spellings;
+* how to search for people, places, ships, events and other mentions, by name or as one known record;
+* how to limit a search to certain documents, and how to search the English translations;
+* how to combine all of these, and what the search can and cannot tell you;
+* how the search bar helps you, also on a phone, with the keyboard and with a screen reader.
+
+## What you are searching
+
+A search can look in five kinds of data. It helps to keep them apart.
+
+* **The text**: the transcriptions of the documents. A computer model made them, and they contain errors. A plain word in your search is looked up here. This is full-text search.
+* **Mentions**: the words in the text that computer models tagged as the name of a person, a place or a ship, an occupation, a commodity, an event, and other kinds of things. Where the data knows what a word refers to, it is also linked to a record of the [reference data](/pages/research-responsibly/data/reference-data.md) or to a concept of the thesaurus. You search mentions with a **field**, such as `place:`. The models miss some mentions and tag others wrongly.
+* **Document descriptions**: the title, dates, type and language of a document, the settlement it was sent from, and its place in the archive. You search these with a field as well, such as `title:`.
+* **The English translations** of the documents, made by a language model and not checked. You search these with `translation:( … )`.
+* **The reference data**: the records of persons, places, ships, organisations, polities, conversions and concepts. The same search looks in their names and fields, and shows what it finds on the [tabs](/pages/learn-get-started/searching-browsing/results.md#tabs) above the results.
+
+## A first search
+
+Type a word in the search bar and press Enter. The result list shows the documents that contain the word. Each has snippets of the text with the word marked, and the scan it is on. Click a snippet to open the document at that scan. See [Understanding results](/pages/learn-get-started/searching-browsing/results.md).
+
+Three aids help you write a search.
+
+**Suggestions.** While you type, the bar lists what the reference data knows by that name, with the number of documents for each. Pick a suggestion and it becomes a labelled block in the bar, a *pill*. The pill stands for that one person, place, ship or concept, and finds the words of the texts that are linked to it, in any spelling. *Batavia*, for example, is one of the names of the place *Jakarta*. Click a pill to see which record it stands for, and to search for its name as words instead.
+
+![The search bar with “swaard” typed in it. A list under the bar offers to search for the word itself, three persons with their numbers of documents (Hendrick Swaardecroon, 8,466 documents, first), a search for any person whose name has a word starting with “swaard”, and document titles.](/assets/images/learn-get-started/searching/searching-suggestions.png)
+*Suggestions for “swaard”: the word itself, persons from the reference data, a search by name, and document titles.*
+
+**The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example. Under *Mentions & records*, click a thing, such as *Person* or *Event*, to see its fields, the ways to search it and the values you can choose from.
+
+![The + menu open under the search bar. Its rows are Keywords, Combine, Mentions & records, Document metadata and Translation. Event is selected under Mentions & records; below, the seven categories of events, with Movement & transport open: its dynamic events Translocation, Leaving, Arriving, Voyage and Transportation, and its static event Being at a place.](/assets/images/learn-get-started/searching/searching-plus-menu.png)
+*The + menu, with Event clicked and the category Movement & transport open. The line at the bottom explains the item under the pointer.*
+
+**The sentence under the bar.** One line under the bar reads your search back in plain words. `(place:Batavia event:Arriving)~5`, for example, reads "Documents with “Batavia” (as a place) within 5 words of the event “Arriving”". Read it before you search: when it does not say what you meant, the search is not written as you meant it.
+
+![The search bar with the pill “Jakarta”, the word NEAR, event:Arriving, ~5, AND and year:1680-1690. Under the bar the line reads: Documents with the place “Jakarta” (linked mentions) within 5 words of the event “Arriving”, from 1680–1690.](/assets/images/learn-get-started/searching/searching-query-read-back.png)
+*A search with a picked place, an event and a year, and the sentence under the bar that reads it back. The faint NEAR and AND show how the bar reads the terms; they are not part of the search.*
+
+## Words in the text
+
+| You write | It finds documents with |
+| --- | --- |
+| `paard` | the word *paard* |
+| `paard zadel` | both words, anywhere in the document |
+| `"wilde paarden"` | exactly these words, in this order |
+| `"wilde paarden"~1` | these words with at most one other word between them. A higher number allows more words between them, and another order |
+| `paar*` | words that start with *paar*, such as *paard* and *paarden* |
+| `*paard*` | words with *paard* anywhere in them, such as *rijpaarden* |
+| `p?ard` | `?` stands for exactly one letter: *paard*, *peard* |
+| `paerd~1` | words that differ by one letter from *paerd*; `~2` allows two, which is the most |
+| `gouverneur-generaal` | the two parts of the word next to each other, as `"gouverneur generaal"` does |
+| `1680` | the number *1680* in the text. For documents of a year, use `year:1680` |
+
+Capitals make no difference. Plain words are also searched in other spellings (see [Spelling variants and query expansion](#spelling-variants-and-query-expansion)). A phrase in quotes and a word with `*`, `?` or `~` are searched as you wrote them.
+
+## People, places and other mentions
+
+Write the name of a field, a colon and a value. `place:batavia` finds *batavia* where it is tagged as the name of a place, and not where it is the name of a ship. A value of more than one word needs quotes: `person:"jan pietersz"`.
+
+| Field | It finds | Example |
+| --- | --- | --- |
+| `person:` | the name of a person | `person:"Hendrick Swaardecroon"` |
+| `profession:` | an occupation, rank or title, or a more specific one | `profession:koopman` |
+| `status:` | a status of a person, such as enslaved | `status:slaaf` |
+| `identity:` | an ethno-religious appellation | `identity:moor` |
+| `attribute:` | another attribute of a person: a form of address, a gender, a family relationship | `attribute:weduwe` |
+| `place:` | the name of a place | `place:batavia` |
+| `origin:` | a word that is derived from the name of a place: a people, or where goods come from | `origin:javaan` |
+| `ship:` | the name of a ship | `ship:mijdrecht` |
+| `shiptype:` | a type of ship or boat, or a more specific one | `shiptype:jacht` |
+| `organisation:` | an organisation | `organisation:compagnie` |
+| `polity:` | a word that is linked to a polity | `polity:Mataram` |
+| `commodity:` | a commodity, or a more specific one, and the words that say its quality | `commodity:nagelen` |
+| `document:` | a document that the text mentions, such as an instruction | `document:instructie` |
+| `event:` | an event of a class, or of a whole category | `event:Arriving` |
+| `concept:` | a concept of the Globalise thesaurus, wherever a word is linked to it | `concept:koopman` |
+
+### By name or as one known record
+
+A field can be used in three ways. They answer different questions, so choose on purpose. The sentence under the bar says which one your search is.
+
+| You want | You write | It finds |
+| --- | --- | --- |
+| one known person, place, ship or concept | the field, a few letters, and a pick from the suggestions | the mentions that the data links to that record, in any spelling, and nothing else. For a person, a place and a ship these are the mentions listed under *References* on the object card of the record |
+| a name, whoever it is | `person:swaardecroon`, or `person:swaard*` for every name with a word starting with *swaard* | the word wherever it is tagged as a name of a person, linked to a record or not, in this spelling only |
+| any mention of one kind | `person:*`, `place:*`, `event:*` | every word that is tagged as a person, a place or an event |
+
+A picked person, for example, reads "the person “Hendrick Swaardecroon” (linked mentions)" under the bar, and finds him also where he is written *Zwaardecroon* or *Swaerdekroon*. A mention of him that the data did not link is not found that way. Click the pill and choose **Any person whose name contains …** to search his name as words instead. The card writes the new search in the bar; press Enter to run it.
+
+![The pill “Hendrick Swaardecroon” in the search bar, with its card open: Person, Hendricus Zwaardecroon, also called Henricus Zwaardecroon, Hendrik Swaardecroon, Hendrick Swaardecroon. Two choices: This person (selected) and Any person whose name contains “Hendrick Swaardecroon”. Under the bar: Documents with the person “Hendrick Swaardecroon” (linked mentions); 8,466 documents.](/assets/images/learn-get-started/searching/searching-pill-card.png)
+*The card of a picked person: the record it stands for, and the two ways to search it. As one known record (This person) the search finds 8,466 documents; by name it finds only the documents that write the name in this spelling.*
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-pick-a-record-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-pick-a-record.mp4"></video>
+
+*Screencast (24 seconds, no sound): “hendrick swaard” is typed and Hendrick Swaardecroon is picked from the suggestions. Enter searches the person as one known record: 8,466 documents, with his name in any spelling. In the card of the pill, Any person whose name contains “Hendrick Swaardecroon” turns the pill into `person:"Hendrick Swaardecroon"`; after Enter, 132 documents remain, all with the name in this spelling.*
+
+Together with a plain word, which is looked up in all of the text, these are the four ways to search. All four can be combined, as described below. The + menu lists the three ways under *Search for* when you click a thing.
+
+Good to know about these fields:
+
+* **Concepts include what is below them.** `profession:koopman` also finds more specific occupations, such as *opperkoopman*, and the sentence under the bar says so: "with narrower concepts". A value that you type in `profession:`, `status:`, `identity:`, `attribute:`, `shiptype:`, `commodity:` or `document:` is looked up among the concepts of that kind, and is also found as the word itself in a mention of that kind. After these fields, and after `event:` and `concept:`, the suggestions show the whole list, level by level.
+* **Events are the classes of the event ontology.** `event:` takes one of the 75 classes, such as *Arriving*, *Buying* or *Besieging*, or one of the seven categories, such as `event:"Movement & transport"`, by its English or Dutch label (`event:aankomst`). Dynamic events change a situation, such as *Arriving*; static events are situations that hold for some time, such as *Being at a place*. The + menu lists the two kinds apart for each category. See the [Event ontology](/pages/research-responsibly/data/event-ontology.md).
+* **Appellations are those of the VOC.** `identity:` searches the terms that the VOC used for ethnic and religious groups, such as *Chinees* or *Moor*. They are not how people described themselves. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md).
+* **Polities are found where a word is linked to them.** The texts have no kind of mention for polities, and few words are linked to one. `polity:Mataram` finds the words linked to every polity with that name, or with a dynasty or ruler of that name. For the name as words, write `organisation:Mataram` or `place:Mataram`.
+* **Organisations are hardly linked.** Only a few thousand documents link a mention to the Company or the Heren XVII. A picked organisation finds those few, and its card says so. Search an organisation by name: `organisation:compagnie`.
+* **Origins are not only people.** `origin:` finds words such as *Javaan*, *Chineesen* and *bengaals*. The data links them to a place, but does not say whether the word is about a person, cloth or a ship. Pick a place after `origin:` to find every such word for that place.
+
+## Certain documents only
+
+These fields search the metadata of a document: what is known about the document as a whole, not what is written in it. Add them to a search to limit it, or use them on their own.
+
+| Field | It finds documents | Example |
+| --- | --- | --- |
+| `title:` | with these words in their title | `title:missive` |
+| `year:` | whose dates overlap this year, or a period | `year:1680` or `year:1680-1690` |
+| `doctype:` | of this type, or of a type below it, such as a kind of letter | `doctype:letter` |
+| `settlement:` | sent from this settlement | `settlement:Ternate` |
+| `language:` | in this language, by its English name or its three-letter code | `language:French` |
+| `inventory:` | in the volume with this inventory number | `inventory:1053` |
+| `archive:` | with these words in the description of their part of the archive | `archive:"kamer zeeland"` |
+
+After `settlement:` and `language:` the suggestions list all 35 settlements and the 22 languages at once, with their numbers of documents. 292,284 of the 337,872 documents have a document type, 226,263 a settlement. Nearly all documents are in Dutch; a document can have more than one language.
+
+You can also limit a search with the filters next to the results; see [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md).
+
+## The English translations
+
+Every document has an English translation, made by a language model and not checked. `translation:(pepper cloves)` finds documents with both words in their translation. Between the brackets you can use words, phrases, `OR`, `NOT`, wildcards and `( … )~N`. The rest of your search looks in the original, so `translation:((pepper cloves)~5) place:Batavia` finds *pepper* near *cloves* in the translation and Batavia as a place in the Dutch text.
+
+* The translation is not tagged: a field such as `place:` cannot be used inside the brackets, and the bar says so.
+* The words are searched as they are written, without spelling variants and without English word endings: `translation:(pepper)` does not find *peppers*. Write `translation:(pepper*)` for both.
+* A snippet of the translation says so ("English translation · scan 12"), and opens the viewer with the translation next to the scan.
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-translation-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-translation.mp4"></video>
+
+*Screencast (22 seconds, no sound): in the + menu, **translation:( … )** writes the brackets, and *pepper cloves* is typed between them. Enter finds 17,388 documents whose translation has both words. The snippets of the first document say "English translation · scan 385"; a click on one opens the viewer at scan 385, with the English translation next to the scan.*
+
+## Combining
+
+Everything above can be combined: words, mentions, document fields and the translation.
+
+| You write | It finds documents with |
+| --- | --- |
+| `paard zadel` or `paard AND zadel` | both |
+| `paard OR ezel` | one of them, or both |
+| `paard NOT zadel` | *paard*, and not *zadel* |
+| `(paard OR ezel) zadel` | *zadel*, and *paard* or *ezel*. Brackets keep terms together |
+| `(paard zadel)~5` | both, at most five words apart, in any order |
+| `(place:Batavia event:Arriving)~5` | Batavia as a place, at most five words from an arrival |
+| `(profession:koopman place:Batavia)~5` | a merchant within five words of Batavia |
+| `batavia NOT IN place` | *batavia* where it is not tagged as a place: a ship, or part of another name |
+| `settlement:Ternate slav* year:1680-1690` | a word that starts with *slav*, in documents sent from Ternate in the 1680s |
+
+Write `AND`, `OR`, `NOT` and `NOT IN` in capitals. In small letters they are ordinary words: `paard or ezel` also searches for the word *or*, and a note under the bar says so. A minus sign does not leave a word out, as it does in some other search engines: write `NOT zadel`, not `-zadel`.
+
+`OR` binds before the space between terms: `paard OR ezel zadel` means `(paard OR ezel) zadel`.
+
+Close together, with `( … )~N`, works for words and for mentions. It does not work for document fields, because a title or a year is not a place in the text. Put those after the brackets: `(place:Batavia event:Arriving)~5 year:1680-1690`.
+
+### An example, step by step
+
+To find arrivals that are mentioned close to Batavia in the 1680s, without typing the syntax:
+
+1. Click **+**, then **within N words**. The bar now has `( )~5`.
+2. Click **Place**, type *batavia* and pick *Jakarta* from the suggestions.
+3. Click **Event**. The menu lists the categories of events; open *Movement & transport* and click *Arriving*.
+4. Click `year:` and type `1680-1690`. The menu puts it after the brackets.
+5. Press Enter.
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-plus-menu-example-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-plus-menu-example.mp4"></video>
+
+*Screencast (31 seconds, no sound): the five steps above. **within N words** writes `( )~5`; **Place**, *batavia* and the suggestion *Jakarta* put a pill between the brackets; **Event**, *Movement & transport* and *Arriving* add `event:Arriving`; **year:** and *1680-1690* go after the brackets. Until there are two terms between the brackets the bar marks an error, which goes away by itself. The line under the bar reads the search back, and Enter finds 3,774 documents.*
+
+In the + menu, the items under *Combine* also work on a part of your search that you have selected. Select two terms and click **OR** to put it between them.
+
+## When the search bar marks a problem
+
+The bar reads your search while you type, and underlines what it cannot read. The message under the bar says what is wrong and how to write it.
+
+* With an **error**, the search is not run until you have corrected it. Examples are a bracket that is not closed, `timmerman~5` (a word can differ by two letters at most), and `event:feest`, which is not an event class.
+* With a **note**, the search is run in the way the note says. For example, a comma between words is ignored, `or` in small letters is searched as a word, and `country:Indonesia` (from an old link) is searched as text, because `country:` is not a field.
+
+A search that takes too long is stopped after a few seconds, with a message that says what to change. This happens with a very broad wildcard, such as `*a*`. Add more letters.
+
+The page does not keep you waiting without a word. When a part of it gets no answer within ten seconds, or a request fails, that part says so. **Try again**, next to the message, sends the request again.
+
+## On a phone, with the keyboard or with a screen reader
+
+* **On a phone** the page is one column. The buttons of the bar are in one menu, under the magnifying glass. The bar and the tabs go away while you scroll down, and come back when you scroll up.
+* **With the keyboard**, Tab moves from one part of the page to the next, and the arrow keys move within a part. In the suggestions, the down and up arrows choose and Enter picks. Alt+↓ next to a pill opens its card. In the + menu, the arrow keys move between items and Enter writes one in the bar.
+* **A screen reader** reads the sentence under the bar as the description of the search bar. It reads the messages about a search when they appear, and the number of results when a search is done.
+
+See the [Accessibility statement](/pages/footer/accessibility.md) for Globalise as a whole.
 
 ## Spelling variants and query expansion
 
@@ -64,16 +264,41 @@ The portal shows which words in your search were expanded, and with which forms.
 * for each source (the INT Historical Lexicon or the word embeddings);
 * for each expanded form.
 
-<!-- TODO: describe step by step how to view and switch off expansions in the search interface, with a screenshot, once the interface is final. -->
+The sentence under the bar says how many variants are searched for each word, "“peper” (+12 variants)", and a line next to it names the words: "Also searching variants of paard +29".
+
+1. Click **Show variants** to see the forms for each word, grouped by source.
+2. Untick a form, a source or a whole word to search without it. The results change at once.
+3. Untick **Expand words**, in front of the line, to search only the words as you typed them. What you had unticked is kept for when you switch it on again.
+
+<!-- TODO: add a screenshot of the list of variants once the interface is final. -->
 
 Switch expansions off when they bring in words with another meaning, as with *kruidnagel* above, or when you are interested in one particular spelling. Leave them on when you want to find as many passages as possible, for example when you explore a subject or count how often something is mentioned.
 
-Only words you type are expanded. When you search for a person, place or other entity chosen from the reference data, the portal searches for that entity, not for its name as a word.
+Only plain words are expanded, and of a search with more than fifty of them, such as a pasted sentence, the first fifty. A phrase in quotes, such as `"wilde paarden"`, is searched exactly as you wrote it. So is a word with `*`, `?` or `~`, the value of a field, as in `person:coen`, and the words of the translation. Put a single word in quotes, `"paard"`, to search that word without its variants. When you search for a person, place or other record chosen from the suggestions, the portal searches for that record, not for its name as a word.
 
 ### Good to know
 
-* Expansion does not find every variant. If you know other spellings, add them to your search yourself.
+* Expansion does not find every variant. If you know other spellings, add them to your search yourself, with `OR` or with a wildcard.
 * Check the results. With expansions switched on, highlighted words in the results may be expansions rather than the word you typed.
 * A search that finds nothing, even with expansion, does not prove that something is not in the archive. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#query-expansion).
 
 The query expansion is done by Kweepeer, software developed for Globalise by the KNAW Humanities Cluster. See [Technical documentation](/pages/research-responsibly/data/technical-documentation.md#query-expansion) for how it works.
+
+## What a search can and cannot tell you
+
+* **The text was read by a computer.** A word that was misread is not found by its correct spelling. Spelling variants, `~1` and wildcards find some misreadings, not all.
+* **Mentions were tagged by a computer.** `place:batavia` finds what the model tagged as a place. It misses mentions that the model did not recognise, and it includes words that the model tagged wrongly. Compare with the plain word, or use `batavia NOT IN place` to see what was left untagged.
+* **Not everything is linked.** A suggestion that you pick finds the mentions that were linked to that record. A person who is mentioned but not linked is found by name only. Few words are linked to a polity, and fewer still to an organisation.
+* **The translations were made by a computer** and were not checked. A hit in a translation is not a reading of the source: check the Dutch text.
+* **Some things cannot be searched yet**: a region by its name (use its filter), a quantity or a date that is tagged in the text, and the headers or margins of a page separately.
+* **Nothing found is not proof of absence.** The archive is incomplete, and so is its processing. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#searching-and-interpreting).
+
+Globalise keeps the searches that are run, without anything that says who searched. See the [privacy statement](/pages/footer/privacy.md#what-is-kept-of-your-searches).
+
+## Further information
+
+* [Understanding results](/pages/learn-get-started/searching-browsing/results.md): the tabs, the result list, snippets and the way to the viewer and back.
+* [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md): narrowing the results down with the filters next to them.
+* [Reference data](/pages/research-responsibly/data/reference-data.md): the persons, places, ships and concepts that the suggestions come from.
+* [Event ontology](/pages/research-responsibly/data/event-ontology.md): the classes and categories of events.
+* [Using Globalise with an AI assistant](/pages/learn-get-started/ai-assistant.md): searching in your own words.
