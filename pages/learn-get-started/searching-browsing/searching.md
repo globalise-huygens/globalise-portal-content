@@ -29,11 +29,11 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 <!-- TODO: this page describes the new search: the search bar with suggestions, the + menu, the tabs and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
 
-Globalise has one search bar for the transcriptions of the archives of the Dutch East India Company (VOC), the people, places, events and other things that were recognised in them, the descriptions and English translations of the documents, and the reference data. This page explains how to write a search, from a single word to a combination such as *arrivals mentioned close to Batavia in the 1680s*, and where to find the results.
+Globalise has one search bar for the transcriptions of the archives of the Dutch East India Company (VOC), the people, places, events and other things that were recognised in them, the descriptions and English translations of the documents, and the reference data. This page explains how to write a search, from a single word to a combination such as *arrivals mentioned close to Batavia in the 1680s*. [Understanding results](/pages/learn-get-started/searching-browsing/results.md) explains the tabs and the result list, and [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md) how to narrow the results down.
 
 ## What you will learn
 
-* what the search bar searches, and what the tabs of the results show;
+* what the search bar searches;
 * how to search for words, also in other spellings;
 * how to search for people, places, ships, events and other mentions, by name or as one known record;
 * how to limit a search to certain documents, and how to search the English translations;
@@ -48,19 +48,28 @@ A search can look in five kinds of data. It helps to keep them apart.
 * **Mentions**: the words in the text that computer models tagged as the name of a person, a place or a ship, an occupation, a commodity, an event, and other kinds of things. Where the data knows what a word refers to, it is also linked to a record of the [reference data](/pages/research-responsibly/data/reference-data.md) or to a concept of the thesaurus. You search mentions with a **field**, such as `place:`. The models miss some mentions and tag others wrongly.
 * **Document descriptions**: the title, dates, type and language of a document, the settlement it was sent from, and its place in the archive. You search these with a field as well, such as `title:`.
 * **The English translations** of the documents, made by a language model and not checked. You search these with `translation:( … )`.
-* **The reference data**: the records of persons, places, ships, organisations, polities, conversions and concepts. The same search looks in their names and fields, and shows what it finds on the [tabs](#tabs) above the results.
+* **The reference data**: the records of persons, places, ships, organisations, polities, conversions and concepts. The same search looks in their names and fields, and shows what it finds on the [tabs](/pages/learn-get-started/searching-browsing/results.md#tabs) above the results.
 
 ## A first search
 
-Type a word in the search bar and press Enter. The result list shows the documents that contain the word. Each has snippets of the text with the word marked, and the scan it is on. Click a snippet to open the document at that scan.
+Type a word in the search bar and press Enter. The result list shows the documents that contain the word. Each has snippets of the text with the word marked, and the scan it is on. Click a snippet to open the document at that scan. See [Understanding results](/pages/learn-get-started/searching-browsing/results.md).
 
 Three aids help you write a search.
 
 **Suggestions.** While you type, the bar lists what the reference data knows by that name, with the number of documents for each. Pick a suggestion and it becomes a labelled block in the bar, a *pill*. The pill stands for that one person, place, ship or concept, and finds the words of the texts that are linked to it, in any spelling. *Batavia*, for example, is one of the names of the place *Jakarta*. Click a pill to see which record it stands for, and to search for its name as words instead.
 
+![The search bar with “swaard” typed in it. A list under the bar offers to search for the word itself, three persons with their numbers of documents (Hendrick Swaardecroon, 8,466 documents, first), a search for any person whose name has a word starting with “swaard”, and document titles.](/assets/images/learn-get-started/searching/searching-suggestions.png)
+*Suggestions for “swaard”: the word itself, persons from the reference data, a search by name, and document titles.*
+
 **The + menu.** The **+** at the start of the bar opens a menu with everything on this page. Click an item to add it to your search. Point at an item to read what it does and to try an example. Under *Mentions & records*, click a thing, such as *Person* or *Event*, to see its fields, the ways to search it and the values you can choose from.
 
+![The + menu open under the search bar. Its rows are Keywords, Combine, Mentions & records, Document metadata and Translation. Event is selected under Mentions & records; below, the seven categories of events, with Movement & transport open: its dynamic events Translocation, Leaving, Arriving, Voyage and Transportation, and its static event Being at a place.](/assets/images/learn-get-started/searching/searching-plus-menu.png)
+*The + menu, with Event clicked and the category Movement & transport open. The line at the bottom explains the item under the pointer.*
+
 **The sentence under the bar.** One line under the bar reads your search back in plain words. `(place:Batavia event:Arriving)~5`, for example, reads "Documents with “Batavia” (as a place) within 5 words of the event “Arriving”". Read it before you search: when it does not say what you meant, the search is not written as you meant it.
+
+![The search bar with the pill “Jakarta”, the word NEAR, event:Arriving, ~5, AND and year:1680-1690. Under the bar the line reads: Documents with the place “Jakarta” (linked mentions) within 5 words of the event “Arriving”, from 1680–1690.](/assets/images/learn-get-started/searching/searching-query-read-back.png)
+*A search with a picked place, an event and a year, and the sentence under the bar that reads it back. The faint NEAR and AND show how the bar reads the terms; they are not part of the search.*
 
 ## Words in the text
 
@@ -113,6 +122,9 @@ A field can be used in three ways. They answer different questions, so choose on
 
 A picked person, for example, reads "the person “Hendrick Swaardecroon” (linked mentions)" under the bar, and finds him also where he is written *Zwaardecroon* or *Swaerdekroon*. A mention of him that the data did not link is not found that way. Click the pill and choose **Any person whose name contains …** to search his name as words instead.
 
+![The pill “Hendrick Swaardecroon” in the search bar, with its card open: Person, Hendricus Zwaardecroon, also called Henricus Zwaardecroon, Hendrik Swaardecroon, Hendrick Swaardecroon. Two choices: This person (selected) and Any person whose name contains “Hendrick Swaardecroon”. Under the bar: Documents with the person “Hendrick Swaardecroon” (linked mentions); 8,466 documents.](/assets/images/learn-get-started/searching/searching-pill-card.png)
+*The card of a picked person: the record it stands for, and the two ways to search it. As one known record (This person) the search finds 8,466 documents; by name it finds only the documents that write the name in this spelling.*
+
 Together with a plain word, which is looked up in all of the text, these are the four ways to search. All four can be combined, as described below. The + menu lists the three ways under *Search for* when you click a thing.
 
 Good to know about these fields:
@@ -140,7 +152,7 @@ These fields search the metadata of a document: what is known about the document
 
 After `settlement:` and `language:` the suggestions list all 35 settlements and the 22 languages at once, with their numbers of documents. 292,284 of the 337,872 documents have a document type, 226,263 a settlement. Nearly all documents are in Dutch; a document can have more than one language.
 
-You can also limit a search with the filters next to the results; see [Filters](#filters).
+You can also limit a search with the filters next to the results; see [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md).
 
 ## The English translations
 
@@ -184,59 +196,6 @@ To find arrivals that are mentioned close to Batavia in the 1680s, without typin
 
 In the + menu, the items under *Combine* also work on a part of your search that you have selected. Select two terms and click **OR** to put it between them.
 
-## Tabs
-
-One search looks in everything at once. The tabs above the results show what it found in each kind of data, with the number of results. A search opens on **Documents**; click another tab to see its results. The search stays the same, and the open tab is part of the address of the page, so a link opens the same tab.
-
-| Tab | What it lists | What a search finds there |
-| --- | --- | --- |
-| Documents | The documents of the archives, with snippets | The text, its mentions, the document descriptions and the translation, as described above |
-| Persons | The persons of the reference data | Their names, and the persons with an occupation, status, appellation, place, polity or year that you search for |
-| Places | The places of the gazetteer | Their names; a picked place with the places within it; the places of a polity; places of a type (`concept:`) |
-| Ships | The ships | Their names, and the ships of a place (in any role, also as the start or end of a voyage), of an owner (`person:`, `organisation:`), of a type, or of a year |
-| Organisations | The organisations | Their names, places, types and years |
-| Polities & rulers | The polities, with their dynasties and rulers | Their names and those of their rulers; the polities a person ruled; places, types and years |
-| Conversions | The conversions of money, weights and measures | Their names, places, units and commodities, and years |
-| Concepts | The concepts of the thesaurus | Their labels in every language; the concepts of an occupation, status, appellation or document type |
-
-* **Plain words are searched in the names of the records.** `batavia` finds the documents with that word, and the ships, places and persons called Batavia.
-* **A place, person, organisation or concept is also searched in the records that name it.** `place:Batavia` finds the documents that mention Batavia, the places called Batavia, and the persons, ships, organisations and conversions that have Batavia among their places. `organisation:"Dutch East India Company"` finds the ships it owned, and `concept:fluyt` the ships of that type.
-* **On the tabs with records, a place includes the places within it, and a concept the concepts below it.** `concept:watercraft` finds the ships of every type of watercraft.
-* **A dash instead of a number** means that the tab cannot search this part of your search: `doctype:letter` says nothing about ships, so the Ships tab shows "Ships (–)". Words close together, `NOT IN` and `translation:` are about the text of documents, so the other tabs show the dash for them. Point at the tab, or open it, to read why.
-* **0** means that the tab searched and found nothing. **A question mark** means that its count could not be made; the other tabs still show theirs.
-* **Without a search, a tab lists all its records.** The tiles of *Browse by type* open these lists, which the filters narrow down.
-
-Click the title of a record to open its object card; a document opens in the viewer.
-
-## Results
-
-A page lists ten results, or 25 or 50 if you choose so. Next to the number of results you choose the order: **Relevance**, **Date** (press again for the newest first) and, for documents, **Inv. no.**, the order of the archive.
-
-A document shows the date, its title, the number of scans, the settlement it was sent from and its place in the archive, and its first three snippets. A snippet is about 200 characters of the text with the marked word in the middle, and says on which scan it is. **Show all** lists every snippet. A scan can hold the end of one document and the start of the next; a snippet from such a scan says so, for example "Scan 92 · also in the next document", because the same passage is then in both results.
-
-Click a snippet to open the viewer at that scan, with the hit marked. The bar at the bottom of the viewer steps through all hits of your search in the document. **← Search results**, at the start of that bar, takes you back to the result list, with the snippet you opened in the middle of the page. The back button of the browser does the same.
-
-## Filters
-
-Next to the results are the filters of the open tab. They narrow down that tab only; the search in the bar is for all tabs.
-
-| Tab | Filters |
-| --- | --- |
-| Documents | Date, Archive, Document type, Settlement, Language, Settlement map |
-| Persons | Date, Place, Occupation, Status, Identity, Relation, Polity, Place map |
-| Places | Place type, Region, Country, Place map |
-| Ships | Date, Any place, Voyage departure place, Voyage arrival place, Ship type, Owner, Place map |
-| Organisations | Date, Place, Organisation type, Place map |
-| Polities & rulers | Date, Place, Polity type, Dynasty type, Dynasty, Ruler, Place map |
-| Conversions | Date, Place, Unit, Commodity, Place map |
-| Concepts | Concept scheme, Collection |
-
-* **Tick a value** to keep only the results with that value. Two values of one filter are alternatives; two filters narrow each other down.
-* **Most filters are trees**: open a level to see what is below it, and tick a level for everything below it.
-* **The globe** shows where the current results are: the settlements of the documents on the Documents tab (*Settlement map*), the places of the records on the other tabs (*Place map*). The larger a dot, the more results. Click a dot to add its place to the filter; click a selected (white) dot to take it out.
-* **The search field above the filters** searches the values of all filters of the tab at once, also by their other names: `batavia` finds the place *Jakarta*.
-* **The + behind a value** adds it to the search bar as a pill, so that it is searched on every tab and can be combined with the rest of a search. A pill can find more than the filter did: it searches a field, which can be about more than the filter is. The tooltip of the + says so. Voyage departure place, Voyage arrival place, Country, the schemes of Concept scheme and Collection have no +: the search bar has no field for them.
-
 ## When the search bar marks a problem
 
 The bar reads your search while you type, and underlines what it cannot read. The message under the bar says what is wrong and how to write it.
@@ -250,9 +209,8 @@ The page does not keep you waiting without a word. When a part of it gets no ans
 
 ## On a phone, with the keyboard or with a screen reader
 
-* **On a phone** the page is one column. The filters are behind the button under the tabs, and the buttons of the bar are in one menu, under the magnifying glass. The bar and the tabs go away while you scroll down, and come back when you scroll up.
-* **With the keyboard**, Tab moves from one part of the page to the next, and the arrow keys move within a part. In the suggestions, the down and up arrows choose and Enter picks. In a filter, Space ticks the value that has the focus. Alt+↓ next to a pill opens its card.
-* **In the viewer**, the first stops of Tab are **Back to search results**, **Skip to the scan navigation** and **Skip to the next search hit**.
+* **On a phone** the page is one column. The buttons of the bar are in one menu, under the magnifying glass. The bar and the tabs go away while you scroll down, and come back when you scroll up.
+* **With the keyboard**, Tab moves from one part of the page to the next, and the arrow keys move within a part. In the suggestions, the down and up arrows choose and Enter picks. Alt+↓ next to a pill opens its card. In the + menu, the arrow keys move between items and Enter writes one in the bar.
 * **A screen reader** reads the sentence under the bar as the description of the search bar. It reads the messages about a search when they appear, and the number of results when a search is done.
 
 See the [Accessibility statement](/pages/footer/accessibility.md) for Globalise as a whole.
@@ -327,8 +285,8 @@ Globalise keeps the searches that are run, without anything that says who search
 
 ## Further information
 
-* [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md): narrowing a search with the filters next to the results.
-* [Understanding results](/pages/learn-get-started/searching-browsing/results.md): what a result and its snippets show.
+* [Understanding results](/pages/learn-get-started/searching-browsing/results.md): the tabs, the result list, snippets and the way to the viewer and back.
+* [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md): narrowing the results down with the filters next to them.
 * [Reference data](/pages/research-responsibly/data/reference-data.md): the persons, places, ships and concepts that the suggestions come from.
 * [Event ontology](/pages/research-responsibly/data/event-ontology.md): the classes and categories of events.
 * [Using Globalise with an AI assistant](/pages/learn-get-started/ai-assistant.md): searching in your own words.
