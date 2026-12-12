@@ -4,11 +4,11 @@ subtitle: ""
 summary: "The Globalise project's statement of its mission, research themes and guiding research questions (version 1.0, 2024), archived from the Globalise documentation website."
 type: "archived-post"
 slug: "mission-research-themes"
-status: "draft"
+status: "approved"
 
 authors: ["Matthias van Rossum", "Manjusha Kuruppath"]
 datePublished: ""
-dateUpdated: "2026-10-01"
+dateUpdated: "2026-12-08"
 
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/"
@@ -142,7 +142,7 @@ Researchers can use this overview to gain a clearer understanding of the types o
 
 The accompanying diagram provides an overview of this structure. The five research domains are represented in colored ellipses, each associated with guiding questions. Surrounding these domains are various components of the GLOBALISE infrastructure, displayed in white boxes. Colored diamonds indicate which components are relevant to each domain, illustrating how the infrastructure links diverse data elements to address a broad range of historical research needs.
 
-[![GLOBALISE Research Themes diagram](https://id.globalise.nl/hdl:20.500.14722/static/media/mission-research-themes-globalise-researchthemes.png)](https://id.globalise.nl/hdl:20.500.14722/static/media/mission-research-themes-globalise-researchthemes_bg.png)
+[![GLOBALISE Research Themes diagram](https://id.globalise.nl/hdl:20.500.14722/static/media/mission-research-themes-globalise-researchthemes-web.png)](https://id.globalise.nl/hdl:20.500.14722/static/media/mission-research-themes-globalise-researchthemes_bg-web.png)
 
 *Click image to enlarge*
 

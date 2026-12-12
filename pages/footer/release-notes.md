@@ -4,11 +4,11 @@ subtitle: ""
 summary: "A record of major changes to Globalise data, models and platform features."
 type: "page"
 slug: "release-notes"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-01"
+dateUpdated: "2026-12-08"
 
 featured: false
 

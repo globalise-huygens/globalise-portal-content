@@ -14,7 +14,7 @@ The page front matter uses YAML. The schema has been slightly expanded from the 
 | `type` | Yes | Content type, one of: `landing` (only `pages/home.md`, the portal's landing page), `section` (a section's `index.md`), `guide-index` (the research guides overview), `theme` and `collection` (research guides), `tutorial`, `resource-list`, `archived-post`, and `page` for everything else, including the footer pages |
 | `slug` | Yes | Stable URL/content identifier (NOTE: what kind of URL structure?) |
 | `status` | Yes | Editorial/publishing status |
-| `authors` | Yes | List of contributor IDs; keep IDs stable |
+| `authors` | Yes | List of full names as they appear in the byline, in quotes and in byline order, e.g. `["Manjusha Kuruppath", "Stella Verkijk"]`. The byline is shown on research guides and archived blog posts only. Use `[]` for pages without a named author |
 | `datePublished` | No | Publication date; leave empty until published; use ISO 8601 dates: `YYYY-MM-DD` |
 | `dateUpdated` | No | Date of most recent substantive update; Use ISO 8601 dates: `YYYY-MM-DD` |
 | `featured` | Yes | Whether the page is eligible for featured placement |

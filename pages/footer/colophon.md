@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Credits for the Globalise portal, including people, institutions, software, datasets, licences and funding."
 type: "page"
 slug: "colophon"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-01"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -25,13 +25,11 @@ related: []
 
 # Colophon
 
-<!-- Sources: pages/about/what-is-globalise.md, pages/about/team.md, pages/about/outputs.md, pages/learn-get-started/licences.md (2026-12-01). -->
-
 Globalise is the research portal of the Globalise project, which made the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) of the Dutch East India Company (VOC) searchable and researchable. The project ran from January 2022 to December 2026.
 
 ## Publisher and maintenance
 
-Globalise is maintained by the [Huygens Institute](https://www.huygens.knaw.nl/) in Amsterdam. The [KNAW Humanities Cluster](https://huc.knaw.nl/), Digital Infrastructure department, is responsible for the technical side of the portal.
+Globalise is maintained by the [Huygens Institute](https://www.huygens.knaw.nl/) in Amsterdam. The [KNAW Humanities Cluster](https://huc.knaw.nl/), Digital Infrastructure department, is responsible for the viewer and the search indices.
 
 ## Project partners
 

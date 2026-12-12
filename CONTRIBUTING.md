@@ -206,16 +206,36 @@ The page front matter should contain the information for the hero image. Additio
 
 Include full metadata for additional images in [`image-metadata.yml`](/assets/images/image-metadata.yml), following the guidelines in [`content-metadata.md`](/CONTENT-METADATA.md).
 
-Provide images in JPEG format in a reasonable size and resolution, and store them in a subfolder in `/assets/images/`. Ideal image dimensions depend on where and how the image is used, but generally: 1600 by 900 px (portrait or landscape)
+### Size and format
 
-Images and videos are served from the GLOBALISE object store, not from this repository. On the object store all media files share one flat folder, so every filename must be unique: name each file `<short page title>-<description>.<ext>` in lowercase, for example `kickoff-meeting-group-photo.jpg`. After adding media files under `/assets/images/<section>/<page-slug>/` (or `/assets/videos/...`) and referencing them by their `/assets/...` path, a maintainer with object store credentials runs:
+Browsers download an image exactly as it is on the object store: a photo of 5000 px and several MB is downloaded in full, even where the page shows it 720 px wide. That makes pages slow, especially on phones. Before uploading:
+
+* **At most 1600 px** on the longest side. That is sharp enough for the text column on high-resolution screens.
+* **JPEG** for photos, scans and artworks, at quality 80. PNG only for images with transparency, flat graphics, and screenshots with small text.
+* **Under 400 KB** per image where possible. If an image is still larger, consider cropping it to the part that matters.
+
+`scripts/resize_images.py` does this for every image in `/assets/images/`. It scales down what is too large, saves it in the smaller format, and leaves images that are already fine alone. When an image gets another extension (a PNG that becomes a JPEG), it updates the paths in the pages and in `image-metadata.yml`. Check what it will do with `--dry-run` first:
+
+```sh
+pip install Pillow
+python3 scripts/resize_images.py --dry-run
+python3 scripts/resize_images.py
+```
+
+Keep a screenshot as PNG with `--keep-png`. See the script for the other options.
+
+### Uploading to the object store
+
+Images and videos are served from the GLOBALISE object store, not from this repository. On the object store all media files share one flat folder, so every filename must be unique: name each file `<short page title>-<description>.<ext>` in lowercase, for example `kickoff-meeting-group-photo.jpg`. After adding media files under `/assets/images/<section>/<page-slug>/` (or `/assets/videos/...`), referencing them by their `/assets/...` path and resizing the images (see above), a maintainer with object store credentials runs:
 
 ```sh
 python3 scripts/media_sync.py upload
 python3 scripts/media_sync.py rewrite
 ```
 
-This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. Then remove the local copies (`git rm`): media files are not kept in this repository. These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. See the script for details.
+This uploads the files to `https://id.globalise.nl/hdl:20.500.14722/static/media/<filename>` and replaces the local paths with those URLs. Then remove the local copies (`git rm`): media files are not kept in this repository. See the script for details.
+
+These URLs are persistent: do not rename, move or overwrite a published file; add a new file instead. Browsers also keep a copy of each image for up to a year, so visitors who have seen the page would not get an overwritten image anyway. To replace a published image, for example one that is too large: download it into the page's folder under `/assets/images/` with a new name, resize it, upload it and point the page at the new URL. `scripts/resize_published_images.py` does this for all published images at once, for those where it saves at least 100 KB; see the script for how to run it.
 
 ## 9. External links
 

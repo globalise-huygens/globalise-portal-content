@@ -1,0 +1,97 @@
+# Editorial changes to research guides imported from Google Docs by scripts/import_guides.py.
+#
+# The importer replaces the body of a guide's page with the text of its Doc on every run. The changes
+# listed here are applied to that text after the conversion, so that they survive a new import. Use them
+# for editorial consistency with STYLEGUIDE.md (first mentions of VOC, OBP and Nationaal Archief, "the
+# Company", and the like); ask the contributor to make other changes in the Doc.
+#
+# Per page (its filename without .md, e.g. theme-amok), a list of replacements of Markdown text:
+#   old   the text as the importer writes it; it must occur exactly once on the page
+#   new   the text that replaces it
+# The importer reports an edit that is already in the Doc (old gone, new present: the edit can be
+# removed here) and one that no longer applies (old and new both gone: the Doc changed; check the page).
+
+collection-new-netherland:
+- old: between 1625-1664/1674, in the VOC archives are relatively rare
+  new: between 1625-1664/1674, in the archives of the Dutch East India Company (VOC) are relatively rare
+
+- old: was relevant to the Dutch East India Company (VOC), for example
+  new: was relevant to the VOC, for example
+
+collection-religious-practice:
+- old: the interaction between Dutch VOC officials and soldiers
+  new: the interaction between officials and soldiers of the Dutch East India Company (VOC)
+
+collection-travel-writing:
+- old: For a long time, the VOC has been romanticised
+  new: For a long time, the Dutch East India Company (VOC) has been romanticised
+
+- old: natural knowledge by Dutch East India Company travellers
+  new: natural knowledge by VOC travellers
+
+theme-amok:
+- old: it emerged in the Dutch East India Company archives as
+  new: it emerged in the archives of the Dutch East India Company (VOC) as
+
+- old: Because the Dutch East India Company treated amok
+  new: Because the VOC treated amok
+
+- old: in the VOC-records, however
+  new: in the VOC records, however
+
+- old: VOC-surgeon Wouter Schouten
+  new: VOC surgeon Wouter Schouten
+
+- old: 'explanation for VOC-authorities:'
+  new: 'explanation for VOC authorities:'
+
+- old: cited in VOC-cases include
+  new: cited in VOC cases include
+
+theme-asian-subjects-tried-company-rule:
+- old: the massive *Overgekomen Brieven en Papieren* (*OBP*) series at the [National Archives of the Netherlands](https://www.nationaalarchief.nl/en/research/search?activeTab=archives) (NL-HaNA)
+  new: the massive *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) at the [Nationaal Archief](https://www.nationaalarchief.nl/en/research/search?activeTab=archives) (Dutch National Archives; NL-HaNA)
+
+theme-malukan-history:
+- old: and particularly the VOC's 1621 invasion of the nutmeg-producing Banda Islands –
+  new: and particularly the 1621 invasion of the nutmeg-producing Banda Islands by the Dutch East India Company (VOC) –
+
+- old: The *Overgekomen Brieven en Papieren* (OBP) –
+  new: The *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) –
+
+- old: preserved in the Nationaal Archief had suffered
+  new: preserved in the Nationaal Archief (Dutch National Archives) had suffered
+
+- old: '**Overgekomen brieven en papieren (OBP), inv.'
+  new: '**Overgekomen Brieven en Papieren (OBP), inv.'
+
+theme-new-netherland:
+- old: The transcriptions from NA 1.04.02,
+  new: The transcriptions from NL-HaNA, VOC, 1.04.02,
+
+theme-religious-practice-social-order:
+- old: to the benefit of the company.
+  new: to the benefit of the Company.
+
+theme-twente:
+- old: the Nationaal Archief’s [VOC-*Opvarenden*](https://www.nationaalarchief.nl/onderzoeken/index/nt00444) index
+  new: the [VOC-*Opvarenden*](https://www.nationaalarchief.nl/onderzoeken/index/nt00444) index of the Nationaal Archief (Dutch National Archives)
+
+- old: local VOC-employees, derived
+  new: local VOC employees, derived
+
+- old: on VOC-vessels, including
+  new: on VOC vessels, including
+
+- old: '*Twentse* VOC-employees would'
+  new: '*Twentse* VOC employees would'
+
+- old: Researching VOC-employees from
+  new: Researching VOC employees from
+
+travel-writing:
+- old: natural knowledge by Dutch East India Company travellers
+  new: natural knowledge by VOC travellers
+
+- old: The contents of the *Overgekomen brieven en papieren* (OBP),
+  new: The contents of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series),

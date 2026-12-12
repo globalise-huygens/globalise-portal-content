@@ -27,7 +27,12 @@ related: []
 
 This section provides practical guidance for using Globalise.
 
+Before you start, read Manjusha Kuruppath’s guide [The VOC archives and what Globalise makes available](/pages/research-responsibly/voc-archives-guide.md). It provides very important context: how the archives came about, what they contain and what part of them you can search in Globalise.
+
 ## In this section
+
+**[Research guides](/pages/explore/research-guides/index.md)**
+Follow researchers as they trace a place, a group of people or a question through the archive.
 
 **[Searching & browsing](/pages/learn-get-started/searching-browsing/index.md)**
 How to search and browse the portal, use filters, and understand the results.

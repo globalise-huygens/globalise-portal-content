@@ -26,23 +26,16 @@ All Home content is in `pages/home.md`, the portal's landing page. HOME-02 to HO
 | HOME-01 | Home                 | `pages/home.md`            | What is Globalise? What can I search? Where should I start?                                           | 200 words + cards | Editorial team                         | Essential | draft   | Final UI             |
 | HOME-02 | What can I search?   | Section of `pages/home.md` | What archival material, metadata, entities and other data can users search? What are the limitations? | 150 words         | Project team                      | Essential | draft   | Final data model & search index     |
 | HOME-03 | Content warning      | Section of `pages/home.md`, links to Ethics | What kind of colonial material might users encounter?                                                 | 50 words          | Manjusha                  | Essential | draft   | none          |
-| HOME-04 | Where to start       | Section of `pages/home.md` | Tiles linking to Explore, Research guides, Learn & get started, Research responsibly and About        | —                     | External contributors + editorial team | Essential | planned | Final UI |
+| HOME-04 | Where to start       | Section of `pages/home.md` | Tiles linking to the Catalogue, Research guides, Learn & get started, Research responsibly and About  | —                     | External contributors + editorial team | Essential | planned | Final UI |
 | HOME-05 | Featured guides      | Section of `pages/home.md` | Demonstrate research applications through selected research guides (linked from the Research guides tile) | —                     | External contributors   + editorial team                | Essential | planned | Guide selection      |
 
-## 2. Explore
+## 2. Research guides
 
-Explore offers two routes into the material: tiles that open the data (the archive and the reference data), and research guides written by researchers. The former Collections and Themes are merged into Research guides.
-
-| ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EXPLORE-01 | Explore | `pages/explore/index.md` | Orient users to the data entry points and the research guides | 100–300 | Editorial team | Recommended | draft | Final UI; guide selection |
-| EXPLORE-02 | Explore the data | Component on `pages/explore/index.md` | Tiles linking to the Catalogue (the archive) and directly to the results tabs in Search for Places, Persons, Ships, Polities & rulers, Organisations and Thesaurus | One line per tile | Editorial team + development team | Essential | draft | Search URLs per entity type |
-
-### 2.1 Research guides
+Research guides are written by researchers and show how Globalise can be used to investigate a category of material or a historical theme. In the navigation they sit under Learn & get started; the files stay in `pages/explore/research-guides/`. The former Explore page, with tiles opening the data, is gone: the Catalogue and the Thesaurus are in the navigation bar.
 
 | ID       | Page                     | File                                          | Purpose / key questions                                                                                   | Suggested length                                                    | Owner / source        | Priority  | Status  | Dependencies    |
 | -------- | ------------------------ | --------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | --------------------- | --------- | ------- | --------------- |
-| GUIDE-01 | Research guides overview | `pages/explore/research-guides/README.md`     | Explain what research guides are and how they support research                                            | 300–500 words                                                       | Editorial team        | Essential | draft   | Guide selection |
+| GUIDE-01 | Research guides overview | `pages/explore/research-guides/index.md`      | Explain what research guides are and how they support research                                            | 300–500 words                                                       | Editorial team        | Essential | draft   | Guide selection |
 | GUIDE-02 | Individual guides        | `pages/explore/research-guides/...`           | How can Globalise be used to investigate this category of material (template `collection.md`) or this historical theme (template `theme.md`)? | 100–150 words + examples (category); ~1,000 words (theme) | External contributors | Essential | planned | Commissioning   |
 
 #### Planned guides to a category of material
@@ -233,7 +226,7 @@ The portal should make three different user needs visible:
 
 ### Researching with Globalise
 
-**Explore (Collections + Themes)**
+**Research guides** (under Learn & get started), with Search, the Catalogue and the Thesaurus
 
 “How can I use this material to investigate historical questions?”
 

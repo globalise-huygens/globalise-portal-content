@@ -2,18 +2,36 @@
 
 The navigation structure of the Globalise research portal. Each page links to its source file; IDs refer to the production plan in [CONTENT.md](CONTENT.md).
 
-The navigation bar has four sections: Explore, Learn & get started, About GLOBALISE and Research responsibly. Home is reached via the logo; the remaining pages are linked from the footer.
+The navigation bar has one level and appears on every page of the portal, including Search, the Catalogue and the viewer:
+
+```text
+[Logo]  Search   Catalogue   Thesaurus   |   Learn & get started   Research responsibly   About Globalise   [Search this website]
+```
+
+The logo leads to Home. Search, Catalogue and Thesaurus open those parts of the portal application; the manifest viewer is reached from them, not from the bar. Each of the three sections leads to its landing page, which links to the pages in it; there are no drop-down menus. If the full labels do not fit, the bar uses "Learn" and "About". On a narrow screen the items move into a menu.
+
+The footer depends on the page:
+
+* **Home and content pages:** a sitemap footer, with the pages of Learn & get started, Research responsibly and About Globalise, and the footer pages.
+* **Search, the Catalogue, the Thesaurus and entity and concept cards:** one line:
+
+  ```text
+  Globalise 2026 · Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
+  ```
+
+* **Manifest viewer:** no footer.
+
+The navigation was agreed in [globalise-research-portal#311](https://github.com/globalise-huygens/globalise-research-portal/issues/311).
 
 ## Overview
 
 ```text
 Home
 
-Explore
-├── Explore the data (tiles: The archive · Places · Persons · Ships · Polities & rulers · Organisations · Thesaurus)
-└── Research guides
+Search · Catalogue · Thesaurus (portal application)
 
 Learn & get started
+├── Research guides
 ├── Searching & browsing
 │   ├── Searching
 │   ├── Filters & facets
@@ -27,15 +45,6 @@ Learn & get started
     ├── Bibliography
     ├── Related projects & databases
     └── Videos
-
-About GLOBALISE
-├── What is Globalise?
-├── Ambitions
-├── Position
-├── Methods
-├── Outputs
-├── Team & partners
-└── Archive (project documents and blog posts)
 
 Research responsibly
 ├── Ethics & colonial context
@@ -53,8 +62,17 @@ Research responsibly
     ├── Technical documentation
     └── Accessing the data
 
+About Globalise
+├── What is Globalise?
+├── Ambitions
+├── Position
+├── Methods
+├── Outputs
+├── Team & partners
+└── Archive (project documents and blog posts)
+
 Footer
-Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer · Colophon
+Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Release notes
 ```
 
 ## Pages and files
@@ -63,15 +81,10 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
 
 * [Home](pages/home.md) (HOME-01)
 
-### Explore
-
-* [Explore](pages/explore/index.md) (EXPLORE-01)
-  * Explore the data: tiles on the Explore page linking to the Catalogue (the archive) and to the results tabs in Search for places, persons, ships, polities & rulers, organisations and the thesaurus (EXPLORE-02)
-  * [Research guides](pages/explore/research-guides/README.md) (GUIDE-01), with one page per guide (GUIDE-02)
-
 ### Learn & get started
 
 * [Learn & get started](pages/learn-get-started/index.md) (LEARN-01)
+  * [Research guides](pages/explore/research-guides/index.md) (GUIDE-01), with one page per guide (GUIDE-02). The files stay in `pages/explore/research-guides/`.
   * [Searching & browsing](pages/learn-get-started/searching-browsing/index.md) (LEARN-02)
     * [Searching](pages/learn-get-started/searching-browsing/searching.md) (LEARN-03)
     * [Filters & facets](pages/learn-get-started/searching-browsing/facets.md) (LEARN-04)
@@ -85,17 +98,6 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
     * [Bibliography](pages/learn-get-started/resources/bibliography.md) (RES-02)
     * [Related projects & databases](pages/learn-get-started/resources/related-projects.md) (RES-03)
     * [Videos](pages/learn-get-started/resources/videos.md) (RES-04)
-
-### About GLOBALISE
-
-* [About GLOBALISE](pages/about/index.md) (ABOUT-01)
-  * [What is Globalise?](pages/about/what-is-globalise.md) (ABOUT-02)
-  * [Ambitions](pages/about/ambitions.md) (ABOUT-03)
-  * [Position](pages/about/position.md) (ABOUT-08)
-  * [Methods](pages/about/methods.md) (ABOUT-06)
-  * [Outputs](pages/about/outputs.md) (ABOUT-07)
-  * [Team & partners](pages/about/team.md) (ABOUT-04)
-  * [Archive](pages/about/archive/index.md) (ABOUT-05), with the archived project documents and blog posts (ARCH-01 to ARCH-29)
 
 ### Research responsibly
 
@@ -114,6 +116,17 @@ Contact · Release notes · Privacy · Cookies · Accessibility · Disclaimer ·
     * [Event ontology](pages/research-responsibly/data/event-ontology.md) (DATA-08)
     * [Technical documentation](pages/research-responsibly/data/technical-documentation.md) (DATA-06)
     * [Accessing the data](pages/research-responsibly/data/access.md) (DATA-07)
+
+### About Globalise
+
+* [About Globalise](pages/about/index.md) (ABOUT-01)
+  * [What is Globalise?](pages/about/what-is-globalise.md) (ABOUT-02)
+  * [Ambitions](pages/about/ambitions.md) (ABOUT-03)
+  * [Position](pages/about/position.md) (ABOUT-08)
+  * [Methods](pages/about/methods.md) (ABOUT-06)
+  * [Outputs](pages/about/outputs.md) (ABOUT-07)
+  * [Team & partners](pages/about/team.md) (ABOUT-04)
+  * [Archive](pages/about/archive/index.md) (ABOUT-05), with the archived project documents and blog posts (ARCH-01 to ARCH-29)
 
 ### Footer
 

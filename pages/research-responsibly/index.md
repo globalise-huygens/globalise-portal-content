@@ -4,11 +4,11 @@ subtitle: ""
 summary: "The colonial context of the VOC archives, the ethics of working with them, and documentation of the Globalise data."
 type: "section"
 slug: "research-responsibly"
-status: "planned"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: ""
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -25,7 +25,7 @@ related: ["ethics-and-colonial-context", "voc-archives-guide", "data-and-documen
 
 # Research responsibly
 
-Content to be developed.
+The documents on this portal were written by and for the Dutch East India Company (VOC), a trading company that was also a colonial power, and much of what you see of them was produced with the help of automated methods. Using them well means knowing who wrote them, whose voices are missing, and how the transcriptions, annotations and links were made. The pages in this section help you read the archive critically and judge what the data can and cannot tell you.
 
 ## In this section
 

@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -42,7 +42,7 @@ This can save time, especially when you are exploring a subject or need to try m
 
 ## What the MCP server is
 
-An AI assistant does not know the VOC archives. Without help, it answers from what it picked up during training, which may be incomplete, outdated or wrong. The **Globalise MCP server** lets it look things up in the Globalise data instead. MCP (Model Context Protocol) is an open standard for connecting AI assistants to external sources of information.
+An AI assistant does not know the archives of the Dutch East India Company (VOC). Without help, it answers from what it picked up during training, which may be incomplete, outdated or wrong. The **Globalise MCP server** lets it look things up in the Globalise data instead. MCP (Model Context Protocol) is an open standard for connecting AI assistants to external sources of information.
 
 Once connected, the assistant can:
 
@@ -117,7 +117,9 @@ Cite the documents and scans, not the conversation. Each answer from the server 
 
 Your questions and the assistant's answers are processed by the company that provides your AI assistant, under its own terms and privacy policy. The Globalise MCP server receives only the requests the assistant sends to it, such as search terms and identifiers, not your conversation.
 
-<!-- TODO: check with the developers and hosting whether requests to the MCP server are logged (the server itself only logs errors; the proxy in front of it may keep access logs), and align with the Privacy page. -->
+Globalise keeps these requests for twelve months, to learn what the server is used for and what it does not find, so that they can be used for possible future improvements: the tool, what was asked for (such as the search terms), the number of results and the time. It keeps nothing that says who made a request. See the [privacy statement](/pages/footer/privacy.md#what-is-kept-when-you-use-an-ai-assistant).
+
+<!-- Source: globalise-huygens/globalise-mcp PR #5 and globalise-huygens/globalise-research-portal-experimental PR #52, 8 December 2026. Publish only once they run on mcp.globalise.nl and globalise.nl. -->
 
 ## Further information
 

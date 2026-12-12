@@ -193,7 +193,7 @@ See the [Accessibility statement](/pages/footer/accessibility.md) for Globalise 
 
 <!-- Sources: Kweepeer README and man pages (https://github.com/knaw-huc/kweepeer); issue globalise-huygens/glob-portal-infomodel#97; responses of the production service https://kweepeer.globalise.nl, retrieved 2026-11-13. -->
 
-The VOC archives were written before Dutch spelling was standardised. The same word can appear as *kruidnagel*, *kruydnaghel* or *crujdnaeghelen*. The automatic transcription adds variants of its own: misread letters, or punctuation attached to a word. If you search for one spelling only, you miss passages that use another.
+The archives of the Dutch East India Company (VOC) were written before Dutch spelling was standardised. The same word can appear as *kruidnagel*, *kruydnaghel* or *crujdnaeghelen*. The automatic transcription adds variants of its own: misread letters, or punctuation attached to a word. If you search for one spelling only, you miss passages that use another.
 
 The portal therefore **expands** the words in your search with other spellings and word forms. It keeps the word you typed and adds the expansions as alternatives, so a passage is found if it contains any of them. The expansions come from two sources.
 

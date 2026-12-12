@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-hongi.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-hongi-web.jpg"
   alt: "Drawing of an island with ships in the waters"
   caption: "Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3)."
   credit: "Allard Pierson Collection, University of Amsterdam"
@@ -62,7 +62,7 @@ Another core thread of the discussion was context: How do we guide users, resear
 
 **Tristan Mostert**, drawing on his work as one of the coordinators of the Atlas of Mutual Heritage, a growing image database related to images of places where the VOC and WIC operated, described similar experiences when digitising and publishing colonial imagery. Four years ago, a series of drawings depicting a violent siege in western Seram from the perspective of a colonial official triggered intense discussion and emotion in Maluku. Conversely, a recently digitised image of an Indigenous fleet near Sawai (north Seram) sparked enthusiasm and strong interest among local communities. These reactions, he noted, underscore both the potential and the sensitivity involved in making colonial materials publicly accessible online.
 
-![Image of an island with a fleet of ships in front. Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3).](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-hongi.jpg)
+![Image of an island with a fleet of ships in front. Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3).](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-hongi-web.jpg)
 
 Johannes Hogeboom, “Hongi near the village of Sawai, northern Ceram.” Appendix to a letter by Nicolaas Witsen, c. 1700. Amsterdam, Allard Pierson Collection UvA. Hs. Bf. 76 C (3). Digitally accessible via the [Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/page/11181/hongi-near-the-village-of-sawai-north-seram#description-11181).
 
@@ -90,7 +90,7 @@ Digital infrastructures face a similar dilemma. Highlights can be helpful but ar
 
 A number of speakers emphasised that GLOBALISE should not simply funnel users toward VOC records, but also help them discover counter-narratives and sources beyond Dutch archives from the same period. Kooria highlighted materials from the Malabar region that offer perspectives missing in VOC documents. One example is the *1691 golden-coil treaty* between the Dutch East India Company and the Zamorin. Another is the Paṭappāṭṭu, a Malayalam war song describing a battle involving the Dutch, Portuguese, and local rulers such as the Raja of Cochin and the Zamorin of Calicut.
 
-![A golden coil manuscript with inscriptions on it. Treaty between Calicut and the Dutch, India, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-manuscript-2048x1427.jpeg)
+![A golden coil manuscript with inscriptions on it. Treaty between Calicut and the Dutch, India, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-manuscript-2048x1427-web.jpeg)
 
 *Treaty between Calicut and the Dutch, India*, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.  
 

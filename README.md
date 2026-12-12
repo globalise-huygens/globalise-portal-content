@@ -6,18 +6,18 @@ The website content is maintained as Markdown files with YAML front matter and c
 
 ## Portal structure
 
-The navigation bar has four sections. Each corresponds to a folder under `pages/`; Home sits outside them.
+The navigation bar has one level: Search, Catalogue and Thesaurus (parts of the portal application), followed by three sections. Each section corresponds to a folder under `pages/` and leads to that section's landing page; Home is reached via the logo. The footer depends on the page. See [SITEMAP.md](SITEMAP.md).
 
 The portal's landing page (the homepage) is [`pages/home.md`](pages/home.md). There is no `pages/index.md`. Each section's own landing page is the `index.md` in its folder.
 
 | Navigation | Folder | Contents | Priority |
 | --- | --- | --- | --- |
 | [Home](pages/home.md) | `pages/home.md` | Introduce Globalise and provide entry points into search, the data and research guides | Essential |
-| [Explore](pages/explore/index.md) | `pages/explore/` | Entry points into the archive and the reference data, and [Research guides](pages/explore/research-guides/README.md) by researchers | Essential |
-| [Learn & get started](pages/learn-get-started/index.md) | `pages/learn-get-started/` | How to use the portal (searching and browsing, using an AI assistant via the MCP server, research workflow, citation guide, licences and reuse), plus [Resources](pages/learn-get-started/resources/index.md): bibliography, related projects, and videos | Essential |
-| [About GLOBALISE](pages/about/index.md) | `pages/about/` | What Globalise is, its ambitions and position, methods, outputs, team & partners, and an [Archive](pages/about/archive/index.md) of project documents and blog posts | Essential |
+| Search · Catalogue · Thesaurus | — | Search and browsing of the archive and the reference data, part of the portal application, not of this repository | Essential |
+| [Learn & get started](pages/learn-get-started/index.md) | `pages/learn-get-started/` | [Research guides](pages/explore/research-guides/index.md) by researchers (files in `pages/explore/research-guides/`), how to use the portal (searching and browsing, using an AI assistant via the MCP server, research workflow, citation guide, licences and reuse), plus [Resources](pages/learn-get-started/resources/index.md): bibliography, related projects, and videos | Essential |
 | [Research responsibly](pages/research-responsibly/index.md) | `pages/research-responsibly/` | [Ethics & colonial context](pages/research-responsibly/ethics/index.md), the [guide to the VOC archives](pages/research-responsibly/voc-archives-guide.md) and [Data & documentation](pages/research-responsibly/data/index.md) | Essential |
-| Footer | `pages/footer/` | Contact, release notes, privacy, cookies, accessibility, disclaimer and colophon | Essential |
+| [About Globalise](pages/about/index.md) | `pages/about/` | What Globalise is, its ambitions and position, methods, outputs, team & partners, and an [Archive](pages/about/archive/index.md) of project documents and blog posts | Essential |
+| Footer | `pages/footer/` | Contact, accessibility, privacy, cookies, disclaimer, colophon and release notes | Essential |
 
 Folder names determine where a file lives, not necessarily the final URL. Navigation labels may change; keep URLs short and topic-based (e.g. `/ethics/policy`, `/data/overview`) so that renaming a navigation item does not break links.
 
@@ -30,9 +30,8 @@ pages/
 ├── home.md
 │
 ├── explore/
-│   ├── index.md
-│   └── research-guides/
-│       ├── README.md
+│   └── research-guides/        (in the navigation under Learn & get started)
+│       ├── index.md
 │       └── <one file per guide>.md
 │
 ├── learn-get-started/
@@ -107,7 +106,9 @@ scripts/
 ├── import_guides.py         (imports research guides from Google Docs and Drive)
 ├── guides.example.yml       (example list of guides to import)
 ├── media_sync.py            (uploads images and videos to the object store)
-└── render_bibliography.py   (renders the bibliography page from references.bib)
+├── render_bibliography.py   (renders the bibliography page from references.bib)
+├── resize_images.py         (makes images web-sized before they are uploaded)
+└── resize_published_images.py (makes published images web-sized, under new names)
 
 assets/
 ├── images/

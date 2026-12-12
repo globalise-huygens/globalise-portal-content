@@ -4,11 +4,11 @@ subtitle: ""
 summary: "An introduction to how scans of handwritten documents were turned into searchable, annotated text."
 type: "page"
 slug: "methods"
-status: "draft"
+status: "approved"
 
-authors: []
+authors: ["Lodewijk Petram"]
 datePublished: ""
-dateUpdated: "2026-11-29"
+dateUpdated: "2026-12-08"
 
 featured: false
 
@@ -43,7 +43,7 @@ Automatic transcriptions are not perfect. In a test, about one in every thirteen
 
 ## 2. From pages to documents
 
-The OBP was bound into volumes, and a single volume usually contains many separate separate letters, reports and documents. The Globalise project identified where these documents begin and end with a segmentation model. For every page, the model weighed the signs of a new document, such as opening and closing formulas, signatures, page numbers, blank pages and the layout of the page. Where a volume has a historical index, compiled by the VOC, the model placed each index entry on the page where its document begins, and additionally identified subdocuments not listed in the index. The result was about 508,000 documents in all 6,914 volumes. Documents with an index entry keep the title the VOC gave them; the project inferred titles for the others from their text, and a classifier predicted their type. See [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents).
+The OBP was bound into volumes, and a single volume usually contains many separate separate letters, reports and documents. The Globalise project identified where these documents begin and end with a segmentation model. For every page, the model weighed the signs of a new document, such as opening and closing formulas, signatures, page numbers, blank pages and the layout of the page. Where a volume has a historical index, compiled by the Dutch East India Company (VOC), the model placed each index entry on the page where its document begins, and additionally identified subdocuments not listed in the index. The result was about 508,000 documents in all 6,914 volumes. Documents with an index entry keep the title the VOC gave them; the project inferred titles for the others from their text, and a classifier predicted their type. See [How the data was produced](/pages/research-responsibly/data/production.md#3-identifying-documents).
 
 ## 3. Recognising entities, concepts and events
 
@@ -63,7 +63,7 @@ Reference data was curated and checked by people, but it is not neutral. It refl
 
 ## 5. Bringing it together
 
-Finally, entities and events recognised in the text were **linked** to the reference data, so that a mention of a ruler in a document can be connected to what is known about that ruler. The project used an **ontology**, a formal model of the kinds of entities and events and the relationships between them, to structure this information so that it can be queried in combination.
+Finally, entities and events recognised in the text were **linked** to the reference data, so that a mention of a ruler in a document can be connected to what is known about that ruler. The project used an [**ontology**](/pages/research-responsibly/data/data-model.md), a formal model of the kinds of entities and events and the relationships between them, to structure this information so that it can be queried in combination.
 
 <!-- TODO: confirm if (/how) provenance (manual / model / user) is visible in the portal interface, and add info on this if needed. -->
 

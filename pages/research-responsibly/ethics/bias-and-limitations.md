@@ -6,9 +6,9 @@ type: "page"
 slug: "bias-and-limitations"
 status: "draft"
 
-authors: []
+authors: ["Lodewijk Petram", "Manjusha Kuruppath", "Stella Verkijk"]
 datePublished: ""
-dateUpdated: "2026-11-24"
+dateUpdated: "2026-12-04"
 
 featured: false
 
@@ -35,21 +35,22 @@ Neutrality is not attainable. The aim of this page is not to excuse these limita
 
 ## The archive
 
-The limitations of the VOC archives themselves carry over to everything on this portal. The [guide to the VOC archives](/pages/research-responsibly/voc-archives-guide.md#what-do-you-need-to-be-aware-of-when-using-historical-archives-like-the-records-of-the-voc) explains them:
+The limitations of the archives of the Dutch East India Company (VOC) themselves carry over to everything on this portal. The [guide to the VOC archives](/pages/research-responsibly/voc-archives-guide.md#what-do-you-need-to-be-aware-of-when-using-historical-archives-like-the-records-of-the-voc) explains them:
 
-* the documents record events, people and societies as the Dutch East India Company (VOC) saw them, and people outside the company mostly appear when they mattered to it (see also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md));
-* most of the archives kept at the company's settlements have been lost (see [How was the Company's network of correspondence organized?](/pages/research-responsibly/voc-archives-guide.md#how-was-the-companys-network-of-correspondence-organized));
+* the documents record events, people and societies as the VOC saw them, and people outside the Company mostly appear when they mattered to it (see also [Colonial context](/pages/research-responsibly/ethics/colonial-context.md));
+* the collection that Globalise works with is top-level correspondence that was sent from the VOC settlements in the Indian Ocean world to the Dutch Republic, together with select copies of documents from lower-level settlements and factories;
+* most of the archives kept at the Company's settlements have been lost, or are preserved in other collections of the Nationaal Archief (Dutch National Archives) or in other archives across the world (see [How was the Company's network of correspondence organized?](/pages/research-responsibly/voc-archives-guide.md#how-was-the-companys-network-of-correspondence-organized));
 * written, digitised and transcribed sources such as these are easily given more weight than other ways of recording the past, and than other archives from the Indian Ocean world. By making the VOC archives easier to search, Globalise adds to this risk.
 
 ## What Globalise covers
 
 ### Part of the VOC archives
 
-Globalise does not cover all VOC archives, nor even all of the VOC archive at the Nationaal Archief (Dutch National Archives). The Globalise project worked with the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) in series 1.04.02: about 6,900 inventory numbers and about 4.8 million pages, dating roughly from 1605 to 1794. Among other things, the resolutions of the company's directors, the correspondence sent from the Dutch Republic to Asia, and VOC archives held elsewhere in the world are not included. The guide lists [what Globalise covers](/pages/research-responsibly/voc-archives-guide.md#how-much-of-the-10402-series-of-the-voc-archives-did-the-globalise-project-cover) and [what it does not](/pages/research-responsibly/voc-archives-guide.md#what-sections-in-the-10402-series-of-the-voc-archives-did-the-globalise-project-not-cover).
+Globalise does not cover all VOC archives, nor even all of the VOC archive at the Nationaal Archief. The Globalise project worked with the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) in series 1.04.02: about 6,900 inventory numbers and about 4.8 million pages, dating roughly from 1605 to 1794. Among other things, the resolutions of the Company's directors, the correspondence sent from the Dutch Republic to Asia, and VOC archives held elsewhere in the world are not included. The guide lists [what Globalise covers](/pages/research-responsibly/voc-archives-guide.md#how-much-of-the-10402-series-of-the-voc-archives-did-the-globalise-project-cover) and [what it does not](/pages/research-responsibly/voc-archives-guide.md#what-sections-in-the-10402-series-of-the-voc-archives-did-the-globalise-project-not-cover).
 
 ### Incomplete inventories
 
-A few inventory numbers are not complete in Globalise, because not all of their scans are available online from the Nationaal Archief. Inventories 1212, 1286 and 1310 begin at scan 993: the first 992 scans of each are missing, and with them their transcriptions, annotations and translations. The Globalise project has reported this issue to the Nationaal Archief. The original volumes are held by the Nationaal Archief; for the missing pages, contact the Nationaal Archief.
+A few inventory numbers are not complete in Globalise, because not all of their scans are available online from the Nationaal Archief. Inventories 1212, 1286 and 1310 begin at scan 993: the first 992 scans of each are missing, and with them their transcriptions, annotations and translations. The Globalise project reported this issue to the Nationaal Archief. The original volumes are held by the Nationaal Archief; for the missing pages, contact the Nationaal Archief.
 
 ### Languages and scripts
 
@@ -73,7 +74,7 @@ The lists of pages with a non-Dutch or unknown language, including their text, a
 
 ### Text recognition
 
-All transcriptions on the portal were produced automatically using handwritten text recognition. They contain errors. A word that was misread cannot be found by searching for its correct spelling, and errors carry through to every later step.
+All transcriptions on the portal were produced automatically using handwritten text recognition. They contain errors. A word that was misread cannot be found by searching for its correct spelling, and errors carry through to every later step like translation. Running text is transcribed more accurately than tables.
 
 ### Evaluation of text recognition
 
@@ -91,11 +92,11 @@ If the exact wording matters, always compare the transcription with the scan. Th
 
 ### Documents and their titles
 
-The archive's volumes were not originally divided into documents in a way a computer can read. The Globalise project reconstructed the documents with a segmentation model, guided by historical indexes where these exist. Where a document begins and ends, and the titles of documents not listed in an index, are therefore model output.
+The archive's volumes were not originally divided into documents in a way a computer can read. The Globalise project reconstructed the documents with a segmentation model, guided by historical indexes (a significant part of which was transcribed by the TANAP project) where these exist. Where a document begins and ends, and the titles of documents not listed in an index, are therefore model output.
 
 The model is markedly less reliable in volumes without an index. These are mostly volumes of the Zeeland Chamber (inventory numbers 9180–10405 and 10436–11024), which neither the TANAP project nor the Nationaal Archief's typescripts describe. In these volumes, enclosures appear as documents of their own.
 
-Titles in square brackets were not given by the VOC. Those made by the project give no more than the type, place and date of a document.
+Titles in square brackets were not given by the VOC. Those made by the project give no more than the type, place of creation and date of a document.
 
 Titles without brackets come from the existing indexes, which follow the VOC's own tables of contents. They are not neutral descriptions. They reflect the Company's perspective: what it considered a document to be about, whom it named and whom it left unnamed, and which papers it grouped together under one entry. A single entry can cover a letter together with the reports, lists, petitions or translations sent with it. By identifying such parts as documents of their own, the Globalise project aimed to make visible what the VOC grouped together, although parts carry only an inferred title.
 
@@ -113,9 +114,22 @@ Links can also be wrong, and their accuracy has not yet been measured. A search 
 
 ### Evaluation of entity and event recognition
 
+#### Entities
+
 Content to be developed.
 
 <!-- TODO: add plain-language results of the evaluation of the entity and event recognition models, and describe what kinds of errors are most common. -->
+
+#### Events
+
+Event extraction is a complex task in the field of Natural Language Processing. In (computational) linguistics, an 'event' does not have to be something big, like World War I, but can be small, like the departure of a ship. Where more traditional approaches based on linguistic analysis see event extraction as a task that entails the classification of verbs, we opted for an approach where any type of word (verb, noun, adjective etc.) can refer to an event. We formulated the task in this way because information useful for historic analysis could be hidden. For example, 'a new friendship' (nieuwe vrundschap) tells us something about the beginning of a relationship, which we see as an event. Formulating the task as such means there is an enormous variation in how language can refer to events. On top of that, the language in the archives in itself is varied, since spelling conventions were not finalised yet and the output of the handwritten text recognition pipeline also produces some noise. In other words, only the term 'friendship' can occur in many different ways (vrundschap, vruntschap, vrunschap, vrintschap, etc.), even when we haven't taken into account other words that refer to the beginning of a relationship yet, such as 'marriage', 'relationship', 'marrying' , 'widow', etc. Building an automatic method to extract every reference to all the 75 events we have defined within Globalise is therefore a very challenging task. 
+
+As a team, we annotated 280 scans with event references by hand, and we have trained machine learning algorithms on this data. Both the human annotation process as well as the machine learning pipeline have been designed and overseen with extreme care, taking into account the characteristics of the source data with every step. The final automatic labelling pipeline that was used to extract all events as visible in the portal consists of nine different fine-tuned encoder language models. These produced data that we consider valuable and useful. However, when interpreting the event labels or relying on them, it should always be taken into account that these labels were made by a machine that was confronted with a highly complex task and that suffers from biases (see the "Bias in models" section). An event label can be incorrect, especially when it concerns a more complex or scarce event class. Biases in the training data result in more common events being recognised more often, such as those that have to do with movement, such as arrivals, departures and transports. This also means that the models recognise less common events less often, such as mutinies and uprisings less. This is because they were simply less often described in the data our event extraction models were trained on. _Communication_ was the most common event in our training data and is also featured most often in the predicted data by far (see Figure 2 on [the event ontology page](/pages/research-responsibly/data/event-ontology.md#figures)). It is thus important to realise that the collection of events that we extracted is *not* an exhaustive set of all events that could possibly be extracted from the archive. Quantitative research on the occurrences of extracted events should be done with caution.
+
+Important to note is that we trained our systems to label every reference to an event, which also means any mentions of events that might not have happened. In a sentence like "the ship did not leave", we still label "leave" as a _Leaving_ event. We do it like this because extracting the probability of something actually having happened is a completely different task. Additionally, we believe this task should be done by historians. Say a text states "they threatened to attack": can we conclude it did or did not happen? We need more information to be sure. Precisely this task, coming as close as possible to the truth considering all known information, is history writing. Needless to say, this gives even more reason to stress that quantitative research on the occurrences of extracted events should be done with caution.
+
+For a more elaborate and technical evaluation of the event extraction pipeline, see [the technical documentation page](/pages/research-responsibly/data/technical-documentation.md#event-detection--classification). On this page, you will also find a more technical description of how the models that performed this task were created. For more general information on the methodology of the event extraction pipeline, see [the data production page](/pages/research-responsibly/data/production.md)
+
 
 ### Translation
 
@@ -145,9 +159,9 @@ There are no quantitative measures of the quality of the translations. The proje
 
 Models learn from the examples they are trained on. Where some kinds of text, names or people are under-represented in those examples, the models tend to recognise them less well. The project's [ethics policy](/pages/research-responsibly/ethics/policy.md) therefore asked for careful selection of training and test data by people with relevant historical expertise, and for attention to discriminatory or biased output.
 
-Even taking these biases into account during task design and manual labelling, the training datasets still contain a skewed representation of categories. For example, events related to violence are much less prevalent in the training data than events related to transport. Where possible, this imbalance has been mitigated by adopting methods that promote the automatic recognition of infrequent categories (see the project's documentation on event classification).
+Even taking these biases into account during task design and manual labelling, the training datasets still contain a skewed representation of categories. For example, events related to violence are much less prevalent in the training data than events related to transport. Where possible, this imbalance was mitigated by adopting methods that promote the automatic recognition of infrequent categories (see the project's documentation on event classification).
 
-Apart from the (mitigated) bias in the data we labelled by hand, the archives themselves undeniably contain colonial biases that models pre-trained on the language contained within them will adopt. This is a bias that is not only hard to battle but also one that is informative, it being an accurate reflection of the culture of the VOC. We decided to use a completely self-trained Language Model as the basis for our event and entity recognition pipelines. Importantly, this means that we can trace back any biases present in the models caused by the data to the archives themselves. If we were to have used available open source foundational models as our basis, which are trained on text data from the internet's public domain, any bias present in our adapted versions of them would have been obscure, as there is no way to trace which bias comes from which parts of the training data. In other words, we do not deny the presence of bias in our models, more so, we encourage people to study it.
+Apart from the (mitigated) bias in the data we labelled by hand, the archives themselves undeniably contain colonial biases that models pre-trained on the language contained within them will adopt. This is a bias that is not only hard to battle but also one that is informative, it being an accurate reflection of the culture of the VOC. We decided to use a completely self-trained language model as the basis for our event and entity recognition pipelines. Importantly, this means that we can trace back any biases present in the models caused by the data to the archives themselves. If we had used available open-source foundation models as our basis, which are trained on text data from the internet's public domain, any bias present in our adapted versions of them would have been obscure, as there is no way to trace which bias comes from which parts of the training data. In other words, we do not deny the presence of bias in our models, more so, we encourage people to study it.
 
 Content to be developed.
 
@@ -155,15 +169,13 @@ Content to be developed.
 
 ## Reference data
 
-Reference data and thesauri, such as the datasets on polities, places, people and commodities, were compiled and checked by historians. They are curated, but they are not neutral. They reflect the knowledge, perspectives and expertise of the project team and contributors, and the sources and literature they were built from. Because these are mostly colonial sources in Dutch and English, colonial names and categories are recorded more fully than local ones. The limitations of each dataset are summarised on the [Reference data](/pages/research-responsibly/data/reference-data.md#what-all-reference-datasets-have-in-common) page, and the choice of place names under [Which name is shown](/pages/research-responsibly/data/reference-data.md#which-name-is-shown-preferred-labels).
+Reference data and thesauri, such as the datasets on polities, places, people and commodities, were compiled and checked by historians. They are curated, but they are not neutral. They reflect the knowledge, perspectives and expertise of the project team and contributors, and the sources and literature they were built from. Because these are mostly colonial sources in Dutch and English, colonial names and categories are recorded more fully than local ones. The limitations of each dataset are summarised on the [Reference data](/pages/research-responsibly/data/reference-data.md#what-all-reference-datasets-have-in-common) page, and the choice of preferable labels of entities under [Which name is shown](/pages/research-responsibly/data/reference-data.md#which-name-is-shown-preferred-labels). Also see [Creating contextual data to support research in the VOC archives](/pages/research-responsibly/ethics/colonial-context.md#creating-contextual-data-to-support-research-in-the-voc-archives).
 
 Even when a dataset is well documented, it can be hard for users to see why a particular value was chosen for a particular entry.
 
 ### Thematic choices
 
-The project could not create reference data for every subject in the archive. It prioritised political and economic subjects, which appear most often in the sources, while drawing attention to lesser-known Asian polities and to the activities of non-European actors. In 2024, the social domain was next in line, after which the project planned to explore the environmental and cultural domains. Any such selection is subjective. See [Mission, Research Themes and Guiding Questions](/pages/about/archive/mission-research-themes.md).
-
-<!-- TODO: update with the final coverage of reference data per domain. The 2024 mission statement says datasets existed or were in preparation for polities, commodities, units of measurement, locations and persons, with the social domain next. -->
+The project could not create reference data for every subject in the archive. The project aimed to prioritise political, economic and social subjects, which appear most often in the sources, while drawing attention to lesser-known Asian polities and to the activities of non-European actors. See [Mission, Research Themes and Guiding Questions](/pages/about/archive/mission-research-themes.md). The thematic choices guided the direction of data collection and determined which entities were selected for contextual enrichment. We created datasets for six groups of entities: People, Places, Polities, Organisations, Weights and Measures Conversions, and Ships. To support the conceptual information associated with these entities, we developed a thesaurus covering domains such as occupations, ethnic, social and caste groups, organisation and polity types, ship types, ranks, and relationships between people. All of the datasets (in addition to being searchable on the research portal) are available on the [Globalise Dataverse](https://dataverse.nl/dataverse/globalise). For the full outline of the thematic outlay of the contextual information that the project produced, see [Reference data](/pages/research-responsibly/data/reference-data.md). It is important to note that the nature of the contextual data that the project created is such that it can service a wide range of thematic domains outside of its initial focus contexts. Place information for example is valuable for any kind of archival exploration into the archive.
 
 ## Searching and interpreting
 

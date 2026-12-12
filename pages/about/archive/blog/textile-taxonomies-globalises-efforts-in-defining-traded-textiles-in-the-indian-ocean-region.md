@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3-web.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -50,7 +50,7 @@ To the general public, the VOC is best known for its trade in spices. However, a
 
 Users of the VOC archives will find that the VOC traded in a wide array of textiles and raw materials to produce textiles. One can find mentions of Persian, Bengal and Chinese raw silk; cotton piece goods (*katoene lijwaten*); silk piece goods (*zijde stoffen)*; silk and cotton yarns; wool and linen.[^6] The textiles in our dataset are mostly from the Boekhouder Generaal Batavia, which kept records on commodities for more than 50 years in the 18th century.[^7]
 
-![An eighteenth century palampore originating from the Coromandel Coast. Source: Rijksmuseum, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3.jpg)
+![An eighteenth century palampore originating from the Coromandel Coast. Source: Rijksmuseum, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/textile-taxonomies-figure-3-web.jpg)
 
 **An eighteenth century palampore originating from the Coromandel Coast.* [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.353959), CC0.*
 

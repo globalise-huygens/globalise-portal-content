@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-conferenceimpression-thumbnail-youtube.jpeg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-conferenceimpression-thumbnail-youtube-web.jpeg"
   alt: ""
   caption: "Screenshot"
   credit: ""
@@ -36,7 +36,7 @@ related: ["archive"]
 
 Digital archives open up histories in an unprecedented way; however, they also come with a series of complex questions and difficulties, both for archival institutions and users. Digital colonial archives have another dimension of complexity to them, as they both allow one to shed light on underdocumented societies, but also pose a complex risk of giving in to the perspective and bias from the authors of the archives, namely the colonisers. To open up discussions about the further unlocking of colonial archives and present the possibilities of digitalisation along the lines of the GLOBALISE project, we hosted the conference ***Colonial Pasts, New Approaches and Historiographical Futures*** from 3 to 6 March. As someone who has been working with GLOBALISE for the past few months, but who, before that, was quite unfamiliar with colonial history or archival research, I will share some of my personal highlights and findings here.
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-conferenceimpression-thumbnail-youtube-1.jpeg)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-conferenceimpression-thumbnail-youtube-1-web.jpeg)
 
 *[Globalise conference impression video\
 ](https://www.youtube.com/watch?v=dp6hoLjfIkg)Video credits: Poorvi Garag / Globalise project. Licence: CC-BY 4.0.*
@@ -71,7 +71,7 @@ Matthias van Rossum, [Lija Joseph](https://orcid.org/0009-0006-9773-9427), [Anna
 
 My main takeaways from the roundtables were that, firstly, the existence of colonial bias must be remembered and fought against at all times. There are so many ways in which archives, especially digitalised archives, tempt users to go the easy way, reaching for the so-called “low-hanging fruit” or the first digital hit. That temptation is incredibly dangerous, as the lives and experiences of the subaltern are hidden beneath the coloniser’s words, and they are key to fighting against the colonial view of the world. Secondly, that collaboration is primary in ensuring a fair and accessible archive and history. Not only between academics, but between communities as a whole. Only by sharing our histories will we be able to get the complete picture of the past.
 
-![Final roundtable session at Globalise conference, March 2026. Photo credits: Poorvi Garag / Globalise project. Licence CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-img_6605.jpeg)
+![Final roundtable session at Globalise conference, March 2026. Photo credits: Poorvi Garag / Globalise project. Licence CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-img_6605-web.jpeg)
 
 *Final roundtable session at Globalise conference\
 Photo credits: Poorvi Garag / Globalise project. Licence: CC-BY 4.0.*
@@ -88,7 +88,7 @@ Additionally, there were three different GLOBALISE workshops. *Transcriptions an
 
 Lastly, I attended two of our performance lectures, which showed different ways of approaching archival research and opened our eyes to the countless ways in which history can be explored. [Carmen Draxler](https://www.instagram.com/silberring/), a visual researcher and designer, presented her project *»Mother-of-Oil«*, an archival research project that traces the colonial roots of the Dutch-British oil company Shell in Indonesia. By following the stories of seashells from the Indo-Pacific, the research unfolds as a relational map of archival material that reveals Shell’s entanglement with the VOC.
 
-![Carmen Draxler during her performance lecture »Mother-of-Oil« Image credits: Lina de Swaaf / Globalise project. Licence: CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-dscf7366.jpg)
+![Carmen Draxler during her performance lecture »Mother-of-Oil« Image credits: Lina de Swaaf / Globalise project. Licence: CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-dscf7366-web.jpg)
 
 *Carmen Draxler during her performance lecture *»Mother-of-Oil«*\
 Image credits: Lina de Swaaf / Globalise project. Licence: CC-BY 4.0.*
@@ -103,7 +103,7 @@ We are incredibly grateful to have hosted this conference, and even more gratefu
 
 Lastly, I want to thank our team one last time, as they put in an unbelievable amount of effort into not only this conference, but the GLOBALISE project as a whole. We are excited to see what the future holds and are looking forward to the new age of research.
 
-![The Globalise team at the end of the conference Image credits: Poorvi Garag / Globalise project. Licence: CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-img_6812.jpg)
+![The Globalise team at the end of the conference Image credits: Poorvi Garag / Globalise project. Licence: CC-BY 4.0.](https://id.globalise.nl/hdl:20.500.14722/static/media/globalise-conference-img_6812-web.jpg)
 
 *The Globalise team at the end of the conference\
 Image credits: Poorvi Garag / Globalise project. Licence: CC-BY 4.0.*
