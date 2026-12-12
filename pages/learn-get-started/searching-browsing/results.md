@@ -37,6 +37,7 @@ One search in Globalise looks in the documents and in the reference data at once
 * what a document and a record in the result list show;
 * what a snippet is, and why a word is marked;
 * how to open a document at its hit, and how to get back to your results;
+* how to arrange the scan and the text in the viewer, and read the translation;
 * how to order and page through the results.
 
 ## Tabs
@@ -110,7 +111,19 @@ Click a snippet to open the document in the viewer at that scan, with the marked
 
 <video controls preload="metadata" poster="/assets/images/learn-get-started/understanding-results/results-viewer-and-back-poster.jpg" src="/assets/videos/learn-get-started/understanding-results/results-viewer-and-back.mp4"></video>
 
-*Screencast (22 seconds, no sound): in the results for Hendrick Swaardecroon, the snippet of scan 97 is clicked. The viewer opens the document at that scan, with the name marked in the transcription and “Search hits 4 of 384” in the bottom bar. **← Search results** brings back the list where it was, with the opened snippet marked with a bar.*
+*Screencast (19 seconds, no sound): in the results for Hendrick Swaardecroon, the snippet of scan 97 is clicked. The viewer opens the document at that scan, with the name marked in the transcription and “Search hits 4 of 384” in the bottom bar. **← Search results** brings back the list where it was, with the opened snippet marked with a bar. The second or so that the viewer takes to load is cut from the video.*
+
+### In the viewer
+
+On a wide screen the viewer has the scan and its text side by side; in a window of 1,024 pixels or narrower, the text is below the scan. The buttons at the top change that:
+
+* **Scan** and **Text** show or hide each pane. One of them stays.
+* **Swap scan and text** (the arrows next to them) puts the text on the left and the scan on the right, or back.
+* Above the text, three buttons choose how to read it: **Line by line** (the default, easy to read, with the tagged words coloured), **Page layout** (the lines placed as on the page) and **Translation** (the English translation of the scan, made by a language model and not checked).
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/understanding-results/results-viewer-panes-poster.jpg" src="/assets/videos/learn-get-started/understanding-results/results-viewer-panes.mp4"></video>
+
+*Screencast (31 seconds, no sound): scan 97 of inventory 1659 in the viewer. **Text** hides the text and the scan fills the viewer; **Scan** does the same the other way round. **Swap scan and text** puts the text on the left and back. Above the text, **Page layout** places the lines as on the page, **Translation** shows the English translation, and **Line by line** goes back to the transcription.*
 
 ## When there are no results, or something goes wrong
 

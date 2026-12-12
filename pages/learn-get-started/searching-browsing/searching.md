@@ -166,6 +166,10 @@ Every document has an English translation, made by a language model and not chec
 * The words are searched as they are written, without spelling variants and without English word endings: `translation:(pepper)` does not find *peppers*. Write `translation:(pepper*)` for both.
 * A snippet of the translation says so ("English translation · scan 12"), and opens the viewer with the translation next to the scan.
 
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-translation-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-translation.mp4"></video>
+
+*Screencast (22 seconds, no sound): in the + menu, **translation:( … )** writes the brackets, and *pepper cloves* is typed between them. Enter finds 17,388 documents whose translation has both words. The snippets of the first document say "English translation · scan 385"; a click on one opens the viewer at scan 385, with the English translation next to the scan.*
+
 ## Combining
 
 Everything above can be combined: words, mentions, document fields and the translation.
@@ -197,6 +201,10 @@ To find arrivals that are mentioned close to Batavia in the 1680s, without typin
 3. Click **Event**. The menu lists the categories of events; open *Movement & transport* and click *Arriving*.
 4. Click `year:` and type `1680-1690`. The menu puts it after the brackets.
 5. Press Enter.
+
+<video controls preload="metadata" poster="/assets/images/learn-get-started/searching/searching-plus-menu-example-poster.jpg" src="/assets/videos/learn-get-started/searching/searching-plus-menu-example.mp4"></video>
+
+*Screencast (31 seconds, no sound): the five steps above. **within N words** writes `( )~5`; **Place**, *batavia* and the suggestion *Jakarta* put a pill between the brackets; **Event**, *Movement & transport* and *Arriving* add `event:Arriving`; **year:** and *1680-1690* go after the brackets. Until there are two terms between the brackets the bar marks an error, which goes away by itself. The line under the bar reads the search back, and Enter finds 3,774 documents.*
 
 In the + menu, the items under *Combine* also work on a part of your search that you have selected. Select two terms and click **OR** to put it between them.
 
