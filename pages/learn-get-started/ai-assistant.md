@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-08"
+dateUpdated: "2026-12-12"
 
 featured: false
 
@@ -117,7 +117,7 @@ Cite the documents and scans, not the conversation. Each answer from the server 
 
 Your questions and the assistant's answers are processed by the company that provides your AI assistant, under its own terms and privacy policy. The Globalise MCP server receives only the requests the assistant sends to it, such as search terms and identifiers, not your conversation.
 
-Globalise keeps these requests for twelve months, to learn what the server is used for and what it does not find, so that they can be used for possible future improvements: the tool, what was asked for (such as the search terms), the number of results and the time. It keeps nothing that says who made a request. See the [privacy statement](/pages/footer/privacy.md#what-is-kept-when-you-use-an-ai-assistant).
+Globalise keeps these requests for twelve months, to learn what the server is used for and what it does not find, so that they can be used for possible future improvements: the tool, what was asked for (such as the search terms), the number of results and the hour (not the minute). It keeps nothing that says who made a request. See the [privacy statement](/pages/footer/privacy.md#what-is-kept-when-you-use-an-ai-assistant).
 
 <!-- Source: globalise-huygens/globalise-mcp PR #5 and globalise-huygens/globalise-research-portal-experimental PR #52, 8 December 2026. Publish only once they run on mcp.globalise.nl and globalise.nl. -->
 
