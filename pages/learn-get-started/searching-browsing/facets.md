@@ -76,10 +76,10 @@ Tick a value to keep only the results with that value. The number behind a value
 * **Two filters narrow each other down**: a place and an owner find the ships of that owner with that place among their places.
 * **The selected filters are shown above the results** as chips. Remove one with its ×, or all with **Clear … filters**; your search stays.
 
-![The Ships tab without a search. In the filters, Any place has Melaka and Andaman and Nicobar ticked; the other filters are folded, and the Place map at the bottom shows a globe with dots in Asia and Africa. Above the results, the chips “Any place: Melaka” and “Any place: Andaman Islands”; the tab shows 609 ships.](/assets/images/learn-get-started/filters-and-facets/filters-any-place-globe.png)
+![The Ships tab without a search. In the filters, Any place has Melaka and Andaman and Nicobar ticked; the other filters are folded, and the Place map at the bottom shows a globe with dots in Asia and Africa. Above the results, the chips “Any place: Melaka” and “Any place: Andaman Islands”; the tab shows 609 ships.](https://id.globalise.nl/hdl:20.500.14722/static/media/filters-any-place-globe.png)
 *Two places ticked in the filter Any place on the Ships tab: the 609 ships with either place. The chips above the results show what is filtered on, and the globe shows the other places of these ships.*
 
-<video controls preload="metadata" poster="/assets/images/learn-get-started/filters-and-facets/filters-tick-values-poster.jpg" src="/assets/videos/learn-get-started/filters-and-facets/filters-tick-values.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/filters-tick-values-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/filters-tick-values.mp4"></video>
 
 *Screencast (30 seconds, no sound): on the Ships tab, values are found with the search field of the filters and ticked. Makassar in Any place leaves 6,297 of the 23,395 ships. Ambon in the same filter is an alternative: 6,988 ships, those of either place. The ship type sloop is another filter and narrows down: 456 ships. Every tick adds a chip above the results.*
 
@@ -110,7 +110,7 @@ The last filter of every tab whose records have places is a globe: the **Settlem
 
 Every value of a filter has a **+** behind its number. It writes the value in the search bar, as a pill, and searches again. Use it to search the value on every tab, or to combine it with the rest of the search language, such as `OR`, `NOT` or `( … )~5`.
 
-![The filters of the Persons tab, with “soldier” typed in the search field of the filters. The pointer is on the + behind the occupation soldier (318,866 persons), and a tooltip says: Adds soldier to the search bar, as profession:. It then searches every tab, which can find more than this value counts. A tick filters this tab only.](/assets/images/learn-get-started/filters-and-facets/filters-add-to-search.png)
+![The filters of the Persons tab, with “soldier” typed in the search field of the filters. The pointer is on the + behind the occupation soldier (318,866 persons), and a tooltip says: Adds soldier to the search bar, as profession:. It then searches every tab, which can find more than this value counts. A tick filters this tab only.](https://id.globalise.nl/hdl:20.500.14722/static/media/filters-add-to-search.png)
 *The + of a filter value says what it adds to the search bar, and what that changes: a tick filters this tab, the + searches every tab.*
 
 * **A pill can find more than the filter did.** It searches a field of the search bar, which can be about more than the filter is: the pill of a concept also finds its narrower concepts in every field of concepts, and on the Documents tab the mentions of it in the texts. The tooltip of the + says so.
