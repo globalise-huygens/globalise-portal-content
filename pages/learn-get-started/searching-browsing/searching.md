@@ -31,15 +31,6 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 Globalise has one search bar for the transcriptions of the archives of the Dutch East India Company (VOC), the people, places, events and other things that were recognised in them, the descriptions and English translations of the documents, and the reference data. This page explains how to write a search, from a single word to a combination such as *arrivals mentioned close to Batavia in the 1680s*. [Understanding results](/pages/learn-get-started/searching-browsing/results.md) explains the tabs and the result list, and [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md) how to narrow the results down.
 
-## What you will learn
-
-* what the search bar searches;
-* how to search for words, also in other spellings;
-* how to search for people, places, ships, events and other mentions, by name or as one known record;
-* how to limit a search to certain documents, and how to search the English translations;
-* how to combine all of these, and what the search can and cannot tell you;
-* how the search bar helps you, also on a phone, with the keyboard and with a screen reader.
-
 ## What you are searching
 
 A search can look in five kinds of data. It helps to keep them apart.

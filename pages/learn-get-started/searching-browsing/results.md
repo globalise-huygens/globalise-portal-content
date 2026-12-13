@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-12"
+dateUpdated: "2026-12-13"
 
 featured: false
 
@@ -31,18 +31,11 @@ related: ["searching", "filters-and-facets", "bias-and-limitations"]
 
 One search in Globalise looks in the documents and in the reference data at once. This page explains where the results are, what a result shows, and how to go from a result to the document and back. How to write a search is explained in [Searching](/pages/learn-get-started/searching-browsing/searching.md); how to narrow the results down in [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md).
 
-## What you will learn
-
-* what the tabs above the results show, and what a number, a dash or a question mark on a tab means;
-* what a document and a record in the result list show;
-* what a snippet is, and why a word is marked;
-* how to open a document at its hit, and how to get back to your results;
-* how to arrange the scan and the text in the viewer, and read the translation;
-* how to order and page through the results.
-
 ## Tabs
 
 The tabs above the results show what your search found in each kind of data, with the number of results. A search opens on **Documents**; click another tab to see its results. The search stays the same, and the open tab is part of the address of the page, so a link opens the same tab.
+
+A result on the Documents tab is a document, such as a letter, and not a scan. A document can run over many scans, and one scan can hold the end of one document and the start of the next.
 
 ![The row of tabs above the results of a search for the person Hendrick Swaardecroon: Documents (8,466) is open; the Persons tab has 1, Ships 0, Polities & rulers 1, and the other tabs a dash. Below, the first document, a resolution of Surat of 1700–1701, with three snippets in which Hendrik Zwaardecroon, Hendrik Zwaar „decroon and Hendrik Swaardecroon are marked.](https://id.globalise.nl/hdl:20.500.14722/static/media/results-tabs-and-snippets.png)
 *The results of a search for the person Hendrick Swaardecroon, picked from the suggestions. The tabs show where else the search found something: his record on the Persons tab, a polity he ruled, no ships, and a dash where a tab cannot search a person. The snippets mark his name in the spellings that the data links to him.*
@@ -65,6 +58,12 @@ The tabs above the results show what your search found in each kind of data, wit
 * **0** means that the tab searched and found nothing. **A question mark** means that its count could not be made; the other tabs still show theirs.
 * **The tabs that are not open show a rounded number**, such as "(~ 45k)". Point at a tab for its exact number.
 * **Without a search, a tab lists all its records.** The tiles of *Browse by type* in the catalogue open these lists, which the filters narrow down.
+
+### What the numbers count
+
+* **The number on the Documents tab counts documents, not mentions.** A document counts once, whether your search finds one mention in it or a hundred. How many marked words a document has is shown under its snippets ("3 of 175 snippets · 365 hits").
+* **A mention on a scan that two documents share is found twice**, once in each document (see [Snippets](#snippets)).
+* **The numbers do not say how often something occurs in the archive.** Many documents are in the corpus more than once: a letter from Asia was often sent both to the Amsterdam and the Zeeland Chamber, and both copies were kept. A name or word is also written in many spellings, of which a search finds only those it knows (see [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion)), and text recognition misreads some words. Counting mentions is therefore hard, and a count can come out too high as well as too low. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#searching-and-interpreting).
 
 ## The result list
 
@@ -100,7 +99,7 @@ A document shows its first three snippets, in the order of its text. A snippet i
 
 * **What is marked** is what your search found: a word you typed and its spelling variants, what a wildcard or `~` found, the mentions a pill or a field found, and both sides of a search for words close together. With spelling variants switched on, a marked word may be a variant rather than the word you typed (see [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion)).
 * **More snippets.** The line under them says how many there are, and how many marked words ("3 of 175 snippets · 365 hits"). **Show all** lists every snippet of the document.
-* **A scan that two documents share.** A scan can hold the end of one document and the start of the next, and both documents then have the text of that scan. A snippet from such a scan says so, for example "Scan 156 · also in the previous document", because the same passage is then in both results.
+* **A scan that two documents share.** A scan can hold the end of one document and the start of the next, and both documents then have the text of that scan. A snippet from such a scan says so, for example "Scan 156 · also in the previous document", because the same passage, and the same mention, is then in both results.
 * **Snippets of the translation.** When your search has `translation:( … )`, a document shows the snippets of its English translation first, and every snippet says which text it is from: "English translation · scan 12" or "Original · scan 3". The translations were made by a language model and were not checked: check the Dutch text before you rely on them.
 
 ## From a result to the viewer and back

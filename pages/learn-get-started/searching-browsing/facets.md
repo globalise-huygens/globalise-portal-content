@@ -31,13 +31,6 @@ related: ["searching", "understanding-results"]
 
 Next to the results of a search are the filters of the open tab, also called facets. They show how the results are spread over dates, places, types and other values, and let you narrow the results down by ticking a value. This page explains how the filters work, and how they differ from what you write in the search bar. How to write a search is explained in [Searching](/pages/learn-get-started/searching-browsing/searching.md); what the tabs and results show in [Understanding results](/pages/learn-get-started/searching-browsing/results.md).
 
-## What you will learn
-
-* which filters each tab has;
-* how ticking values narrows the results down, and how two ticks combine;
-* how to use the trees, the date and the globe;
-* the difference between a filter and a term in the search bar, and how to turn one into the other.
-
 ## A filter or the search bar
 
 The search bar and the filters do different things:
