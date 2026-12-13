@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-13"
 
 featured: false
 
@@ -528,6 +528,6 @@ To help researchers deal with the spelling variation in the archive, the portal 
 | Kweepeer                  | Query expansion service. See [Query expansion](#query-expansion)                                                  | <https://github.com/knaw-huc/kweepeer>                           |
 | Globalise MCP server      | Model Context Protocol server that gives AI assistants read-only access to the search indices and persistent data | <https://github.com/globalise-huygens/globalise-mcp>             |
 
-The MCP server is designed to run as a separate service next to the portal, so that heavy use by AI assistants does not slow down the portal itself. It queries the same search indices. To limit the load on them, it caches responses for 15 minutes, limits the number of simultaneous requests, applies timeouts and caps the size of result sets, and limits each client to 60 requests per minute. See [Accessing the data](/pages/research-responsibly/data/access.md#mcp-server).
+The MCP server is designed to run as a separate service next to the portal, so that heavy use by AI assistants does not slow down the portal itself. It queries the same search indices. To limit the load on them, it caches responses for 15 minutes, limits the number of simultaneous requests and the time a request may wait for its turn, applies timeouts, limits the length and complexity of queries, caps the size of result sets, and limits each client to 60 tool calls per minute. See [Accessing the data](/pages/research-responsibly/data/access.md#mcp-server).
 
 <!-- TODO: add a short description of the portal's technical architecture (search index, hosting) once final. -->
