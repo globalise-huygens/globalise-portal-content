@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-12"
+dateUpdated: "2026-12-13"
 
 featured: false
 
@@ -82,11 +82,11 @@ The documents were searched in the index `annotated-documents.2026.12.09`.
 
 ## Globalise MCP server
 
-### Version 1.0 (10 December 2026)
+### Version 1.0.0 (13 December 2026)
 
-The first public release of the [Globalise MCP server](/pages/learn-get-started/ai-assistant.md), which lets AI assistants search and read the Globalise data. It uses the search indices of the portal as available on 10 December 2026. Each response states the dated version of the search index it was based on.
+The first public release of the [Globalise MCP server](/pages/learn-get-started/ai-assistant.md), which lets AI assistants search and read the Globalise data. It searches the documents index `annotated-documents.2026.12.10`, with the query language of the portal's search page, and can also search the English machine translations, limit a search to a region and show the places of a result set on a map. It returns the translations of scans and documents, the definitions of concepts and other context from the reference data, and with every search a link that runs the same search on the portal. Each response states the dated version of the search index it was based on.
 
-<!-- TODO: check the version number against the package (the prototype reported 0.1.0), and add the names of the search indices at launch (in the form annotated-documents.YYYY.MM.DD). -->
+<!-- Source: globalise-huygens/globalise-mcp, commit "Version 1.0.0" (f9c7fe3) and PR #7, 13 December 2026; https://mcp.globalise.nl/healthz reported version 1.0.0 on 13 December 2026. TODO: confirm the release date at launch, and add the names of the object indices used (they have no dated name yet). -->
 
 ## Before the portal
 
