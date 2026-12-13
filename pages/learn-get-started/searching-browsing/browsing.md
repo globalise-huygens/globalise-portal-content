@@ -31,14 +31,6 @@ related: ["searching", "understanding-results", "filters-and-facets", "reference
 
 Not every question starts with a word to search for. You can also find your way through what Globalise holds by following its structure: the types of records in the catalogue, the inventories of the archive and the documents in them, the cards of people, places and ships, the concepts of the thesaurus, and the tagged words in a transcription. Browsing and searching use the same pages, and you can switch between them at any moment: the catalogue opens the tabs of the search, and a record leads to the scans that mention it.
 
-## What you will learn
-
-* what the catalogue holds, and how to list all records of one type;
-* how to go through the archive inventory by inventory, and document by document;
-* what the card of a person, place, ship or other record shows, and how to get from it to the scans;
-* how the thesaurus is organised;
-* how to get from a word in a transcription to its record or concept.
-
 ## The catalogue
 
 **Catalogue**, in the menu at the top, opens *Browse by type*: a tile for each type of record. Every tile opens a tab of the search, without a search, and so lists all the records of that type:
