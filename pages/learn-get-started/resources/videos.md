@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-10"
+dateUpdated: "2026-12-14"
 
 featured: true
 
@@ -33,6 +33,6 @@ In this eight-minute video, Manjusha Kuruppath, team lead of the historical cont
 
 *Please note: this is not yet the final version of the video. Near the end (from 7:39), the screen recordings of the portal are marked "placeholder"; they will be replaced in an updated version.*
 
-<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/home-introduction-voc-archives-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
 
 *Video: Poorvi Garag (videography and editing), with  Manjusha Kuruppath (Globalise). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Download the video](https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4) (MP4, 95 MB).*
