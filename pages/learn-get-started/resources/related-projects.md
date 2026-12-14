@@ -131,7 +131,7 @@ Papers that British warships and privateers seized from enemy ships between 1652
 Many people who worked for the VOC also left traces in other Dutch archives, such as wills, contracts and registers of baptisms and marriages. These resources help to find them.
 
 **[HTR Hub](https://htrhub.nl/)**
-A search environment for handwritten sources in Dutch archives, with about 14.4 million pages from 26 archives and collections, 1560–1849, made searchable with handwritten text recognition. Besides the VOC archives (about 4.9 million pages) it includes, among others, the notarial archives of Amsterdam and Leiden, so that you can search them together.
+A search environment for handwritten sources in Dutch archives, with about 14.4 million pages from 26 archives and collections, 1560–1849, made searchable with handwritten text recognition. It includes, among others, the notarial archives of Amsterdam and Leiden, and the archive of the  *Ministerie van Koloniën*.
 
 **[Alle Amsterdamse Akten](https://www.amsterdam.nl/stadsarchief/alleamsterdamseakten/)**
 A project of the Amsterdam City Archives (Stadsarchief Amsterdam) to make the deeds in its archives, among them the notarial deeds, searchable online. Many VOC sailors and soldiers had deeds drawn up by Amsterdam notaries before they left, such as wills and powers of attorney.
