@@ -8,7 +8,7 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-29"
+dateUpdated: "2026-12-14"
 
 featured: false
 
@@ -38,6 +38,12 @@ You are searching the *Overgekomen Brieven en Papieren* (OBP; in English the Cop
 To get the most out of your searches, read the [search help](/pages/learn-get-started/searching-browsing/index.md). You can also connect an AI assistant to Globalise through its MCP server and ask your questions in your own words. [Using Globalise with an AI assistant](/pages/learn-get-started/ai-assistant.md)
 
 The documents cover trade, war, diplomacy, slavery, religion and much more, almost always as the VOC saw them. [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md)
+
+<!-- HOME-02b · Video, shown between the search bar below the text and the content warning. The link right after it is shown below the video. -->
+
+<video controls preload="metadata" poster="/assets/images/home/home-introduction-voc-archives-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
+
+[Read more about the VOC archives](/pages/research-responsibly/voc-archives-guide.md)
 
 <!-- HOME-03 · Content warning. To be confirmed by Manjusha. Placed below the search bar, visually distinct from the text above. -->
 
