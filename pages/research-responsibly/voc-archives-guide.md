@@ -1,7 +1,7 @@
 ---
 title: "The VOC archives and what Globalise makes available"
 subtitle: "All that you didn’t know you needed to know"
-summary: "A practical introduction to the archives of the VOC."
+summary: "A practical introduction to the archives of the VOC by Manjusha Kuruppath"
 type: "page"
 slug: "voc-archives-guide"
 status: "draft"
@@ -89,7 +89,8 @@ Most of these establishments in turn consisted of a chief factory and subordinat
 
 ![Schematic diagram of the organization of the VOC in Asia](https://id.globalise.nl/hdl:20.500.14722/static/media/voc-archives-guide-image4.png)
 
-*Schematic diagram of the organization of the VOC in Asia*
+*Schematic diagram of the organization of the VOC in Asia. Image source: M. A. P. Meilink-Roelofsz, R. Raben, and H. Spijkerman, Inventaris van het archief van de Verenigde Oost-Indische Compagnie (VOC), 1602–1795 (1811) (The Hague: Nationaal Archief, 1992).*
+(to access [introductory chapters](https://www.nationaalarchief.nl/sites/default/files/afbeeldingen/toegangen/NL-HaNA_1.04.02_introduction-VOC.pdf) in English and the appendix which carries diagrams including the one above and other maps)
 
 ## How was the Company’s network of correspondence organized?
 
@@ -103,7 +104,7 @@ Each factory and outpost of the VOC maintained an archive but unfortunately thes
 
 ![Bird’s-Eye View of Fort Zeelandia, Taiwan](https://id.globalise.nl/hdl:20.500.14722/static/media/voc-archives-guide-image6.jpg)
 
-*Bird’s-Eye View of Fort Zeelandia, Taiwan*
+*Bird’s-Eye View of Fort Zeelandia, Taiwan [Image source](https://www.nationaalarchief.nl/en/research/archive/4.VELH/invnr/619.118/file/NL-HaNA_4.VELH_619.118)*
 
 ## Did the Globalise project work with the entire VOC Archive?
 
@@ -120,7 +121,8 @@ The TANAP index only covers part of the inventories that the Globalise project w
 
 ![Diagram showing which inventory numbers have indices available](https://id.globalise.nl/hdl:20.500.14722/static/media/voc-archives-guide-image3.png)
 
-*Diagram showing which inventory numbers have indices available*
+*Image Source: Renate Smit, “[TANAP Index and Establishment Reconstructions](https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/),” 2025*
+
 
 All finding aids have been based on the description of documents in the inventories (each inventory is a book of documents). These document descriptions mostly carry information about who wrote the document, when and where and whom this document was dispatched to. The document description also mentions what the document is about if this was relevant for the archive creators, VOC officials and archivists. Quite naturally then, the most visible persons in the document descriptions are Company servants, and the most recognizable subjects are trade and production even if the documents themselves might mention local individuals, communities and non-commercial subjects. If new histories of local societies, marginalized communities and other genders are to be written, and understudied themes such as disease, weather and environmental exploitation are to be explored, we need to create finding aids that make the archives more transparent. 
 
@@ -167,11 +169,11 @@ The inventory numbers that the Globalise project worked with belong in the follo
 
 ## What kinds of material can be found in the Globalise Corpus (those sections of the VOC archive that the Globalise project worked with)?
 
-The Globalise corpus mostly bears handwritten textual material in early modern Dutch. A very small percentage of the corpus comprises [printed](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_9555_0225?query[fullText]=achmella&lastSearchResult=urn%3Aglobalise%3ANL-HaNA_1.04.02_2039_0661) text. Occasionally [maps](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1921_0032), other [drawings](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1337_0281), [dried pressed plants](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1470_0058), and [cloth samples](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3477_0710) can be found in the collection. Most maps that belonged in this archive now feature in different collections in the Nationaal Archief and can be accessed [here](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/overzicht-van-voc-archieven-1594-1814#collapse-5950) (see section on maps). 
+The Globalise corpus mostly bears handwritten textual material in early modern Dutch. A very small percentage of the corpus comprises [printed](https://globalise.nl/hdl:20.500.14722/inventory:9555/0225) text. Occasionally [maps](https://globalise.nl/hdl:20.500.14722/inventory:1921/0032), other [drawings](https://globalise.nl/hdl:20.500.14722/inventory:1337/0281), [dried pressed plants](https://globalise.nl/hdl:20.500.14722/inventory:1470/0058), and [cloth samples](https://globalise.nl/hdl:20.500.14722/inventory:3477/0710) can be found in the collection. Most maps that belonged in this archive now feature in different collections in the Nationaal Archief and can be accessed [here](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/overzicht-van-voc-archieven-1594-1814#collapse-5950) (see section on maps). 
 
 ![Scan of a page from the VOC archives showing cloth samples](https://id.globalise.nl/hdl:20.500.14722/static/media/voc-archives-guide-image5.jpg)  
 
-*Cloth samples featured in a document titled “A paper covered with fourteen samples from Japanese Manufacturers”. VOC, 3477, 0710, transcription Globalise project (https://globalise.huygens.knaw.nl/), March 2024\. [https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA\_1.04.02\_3477\_0710](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3477_0710). I thank Arno Bosse for bringing the page to my attention.*
+*Cloth samples featured in a document titled “A paper covered with fourteen samples from Japanese Manufacturers”. [VOC, 1.04.02, inventory number 3477, scan 0710](https://globalise.nl/hdl:20.500.14722/inventory:3477/0710), transcription Globalise project (https://globalise.nl/), March 2024\. I thank Arno Bosse for bringing the page to my attention.*
 
 ## What languages are the archives in?
 
@@ -179,7 +181,7 @@ Most of the archive is written in early modern Dutch, but the archive also has d
 
 ![Scan of a page from the VOC archives showing text in both Sinhala (left) and Dutch (right) languages](https://id.globalise.nl/hdl:20.500.14722/static/media/voc-archives-guide-image1.jpg)
 
-*The Lord’s Prayer in both Sinhala (left) and Dutch (right) languages. VOC, 1632, 0361 (scan). [https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@1632/file/NL-HaNA\_1.04.02\_1632\_0361](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@1632/file/NL-HaNA_1.04.02_1632_0361). This scan was found using the Globalise Transcription Viewer: transcription Globalise project (https://globalise.huygens.knaw.nl/), March 2024\.*
+*The Lord’s Prayer in both Sinhala (left) and Dutch (right) languages. [VOC, 1.04.02, inventory number 1632, scan 0361](https://globalise.nl/hdl:20.500.14722/inventory:1632/0361) This scan was found using the Globalise search, transcription Globalise project (https://globalise.nl/), March 2024\.*
 
 ## What kinds of documents can be found in the Globalise Corpus?
 
@@ -262,7 +264,7 @@ IISH Data Collection, V2.
 
 Manjusha Kuruppath, “Prisoners of the (Written and Accessible) Past: Reflections on Bias in the Dutch East India Company Historian’s Craft.” Combatting Bias (blog), 2025 accessed May 31, 2026, [https://combattingbias.huygens.knaw.nl/news/historicalbias/](https://combattingbias.huygens.knaw.nl/news/historicalbias/) 
 
-Matthias van Rossum and Manjusha Kuruppath, “GLOBALISE Mission, Research Themes and Guiding Questions,” 2024, originally published at https://docs.globalise.huygens.knaw.nl/mission/mission\_researchthemes/, [archived copy on the Globalise portal](/pages/about/archive/mission-research-themes.md).
+Matthias van Rossum and Manjusha Kuruppath, “GLOBALISE Mission, Research Themes and Guiding Questions,” 2024, originally published at https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/, [archived copy on the Globalise portal](/pages/about/archive/mission-research-themes.md).
 
 Matthias van Rossum, “Echoes of Genocidal Erasure: A Reflection on Historical ‘Voices’ and Digital Infrastructure for Colonial Archives,” 2025, originally published at https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/, [archived copy on the Globalise portal](/pages/about/archive/blog/echoes-of-genocidal-erasure.md)
 
