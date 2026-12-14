@@ -41,7 +41,7 @@ The documents cover trade, war, diplomacy, slavery, religion and much more, almo
 
 <!-- HOME-02b · Video, shown between the search bar below the text and the content warning. The link right after it is shown below the video. -->
 
-<video controls preload="metadata" poster="/assets/images/home/home-introduction-voc-archives-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
+<video controls preload="metadata" poster="https://id.globalise.nl/hdl:20.500.14722/static/media/home-introduction-voc-archives-poster.jpg" src="https://id.globalise.nl/hdl:20.500.14722/static/media/videos-introduction-voc-archives-v1.mp4"></video>
 
 [Read more about the VOC archives](/pages/research-responsibly/voc-archives-guide.md)
 

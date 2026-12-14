@@ -2793,7 +2793,7 @@
   notes: "Card of the tagged word Souratte (Surat) on inventory 1659, scan 97. Made with Playwright from the experimental portal (search-vibe) on 12 December 2026."
 
 - id: "home-introduction-voc-archives-poster"
-  file: "/assets/images/home/home-introduction-voc-archives-poster.jpg"
+  file: "https://id.globalise.nl/hdl:20.500.14722/static/media/home-introduction-voc-archives-poster.jpg"
   title: "Poster of the video Introduction to the VOC Archives and the Globalise project on the home page"
   credit: "Poorvi Garag / Globalise project"
   source: "Still from the video Introduction to the VOC Archives and the Globalise project (version 1, 2026), at 4:01, with the title added"
