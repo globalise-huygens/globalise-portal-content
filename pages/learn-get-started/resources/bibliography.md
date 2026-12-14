@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-10-01"
+dateUpdated: "2026-12-14"
 
 featured: false
 
@@ -25,7 +25,7 @@ related: ["voc-archives-guide", "related-projects-and-databases", "colonial-cont
 
 # Bibliography
 
-<!-- Source: selected from the Globalise contributors' Zotero library (Globalise-contributors.bib, exported 2026-10-01), with four additional titles on Taiwan (see the East Asia section) and Boxer 1965. All entries are in /assets/references/references.bib; the key of each entry is given in an HTML comment. The lists are generated with scripts/render_bibliography.py (see CONTRIBUTING.md, section 10); do not edit the formatted references by hand. -->
+<!-- Source: selected from the Globalise contributors' Zotero library (Globalise-contributors.bib, exported 2026-10-01), with four additional titles on Taiwan (see the East Asia section) and Boxer 1965. Additions of 2026-12-14: finding aids, source editions and online collections of Asian sources from the Globalise team's list "Bibliography and resources", and Campbell 1903 and Chiang 2010–2020 from Lap Kan Au's bibliography on Dutch Formosa. The online collections in the section Asian sources are not in references.bib and are not touched by the script. All entries are in /assets/references/references.bib; the key of each entry is given in an HTML comment. The lists are generated with scripts/render_bibliography.py (see CONTRIBUTING.md, section 10); do not edit the formatted references by hand. -->
 
 This reading list brings together works that can help you place what you find on the portal in context: introductions to the Dutch East India Company (VOC) and its archives, studies of the regions where the Company was active, studies of particular themes, and published editions of sources. It is a selection, not a complete bibliography. It was compiled from the literature used by members of the Globalise project during their work.
 
@@ -51,15 +51,20 @@ Most of the works listed are in English or Dutch. This reflects the literature t
 
 ## The VOC archives and reference works
 
-Guides to the VOC archives, glossaries of VOC terminology and atlases. See also [Related projects and databases](/pages/learn-get-started/resources/related-projects.md#tanap-towards-a-new-age-of-partnership) for the TANAP finding aids.
+Guides to the VOC archives and to related archives in Asia, bibliographies, glossaries of VOC terminology and atlases. See also [Related projects and databases](/pages/learn-get-started/resources/related-projects.md#tanap-towards-a-new-age-of-partnership) for the TANAP finding aids.
 
 * Balk, Louisa, Frans Van Dijk, Diederick Kortlang, Femme Gaastra, Hendrik Niemeijer, and Pieter Koenders. 2007. *The Archives of the Dutch East India Company (VOC) and the Local Institutions in Batavia (Jakarta)*. Brill. <!-- Balk2007 -->
 * Gaastra, F. S. 2023. “Geschiedenis van de archiefvormer.” In *Inventaris van het archief van de Verenigde Oost- Indische Compagnie (VOC), 1602-1795 (1811)*. Nationaal Archief. <!-- Gaastra2023 -->
-* Gommans, Jos, Lennart Bes, and Gijs Kruijtzer. 2001. *Dutch Sources on South Asia c.1600-1825: Bibliography and Archival Guide to the National Archives at The Hague (The Netherlands)*. Vol. 1. Manohar. <!-- Gommans2001 -->
+* Gommans, Jos, Lennart Bes, and Gijs Kruijtzer. 2001. *Dutch Sources on South Asia c.1600-1825: Bibliography and Archival Guide to the National Archives at The Hague (The Netherlands)*. Vol. 1. Manohar. <https://www.nationaalarchief.nl/onderzoeken/archief/2.14.97/invnr/%40B.~8ED>. <!-- Gommans2001 -->
+* Jurriaanse, M. W. 1943. *Catalogue of the Archives of the Dutch Central Government of Coastal Ceylon, 1640-1796*. Ceylon Government Press. <https://docs.globalise.huygens.knaw.nl/tanap/archival-inventories/pdf/Colombo_Jurriaanse.pdf>. <!-- Jurriaanse1943 -->
 * Ketelaar, Eric. 2018. “The Dutch Comptoir as Information Centre.” *Archival Science* 18: 333–41. <https://doi.org/10.1007/s10502-018-9298-3>. <!-- Ketelaar2018 -->
 * Kooijmans, Marc, and Judith Schooneveld-Oosterling. 2000. *VOC-glossarium, Verklaring van Termen, Verzameld uit de Rijks Geschiedkundige Publicatien die Betrekking hebben op de Verenigde Oost Indische Compagnie*. Instituut voor Nederlandse Geschiedenis. <!-- Kooijmans2000 -->
+* Landwehr, John. 1991. *VOC: A Bibliography of Publications Relating to the Dutch East India Company, 1602-1800*. Edited by Peter van der Krogt. HES Publishers. <!-- Landwehr1991 -->
 * Lohanda, Mona, Tom Hoogervorst, Marco Roling, and Nurhayu Santoso. 2018. *VOC Glossary Indonesia*. 1.4. Arsip Nasional Republik Indonesia; The Corts Foundation. <!-- Lohanda2018 -->
+* Meilink-Roelofsz, M. A. P., R. Raben, and H. Spijkerman, eds. 1992. “Introduction to the Archives of the Verenigde Oostindische Compagnie.” In *Inventaris van het archief van de Verenigde Oost-Indische Compagnie (VOC), 1602-1795 (1811)*. Algemeen Rijksarchief. <https://www.nationaalarchief.nl/sites/default/files/afbeeldingen/toegangen/NL-HaNA_1.04.02_introduction-VOC.pdf>. <!-- MeilinkRoelofsz1992 -->
+* Mottau, S. A. W., S. J. Wigboldus, and M. W. Jurriaanse. 1975. *Inventory of the Archives of the Dutch Government in the Divisions of Galle (Matara) and Jaffnapatnam, 1640-1796, with a List of Reconstructed 17th Century Tombos and Addenda to the Catalogue of the Archives of the Dutch Central Government of Coastal Ceylon*. General State Archives. <!-- Mottau1975 -->
 * Schilder, G., J. W. Moerman, F. J. Ormeling, P. P. W. J. van den Brink, and J. G. Ferwerda. 2006. *Grote Atlas van de Verenigde Oost-Indische Compagnie - Volume I: Atlas Isaak de Graaf/ Atlas Amsterdam*. Vol. 1. Asia Maior/Atlas Maior. [https://www.nationaalarchief.nl/onderzoeken/archief/2.14.97/invnr/11.1/file/ 001 VOC-I Dig](https://www.nationaalarchief.nl/onderzoeken/archief/2.14.97/invnr/11.1/file/%20001%20VOC-I%20Dig). <!-- Schilder2006 -->
+* Schrikker, Alicia, Sanne Ravensbergen, Lennart Bes, Pouwel van Schooten, and Anita van Dissel, eds. 2023. *Nederlands kolonialisme van archief tot geschiedschrijving: Een gids voor onderzoekers*. Leiden University Press. <!-- Schrikker2023 -->
 * Vriend, Nico. 2012. “‘An Unbelievable Amount of Paper’: The Information System and Network of the Dutch East India Company.” In *Colonial Legacy in South East Asia. The Dutch Archives*, edited by Ch. Jeurgens, T Kappelhof, and M. Karabinos. <https://www.academia.edu/113321112/_An_unbelievable_amount_of_paper_the_information_system_and_network_of_the_Dutch_East_India_Company>. <!-- Vriend2012 -->
 * Zandvliet, Kees. 1998. *Mapping for Money: Maps, Plans, and Topographic Paintings and Their Role in Dutch Overseas Expansion During the 16th and 17th Centuries*. Batavian Lion International. <!-- Zandvliet1998 -->
 
@@ -185,6 +190,7 @@ A much more extensive bibliography on Dutch Formosa (Taiwan), including source e
 
 ### Shipping, seafarers and labour
 
+* Bruijn, J. R., F. S. Gaastra, and I. Schöffer, eds. 1979–1987. *Dutch-Asiatic Shipping in the 17th and 18th Centuries*. 3 vols. Rijks Geschiedkundige Publicatiën, Grote Serie 165, 166, 167. Martinus Nijhoff. <https://resources.huygens.knaw.nl/retroboeken/das>. <!-- Bruijn1979 -->
 * Bruijn, J. R., F. S. Gaastra, I. Schöffer, and A. C. J. Vermeulen. 1987. *Dutch Asiatic Shipping in the 17th and 18th Centuries*. Vol. 1. Martinus Nijhoff. <!-- Bruijn1987 -->
 * Nadri, Ghulam A. 2015. “Sailors, Zielverkopers , and the Dutch East India Company: The Maritime Labour Market in Eighteenth-Century Surat.” *Modern Asian Studies* 49 (2): 336–64. <https://doi.org/10.1017/S0026749X13000449>. <!-- Nadri2015 -->
 * Nierstrasz, Chris. 2012. *In the Shadow of the Company: The Dutch East India Company and Its Servants in the Period of Its Decline (1740-1796)*. Brill. <https://doi.org/10.1163/9789004235830>. <!-- Nierstrasz2012 -->
@@ -227,12 +233,21 @@ See also the sections on Southern Africa and Sri Lanka, and the source editions 
 
 ### Editions of VOC sources
 
-Many VOC documents have been published in printed or online editions. Some of these, such as the *Generale Missiven*, are part of the series that Globalise covers.
+Many VOC documents have been published in printed or online editions. Some of these, such as the *Generale Missiven*, are part of the series that Globalise covers. Several of the older editions can be read online: the Huygens Institute has put its editions in the *Rijks Geschiedkundige Publicatiën* online, and the [Digitheek of the Corts Foundation](/pages/learn-get-started/resources/related-projects.md#published-sources-and-databases) offers scans of, among others, the *Corpus Diplomaticum*, *De opkomst van het Nederlandsch gezag in Oost-Indië* and Coen's *Bescheiden*.
 
-* Blussé, J. L., M. E. van Opstall, and Ts’ao Yung-Ho, eds. 1986. *De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662*. Vol. 1. Martinus Nijhoff. <http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=0&accessor=toc&view=homePane>. <!-- Blusse1986b -->
-* Blussé, Leonard, Natalie Everts, and Evelien Frech, eds. 1999. *The Formosan Encounter: Notes on Formosa’s Aboriginal Society: A Selection of Documents from Dutch Archival Sources, Volume I: 1623-1635*. Vol. 1. Shung Ye Museum of Formosan Aborigines. <!-- Blusse1999 -->
+* Anthonisz, R. G. 2012. *Digest of Resolutions of the Dutch Political Council, Colombo, 1644-1796*. Edited by K. D. Paranavitana. Department of National Archives of Sri Lanka. <!-- Anthonisz2012 -->
+* Blussé, J. L., M. E. van Opstall, W. E. Milde, N. C. Everts, and Ts’ao Yung-Ho, eds. 1986–2000. *De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662*. 4 vols. Martinus Nijhoff; Instituut voor Nederlandse Geschiedenis. <http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=0&accessor=toc&view=homePane>. <!-- Blusse1986b -->
+* Blussé, Leonard, Natalie Everts, and Evelien Frech, eds. 1999–2010. *The Formosan Encounter: Notes on Formosa’s Aboriginal Society: A Selection of Documents from Dutch Archival Sources*. 4 vols. Shung Ye Museum of Formosan Aborigines. <!-- Blusse1999 -->
 * Borschberg, Peter, ed. 2015. *Journal, Memorials and Letters of Cornelis Matelieff de Jonge: Security, Diplomacy and Commerce in 17th-Century Southeast Asia*. NUS Press. <!-- Borschberg2015 -->
-* Coolhaas, Willem, Jurrien van Goor, J. E. Schooneveld-Oosterling, and Hugo s’Jacob, eds. 1960. *Generale missiven van gouverneurs-generaal en raden aan Heren XVII der Verenigde Oostindische Compagnie*. Grote Serie. <!-- Coolhaas1960 -->
+* Campbell, William. 1903. *Formosa under the Dutch: Described from Contemporary Records, with Explanatory Notes and a Bibliography of the Island*. Kegan Paul, Trench, Trübner. <!-- Campbell1903 -->
+* Chiang, Shu-sheng 江樹生, ed. 2010–2020. *Hélán liánhé dōng yìndù gōngsī táiwān zhǎngguān zhì bādáwéiyà zǒngdū shūxìn jí: yuánwén piān 荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集．原文篇 \[De missiven van de VOC-gouverneur in Taiwan aan de Gouverneur-Generaal te Batavia\]*. 5 vols. 國史館臺灣文獻館 \[Taiwan Historica\]. <!-- Chiang2010 -->
+* Chijs, J. A. van der, ed. 1885–1900. *Nederlandsch-Indisch plakaatboek, 1602-1811*. 17 vols. Landsdrukkerij; Martinus Nijhoff. <http://hdl.handle.net/1887.1/item:1251234>. <!-- VanderChijs1885 -->
+* Colenbrander, H. T., and W.Ph. Coolhaas, eds. 1919–1952. *Jan Pietersz. Coen: bescheiden omtrent zijn bedrijf in Indië*. 7 vols. Martinus Nijhoff. <https://www.cortsfoundation.org/digitheek.html>. <!-- Colenbrander1919 -->
+* Coolhaas, Willem, Jurrien van Goor, J. E. Schooneveld-Oosterling, and Hugo s’Jacob, eds. 1960–2017. *Generale missiven van gouverneurs-generaal en raden aan Heren XVII der Verenigde Oostindische Compagnie*. 14 vols. Rijks Geschiedkundige Publicatiën, Grote Serie. Martinus Nijhoff; Huygens ING. <https://resources.huygens.knaw.nl/vocgeneralemissiven>. <!-- Coolhaas1960 -->
+* Dam, Pieter van. 1927–1954. *Beschryvinge van de Oostindische Compagnie*. Edited by F. W. Stapel and C. W.Th. van Boetzelaer van Asperen en Dubbeldam. 7 vols. Rijks Geschiedkundige Publicatiën, Grote Serie 63, 68, 74, 76, 83, 87, 96. Martinus Nijhoff. <https://resources.huygens.knaw.nl/retroboeken/vandam>. <!-- VanDam1927 -->
+* Heeres, J. E., and F. W. Stapel, eds. 1907–1955. *Corpus diplomaticum Neerlando-Indicum: verzameling van politieke contracten en verdere verdragen door de Nederlanders in het Oosten gesloten, van privilegebrieven aan hen verleend, enz.* 6 vols. Martinus Nijhoff. <https://www.cortsfoundation.org/digitheek.html>. <!-- Heeres1907 -->
+* Hovy, L., ed. 1991. *Ceylonees plakkaatboek: plakkaten en andere wetten uitgevaardigd door het Nederlandse bestuur op Ceylon, 1638-1796*. 2 vols. Verloren. <!-- Hovy1991 -->
+* Jonge, J. K. J. de, and M. L. van Deventer, eds. 1862–1888. *De opkomst van het Nederlandsch gezag in Oost-Indië: verzameling van onuitgegeven stukken uit het oud-koloniaal archief*. 14 vols. Martinus Nijhoff. <https://www.cortsfoundation.org/digitheek.html>. <!-- DeJonge1862 -->
 * Knaap, Gerrit, ed. 1987. *Memories van overgave van gouverneurs van Ambon in de zeventiende en achttiende eeuw*. Martinus Nijhoff. <http://resources.huygens.knaw.nl/vocambon>. <!-- Knaap1987 -->
 * Niemeijer, Henk E., Th. van den End, and G. J. Schutte. 2015. *Bronnen betreffende de Kerk en School in de Gouvernementen Ambon, Ternate, en Banda ten tijde van de VOC, 1605-1791*. Vol. 4. GS 269. Huygens ING. <!-- Niemeijer2015 -->
 * Rossum, Matthias van, Alexander Geelen, Bram van den Hout, and Merve Tosun, eds. 2020. *Testimonies of Enslavement: Sources on Slavery from the Indian Ocean World*. Bloomsbury Academic. <!-- VanRossum2020 -->
@@ -240,11 +255,22 @@ Many VOC documents have been published in printed or online editions. Some of th
 * Vialle, Cynthia, Isabel Tanaka-van Daalen, and Leonard Blussé, eds. 2023. *The Deshima Diaries 1641-1660: The Dagregisters Kept by the Chiefs of the Dutch East India Company Factory in Nagasaki, Japan*. Brill. <https://doi.org/10.1163/9789004510210>. <!-- Vialle2023 -->
 * Worden, Nigel, ed. 2005. *Trials of Slavery: Selected Documents Concerning Slaves from the Criminal Records of the Council of Justice at the Cape of Good Hope, 1705-1794*. Van Riebeeck Society Second Series 36. Van Riebeeck Society. <!-- Worden2005 -->
 
-### Asian sources in translation
+## Asian sources
 
-Chronicles and annals written in Asia, which offer perspectives other than the VOC's.
+Manuscripts, chronicles and annals written in Asia, which offer perspectives other than the VOC's.
+
+### Asian sources in translation
 
 * Blussé, Leonard, and Dening Nie, eds. 2018. *The Chinese Annals of Batavia, the Kai Ba Lidai Shiji and Other Stories (1610–1795)*. Vol. 28. European Expansion and Indigenous Response. Brill. <!-- Blusse2018 -->
 * Cummings, William, ed. 2007. *A Chain of Kings: The Makassarese Chronicles of Gowa and Talloq*. Vol. 33. Bibliotheca Indonesica. KITLV Press. <!-- Cummings2007 -->
 * Macknight, Campbell, Mukhlis Paeni, and Muhlis Hadrawi. 2020. *The Bugis Chronicle of Bone*. ANU Press. <http://doi.org/10.22459/BCB.2020>. <!-- Macknight2020 -->
 * Remmelink, Willem, ed. 2022. *Babad Tanah Jawi: The Chronicle of Java, The Revised Prose Version of C.F. Winter Sr*. Leiden University Press. <!-- Remmelink2022 -->
+
+### Online collections
+
+* [**DREAMSEA**](https://dreamsea.co/) (Digital Repository of Endangered and Affected Manuscripts in Southeast Asia) digitises manuscripts held by communities and private owners in Indonesia, Malaysia, Thailand, Laos and Vietnam, and makes them freely available online. It is run by the Centre for the Study of Islam and Society (PPIM) of UIN Syarif Hidayatullah Jakarta and the Centre for the Study of Manuscript Cultures of the University of Hamburg.
+* [**Historical Treaties of Southeast Asia**](https://sea-treaties.org/) is a research programme at Linnaeus University (2022–2027) on the treaties between European, American and Japanese powers and the polities of Southeast Asia, from the eighteenth to the early twentieth century. It is building an open-access database of these treaties.
+* The [**Endangered Archives Programme**](https://eap.bl.uk/) of the British Library funds the digitisation of archives around the world that are at risk, and publishes the results online free of charge. Its collections include manuscripts and records from South and Southeast Asia.
+* [***Southeast Asia in the Ming Shi-lu***](https://epress.nus.edu.sg/msl/), by Geoff Wade and published by NUS Press, gives English translations of all the references to Southeast Asia in the *Ming Shi-lu*, the Veritable Records of the Ming dynasty (1368–1644). The translations can be browsed by date and searched through indexes of places and persons.
+* The [**Malay Concordance Project**](https://mcp.anu.edu.au/), hosted by the Australian National University, makes 165 classical Malay texts (about 5.8 million words) searchable, so that you can find how a word was used across texts and periods.
+* [**Khastara**](https://khastara.perpusnas.go.id/) is the portal for the digital collections of the National Library of Indonesia (Perpustakaan Nasional Republik Indonesia), including manuscripts and other documentary heritage from the Indonesian archipelago.

@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-09"
+dateUpdated: "2026-12-14"
 
 featured: false
 
@@ -82,7 +82,7 @@ A [snapshot of the TANAP website from 2018](https://github.com/globalise-huygens
 
 ## Other projects and databases
 
-<!-- Sources: project websites consulted 2026-12-09: resources.huygens.knaw.nl/vocgeneralemissiven; bgb.huygens.knaw.nl; atlasofmutualheritage.nl; huygens.knaw.nl/en/projecten/enduring-empire/; necessaryreunions.org; combattingbias.huygens.knaw.nl; trifecta.dhlab.nl; research-software-directory.org/projects/lahter; sites.eui.eu/capasia; iisg.amsterdam blog posts on Chains of the Past (18 Dec 2025), The Global Business of Slave Trade (26 May 2023) and Resisting Enslavement (11 Jul 2022). Relations to Globalise from pages/research-responsibly/data/reference-data.md and pages/about/team.md. Number of Generale Missiven volumes (14, 1960–2017) as in the Globalise places dataset blog post; the Huygens resource page lists 13 volumes (1960–2007). -->
+<!-- Sources: project websites consulted 2026-12-09: resources.huygens.knaw.nl/vocgeneralemissiven; bgb.huygens.knaw.nl; atlasofmutualheritage.nl; huygens.knaw.nl/en/projecten/enduring-empire/; necessaryreunions.org; combattingbias.huygens.knaw.nl; trifecta.dhlab.nl; research-software-directory.org/projects/lahter; sites.eui.eu/capasia; iisg.amsterdam blog posts on Chains of the Past (18 Dec 2025), The Global Business of Slave Trade (26 May 2023) and Resisting Enslavement (11 Jul 2022). Relations to Globalise from pages/research-responsibly/data/reference-data.md and pages/about/team.md. Number of Generale Missiven volumes (14, 1960–2017) as in the Globalise places dataset blog post; the Huygens resource page lists 13 volumes (1960–2007). Added 2026-12-14 from the Globalise team's list "Bibliography and resources": Corts Foundation Digitheek (list of titles from cortsfoundation.org/digitheek.html; periods of Mijer, De Haan and Van de Wall checked in library catalogues), Colonial Collections, Prize Papers (Huygens and Oldenburg), HTR Hub (htrhub.nl: 14.4 million pages, 26 archives, 1560–1849; VOC about 4.9 million pages), Dutch Atlantic Sources, Alle Amsterdamse Akten and Open Archieven (the last two could not be fetched; descriptions from general knowledge, to be checked). Van Dam and DAS printed volumes: resources.huygens.knaw.nl/retroboeken/vandam and /retroboeken/das (pages load a PDF viewer; contents not checked volume by volume). -->
 
 Many other projects have made the VOC archives and related sources accessible, and several were built alongside Globalise or on top of it. Some of these datasets were used to create the Globalise [reference data](/pages/research-responsibly/data/reference-data.md); other projects use the Globalise transcriptions and data in their own research.
 
@@ -92,7 +92,10 @@ Many other projects have made the VOC archives and related sources accessible, a
 A fourteen-volume edition (1960–2017) of the general letters that the Governor-General and Council in Batavia sent to the Heren XVII, the VOC's directors in the Dutch Republic, from 1610 onwards. The letters summarise the Company's affairs across Asia and South Africa. The original letters are part of the series Globalise covers.
 
 **[Dutch-Asiatic Shipping (DAS)](https://resources.huygens.knaw.nl/das)**
-A database of the voyages of VOC ships between the Dutch Republic and Asia, 1595–1795, compiled by Jaap Bruijn, Femme Gaastra and Ivo Schöffer. Globalise published an [enriched version of the dataset](https://doi.org/10.34894/RJ7UEA) and used it as one of the sources of its ships dataset.
+A database of the voyages of VOC ships between the Dutch Republic and Asia, 1595–1795, compiled by Jaap Bruijn, Femme Gaastra and Ivo Schöffer. Globalise published an [enriched version of the dataset](https://doi.org/10.34894/RJ7UEA) and used it as one of the sources of its ships dataset. The [printed edition](https://resources.huygens.knaw.nl/retroboeken/das) (three volumes, 1979–1987), whose first volume introduces the organisation of the VOC's shipping, is also online.
+
+**[Pieter van Dam, *Beschryvinge van de Oostindische Compagnie*](https://resources.huygens.knaw.nl/retroboeken/vandam)**
+A description of the organisation and affairs of the VOC, written between 1693 and 1701 by the Company's advocate Pieter van Dam for the use of its directors, and published in seven volumes (1927–1954). It remains one of the best introductions to how the Company worked, in the Republic and in Asia.
 
 **[VOC Opvarenden](https://www.nationaalarchief.nl/onderzoeken/index/nt00444)**
 An index of the Nationaal Archief to the people who sailed to Asia in the service of the VOC, 1633–1794, from the Company's pay ledgers. An [enriched version](https://doi.org/10.5281/zenodo.10599527) of this data is part of the Globalise persons dataset.
@@ -105,6 +108,39 @@ A dataset of Asian ships, skippers and cargoes calling at Makassar in the eighte
 
 **[Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/)**
 An image database of maps, drawings and prints of places where the VOC and the West India Company were active, created by the Nationaal Archief, the Cultural Heritage Agency of the Netherlands, the Rijksmuseum and the Koninklijke Bibliotheek. It was one of the sources of the Globalise places dataset.
+
+**[Corts Foundation Digitheek](https://www.cortsfoundation.org/digitheek.html)**
+The Corts Foundation offers free scans (PDF, with OCR) of older publications on the history of the Dutch in Asia. Those on the VOC period are:
+
+* J.E. Heeres and F.W. Stapel (eds.), *Corpus diplomaticum Neerlando-Indicum*, 6 vols. (1907–1955): the treaties and contracts that the VOC concluded with Asian rulers.
+* J.K.J. de Jonge and M.L. van Deventer (eds.), *De opkomst van het Nederlandsch gezag in Oost-Indië*, 13 vols. and an index (1862–1888): documents from the first voyages (1595–1610) and on Java until the end of the eighteenth century.
+* H.T. Colenbrander and W.Ph. Coolhaas (eds.), *Jan Pietersz. Coen: Bescheiden omtrent zijn bedrijf in Indië*, 7 vols. (1919–1952): the papers of Governor-General Coen.
+* François Valentijn, *Oud en Nieuw Oost-Indiën* (1724–1726), facsimile in 8 parts: a contemporary description of the VOC's world in Asia.
+* P. Mijer (ed.), *Verzameling van instructiën, ordonnanciën en reglementen voor de regering van Nederlandsch Indië* (1848): the instructions for the government in Batavia from 1609 to 1836, including those of 1609, 1617, 1632 and 1650 from the VOC period.
+* F. de Haan, *Priangan: De Preanger-Regentschappen onder het Nederlandsch bestuur tot 1811*, 4 vols. (1910–1912), and *Oud Batavia*, 3 vols. (1922–1923): histories of the Priangan highlands of West Java and of the city of Batavia, written largely from the VOC archives and quoting them extensively.
+* V.I. van de Wall, *Oude Hollandsche buitenplaatsen van Batavia* (1943): the country houses built around Batavia in the seventeenth and eighteenth centuries.
+
+**[Colonial Collections](https://app.colonialcollections.nl/en)**
+A datahub of the Colonial Collections Consortium that brings together information about objects from colonial contexts in the collections of Dutch heritage institutions, among them Indonesia, Sri Lanka and South Africa. You can search the objects online.
+
+**Prize Papers ([Huygens Institute](https://prizepapers.huygens.knaw.nl/); [Prize Papers Project](https://www.prizepapers.de/))**
+Papers that British warships and privateers seized from enemy ships between 1652 and 1815: letters, ships' journals, cargo lists, accounts and interrogations of crew members. The originals are in The National Archives in Kew, and about a quarter come from Dutch ships. The Huygens Institute's site gives access to the Dutch papers; the Prize Papers Project of the Göttingen Academy of Sciences and Humanities, at the University of Oldenburg, is digitising and cataloguing the whole collection.
+
+### Other Dutch archival sources
+
+Many people who worked for the VOC also left traces in other Dutch archives, such as wills, contracts and registers of baptisms and marriages. These resources help to find them.
+
+**[HTR Hub](https://htrhub.nl/)**
+A search environment for handwritten sources in Dutch archives, with about 14.4 million pages from 26 archives and collections, 1560–1849, made searchable with handwritten text recognition. Besides the VOC archives (about 4.9 million pages) it includes, among others, the notarial archives of Amsterdam and Leiden, so that you can search them together.
+
+**[Alle Amsterdamse Akten](https://www.amsterdam.nl/stadsarchief/alleamsterdamseakten/)**
+A project of the Amsterdam City Archives (Stadsarchief Amsterdam) to make the deeds in its archives, among them the notarial deeds, searchable online. Many VOC sailors and soldiers had deeds drawn up by Amsterdam notaries before they left, such as wills and powers of attorney.
+
+**[Open Archieven](https://www.openarchieven.nl/)**
+A search engine for indexed records from many Dutch and other archives, such as registers of baptisms, marriages and burials, useful for finding personal details of people who worked for the VOC.
+
+**[Dutch Atlantic Sources](https://dutchatlanticsources.com/en)**
+A research platform for the Dutch Atlantic world, centred on the Dutch West India Company (WIC), with searchable transcriptions of more than 100,000 documents from the Nationaal Archief, the Amsterdam City Archives and other archives. It covers the WIC, not the VOC, but is useful for comparison and for people who served both companies.
 
 ### Research projects
 
