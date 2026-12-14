@@ -382,9 +382,24 @@ def parse_template(blocks, report, authors=()):
     # The guide's text: before the metadata table, without the template's instructions and the title
     body = blocks[:i]
     if body and body[0]['t'] == 'Header' and re.search(r'template', stringify(body[0]), re.I):
-        j = 1
-        while j < len(body) and body[j]['t'] != 'Header': j += 1
+        j = 1   # the template's instructions; the text of the guide may start before its first heading
+        while j < len(body) and body[j]['t'] != 'Header' and \
+                re.match(r'\s*the (collection )?template includes', stringify(body[j]), re.I): j += 1
         body = body[j:]
+    if body and body[0]['t'] in ('Para', 'Plain') and fields.get('title') and \
+            stringify(body[0]).strip().lower().startswith(fields['title'].lower()) and len(stringify(body[0])) < 200:
+        notes = [i for i in body[0]['c'] if i['t'] == 'Note']
+        if notes: report.warn(f'the title has a footnote, which has no place on the page: "{cell_text(notes[0]["c"])[:120]}"')
+        body = body[1:]   # the title (with the subtitle) as a paragraph, as in the metadata table
+    if body and not any(b['t'] == 'Header' for b in body):
+        # No heading styles: paragraphs wholly in bold are the headings
+        def bold_only(b):
+            c = [i for i in b['c'] if i['t'] not in ('Note', 'Space', 'SoftBreak')]
+            return b['t'] in ('Para', 'Plain') and c and all(i['t'] == 'Strong' for i in c) and len(stringify(b)) < 200
+        promoted = [{'t': 'Header', 'c': [2, ['', [], []], [x for i in b['c'] for x in (i['c'] if i['t'] == 'Strong' else [i])]]}
+                    if bold_only(b) else b for b in body]
+        if promoted != body: report.warn('the Doc uses bold text instead of heading styles: bold paragraphs are imported as headings')
+        body = promoted
     if body and body[0]['t'] == 'Header' and body[0]['c'][0] == 1:
         h = stringify(body[0]).strip()
         if h.startswith('{') and h.endswith('}'): h = h[1:-1].strip()   # a template placeholder, filled in
@@ -471,7 +486,15 @@ def match_rows(rows, images, guide, hero_source, report):
             n = re.match(r'\s*\[?\s*(?:no\.?\s*|fig(?:ure)?\.?\s*)?(\d+)\b', hero_source, re.I)
             if n: hero = next((f for f, row in pairs.items() if number(row.get('no')) == n.group(1)), None)
         if hero is None: hero = resolve(re.sub(r'^\s*\[[^\]]*\]\s*', '', hero_source), images)
-        if hero is None: report.warn('hero image: no file in the image folder matches the hero source in the metadata table')
+    if hero is None:   # otherwise the image called hero (its filename, or its row in the image table), or the only image
+        named = [f for f in images if f.stem.strip().lower() == 'hero'] or \
+                [f for f, row in pairs.items() if re.search(r'\bhero\b', f'{row.get("no", "")} {row.get("caption", "")}', re.I)]
+        if len(named) == 1: hero, why = named[0], 'the image called hero'
+        elif len(images) == 1: hero, why = images[0], 'the only image in the folder'
+        if hero is not None:
+            print(f'[{guide["slug"]}] hero image: {hero.name} ({why})')
+            if hero_source: report.warn(f'hero image: no file matches the hero source in the metadata table; {hero.name} is used, {why}')
+    if hero is None and hero_source: report.warn('hero image: no file in the image folder matches the hero source in the metadata table')
     return {f.name.lower(): row for f, row in pairs.items()}, hero
 
 
@@ -553,6 +576,10 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
     hero = None
     if template and template['rows']:
         sheet, hero = match_rows(template['rows'], images, guide, template['hero'].get('src'), report)
+        row = sheet.get(hero.name.lower(), {}) if hero else {}
+        for k in ('alt', 'caption', 'credit', 'source', 'licence'):   # hero details left empty in the metadata table: from its row
+            value = re.sub(r'^\s*fig(?:ure)?\.?\s*\d+\.?\s*', '', row.get(k, ''), flags=re.I) if k == 'caption' else row.get(k, '')
+            if value and not template['hero'].get(k): template['hero'][k] = value
     else:
         sheet = read_sheet(drive_files, guide, report)
     marker = re.compile(guide.get('marker') or DEFAULT_MARKER, re.I)
@@ -596,6 +623,10 @@ def place_images(blocks, guide, drive_files, max_size, base, report, template=No
             name = m.group('file') if m else (text if text.lower() in by_name else None)
             if name:
                 src = resolve(name, images)
+                if src is None and fig:   # no file starts with the number: the file paired with that row of the image table
+                    hits = [p for p in images if re.match(r'\s*(\d+)', (sheet.get(p.name.lower()) or {}).get('no', '') or '')
+                            and re.match(r'\s*(\d+)', sheet[p.name.lower()]['no']).group(1) == fig.group('file')]
+                    if len(hits) == 1: src = hits[0]
                 if src:
                     row = sheet.get(src.name.lower()) or sheet.get(src.stem.lower()) or {}
                     out = image_blocks(src, row, m.groupdict().get('caption') if m else None, fig and fig.group('file'))

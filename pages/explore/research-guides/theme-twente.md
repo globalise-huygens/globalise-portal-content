@@ -8,12 +8,12 @@ status: "approved"
 
 authors: ["Christian Rijnberg"]
 datePublished: ""
-dateUpdated: "2026-12-09"
+dateUpdated: "2026-12-14"
 
 featured: false
 
 hero:
-  src: ""
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-twente-3-nl-hana-1-04-02-2144-1987-groot.jpg"
   alt: "Papers found through the Globalise portal, revealing more personal information about Gijsbert Pennink, including the names of the sons he fathered in the Dutch East Indies."
   caption: "Gijsbert Pennink and his sons Jeronimus en Anthonij, aboard VOC-ship Ketel."
   credit: "Nationaal Archief, Den Haag"
@@ -49,13 +49,17 @@ Adolph Hendrik Julius Weerman, the son of a Denekamp minister, serves as another
 
 Many of the *Twentse* VOC employees would never return to their place of birth. Most died overseas or permanently settled down in Holland. Researching their lives also yields many interesting results about early modern life in their towns of origin, due to the (financial) ties they maintained with relatives, wives and children (fig. 2).
 
-\[FIG 2 PLACEHOLDER\]
+![Gijsbert Pennink from Enschede in the personnel records of the ship Kockenge. On the left page we read that his mother, brothers and sister back in Enschede inherited a part of his income.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-twente-2-nl-hana-1-04-02-5648-0158-groot.jpg)
+
+*Fig. 2. Sergeant Gijsbert Pennink from the town of Enschede in the personnel records of the VOC.*
 
 ## Searching for *Twentenaren*
 
 Researching VOC employees from specific communities starts with a search for individual names in the VOC-*Opvarenden* database. Using the city of Enschede (or variations like Enscheede, Enscheijde, Enscheden etc.) for example, yields information about around 70 individuals who served the Company throughout its history. By subsequently using these personal names as queries in the Globalise research portal, one is able to search for more information about these persons in the ‘received letters and papers’ of the VOC archive. Using the placename Enschede itself as a query, one is also able to find the names of local individuals not included in the VOC-*Opvarenden* database, as in the case of women like Catharine Backers (fig. 3).
 
-\[FIG 3 PLACEHOLDER\]
+![Papers found through Globalise, revealing more personal information about Gijsbert Pennink, including the names of the sons he fathered in the Dutch East Indies.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-twente-3-nl-hana-1-04-02-2144-1987-groot.jpg)
+
+*Fig. 3. Gijsbert Pennink and his sons Jeronimus en Anthonij, aboard VOC-ship Ketel.*
 
 ## Future research
 
