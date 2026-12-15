@@ -4,7 +4,7 @@ subtitle: ""
 summary: "How to combine searches with filters and facets to narrow results."
 type: "tutorial"
 slug: "filters-and-facets"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

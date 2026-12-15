@@ -4,7 +4,7 @@ subtitle: ""
 summary: "How to connect an AI assistant to the Globalise MCP server, what you can ask it, and how to check its answers."
 type: "tutorial"
 slug: "ai-assistant"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

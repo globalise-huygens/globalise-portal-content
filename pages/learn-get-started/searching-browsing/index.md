@@ -4,7 +4,7 @@ subtitle: ""
 summary: "How to find material on the Globalise portal: by searching with words, names and filters, or by browsing the catalogue, the archive and the reference data."
 type: "section"
 slug: "searching-and-browsing"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

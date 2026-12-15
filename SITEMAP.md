@@ -91,7 +91,6 @@ Contact · Accessibility · Privacy · Cookies · Disclaimer · Colophon · Rele
     * [Browsing](pages/learn-get-started/searching-browsing/browsing.md) (LEARN-05)
     * [Understanding results](pages/learn-get-started/searching-browsing/results.md) (LEARN-06)
   * [Using Globalise with an AI assistant](pages/learn-get-started/ai-assistant.md) (LEARN-07)
-  * [Research workflow](pages/learn-get-started/research-workflow.md) (LEARN-08)
   * [Citation guide](pages/learn-get-started/citation.md) (LEARN-09)
   * [Licences & reuse](pages/learn-get-started/licences.md) (LEARN-10)
   * [Resources](pages/learn-get-started/resources/index.md) (RES-01)

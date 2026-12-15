@@ -4,11 +4,11 @@ subtitle: ""
 summary: "How to interpret search results, highlights, fields and rankings."
 type: "tutorial"
 slug: "understanding-results"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-13"
+dateUpdated: "2026-12-15"
 
 featured: false
 
