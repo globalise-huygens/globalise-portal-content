@@ -57,7 +57,7 @@ Your assistant must support adding an MCP server, often called a *custom connect
 
 `https://mcp.globalise.nl/mcp`
 
-No login is needed. Below are the steps for three common assistants. Menus change often; if yours look different, follow the link to the assistant's own help page.
+No login is needed. Below are the steps for four common assistants. Menus change often; if yours look different, follow the link to the assistant's own help page.
 
 ### Claude
 
@@ -92,7 +92,18 @@ Available in the Gemini web app for users in the United States aged 18 or over, 
 
 More information: [Connect & manage custom apps for Gemini Apps](https://support.google.com/gemini/answer/17209137) (Gemini Apps Help).
 
-<!-- Steps checked 2026-12-13 against the help pages linked above (Claude: "Updated over a week ago"; OpenAI: "Updated yesterday"; Google: no date). Not confirmed: whether ChatGPT Plus/Pro/Free can add custom MCP servers (the OpenAI help names Business, Enterprise and Edu only); whether the Gemini app accepts a server without login (its help page does not say), and which Gemini plans have custom apps. Test each with https://mcp.globalise.nl/mcp before publication. Address checked 2026-12-13: https://mcp.globalise.nl/healthz answers with version 1.0.0. -->
+### Mistral Le Chat
+
+Available on the Free and Pro plans, where the account owner can add connectors. In an organisation, only an administrator can add one.
+
+1. In the side panel, click **Context** › **Connectors**.
+2. Click **+ Add Connector** and choose **Custom MCP Connector**.
+3. Enter the address above as the server. The name is filled in automatically. As a description you can enter, for example: *5 million handwritten pages from the archives of the Dutch East India Company (VOC), written between 1605 and 1794.*
+4. Click **Connect**.
+
+More information: [MCP Connectors](https://docs.mistral.ai/le-chat/knowledge-integrations/connectors/mcp-connectors) (Mistral documentation).
+
+<!-- Steps checked 2026-12-13 against the help pages linked above (Claude: "Updated over a week ago"; OpenAI: "Updated yesterday"; Google: no date). Not confirmed: whether ChatGPT Plus/Pro/Free can add custom MCP servers (the OpenAI help names Business, Enterprise and Edu only); whether the Gemini app accepts a server without login (its help page does not say), and which Gemini plans have custom apps. Mistral: steps from a colleague's test in the Dutch interface (Context › Connectoren › Nieuw connector › Aangepaste connector toevoegen), 2026-12-15; English labels and plan information from the Mistral documentation linked above (no date shown), which does not name Le Chat and does not say how to switch a connector on in a conversation. Not confirmed: the exact English labels, and how Team and Enterprise plans handle custom connectors. Test each with https://mcp.globalise.nl/mcp before publication. Address checked 2026-12-13: https://mcp.globalise.nl/healthz answers with version 1.0.0. -->
 
 <!-- TODO: add screenshots (from a neutral test account, cropped to the dialog) once the steps are tested. -->
 
