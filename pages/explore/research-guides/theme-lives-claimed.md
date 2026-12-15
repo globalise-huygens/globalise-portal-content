@@ -1,7 +1,7 @@
 ---
 title: "Lives Claimed, Voices Unheard"
 subtitle: "Tracing “Some Slaves” in the Paiyencherry Nayar Case, Cochin, 1767"
-summary: "This page traces a dispute over the ownership of 18 enslaved people in Cochin, 1767"
+summary: "This page traces a dispute over the ownership of 18 enslaved people in Cochin, 1767."
 type: "theme"
 slug: "theme-lives-claimed"
 status: "draft"
@@ -17,13 +17,13 @@ hero:
   alt: "Letter regarding capture of enslaved people by Paijencherij Nayar"
   caption: "A Malayalam letter regarding the capture of enslaved people by Paijencherij Nayar from 1784."
   credit: "Grace P Johns, Sree Sankaracharya University of Sanskrit, Kerala"
-  source: "Series Files (1684–1869) Kerala State Regional Archives Ernakulam,, Series 1, no. 375/43, bundle 28, January 29, 1784."
+  source: "Series Files (1684–1869) Kerala State Regional Archives Ernakulam, Series 1, no. 375/43, bundle 28, January 29, 1784."
   licence: "Photography permitted"
 
 related: []
 ---
 
-# Lives Claimed, Voices Unheard
+# Lives Claimed, Voices Unheard: Tracing “Some Slaves” in the Paiyencherry Nayar Case, Cochin, 1767
 
 ## Of the enslaved, what does the archive keep?
 
