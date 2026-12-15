@@ -1,7 +1,7 @@
 ---
 title: "Searching \"Sara Tielman\" in the VOC Archives"
 subtitle: "The Limits of Accessibility in ANRI, NA and Globalise"
-summary: "Short description of this research theme."
+summary: ""
 type: "theme"
 slug: "theme-petitions"
 status: "draft"
@@ -44,6 +44,8 @@ This testament gives background information on the couple. Both were Indies-born
 Since 1743, VOC men could trade legally alongside the VOC’s monopoly.[^13] Van Este must have used his senior position to trade extensively. His joint testament recorded the couple’s substantial wealth, bequeathing a stone house, garden, rice field, ship, twenty adult slaves and their children, and 58,600 rixdollars in cash to their children, siblings, and associates.[^14] Tielman and Van Este also named each other as “sole universal and complete heirs in all goods, jewels, gold, silver, cash, shares and credits, rights, slaves and everything else.”[^15] When Van Este died, Tielman inherited all these assets and two-thirds ownership of a ship named *Willem Adriaan*.
 
 ## Searching "Sara Tielman" in Globalise
+
+*Fig. 1. Summary of Sara Tielman's request*
 
 When I entered [“Sara Tielman”](https://globalise.nl/search?q=%22sara+tielman%22) in Globalise, it returned two inventory numbers. Unlike the Nationaal Archief's search engine, Globalise makes women searchable in a fragment of the VOC archive. Two documents summarise the same request Tielman made in 1790.[^16] The Tielman-Van Este testament did not appear here, which means that the “*Oost-Indische testamenten*” is not part of the Globalise corpus.
 
