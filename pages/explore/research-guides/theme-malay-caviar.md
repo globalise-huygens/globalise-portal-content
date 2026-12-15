@@ -1,6 +1,6 @@
 ---
 title: "Terubuk"
-subtitle: "Malay fish roe since the 15th century."
+subtitle: "Malay fish roe since the 15th century"
 summary: "Terubuk is well known as malay caviar since the Malaka Kingdom was established."
 type: "theme"
 slug: "theme-malay-caviar"
@@ -13,12 +13,12 @@ dateUpdated: "2026-12-14"
 featured: false
 
 hero:
-  src: ""
-  alt: ""
-  caption: ""
-  credit: ""
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malay-caviar-bayu-amde-winata-1.jpg"
+  alt: "Bukit Batu, fishing village in Riau Province, Indonesia"
+  caption: "Bukit Batu, fishing village in Riau Province, Indonesia, producers of terubuk fish"
+  credit: "Bayu Amde Winata"
   source: ""
-  licence: ""
+  licence: "CC BY-SA 3.0"
 
 related: []
 ---
@@ -57,23 +57,23 @@ Beyond serving as a valuable trade commodity, terubuk roe was frequently utilise
 
 ![Prauw for Troeboek fishing in Bengkalis](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malay-caviar-collectie-tropenmuseum-prauw-bij-de-troeboekvisserij-te.jpg)
 
-*Fig. 5. Terubuk fisherman at Bengkalis, unknown date*
+*Fig. 5. Terubuk fisherman at Bengkalis, unknown date. Collectie Wereldmuseum TMnr 10010487*
 
 This tradition of offering terubuk roe as diplomatic gifts persisted under the Siak Sultanate. For instance, archival records document diplomatic dispatches of 400 *kampit* of terubuk roe to the Governor of Penang, 500 *kampit* to the Governor-General of Batavia, and 200 *keping* to the Resident of Singapore.[^11]
 
 ![Cod.Or 2242, PJ Elout malay letters collection circa 1797-1850. Leiden.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malay-caviar-cod-or-2242-pj-elout-collection-leiden-letters-from-sultan.jpg)
 
-*Fig. 6. Letters from Sultan Abdul Jalil Syaifuddin from Siak to Governor General Weis in Batavia 28 Ramadhan 1221 H/9 December 1806. With these letters, Siak Kingdom brings 500 kampu terubuk fish roe as a gift.*
+*Fig. 6. Letters from Sultan Abdul Jalil Syaifuddin from Siak to Governor General Weis in Batavia 28 Ramadhan 1221 H/9 December 1806. With these letters, Siak Kingdom brings 500 kampu terubuk fish roe as a gift. Leiden University Libraries, Special Collections Cod.Or. 2242.*
 
 In Malay folklore, the terubuk fish is associated with a *puaka* (a supernatural spirit) inhabiting the Malacca Strait; a belief intrinsically linked to the *Semah Terubuk* ritual. Among the coastal communities of Bengkalis and Bukit Batu, the terubuk is believed to be ruled by a spirit known as *Djindjang Radja*.[^12]
 
 ![Cod.Or 3322 Hikayat Johor, 1849.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malay-caviar-cod-or-3322-hikayat-johor.jpg)
 
-*Fig. 7. On page 23, there was narration that Terubuk fish travels to Siantan Island (north area in Johor Kingdom, close to Vietnam); Sultan Sulaiman Badrul Alamsyah, King of Johor robbed it from the trader which bought it.*
+*Fig. 7. On page 23, there was narration that Terubuk fish travels to Siantan Island (north area in Johor Kingdom, close to Vietnam); Sultan Sulaiman Badrul Alamsyah, King of Johor robbed it from the trader which bought it. Leiden University Libraries, Special Collections Cod.Or. 3322, Hikayat Johor, 1849.*
 
 ![Cod.Or.2276e. Syair Ikan Terubuk. JSG Gramberg Collection, Bengkalis.1876.](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-malay-caviar-codor-2276e-syair-ikan-terubuk.jpg)
 
-*Fig. 8. Stanza 7 of this syair tells about the terubuk fish as associated with a puaka (a supernatural spirit) inhabiting the Malacca Strait.*
+*Fig. 8. Stanza 7 of this syair tells about the terubuk fish as associated with a puaka (a supernatural spirit) inhabiting the Malacca Strait. Leiden University Libraries, Special Collections Cod.Or. 2276e, Syair Ikan Terubuk.*
 
 According to local tradition, *Djindjang Radja* can only be summoned through a ritual involving women. This spirit king is believed to possess only the body of a woman whose family has served for generations as an intermediary for communicating with *Djindjang Radja*. The *Semah Terubuk* ritual is typically performed when the terubuk population suddenly declines during its fishing season, as local communities believe that the fish are sulking (*merajuk*).
 
