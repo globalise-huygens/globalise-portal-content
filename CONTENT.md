@@ -67,16 +67,15 @@ The list is non-exhaustive.
 
 | ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LEARN-01 | Learn & Get Started | `pages/learn-get-started/index.md` | Where does a new user begin? Orient users to the section | 200–400 | Editorial team | Essential | planned | Final UI |
-| LEARN-02 | Searching & browsing | `pages/learn-get-started/searching-browsing/index.md` | Orient users to the search and browse guides | 100–300 | Editorial team | Essential | planned | Final search |
-| LEARN-03 | Searching | `pages/learn-get-started/searching-browsing/searching.md` | How does full-text and structured search work? | 800–1,200 | Editorial team + developers | Essential | draft | Final search |
-| LEARN-04 | Filters & facets | `pages/learn-get-started/searching-browsing/facets.md` | How do search and facets work together? | 500–800 | Editorial team + developers | Essential | planned | Final facets |
-| LEARN-05 | Browsing | `pages/learn-get-started/searching-browsing/browsing.md` | How do users explore documents, entities, maps and other entry points? | 600–900 | Editorial team + developers | Essential | planned | Final UI |
-| LEARN-06 | Understanding results | `pages/learn-get-started/searching-browsing/results.md` | What do result fields, highlights and rankings mean? | 600–900 | Project team + developers | Essential | planned | Final UI |
-| LEARN-07 | Using Globalise with an AI assistant | `pages/learn-get-started/ai-assistant.md` | How do users connect an AI assistant to the Globalise MCP server? What can they ask, and how should they check the answers? | 600–900 | Editorial team + developers | Essential | draft | Final MCP server |
-| LEARN-08 | Research workflow | `pages/learn-get-started/research-workflow.md` | How can a user move from a research question to archival evidence, inspecting scans, transcriptions, metadata and annotations along the way? | 700–1,000 | Project team | Recommended | planned | Examples |
-| LEARN-09 | Citation guide | `pages/learn-get-started/citation.md` | How should documents, entities, datasets and portal output be cited? | 200 | Project team | Essential | draft | Persistent IDs |
-| LEARN-10 | Licences & reuse | `pages/learn-get-started/licences.md` | What can users reuse and under what conditions? | 500–800 | Editorial team | Essential | draft | Licence decisions |
+| LEARN-01 | Learn & Get Started | `pages/learn-get-started/index.md` | Where does a new user begin? Orient users to the section | 200–400 | Editorial team | Essential | approved | Final UI |
+| LEARN-02 | Searching & browsing | `pages/learn-get-started/searching-browsing/index.md` | Orient users to the search and browse guides | 100–300 | Editorial team | Essential | approved | Final search |
+| LEARN-03 | Searching | `pages/learn-get-started/searching-browsing/searching.md` | How does full-text and structured search work? | 800–1,200 | Editorial team + developers | Essential | approved | Final search |
+| LEARN-04 | Filters & facets | `pages/learn-get-started/searching-browsing/facets.md` | How do search and facets work together? | 500–800 | Editorial team + developers | Essential | approved | Final facets |
+| LEARN-05 | Browsing | `pages/learn-get-started/searching-browsing/browsing.md` | How do users explore documents, entities, maps and other entry points? | 600–900 | Editorial team + developers | Essential | approved | Final UI |
+| LEARN-06 | Understanding results | `pages/learn-get-started/searching-browsing/results.md` | What do result fields, highlights and rankings mean? | 600–900 | Project team + developers | Essential | approved | Final UI |
+| LEARN-07 | Using Globalise with an AI assistant | `pages/learn-get-started/ai-assistant.md` | How do users connect an AI assistant to the Globalise MCP server? What can they ask, and how should they check the answers? | 600–900 | Editorial team + developers | Essential | approved | Final MCP server |
+| LEARN-09 | Citation guide | `pages/learn-get-started/citation.md` | How should documents, entities, datasets and portal output be cited? | 200 | Project team | Essential | approved | Persistent IDs |
+| LEARN-10 | Licences & reuse | `pages/learn-get-started/licences.md` | What can users reuse and under what conditions? | 500–800 | Editorial team | Essential | approved | Licence decisions |
 
 LEARN-03 to LEARN-06 sit under Searching & browsing (`searching-browsing/`).
 
@@ -84,10 +83,10 @@ LEARN-03 to LEARN-06 sit under Searching & browsing (`searching-browsing/`).
 
 | ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RES-01 | Resources | `pages/learn-get-started/resources/index.md` | Introduce the wider resource collection | 300–500 | Editorial team | Recommended | planned | — |
-| RES-02 | Bibliography | `pages/learn-get-started/resources/bibliography.md` | Provide a curated reading list | Variable | Editorial team | Recommended | draft | Bibliography |
-| RES-03 | Related projects & databases | `pages/learn-get-started/resources/related-projects.md` | Point users towards complementary resources | Variable | Editorial team | Recommended | draft | Curated list |
-| RES-04 | Videos | `pages/learn-get-started/resources/videos.md` | Short videos introducing the VOC and Globalise | Variable | Manjusha / Melinda | Recommended | planned | Video production |
+| RES-01 | Resources | `pages/learn-get-started/resources/index.md` | Introduce the wider resource collection | 300–500 | Editorial team | Recommended | approved | — |
+| RES-02 | Bibliography | `pages/learn-get-started/resources/bibliography.md` | Provide a curated reading list | Variable | Editorial team | Recommended | approved | Bibliography |
+| RES-03 | Related projects & databases | `pages/learn-get-started/resources/related-projects.md` | Point users towards complementary resources | Variable | Editorial team | Recommended | approved | Curated list |
+| RES-04 | Videos | `pages/learn-get-started/resources/videos.md` | Short videos introducing the VOC and Globalise | Variable | Manjusha / Melinda | Recommended | approved | Video production |
 
 ## 4. About Globalise
 

@@ -43,7 +43,6 @@ pages/
 │   │   ├── browsing.md
 │   │   └── results.md
 │   ├── ai-assistant.md
-│   ├── research-workflow.md
 │   ├── citation.md
 │   ├── licences.md
 │   └── resources/

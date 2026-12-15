@@ -4,7 +4,7 @@ subtitle: ""
 summary: "Guidance for citing Globalise documents, entities, datasets and other outputs."
 type: "page"
 slug: "citation-guide"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

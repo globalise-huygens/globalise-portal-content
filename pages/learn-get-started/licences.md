@@ -4,7 +4,7 @@ subtitle: ""
 summary: "Information about licences, attribution and reuse of Globalise data and archival material."
 type: "page"
 slug: "licences-and-reuse"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

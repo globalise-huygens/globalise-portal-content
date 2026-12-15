@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Guidance for learning to use the Globalise research portal."
 type: "section"
 slug: "learn"
-status: "planned"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: ""
+dateUpdated: "2026-12-15"
 
 featured: false
 
@@ -39,9 +39,6 @@ How to search and browse the portal, use filters, and understand the results.
 
 **[Using Globalise with an AI assistant](/pages/learn-get-started/ai-assistant.md)**
 How to connect an AI assistant to the Globalise MCP server, what you can ask it, and how to check its answers.
-
-**[Research workflow](/pages/learn-get-started/research-workflow.md)**
-How to move from a research question to archival evidence, working with scans, transcriptions and annotations.
 
 **[Citation guide](/pages/learn-get-started/citation.md)**
 How to cite documents, entities, datasets and portal output.
