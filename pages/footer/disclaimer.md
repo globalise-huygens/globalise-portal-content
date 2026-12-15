@@ -8,7 +8,7 @@ status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-08"
+dateUpdated: "2026-12-15"
 
 featured: false
 
@@ -40,6 +40,14 @@ For more information, see:
 * [Technical documentation](/pages/research-responsibly/data/technical-documentation.md): the models used and how they were evaluated
 
 Answers given by an AI assistant connected to the Globalise MCP server are produced by that assistant, not by Globalise. See [Using Globalise with an AI assistant](/pages/learn-get-started/ai-assistant.md#checking-the-answers).
+
+## Contributions by authors
+
+Some pages on this website, such as research guides and blog posts, were written by individual authors, some of whom are not part of the Globalise project or the Huygens Institute. Their names are given on the page. The views expressed on these pages are those of the authors and do not necessarily reflect the views of the Huygens Institute or the Globalise project.
+
+## Images and rights
+
+We have made every effort to trace the rights holders of the images and other material on this website and to obtain permission for their use. If you believe that material on this website has been used without your permission, or has not been credited correctly, please contact us at [info@huygens.knaw.nl](mailto:info@huygens.knaw.nl), stating the page and the material concerned. We will look into your request and take appropriate action.
 
 ## Maintenance and availability
 
