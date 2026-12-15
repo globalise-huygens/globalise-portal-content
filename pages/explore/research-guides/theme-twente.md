@@ -1,7 +1,7 @@
 ---
 title: "A ‘Glocal’ History of Early Modern Twente"
 subtitle: "Local history and the Globalise project"
-summary: "This theme page explores how local historians may use the Globalise project to research the ties between their local communities and the global history of the VOC"
+summary: "This page explores how local historians may use the Globalise project to research the ties between their local communities and the global history of the VOC"
 type: "theme"
 slug: "theme-twente"
 status: "approved"
