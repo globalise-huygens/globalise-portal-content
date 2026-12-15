@@ -1,7 +1,7 @@
 ---
 title: "Searching \"Sara Tielman\" in the VOC Archives"
 subtitle: "The Limits of Accessibility in ANRI, NA and Globalise"
-summary: ""
+summary: "Tracing Sara Tielman, a widow trading between Timor and Batavia, through her petitions of 1795 in ANRI, the Nationaal Archief and Globalise, and what each archive's search makes visible or leaves out."
 type: "theme"
 slug: "theme-petitions"
 status: "draft"
