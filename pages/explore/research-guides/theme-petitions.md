@@ -47,6 +47,8 @@ Since 1743, VOC men could trade legally alongside the VOC’s monopoly.[^13] Van
 
 When I entered [“Sara Tielman”](https://globalise.nl/search?q=%22sara+tielman%22) in Globalise, it returned two inventory numbers. Unlike the Nationaal Archief's search engine, Globalise makes women searchable in a fragment of the VOC archive. Two documents summarise the same request Tielman made in 1790.[^16] The Tielman-Van Este testament did not appear here, which means that the “*Oost-Indische testamenten*” is not part of the Globalise corpus.
 
+![A handwritten archival page with Sara Tielman's request](https://id.globalise.nl/hdl:20.500.14722/static/media/theme-petitions-1-nl-hana-1-04-02-8308-0240.jpg)
+
 *Fig. 1. Summary of Sara Tielman's request*
 
 This summary reports that Tielman had requested permission to continue the rice trade from East Java to Timor “as Your High Excellency had graciously granted to her late husband in 1780.” (fig. 1).[^17] Van Este had worked this route for ten years. Tielman resumed it shortly after his death, most probably with the ship she inherited from him. This report identified Tielman as “the widow of the Chief Merchant W. A. van Este” because it copied Tielman’s identity from her petition. In 1790, she identified herself as Van Este’s widow because Van Este’s name carried weight with the Company, and she used it to hold onto her husband's business and keep the rice-trade route in her hands.
