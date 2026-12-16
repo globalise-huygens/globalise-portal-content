@@ -54,7 +54,7 @@ Although I only played a small role in helping formulate initial questions, the 
 
 What follows is a reflection shaped by that roundtable, by the conference more broadly, and by the observations I gained during both my studies and my internship.
 
-![Impression of roundtable Decolonizing Infrastructure, Engaging Communities. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Picture: Poorvi Garag.](https://id.globalise.nl/hdl:20.500.14722/static/media/building-bridges-image-1.jpeg)
+![Impression of roundtable Decolonizing Infrastructure, Engaging Communities. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Picture: Poorvi Garag.](https://id.globalise.nl/hdl:20.500.14722/static/media/building-bridges-image-1-web.jpeg)
 
 *Impression of roundtable *Decolonizing Infrastructure, Engaging Communities*. From the left: Wim Manuhutu, Charles Jeurgens, Wisaal Abrahams (on screen), Yus Broersma, and Asawari Luthra. Photo: Poorvi Garag, licence CC BY 4.0.*
 

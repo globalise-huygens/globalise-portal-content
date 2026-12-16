@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-masulipatam_mg_8557.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-masulipatam_mg_8557-web.jpg"
   alt: "Philip Baldaeus, Zicht op Masulipatnam, 1676. From A True and Exact Description of the most Celebrated East-India Coasts of Malabar and Coromandel. Wikimedia commons, public domain."
   caption: "Philip Baldaeus, Zicht op Masulipatnam, 1676. From A True and Exact Description of the most Celebrated East-India Coasts of Malabar and Coromandel. Wikimedia commons, public domain."
   credit: "Wikimedia Commons"
@@ -44,7 +44,7 @@ An accessible way to experiment with a chat function is *ChatGPT.* This tool can
 
 Searching with these kinds of chat tools produces lively stories, but not exactly the functionality that GLOBALISE would like to integrate in its search portal. The aim is not to provide descriptive answers, but search results in the form of a list of documents relevant to the question. Using two test versions of an experimental interface, first in the form of a notebook, then as a Streamlit app, I was able to ask a sample of 20 inventory numbers from the VOC archive questions about various topics in modern, natural language. This yielded varying results, from just a few to as many as fifteen relevant documents. For example, the question ‘which diseases are mentioned?’ yielded relevant references to scans, containing mentions of illnesses such as ‘*poraal vallende ziekte*’ (poral episodic disease) and ‘*cum obstructio nerv: optic*’.[^3]
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-image.png)
+![](https://id.globalise.nl/hdl:20.500.14722/static/media/digging-deeper-image-web.jpg)
 
 *Page from *missive* from Ceylon, 27 November 1751. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2775/file/NL-HaNA_1.04.02_2775_0536?eadID=1.04.02&unitID=2775&query=) CC0.*
 

@@ -4,11 +4,11 @@ subtitle: ""
 summary: "Documentation of Globalise data, methods, access, models and technical infrastructure."
 type: "section"
 slug: "data-and-documentation"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-11-23"
+dateUpdated: "2026-12-09"
 
 featured: false
 
@@ -20,7 +20,7 @@ hero:
   source: ""
   licence: ""
 
-related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontologies", "event-ontology", "reference-data", "technical-documentation", "accessing-the-data", "licences-and-reuse", "release-notes"]
+related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontologies", "ontology", "event-ontology", "reference-data", "technical-documentation", "accessing-the-data", "licences-and-reuse", "release-notes"]
 ---
 
 # Data & Documentation
@@ -45,6 +45,9 @@ The curated datasets about people, places, polities, commodities and other entit
 **[Data model & ontologies](/pages/research-responsibly/data/data-model.md)**
 Identifiers, the standards the data follows (IIIF, Web Annotation, Linked Art), the Globalise ontology and the event ontology.
 
+**[Globalise ontology](/pages/research-responsibly/data/ontology.md)**
+Definitions of all classes and properties in the Globalise ontology (GLOBo).
+
 **[Event ontology](/pages/research-responsibly/data/event-ontology.md)**
 Definitions of all event types that are recognised in the archives, grouped into seven categories.
 
@@ -52,7 +55,7 @@ Definitions of all event types that are recognised in the archives, grouped into
 Software, models, training data, code and publications for each step.
 
 **[Accessing the data](/pages/research-responsibly/data/access.md)**
-Where to find the data, models and code, and how to retrieve them. For the conditions under which you can reuse them, see [Licences & reuse](/pages/learn-get-started/licences.md) under Learn & get started.
+Where to find the data, models and code, and how to retrieve them.
 
 **[Release notes](/pages/footer/release-notes.md)**
 Changes to the data, models and portal.

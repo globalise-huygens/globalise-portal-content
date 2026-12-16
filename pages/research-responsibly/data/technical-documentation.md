@@ -8,7 +8,8 @@ status: "draft"
 
 authors: []
 datePublished: ""
-dateUpdated: "2026-12-03"
+
+dateUpdated: "2026-12-16"
 
 featured: false
 
@@ -83,7 +84,7 @@ The language of each page was identified from its transcription, line by line. O
 **Two classifications per line.** Each line was classified in two ways, restricted to ten languages known to occur in the corpus: Dutch, English, French, German, Latin, Italian, Portuguese, Spanish, Danish and Malay in Latin script.
 
 * **lingua** recognises a language from typical combinations of characters. It returns the most likely language and a confidence score. Its models were trained on modern texts; Malay was detected with its model for Indonesian.
-* **lexmatch** looks up each word of at least three characters in a word list per language, and returns the share of the line's words found in each list. Dutch has two lists: one of historical Dutch derived from [ground truth transcriptions of VOC documents](https://zenodo.org/record/6414086), and one of modern Dutch. The Latin list contains the most common Latin words; the other lists contain the 10,000 most frequent words in that language in the OpenSubtitles 2018 corpus (via [FrequencyWords](https://github.com/hermitdave/FrequencyWords)). The [lexicons](https://github.com/knaw-huc/globalise-tools/tree/main/pipelines/langdetect/lexicons) are published with the pipeline.
+* **lexmatch** looks up each word of at least three characters in a word list per language, and returns the share of the line's words found in each list. Dutch has two lists: one of historical Dutch derived from [ground truth transcriptions of documents of the Dutch East India Company (VOC)](https://zenodo.org/record/6414086), and one of modern Dutch. The Latin list contains the most common Latin words; the other lists contain the 10,000 most frequent words in that language in the OpenSubtitles 2018 corpus (via [FrequencyWords](https://github.com/hermitdave/FrequencyWords)). The [lexicons](https://github.com/knaw-huc/globalise-tools/tree/main/pipelines/langdetect/lexicons) are published with the pipeline.
 
 **Reconciling the two.** The two results were combined with a fixed set of rules ([gt_classify_language.py](https://github.com/knaw-huc/globalise-tools/blob/main/scripts/gt_classify_language.py)), applied in this order:
 
@@ -125,7 +126,7 @@ Pages with each language, alone or together with others: French 5,604; English 3
 | Globalise documents                                                           | Database and scripts for identifying documents, and for exporting the IIIF collection and manifests                              | <https://github.com/globalise-huygens/documents>                                          |
 | TANAP index and establishment reconstructions                                 | Introduction to the TANAP index, its coverage, and document lists per VOC establishment (Renate Smit, 2025)                      | <https://docs.globalise.huygens.knaw.nl/tanap/tanap-index-establishment-reconstructions/> |
 | GLOBALISE – Document Segmentation of the VOC Archives                         | The resulting documents, the evaluation, the method, and the code and inputs needed to reproduce them (5.7 GB)                   | <https://doi.org/10.34894/P826UY>                                                         |
-| GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799) | Document-level index entries from the TANAP and Nationaal Archief finding aids (version 4.0 used)                                | <https://doi.org/10.34894/OP20NM>                                                         |
+| GLOBALISE – Digitized Indexes of the Dutch East India Company OBP (1602-1799) | Document-level index entries from the TANAP and Nationaal Archief (Dutch National Archives) finding aids (version 4.0 used)                                | <https://doi.org/10.34894/OP20NM>                                                         |
 | Early Modern Dutch Colonial Court Records (Resilient Diversity project)       | Court cases of the Councils of Justice of Batavia and the Cape, used as documents in volumes without an index (version 3.0 used) | <https://doi.org/10.34894/S1BIHJ>                                                         |
 | Overzicht van Generale Missiven in het archief van de VOC                     | The *Generale Missiven* identified by hand (version 5.0 used, with corrected first and last scans of 3 missives)                 | <https://doi.org/10.34894/SRDMFU>                                                         |
 | GLOBALISE – VOC Document Segmentation Dataset                                 | Dataset for training and evaluating document segmentation (version 3.0 used)                                                     | <https://doi.org/10.34894/XAJ12C>                                                         |
@@ -256,7 +257,7 @@ Run from the deposit and two published datasets on 6 November 2026, the code rep
 
 ## GloBERTise
 
-GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained from scratch on transcriptions of the VOC archives, and therefore specialised in early modern Dutch as used in the archive. It is the basis for the entity and event recognition models.
+We created our own encoder: GloBERTise. GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained from scratch on transcriptions of the VOC archives, and therefore specialised in early modern Dutch as used in the archive. It is the basis for the entity and event recognition models, and produced text embeddings for the document segmentation module.
 
 | Component         | Link                                                   |
 | ----------------- | ------------------------------------------------------ |
@@ -264,7 +265,9 @@ GloBERTise is an encoder language model with a RoBERTa architecture, pre-trained
 | Pre-training code | <https://github.com/globalise-huygens/GloBERTise>      |
 | Evaluation code   | <https://github.com/globalise-huygens/GloBERTise-eval> |
 
-Publications: Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalization and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *Out-Of-Tune rather than Fine-Tuned* (`Verkijk2026`).
+Publications: Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalization and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *Out-Of-Tune rather than Fine-Tuned* (`Verkijk2026a`).
+
+Different than from some other historical encoder models, we did not filter out any noisy data from the pre-training dataset. We wanted the model to be familiar with the kind of noise it can come across in downstream tasks. Specific information on the paramater settings can be found in our pre-training code GitHub repo. There are several advantages of working with a domain-specific encoder model like GloBERTise. Firstly, it showed to perform better on our downstream tasks than any other models we tested. We show this in [our publication on event detection](https://aclanthology.org/2025.findings-acl.1060.pdf), [our publication on named entity recognition](https://anthology.ach.org/volumes/vol0003/fine-grained-named-entity-recognition-for-east/10.63744@DRbhWNTzqNzR.pdf), [our publication on embedding evaluation](https://aclanthology.org/2026.loreslm-1.45.pdf) and our intern's [master's thesis on Semantic Role Labelling](https://home.cltl.labs.vu.nl/static/data/theses/thesis_Hannah_Goossens_2025.pdf)). Secondly, it is much more lightweight than larger multilingual encoder models (and, of course, then generative LLMs), which is relevant when running inference with a model on five million scans. Thirdly, only using the archival texts as pre-training data ensures that we know for certain that any biases the model adopted from the data come from the archives. For more information about this, read the [page on Bias & Limitations](/pages/research-responsibly/ethics/bias-and-limitations.md). Creating GloBERTise allowed us to create completely sovereign technology for our event and entity recognition. 
 
 ## Named entity recognition
 
@@ -296,6 +299,8 @@ The labels and examples are taken from the annotation guidelines. Some labels (S
 | Annotations, training and inference code | <https://github.com/globalise-huygens/finegrained-hist-ner>                                  |
 | Inference model used on the corpus       | <https://huggingface.co/globalise/globalise-NER>                                             |
 | Training dataset (train A+B)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
+| Development model (train A+B)             | <https://huggingface.co/globalise/globalise_NER_token_classification>       |
+| Development model (train A+B+vocgm)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
 
 Publication: Arnoult, Nijman & Van Wissen (2025), *Fine-grained Named-Entity Recognition for the East-India Company domain* [@Arnoult2025].
 
@@ -336,7 +341,8 @@ Together, train A and train B contain about 5,900 entity mentions. Set B contain
 
 ### Choice of base model
 
-Five pretrained language models were fine-tuned on train A and compared. Validation scores are the mean of three runs. Test scores were measured on the three held-out documents, counting whole entities.
+Five pretrained language models were fine-tuned on train A and compared. Validation scores are the mean of three runs. 
+Test scores were measured on the three held-out documents, counting whole entities.
 
 | Base model                        | Parameters | Validation micro-F1 | Test micro-F1 |
 | --------------------------------- | ---------: | ------------------: | ------------: |
@@ -346,7 +352,12 @@ Five pretrained language models were fine-tuned on train A and compared. Validat
 | XLM-RoBERTa base                  |       277M |                77.1 |          55.1 |
 | XLM-RoBERTa large                 |       558M |                81.1 |          65.9 |
 
-The F1 score combines precision (the share of the entities found by the model that are correct) and recall (the share of the entities in the text that the model found). GloBERTise scored as well as XLM-RoBERTa large on the validation data and slightly better on the test documents, at less than a quarter of its size. It also learned faster (best result after 15 training epochs, against 29 to 40 for the other models). Because a smaller model is much cheaper to run on almost 5 million pages, GloBERTise was used as the basis for the NER models. GysBERT, a model trained on historical Dutch, was not tested, because much of its training data is literary text from outside the domain.
+The F1 score combines precision (the share of the entities found by the model that are correct) and recall 
+(the share of the entities in the text that the model found). GloBERTise scored as well as XLM-RoBERTa large on 
+the validation data and slightly better on the test documents, at less than a quarter of its size. 
+It also learned faster (best result after 15 training epochs, against 29 to 40 for the other models). 
+Because a smaller model is much cheaper to run on almost 5 million pages, GloBERTise was used as the basis for the NER models. 
+GysBERT, a model trained on historical Dutch, was not tested, because much of its training data is literary text from outside the domain.
 
 ### Adding external training data
 
@@ -388,36 +399,87 @@ Several categories occur only a few times in the test documents, so their scores
 
 ### The model used on the corpus
 
-The model applied to the corpus, [globalise/globalise-NER](https://huggingface.co/globalise/globalise-NER), is not one of the models evaluated in the paper. It was trained later, with the same method as the best model above: GloBERTise, fine-tuned for 40 epochs with class-agnostic co-training. Its training data were:
+The model used for inference, [globalise/globalise-NER](https://huggingface.co/globalise/globalise-NER), was trained on the OPB train/validation/test sets 
+and on the training split of the VOC-GM-NER corpus (set A+B+vocgm+dev+test).
+The model is based on GloBERTise, and fine-tuned for 40 epochs with class-agnostic co-training. 
 
-* the annotations of 25 documents. These partly differ from the documents used in the paper, and include the paper's three test documents;
-* the historical text of voc-gm-ner only, without the editorial notes, as the paper suggested in view of the score for ships.
+Because all annotated documents were used for training, there is no held-out evaluation of this model. 
+The scores of the A+B+vocgm model are the best available indication of its quality.
 
-Because all annotated documents were used for training, there is no held-out evaluation of this model. The scores above are the best available indication of its quality. With more training data, the model is likely to perform at least as well as the best model in the paper, but this has not been measured.
+## Event detection & classification
 
-For inference, the normalised text of each inventory is split into sequences of at most 200 tokens.
+Event detection and classification is done with nine models fine-tuned on GloBERTise. Each fine-tuned model has jointly learned to detect and classify. We use nine different models where each model is an expert on a subset of the event categories defined for this task (since there are 75 in total). This combination of classifiers detect which words refer to an event and assign an event type from the [event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology) to them.
 
-<!-- TODO: Sophie: confirm the above; please make it shorter and make it reflect the actual model used. Also please update HuggingFace model card. -->
+| Component                                         | Link                                                                                            |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Event ontology and annotation guidelines          | <https://github.com/globalise-huygens/nlp-event-detection/wiki>                                 |
+| Collection of event classifier models             | <https://huggingface.co/collections/StellaVerkijk/robe-event-classifiers-for-globalise>         |
+| Pilot code                                        | <https://github.com/globalise-huygens/nlp-event-detection>                                      |
+| Lexical approach to event detection               | <https://github.com/globalise-huygens/nlp-event-lexical-approach>                               |
+| Evaluation of event classifiers                   | <https://github.com/globalise-huygens/nlp-event-classifier-evaluation>                          |
+| Validation of model output by external historians | <https://github.com/globalise-huygens/nlp-event-external-machine-output-validation>             |
 
-## Event detection
-
-Event detection is done in two steps, both with models fine-tuned from GloBERTise: a detection model marks the words that refer to an event, and a classification model assigns an event type from the [event ontology](/pages/research-responsibly/data/data-model.md#the-event-ontology).
-
-| Component                                         | Link                                                                                |
-| ------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Event ontology and annotation guidelines          | <https://github.com/globalise-huygens/nlp-event-detection/wiki>                     |
-| Event detection model                             | <https://huggingface.co/globalise/GloBERTise-event-detector-general>                |
-| Event classification model                        | <https://huggingface.co/globalise/GloBERTise-event-classifier-general>              |
-| Pilot code                                        | <https://github.com/globalise-huygens/nlp-event-detection>                          |
-| Lexical approach to event detection               | <https://github.com/globalise-huygens/nlp-event-lexical-approach>                   |
-| Evaluation of event classifiers                   | <https://github.com/globalise-huygens/nlp-event-classifier-evaluation>              |
-| Validation of model output by external historians | <https://github.com/globalise-huygens/nlp-event-external-machine-output-validation> |
-
-Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives* (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), *Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text* (`Verkijk2024`).
+Publications: Verkijk & Vossen (2023), *Sunken Ships Shan't Sail: Ontology Design for Reconstructing Events in the Dutch East India Company Archives* (`Verkijk2023a`); Verkijk, Sommerauer & Vossen (2024), *Studying Language Variation Considering the Re-Usability of Modern Theories, Tools and Resources for Annotating Explicit and Implicit Events in Centuries Old Text* (`Verkijk2024`); Verkijk, Vossen & Sommerauer (2025), *Language Models Lack Temporal Generalisation and Bigger is Not Better* (`Verkijk2025`); Verkijk & Vossen (2026), *ROBE: Reversed-Order-Biased-Experts for Extracting Extreme Long-tail Events from Historical Texts* (`Verkijk2026b`).
 
 ### Methodology and evaluation
 
-Content to be developed.
+The event extraction models were developed in four main steps: collecting training data through human-annotation, pre-training and fine-tuning models, evaluation, and inference. We will elaborate on each step in the following subsections.
+
+#### Annotation
+
+Human-annotation was a process of several years. We first defined the event classes we wanted to extract and formulated a 12-page annotation guideline. This guideline was sharpened at different moments in the annotation process. The event classes we defined were gathered in an ontology that allows for automatic inference between event classes. Any references to events were labelled, regardless of whether we think they actually happened or not (in "the ship did not leave", we still label "leave" as a _Leaving_ event). Annotation was done in teams of two expert historians. We calculated inter-annotator-agreement (IAA) on event detection & classification at three different moments in the annotation process. We used the following metric to calculate IAA:
+
+Ā = ½ (A^xy / S^x + A^xy / S^y)
+
+where _A^xy_ is the number of spans both teams labeled with the same event class (using span overlap, not exact span matching), _S^x_ is the total number of spans annotated with an event class by one annotator team and _S^y_ is the total number of spans annotated with an event class by the other annotator team. We calculate the ratio of agreed upon annotations for both teams. The average of these two ratios is our final agreement score. See the Table underneath for the average agreement scores on event detection + classification (Det. + Class.) and class agreement scores (Class.) between teams in different annotation rounds (R = Round). Agreement was based on partial span overlap. _Before Resolution_ means we apply strict event type matching (if one team annotates _Translocation_ and the other _Transportation_ we count it as no agreement) and _After Resolution_ means we apply the relationships between events as defined as the ontology as a less strict event type matching scheme (we count _Translocation_ and _Transportation_ as a case of agreement because they are only one step away from each other in the taxonomic relations as defined in the ontology). For more elaborate information on our annotation process, we refer to [our paper](https://aclanthology.org/2024.vardial-1.15.pdf)
+
+
+|                   | **Det. + Class.** |         | **Class.** |     |
+|-------------------|-------------------|---------|------------|-----|
+|                   | R2                | R3      | R2         | R3  |
+| Before Resolution | .49               | .57     | .70        | .68 |
+| After Resolution  | .55               | .72     | .78        | .86 |
+
+
+In total, we annotated 280 scans by hand that served as training data. We annotated 18 scans that served as test data. For the test data, two to four different teams annotated each scan independently from each other. We then adjudicated the annotations by taking the majority vote where possible, and otherwise by reconsidering the annotation guidelines and consulting historians once again.
+
+
+#### Pre-training and fine-tuning models
+
+We pre-trained our own bespoke encoder model that served as the basis for our event extraction module: GloBERTise. This model is described in [its own section](#globertise) on this page.
+
+We then fine-tuned GloBERTise with the human-annotated data. This was done by adopting a new methodology that we developed to protect the long-tail, which we call _Reversed-Order-Biased Experts_ (ROBE). Our data has an extremely large long-tail. Of the 76 classes that are featured in the training data, 62 have a representation of less than 100 tokens, while the top class (Communication) has a representation of 794 tokens. Therefore, we decided to train 9 different classifiers. 8 of them are experts trained only on a subset of the total group of event classes. We have five experts that were trained on subsets of events that were grouped according to their representation in the training data. For example, we have an expert on the least frequent classes in the training data (with a representation of 10-30 tokens), an expert for the events with a representation of 30-100, etcetera. We also have three experts that were trained on events that were grouped on semantically similar events, because some events might have very different representations but might still be semantically similar. This semantic similarity might help the model find the less represented events in that category. As such, we have an expert for events related to possession, an expert for events related to translocation and an expert for events related to violence, conflict and oppression. We then write a heuristic rule that defines which classifier gets priority over which other classifiers. The classifier (expert) trained on the events that have the least amount of representation in the training data get priority over all others. The expert trained on events related to violence, conflict and oppression gets the second highest priority. The classifier with the lowest priority was one fine-tuned on all events simultaneously. More about this method can be found in [our paper](https://ceur-ws.org/Vol-4340/paper21.pdf).
+
+#### Evaluation
+
+Before testing our final implementation, we also tested different pre-trained models on the task of event detection (not classifying triggers but only detecting them). This test was done when we only had part of the training data available: 107 scans. We performed 15-fold cross-validation on this data to evaluate and we repeated our experiment over 5 seeds. GloBERTise outperforms all others, as shown in the following table:
+
+|              |GysBERT | GysBERT-v2 | XLM-R | BERTje | RobBERT | mBERT | GloBERTise | CRF  | lexicon  |
+|--------------|--------|------------|-------|--------|---------|-------|------------|------|----------|
+| P-event      | 0.69   | 0.71       | 0.62  | 0.64   | 0.63    | 0.63  | 0.69       | 0.57 | **0.83** |
+| R-event      | 0.40   | 0.39       | 0.39  | 0.36   | 0.37    | 0.43  | **0.50**   | 0.30 | 0.22     |
+| F1-event     | 0.49   | 0.48       | 0.46  | 0.45   | 0.45    | 0.50  | **0.56**   | 0.39 | 0.34     |
+| mention acc. | 0.55   | 0.53       | 0.52  | 0.47   | 0.50    | 0.57  | **0.64**   | 0.40 | 0.34     |
+
+*Scores on detecting events, averaged over data folds and seeds. The best score in each row is in bold. Original table in [@Verkijk2025].*
+
+We also tested different implementations of ROBE. These models were trained with all available training data (280 scans) and tested on the dedicated test data (18 scans). We recognise this test sample is very small, and therefore might not be conclusive. The ROBE+ implementation performed best, which is the one we applied to the complete archive.
+
+|     |**Lexicon** | | | **EtE** | | | **EtE+synth** | | | **ROBE** | | | **ROBE+** | | | |
+|-----|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|     | P | R | F1 | P | R | F1 | P | R | F1 | P | R | F1 | P | R | F1 | Supp. |
+| overall | **0.69** | 0.14 | 0.23 | 0.29 | *0.20* | 0.24 | 0.42 | 0.19 | 0.26 | *0.45* | *0.20* | **0.28** | 0.31 | **0.25** | 0.27 | 626 |
+| translocation | **0.77** | 0.25 | 0.38 | 0.66 | 0.59 | 0.62 | *0.75* | 0.49 | 0.59 | 0.74 | 0.51 | 0.60 | 0.66 | **0.65** | **0.65** | 208 |
+| violence | **1.00** | 0.03 | 0.05 | 0.20 | 0.04 | 0.07 | *0.40* | *0.08* | *0.14* | 0.38 | *0.08* | 0.13 | 0.31 | **0.12** | **0.18** | 73 |
+
+*Scores on classifying events (P = precision, R = recall, Supp. = support, the number of events in the test data). The best score in each row is in bold, the second best in italics. Original table in [Verkijk & Vossen 2026](https://ceur-ws.org/Vol-4340/paper21.pdf).*
+
+
+We also asked external historians to evaluate our event labels in two iterations of a workshop we hosted. A total of 15 people validated 907 non-unique predictions, and found them to be useful 77% of the time.
+
+#### Inference
+
+We ran the ROBE+ classifiers on all 5 million scans on the Snellius national supercomputer, hosted by SURF. We were given compute under grant numbers EINF-11854 and EINF-18858.
 
 <!-- TODO: document the full event detection methodology (annotation, training data, models used for the portal data, inference, evaluation). Confirm which models produced the event annotations on the portal. -->
 
@@ -427,7 +489,10 @@ Content to be developed.
 
 <!-- TODO: document the code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
 
-Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
+Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, 
+the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or 
+thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were 
+later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
 
 **Totals.** The statistics report gives 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. This total counts the 5,455,158 adjectives derived from location names twice, so the number of distinct annotations is about 125.7 million. 70,218,480 annotations resolve to an entity or concept URI.
 
@@ -445,7 +510,8 @@ Links are stored separately from the entity annotations, one row per link, with 
 | Manual linking                     | 7,086,696  | Mainly persons and places                                       | 5,876,699                          |
 | Other (three smaller methods)      | 229,502    | Mainly persons                                                  | 125,012                            |
 
-When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement recorded in its comments; it did not add a row.
+When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement 
+recorded in its comments; it did not add a row.
 
 <!-- TODO: explain the methods "definitive_linking" and "cluster_propagation", and the difference between "Manual linking" and "manual". -->
 
@@ -565,6 +631,6 @@ To help researchers deal with the spelling variation in the archive, the portal 
 | Kweepeer                  | Query expansion service. See [Query expansion](#query-expansion)                                                  | <https://github.com/knaw-huc/kweepeer>                           |
 | Globalise MCP server      | Model Context Protocol server that gives AI assistants read-only access to the search indices and persistent data | <https://github.com/globalise-huygens/globalise-mcp>             |
 
-The MCP server is designed to run as a separate service next to the portal, so that heavy use by AI assistants does not slow down the portal itself. It queries the same search indices. To limit the load on them, it caches responses for 15 minutes, limits the number of simultaneous requests, applies timeouts and caps the size of result sets, and limits each client to 60 requests per minute. See [Accessing the data](/pages/research-responsibly/data/access.md#mcp-server).
+The MCP server is designed to run as a separate service next to the portal, so that heavy use by AI assistants does not slow down the portal itself. It queries the same search indices. To limit the load on them, it caches responses for 15 minutes, limits the number of simultaneous requests and the time a request may wait for its turn, applies timeouts, limits the length and complexity of queries, caps the size of result sets, and limits each client to 60 tool calls per minute. See [Accessing the data](/pages/research-responsibly/data/access.md#mcp-server).
 
 <!-- TODO: add a short description of the portal's technical architecture (search index, hosting) once final. -->

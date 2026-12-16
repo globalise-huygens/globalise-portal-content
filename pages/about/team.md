@@ -4,7 +4,7 @@ subtitle: ""
 summary: "The people, institutions and partners involved in Globalise."
 type: "page"
 slug: "team-and-partners"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

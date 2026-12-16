@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070-web.jpg"
   alt: ""
   caption: ""
   credit: ""
@@ -42,7 +42,7 @@ The answer is deceptively simple: the VOC generally did not talk about cloves. I
 
 To help people with finding what they’re looking for in the archives, GLOBALISE aims to provide several reference datasets. The first of these, [a dataset on the commodities of the early modern Indian Ocean World sourced from existing datasets based on the VOC archives](https://hdl.handle.net/10622/YAWDOV) has now been published.
 
-![Four people and a bird look at the wares on display in a Market Stall in Batavia.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070.jpg)
+![Four people and a bird look at the wares on display in a Market Stall in Batavia.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-sk-a-4070-web.jpg)
 
 **A Market Stall in Batavia*, attributed to Albert Eckhout,  c. 1640 – c. 1666. [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.10087), CC0.*
 
@@ -64,7 +64,7 @@ To illustrate the aforementioned tree-like structure, let’s take a closer look
 
 “A device for enclosing and protecting a light source, usually consisting of walls of a translucent material, usually glass, formerly also often horn, set between some uprights and covered with a hood.”
 
-![An old woman looks at coins with a lantern that's opened at the front.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-lantaarn-2-rijksmuseum-van-der-witt.jpg)
+![An old woman looks at coins with a lantern that's opened at the front.](https://id.globalise.nl/hdl:20.500.14722/static/media/thesaurus-treasures-lantaarn-2-rijksmuseum-van-der-witt-web.jpg)
 
 **Oude vrouw bekijkt munte*n, Thomas van der Wilt*.* [Rijksmuseum](http://hdl.handle.net/10934/RM0001.COLLECT.47177), CC0.*
 

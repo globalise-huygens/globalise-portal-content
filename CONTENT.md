@@ -19,28 +19,23 @@ Research guides are included in the structure, but their substantive content wil
 
 ## 1. Home
 
+All Home content is in `pages/home.md`, the portal's landing page. HOME-02 to HOME-05 are sections of that file, each marked with an HTML comment carrying its ID. Elsewhere in this plan, a section's "landing page" is the `index.md` in its folder.
+
 | ID      | Page                 | File                       | Purpose / key questions                                                                               | Suggested length      | Owner / source                         | Priority  | Status  | Dependencies         |
 | ------- | -------------------- | -------------------------- | ----------------------------------------------------------------------------------------------------- | --------------------- | -------------------------------------- | --------- | ------- | -------------------- |
-| HOME-01 | Home                 | `pages/home.md`            | What is Globalise? What can I search? Where should I start?                                           | 200 words + cards | Editorial team                         | Essential | planned | Final UI             |
-| HOME-02 | What can I search?   | Component on Home          | What archival material, metadata, entities and other data can users search? What are the limitations? | 150 words         | Project team                      | Essential | planned | Final data model & search index     |
-| HOME-03 | Content warning      | Component + link to Ethics | What kind of colonial material might users encounter?                                                 | 50 words          | Manjusha                  | Essential | planned | none          |
-| HOME-04 | Explore the data     | Component                  | Provide visual entry points into the archive and the reference data                                   | —                     | External contributors + editorial team | Essential | planned | Final UI |
-| HOME-05 | Featured guides      | Component                  | Demonstrate research applications through selected research guides                                    | —                     | External contributors   + editorial team                | Essential | planned | Guide selection      |
+| HOME-01 | Home                 | `pages/home.md`            | What is Globalise? What can I search? Where should I start?                                           | 200 words + cards | Editorial team                         | Essential | draft   | Final UI             |
+| HOME-02 | What can I search?   | Section of `pages/home.md` | What archival material, metadata, entities and other data can users search? What are the limitations? | 150 words         | Project team                      | Essential | draft   | Final data model & search index     |
+| HOME-03 | Content warning      | Section of `pages/home.md`, links to Ethics | What kind of colonial material might users encounter?                                                 | 50 words          | Manjusha                  | Essential | draft   | none          |
+| HOME-04 | Where to start       | Section of `pages/home.md` | Tiles linking to the Catalogue, Research guides, Learn & get started, Research responsibly and About  | —                     | External contributors + editorial team | Essential | planned | Final UI |
+| HOME-05 | Featured guides      | Section of `pages/home.md` | Demonstrate research applications through selected research guides (linked from the Research guides tile) | —                     | External contributors   + editorial team                | Essential | planned | Guide selection      |
 
-## 2. Explore
+## 2. Research guides
 
-Explore offers two routes into the material: tiles that open the data (the archive and the reference data), and research guides written by researchers. The former Collections and Themes are merged into Research guides.
-
-| ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EXPLORE-01 | Explore | `pages/explore/index.md` | Orient users to the data entry points and the research guides | 100–300 | Editorial team | Recommended | draft | Final UI; guide selection |
-| EXPLORE-02 | Explore the data | Component on `pages/explore/index.md` | Tiles linking to the Catalogue (the archive) and directly to the results tabs in Search for Places, Persons, Ships, Polities & rulers, Organisations and Thesaurus | One line per tile | Editorial team + development team | Essential | draft | Search URLs per entity type |
-
-### 2.1 Research guides
+Research guides are written by researchers and show how Globalise can be used to investigate a category of material or a historical theme. In the navigation they sit under Learn & get started; the files stay in `pages/explore/research-guides/`. The former Explore page, with tiles opening the data, is gone: the Catalogue and the Thesaurus are in the navigation bar.
 
 | ID       | Page                     | File                                          | Purpose / key questions                                                                                   | Suggested length                                                    | Owner / source        | Priority  | Status  | Dependencies    |
 | -------- | ------------------------ | --------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | --------------------- | --------- | ------- | --------------- |
-| GUIDE-01 | Research guides overview | `pages/explore/research-guides/README.md`     | Explain what research guides are and how they support research                                            | 300–500 words                                                       | Editorial team        | Essential | draft   | Guide selection |
+| GUIDE-01 | Research guides overview | `pages/explore/research-guides/index.md`      | Explain what research guides are and how they support research                                            | 300–500 words                                                       | Editorial team        | Essential | draft   | Guide selection |
 | GUIDE-02 | Individual guides        | `pages/explore/research-guides/...`           | How can Globalise be used to investigate this category of material (template `collection.md`) or this historical theme (template `theme.md`)? | 100–150 words + examples (category); ~1,000 words (theme) | External contributors | Essential | planned | Commissioning   |
 
 #### Planned guides to a category of material
@@ -72,16 +67,15 @@ The list is non-exhaustive.
 
 | ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LEARN-01 | Learn & Get Started | `pages/learn-get-started/index.md` | Where does a new user begin? Orient users to the section | 200–400 | Editorial team | Essential | planned | Final UI |
-| LEARN-02 | Searching & browsing | `pages/learn-get-started/searching-browsing/index.md` | Orient users to the search and browse guides | 100–300 | Editorial team | Essential | planned | Final search |
-| LEARN-03 | Searching | `pages/learn-get-started/searching-browsing/searching.md` | How does full-text and structured search work? | 800–1,200 | Editorial team + developers | Essential | draft | Final search |
-| LEARN-04 | Filters & facets | `pages/learn-get-started/searching-browsing/facets.md` | How do search and facets work together? | 500–800 | Editorial team + developers | Essential | planned | Final facets |
-| LEARN-05 | Browsing | `pages/learn-get-started/searching-browsing/browsing.md` | How do users explore documents, entities, maps and other entry points? | 600–900 | Editorial team + developers | Essential | planned | Final UI |
-| LEARN-06 | Understanding results | `pages/learn-get-started/searching-browsing/results.md` | What do result fields, highlights and rankings mean? | 600–900 | Project team + developers | Essential | planned | Final UI |
-| LEARN-07 | Using Globalise with an AI assistant | `pages/learn-get-started/ai-assistant.md` | How do users connect an AI assistant to the Globalise MCP server? What can they ask, and how should they check the answers? | 600–900 | Editorial team + developers | Essential | draft | Final MCP server |
-| LEARN-08 | Research workflow | `pages/learn-get-started/research-workflow.md` | How can a user move from a research question to archival evidence, inspecting scans, transcriptions, metadata and annotations along the way? | 700–1,000 | Project team | Recommended | planned | Examples |
-| LEARN-09 | Citation guide | `pages/learn-get-started/citation.md` | How should documents, entities, datasets and portal output be cited? | 200 | Project team | Essential | draft | Persistent IDs |
-| LEARN-10 | Licences & reuse | `pages/learn-get-started/licences.md` | What can users reuse and under what conditions? | 500–800 | Editorial team | Essential | draft | Licence decisions |
+| LEARN-01 | Learn & Get Started | `pages/learn-get-started/index.md` | Where does a new user begin? Orient users to the section | 200–400 | Editorial team | Essential | approved | Final UI |
+| LEARN-02 | Searching & browsing | `pages/learn-get-started/searching-browsing/index.md` | Orient users to the search and browse guides | 100–300 | Editorial team | Essential | approved | Final search |
+| LEARN-03 | Searching | `pages/learn-get-started/searching-browsing/searching.md` | How does full-text and structured search work? | 800–1,200 | Editorial team + developers | Essential | approved | Final search |
+| LEARN-04 | Filters & facets | `pages/learn-get-started/searching-browsing/facets.md` | How do search and facets work together? | 500–800 | Editorial team + developers | Essential | approved | Final facets |
+| LEARN-05 | Browsing | `pages/learn-get-started/searching-browsing/browsing.md` | How do users explore documents, entities, maps and other entry points? | 600–900 | Editorial team + developers | Essential | approved | Final UI |
+| LEARN-06 | Understanding results | `pages/learn-get-started/searching-browsing/results.md` | What do result fields, highlights and rankings mean? | 600–900 | Project team + developers | Essential | approved | Final UI |
+| LEARN-07 | Using Globalise with an AI assistant | `pages/learn-get-started/ai-assistant.md` | How do users connect an AI assistant to the Globalise MCP server? What can they ask, and how should they check the answers? | 600–900 | Editorial team + developers | Essential | approved | Final MCP server |
+| LEARN-09 | Citation guide | `pages/learn-get-started/citation.md` | How should documents, entities, datasets and portal output be cited? | 200 | Project team | Essential | approved | Persistent IDs |
+| LEARN-10 | Licences & reuse | `pages/learn-get-started/licences.md` | What can users reuse and under what conditions? | 500–800 | Editorial team | Essential | approved | Licence decisions |
 
 LEARN-03 to LEARN-06 sit under Searching & browsing (`searching-browsing/`).
 
@@ -89,10 +83,10 @@ LEARN-03 to LEARN-06 sit under Searching & browsing (`searching-browsing/`).
 
 | ID | Page | File | Purpose / key questions | Suggested length | Owner / source | Priority | Status | Dependencies |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RES-01 | Resources | `pages/learn-get-started/resources/index.md` | Introduce the wider resource collection | 300–500 | Editorial team | Recommended | planned | — |
-| RES-02 | Bibliography | `pages/learn-get-started/resources/bibliography.md` | Provide a curated reading list | Variable | Editorial team | Recommended | draft | Bibliography |
-| RES-03 | Related projects & databases | `pages/learn-get-started/resources/related-projects.md` | Point users towards complementary resources | Variable | Editorial team | Recommended | draft | Curated list |
-| RES-04 | Videos | `pages/learn-get-started/resources/videos.md` | Short videos introducing the VOC and Globalise | Variable | Manjusha / Melinda | Recommended | planned | Video production |
+| RES-01 | Resources | `pages/learn-get-started/resources/index.md` | Introduce the wider resource collection | 300–500 | Editorial team | Recommended | approved | — |
+| RES-02 | Bibliography | `pages/learn-get-started/resources/bibliography.md` | Provide a curated reading list | Variable | Editorial team | Recommended | approved | Bibliography |
+| RES-03 | Related projects & databases | `pages/learn-get-started/resources/related-projects.md` | Point users towards complementary resources | Variable | Editorial team | Recommended | approved | Curated list |
+| RES-04 | Videos | `pages/learn-get-started/resources/videos.md` | Short videos introducing the VOC and Globalise | Variable | Manjusha / Melinda | Recommended | approved | Video production |
 
 ## 4. About Globalise
 
@@ -195,7 +189,7 @@ Some information should not live on only one page.
 
 ### Content warning
 
-A concise warning should appear prominently on Home (the landing page) and where users encounter potentially sensitive archival material. It should link to the fuller explanation under Research responsibly › Ethics & Colonial Context.
+A concise warning should appear prominently on Home (the landing page, `pages/home.md`) and where users encounter potentially sensitive archival material. It should link to the fuller explanation under Research responsibly › Ethics & Colonial Context.
 
 ### Citation
 
@@ -231,7 +225,7 @@ The portal should make three different user needs visible:
 
 ### Researching with Globalise
 
-**Explore (Collections + Themes)**
+**Research guides** (under Learn & get started), with Search, the Catalogue and the Thesaurus
 
 “How can I use this material to investigate historical questions?”
 

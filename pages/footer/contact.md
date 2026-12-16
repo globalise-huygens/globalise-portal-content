@@ -4,7 +4,7 @@ subtitle: ""
 summary: "Contact information and instructions for reporting errors or problems."
 type: "page"
 slug: "contact-and-feedback"
-status: "draft"
+status: "approved"
 
 authors: []
 datePublished: ""

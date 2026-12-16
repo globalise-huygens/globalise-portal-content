@@ -31,7 +31,7 @@ Globalise makes it possible to search millions of pages of colonial archives in 
 
 ## Read critically
 
-The [guide to the VOC archives](/pages/research-responsibly/voc-archives-guide.md#what-do-you-need-to-be-aware-of-when-using-historical-archives-like-the-records-of-the-voc) explains what to keep in mind when reading the VOC archives, and lists the questions to ask of any document: what its purpose was, who wrote it and for whom, where else the same events were recorded, and which other sources exist, inside and outside the VOC archives.
+The [guide to the archives of the Dutch East India Company (VOC)](/pages/research-responsibly/voc-archives-guide.md#what-do-you-need-to-be-aware-of-when-using-historical-archives-like-the-records-of-the-voc) explains what to keep in mind when reading the VOC archives, and lists the questions to ask of any document: what its purpose was, who wrote it and for whom, where else the same events were recorded, and which other sources exist, inside and outside the VOC archives.
 
 On the portal, these questions start with a search result. A result is a small piece taken from a much larger document, and it only makes sense in the context of that document. Before you draw conclusions from it, open the document it comes from and read the surrounding pages. Keep in mind, too, that the portal makes the VOC archives easier to use than many other sources on the same subjects; it does not make them more complete.
 

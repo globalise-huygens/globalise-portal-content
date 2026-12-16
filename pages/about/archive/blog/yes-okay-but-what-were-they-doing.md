@@ -18,7 +18,7 @@ originalPublication:
 featured: false
 
 hero:
-  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-ng-2008-60-25.jpg"
+  src: "https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-ng-2008-60-25-web.jpg"
   alt: ""
   caption: "NG-2008-60-25"
   credit: ""
@@ -62,7 +62,7 @@ After two manual annotation rounds, we analyzed all annotations and extracted wo
 
 We used the first version of the lexicon for pre-annotation of documents and gathered annotators’  feedback on the quality of the token-type pairs, adding as well as deleting token-type pairs here and there: essential changes though not drastic ones.  
 
-![Adrianus Canter Visscher, Two young princes receive the blessing, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-59796d8b.png)
+![Adrianus Canter Visscher, Two young princes receive the blessing, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-59796d8b-web.jpg)
 
 *Adrianus Canter Visscher, *Two young princes receive the blessing*, c.1675-c.1725. [Rijksmuseum Amsterdam, CC0](https://id.rijksmuseum.nl/200563788).*
 
@@ -100,7 +100,7 @@ The lexicon in csv format along with a more technical description is available o
 
 *Let’s* [***Collaborate***](https://transcriptions.globalise.huygens.knaw.nl/?indexName=docs-2024-03-18&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoiYm9udGdlbm9vZHNjaGFwIGJvbmRnZW5vb2RzY2hhcCBib25kZ2Vub290c2NoYXAgYm9uZGdlbm9vZCBhbGlhbnRpZSBhbGxpYW50aWUgYm9udGdlbm9vdCBib25kZ2Vub290IGJvbnRnZW5vb3RzY2hhcCBib250Z2Vub29kIiwidGVybXMiOnt9fQ%3D%3D)*!*
 
-![Adrianus Canter Visscher, Two Moorish ladies, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-f19cd7eb.png)
+![Adrianus Canter Visscher, Two Moorish ladies, c.1675-c.1725. Rijksmuseum Amsterdam, CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-f19cd7eb-web.jpg)
 
 *Adrianus Canter Visscher, *Two Moorish ladies,* c.1675-c.1725. [Rijksmuseum Amsterdam, CC0](https://id.rijksmuseum.nl/200563792).*
 
