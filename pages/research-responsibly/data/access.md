@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How to access Globalise data through APIs, bulk downloads and repositories."
 type: "page"
 slug: "accessing-the-data"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-13"
 
 featured: false

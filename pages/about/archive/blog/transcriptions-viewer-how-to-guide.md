@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Melinda Susanto, originally published on the Globalise project website on 3 July 2025."
 type: "archived-post"
 slug: "transcriptions-viewer-how-to-guide"
-status: "draft"
+status: "published"
 
 authors: ["Melinda Susanto"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/transcriptions-viewer-how-to-guide/"
   date: "2025-07-03"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 3 July 2025 ([original URL](https://globalise.huygens.knaw.nl/transcriptions-viewer-how-to-guide/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 3 July 2025 (original URL: `https://globalise.huygens.knaw.nl/transcriptions-viewer-how-to-guide/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -38,7 +38,7 @@ related: ["archive"]
 
 The Dutch East India Company (VOC) records are in the Nationaal Archief Den Haag, under the number [1.04.02](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02). These trading company records span two centuries and cover a wide range of maritime Asia as well as the Cape of Good Hope. In addition to information pertaining to commercial activities of the company, this rich resource also provides glimpses into interactions between the VOC, political powers and communities across these regions. An [introduction in English by F. S. Gaastra](https://www.nationaalarchief.nl/sites/default/files/afbeeldingen/toegangen/NL-HaNA_1.04.02_introduction-VOC.pdf) provides more detailed guidance on these archives.
 
-The GLOBALISE corpus comprises of *Overgekomen Brieven en Papieren* (Received Letters and Papers) inventory numbers **1053-4454** and **7527-11024**. GLOBALISE’s [Transcriptions Viewer](https://transcriptions.globalise.huygens.knaw.nl/) enables searching through the HTR results of approximately 5 million scans of these records. The infrastructure aims to facilitate research around [key themes](https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/). Possibilities includes tracing the movements of individuals, objects, and ideas across regions, as well as explorations into new themes that were previously not as easily searchable through analogue means. This guide provides examples of typical search queries. If you have a new question, feel free to reach out to us!
+The GLOBALISE corpus comprises of *Overgekomen Brieven en Papieren* (Received Letters and Papers) inventory numbers **1053-4454** and **7527-11024**. GLOBALISE’s [Transcriptions Viewer](https://transcriptions.globalise.huygens.knaw.nl/) enables searching through the HTR results of approximately 5 million scans of these records. The infrastructure aims to facilitate research around [key themes](/pages/about/archive/mission-research-themes.md). Possibilities includes tracing the movements of individuals, objects, and ideas across regions, as well as explorations into new themes that were previously not as easily searchable through analogue means. This guide provides examples of typical search queries. If you have a new question, feel free to reach out to us!
 
 ## Before you begin
 
@@ -264,7 +264,7 @@ The VOC archives are rich with information about objects, whether as commodities
 
 For example, a search for ‘**parelmoer**‘ (mother of pearl) initially only returns **3 pages** of results, but a search using ‘**[parelmoer~](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoicGFyZWxtb2VyfiIsInRlcm1zIjp7fX0%3D)**‘ returns **1259 pages**. Reading up on contemporaneous texts from the early modern period may also shed light on other relevant terms. In the context of shells, Georg Eberhard Rumphius’ [D’Amboinsche Rariteitenkamer](https://books.google.nl/books?id=Ui1MAAAAcAAJ) (1705) provides more names and keywords to search for, even names in local languages. By compiling a search of relevant keywords, such as **[schelpen~](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0Ijoic2NoZWxwZW5%2BIiwidGVybXMiOnt9fQ%3D%3D)**, **[schulpen~](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0Ijoic2NodWxwZW5%2BIiwidGVybXMiOnt9fQ%3D%3D)**, **[schaalvis~](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0Ijoic2NoYWFsdmlzfiIsInRlcm1zIjp7fX0%3D)**, **[hoorntjes~](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoiaG9vcm50amVzfiIsInRlcm1zIjp7fX0%3D)**, it is possible to find more results. Of course, more research needs to be done to understand how terms relate to each other, to distinguish between different species of molluscs, or the relationship between materiality of such objects and the living species which they were derived from.
 
-Another useful tool for keyword exploration is the [Word2Vec tool](https://lab.globalise.huygens.knaw.nl/experiments/GLOBALISE_Word2Vec_Lab/). This tool can assist to find keywords that occur in similar contexts within the GLOBALISE corpus. To run this tool online, click on Option One: **Open this notebook in Google Colab**.
+Another useful tool for keyword exploration is the [Word2Vec tool](https://doi.org/10.5281/zenodo.15038313). This tool can assist to find keywords that occur in similar contexts within the GLOBALISE corpus. To run this tool online, click on Option One: **Open this notebook in Google Colab**.
 
 To start, click the **play icon**, one at a time, from the top of the page. Each cell will display a **check mark** once it is successfully run. Then continue down the page, clicking the play icon on the next cell below. Once everything is ready, you can insert your own keywords to replace the given examples. Note that it is only possible to search for **one** word, not **multiple** words, and it must all be in **lowercase**. If the tool returns an error when searching a particular keyword, this means that the term does not exist within the GLOBALISE corpus.
 
@@ -296,7 +296,7 @@ This is a suggested workflow on how to conduct a search query in case of minimal
 
 2\. Insert the modern Dutch word into this [semantic dictionary](https://ivdnt.org/corpora-lexica/diamant/) to try and identify relevant historical terms.
 
-3\. Additionally, the [Word2Vec model](https://lab.globalise.huygens.knaw.nl/experiments/GLOBALISE_Word2Vec_Lab/) may yield further relevant historical keywords for searching.
+3\. Additionally, the [Word2Vec model](https://doi.org/10.5281/zenodo.15038313) may yield further relevant historical keywords for searching.
 
 4\. Enter a historical term to start a search query in the Transcriptions Viewer.
 
@@ -350,7 +350,7 @@ With thanks to Manjusha Kuruppath, Lodewijk Petram, Kay Pepping and Brecht Nijma
 
 We welcome your feedback and suggestions about using the Transcriptions Viewer through this [feedback form](https://globalise.canny.io/transcriptions-viewer/).
 
-If you have any further questions or comments about the GLOBALISE project in general, feel free to reach out to us through our [contact form](https://globalise.huygens.knaw.nl/contact-us/).
+If you have any further questions or comments about the GLOBALISE project in general, feel free to reach out to us through our [contact form](/pages/footer/contact.md).
 
 **Disclaimer:** This tutorial features links to external resources for reference and further reading. We endeavour to keep these links up-to-date, however we do not take responsibility for the content and security of external websites, kindly make use of these links and tools at your own discretion.
 

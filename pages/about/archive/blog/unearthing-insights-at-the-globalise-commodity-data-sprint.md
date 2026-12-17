@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Kay Pepping, originally published on the Globalise project website on 2 April 2024."
 type: "archived-post"
 slug: "unearthing-insights-at-the-globalise-commodity-data-sprint"
-status: "draft"
+status: "published"
 
 authors: ["Kay Pepping"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/"
   date: "2024-04-02"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 2 April 2024 ([original URL](https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 2 April 2024 (original URL: `https://globalise.huygens.knaw.nl/unearthing-insights-at-the-globalise-commodity-data-sprint/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -34,7 +34,7 @@ related: ["archive"]
 
 ---
 
-As you might have read in [our recent blog post about the commodities dataset](/pages/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities.md) (if you haven’t, please take a look), we are actively seeking feedback and input for our new commodities dataset. In that spirit, we hosted the [data sprint ‘What on Earth is This? Defining, Labeling and Classifying Early Modern Commodities’](https://globalise.huygens.knaw.nl/globalise-datasprint-what-on-earth-is-this-defining-labeling-and-classifying-early-modern-commodities/) at the [University of Amsterdam’s Humanities Labs](https://aihr.uva.nl/humanities-labs/humanities-labs.html) on December 4, 2023, focussing on introducing the dataset to participants and collaboratively supplementing and improving it.
+As you might have read in [our recent blog post about the commodities dataset](/pages/about/archive/blog/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities.md) (if you haven’t, please take a look), we are actively seeking feedback and input for our new commodities dataset. In that spirit, we hosted the [data sprint ‘What on Earth is This? Defining, Labeling and Classifying Early Modern Commodities’](/pages/about/outputs.md) at the [University of Amsterdam’s Humanities Labs](https://aihr.uva.nl/humanities-labs/humanities-labs.html) on December 4, 2023, focussing on introducing the dataset to participants and collaboratively supplementing and improving it.
 
 Twenty researchers attended the event either in person or online. The goal of the sprint was to invite participants to find definitions for those commodities that were undefined in the first version of our dataset. This resulted in over a hundred new definitions. 
 

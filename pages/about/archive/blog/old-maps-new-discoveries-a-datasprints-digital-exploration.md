@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Leon van Wissen, originally published on the Globalise project website on 6 November 2023."
 type: "archived-post"
 slug: "old-maps-new-discoveries-a-datasprints-digital-exploration"
-status: "draft"
+status: "published"
 
 authors: ["Leon van Wissen"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/"
   date: "2023-11-06"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 6 November 2023 ([original URL](https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 6 November 2023 (original URL: `https://globalise.huygens.knaw.nl/old-maps-new-discoveries-a-datasprints-digital-exploration/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -103,7 +103,7 @@ We used this session to exchange ideas and to collect relevant pointers to usefu
 
 Historical maps are a rich source of information that we can use to supplement our evolving dataset of places in the Indian Ocean region. Their allure and intrigue, however, merit more than just a supplemental role. We are currently initiating plans to extend focus of the GLOBALISE research infrastructure to encompass historical maps, extending beyond the written records of the VOC. Achieving this integration exceeds the scope of our current project, prompting us to seek further funding. Our goal is to access and utilise the rich data from historical colonial maps housed in the National Archives, the Allard Pierson Museum / University Library of the University of Amsterdam and from the Royal Netherlands Institute of Southeast Asian and Caribbean Studies / Leiden University Library.
 
-The next GLOBALISE data sprint will be held on 4 December 2023 (see the [Events page](https://globalise.huygens.knaw.nl/events/)). This time we will work on our commodities thesaurus, in which we seek to define as many commodities mentioned in VOC documents as possible and organise them in a logical structure. Again, we will try to make it an afternoon where all participants contribute knowledge or expertise and everyone gets something in return.
+The next GLOBALISE data sprint will be held on 4 December 2023 (see the [Events page](/pages/about/outputs.md)). This time we will work on our commodities thesaurus, in which we seek to define as many commodities mentioned in VOC documents as possible and organise them in a logical structure. Again, we will try to make it an afternoon where all participants contribute knowledge or expertise and everyone gets something in return.
 
 ![Participants of the GLOBALISE datasprint on historical maps and places exploring the Recogito tool.](https://id.globalise.nl/hdl:20.500.14722/static/media/old-maps-new-discoveries-image-1-1024x769.png)
 

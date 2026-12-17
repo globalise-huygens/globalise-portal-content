@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How Globalise data is structured: identifiers, standards, the Globalise ontology and the event ontology."
 type: "page"
 slug: "data-model-and-ontologies"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-16"
 
 featured: false

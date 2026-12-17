@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How to find your way through the archive and the reference data without a search: the catalogue, inventories, record cards, the thesaurus and the tagged words in the viewer."
 type: "tutorial"
 slug: "browsing"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-12"
 
 featured: false

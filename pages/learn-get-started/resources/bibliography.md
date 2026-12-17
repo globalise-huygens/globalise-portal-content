@@ -4,10 +4,10 @@ subtitle: "A VOC reading list"
 summary: "A curated bibliography for researching the VOC, colonial history and related topics."
 type: "resource-list"
 slug: "bibliography"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-14"
 
 featured: false

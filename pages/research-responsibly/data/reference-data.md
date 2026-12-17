@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How Globalise reference datasets were selected and constructed, and how annotations were linked to them."
 type: "page"
 slug: "reference-data"
-status: "draft"
+status: "published"
 
 authors: ["Manjusha Kuruppath", "Kay Pepping", "Brecht Nijman", "Lodewijk Petram"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-07"
 
 featured: false

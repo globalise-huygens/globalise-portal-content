@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Definitions of the event classes that Globalise uses to classify events in the VOC archives, grouped into seven categories."
 type: "page"
 slug: "event-ontology"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-16"
 
 featured: false

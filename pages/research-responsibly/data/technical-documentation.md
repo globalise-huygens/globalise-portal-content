@@ -6,7 +6,7 @@ type: "page"
 slug: "technical-documentation"
 status: "published"
 
-authors: []
+authors: ["Lodewijk Petram", "Leon van Wissen", "Stella Verkijk", "Sophie Arnoult"]
 datePublished: "2026-12-10"
 dateUpdated: "2026-12-17"
 

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "The ethical principles that guided Globalise and its approach to colonial archival material."
 type: "page"
 slug: "ethics-policy"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-13"
 
 featured: false

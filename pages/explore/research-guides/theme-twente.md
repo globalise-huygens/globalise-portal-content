@@ -1,13 +1,13 @@
 ---
-title: "A ‘Glocal’ History of Early Modern Twente"
+title: "A ‘glocal’ history of early modern Twente"
 subtitle: "Local history and the Globalise project"
 summary: "This page explores how local historians may use the Globalise project to research the ties between their local communities and the global history of the VOC"
 type: "theme"
 slug: "theme-twente"
-status: "approved"
+status: "published"
 
 authors: ["Christian Rijnberg"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-14"
 
 featured: false
@@ -23,7 +23,7 @@ hero:
 related: []
 ---
 
-# A ‘Glocal’ History of Early Modern Twente
+# A ‘glocal’ history of early modern Twente
 
 ## Introduction
 

@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Marc Widmer, originally published on the Globalise project website on 25 October 2024."
 type: "archived-post"
 slug: "closeness-at-a-distance-the-port-town-paradox"
-status: "draft"
+status: "published"
 
 authors: ["Marc Widmer"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/"
   date: "2024-10-25"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 25 October 2024 ([original URL](https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 25 October 2024 (original URL: `https://globalise.huygens.knaw.nl/closeness-at-a-distance-the-port-town-paradox/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -80,10 +80,10 @@ A general limitation of my research lies in the current distribution of VOC arch
 
 [^5]: The term *Mardijker* refers to a heterogeneous group of liberated and predominantly Christian slaves and their descendants in the Dutch East Indies. Originating primarily from former Portuguese territories, they usually spoke a Portuguese-influenced Creole.
 
-[^6]: See e.g. NL-HaNA, VOC, 8594, 305; 8595, 608; 8596, 275; 8597, 402, transcription GLOBALISE project (https://globalise.huygens.knaw.nl/), March 2024.
+[^6]: See e.g. NL-HaNA, VOC, 8594, 305; 8595, 608; 8596, 275; 8597, 402, transcription GLOBALISE project (https://globalise.nl/), March 2024.
 
-[^7]: See e.g. NL-HaNA, VOC, 1760, 112; 8597, 402; 8595, 630, transcription GLOBALISE project (https://globalise.huygens.knaw.nl/), March 2024.
+[^7]: See e.g. NL-HaNA, VOC, 1760, 112; 8597, 402; 8595, 630, transcription GLOBALISE project (https://globalise.nl/), March 2024.
 
-[^8]: See e.g. NL-HaNA, VOC, 3599, 964; 3812, 511; 8660, 61, and 3702, 314; 3734, 250, transcription GLOBALISE project (https://globalise.huygens.knaw.nl/), March 2024.
+[^8]: See e.g. NL-HaNA, VOC, 3599, 964; 3812, 511; 8660, 61, and 3702, 314; 3734, 250, transcription GLOBALISE project (https://globalise.nl/), March 2024.
 
 [^9]: Parts of the Kochi collection in the Tamil Nadu State Archives, Chennai, India, have recently been scanned and are now accessible at the National Archives in Den Haag.

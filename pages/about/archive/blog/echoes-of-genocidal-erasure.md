@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Matthias van Rossum, originally published on the Globalise project website on 19 December 2025."
 type: "archived-post"
 slug: "echoes-of-genocidal-erasure"
-status: "draft"
+status: "published"
 
 authors: ["Matthias van Rossum"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/"
   date: "2025-12-19"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 19 December 2025 ([original URL](https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 19 December 2025 (original URL: `https://globalise.huygens.knaw.nl/echoes-of-genocidal-erasure-a-reflection-on-historical-voices-and-digital-infrastructure-for-colonial-archives/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 

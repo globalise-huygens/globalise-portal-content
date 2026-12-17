@@ -4,10 +4,10 @@ subtitle: ""
 summary: "The people, institutions and partners involved in Globalise."
 type: "page"
 slug: "team-and-partners"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-29"
 
 featured: false
@@ -56,60 +56,71 @@ The project was led by a project management team:
 
 The work was organised in four teams. **Historical contextualisation** created the reference data and thesauri, and annotated documents by hand. **Semantic contextualisation** worked on developing models for entity and event recognition, and the ontology that links everything together. **Technical infrastructure** was responsible for the transcriptions and developed this portal. **Project management & user interaction** coordinated the project and its contacts with researchers and the wider public.
 
-Everyone who worked in the Globalise team, including former team members, interns and student assistants, in alphabetical order. Team members were based at the Huygens Institute, unless another affiliation is given.
+Everyone who worked in the Globalise team is listed below, by type of position and then in alphabetical order. Team members were based at the Huygens Institute, unless another affiliation is given.
 
-* Anjana Aby – Volunteer, Historical contextualisation
+### Core team
+
 * Sophie Arnoult – Postdoc, Semantic contextualisation (VU University Amsterdam)
+* Arno Bosse – Team lead, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Manjusha Kuruppath – Team lead, Historical contextualisation
+* Mrinalini Luthra – Data ethics specialist, Historical contextualisation
+* Brecht Nijman – Junior researcher, Historical contextualisation
+* Kay Pepping – Junior researcher, Historical contextualisation
+* Lodewijk Petram – Project manager, Project management & user interaction
+* Dung Pham – Junior researcher, Historical contextualisation
+* Matthias van Rossum – Project leader, Project management & user interaction (International Institute of Social History)
+* Melinda Susanto – Community & outreach manager, Project management & user interaction
+* Merve Tosun – Coordinator user interaction and outreach, Project management & user interaction
+* Henrike Vellinga – Student assistant & Junior researcher, Historical contextualisation
+* Stella Verkijk – Junior researcher, Semantic contextualisation (VU University Amsterdam)
+* Leon van Wissen – Team lead, Semantic contextualisation (University of Amsterdam)
+
+### Developers
+
 * Jarno Bakker – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Pierre Barrault – Research data engineer, Semantic contextualisation
-* Sterre Berentzen – Research assistant, Historical contextualisation
-* Tanne van den Berg – Research assistant, Historical contextualisation
-* Arno Bosse – Team lead, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Femke Brink – Student assistant, Historical contextualisation
 * Hennie Brugman – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Bram Buitendijk – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Sebastiaan van Daalen – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * QiQing Ding – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Robert Goené – Consultant (Clean Code)
 * Maarten van Gompel – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Hannah Goossens – Intern, Semantic contextualisation
-* Maartje Hids – Research assistant, Historical contextualisation
-* Andy Houwer – Intern, Historical contextualisation
-* Tara Huveneers – Intern, Project management & user interaction
 * Hayco de Jong – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Lija Joseph – Intern, Historical contextualisation
 * Stefan Klut – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Rutger van Koert – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Gerhard de Kok – Postdoc, Semantic contextualisation
-* Manjusha Kuruppath – Team lead, Historical contextualisation
-* Ruben Land – Intern & Student assistant, Historical contextualisation
 * Bas Leenkegt – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Gavin Lip – Intern & Student assistant, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
 * Johan List – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Mrinalini Luthra – Data ethics specialist, Historical contextualisation
 * Martijn Maas – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Philippe Maillard – Student assistant, Historical contextualisation
 * Kerim Meijer – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Jona Schlegel – Developer, Technical infrastructure
+* Menzo Windhouwer – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+
+### Research assistants
+
+* Sterre Berentzen – Research assistant, Historical contextualisation
+* Tanne van den Berg – Research assistant, Historical contextualisation
+* Femke Brink – Student assistant, Historical contextualisation
+* Maartje Hids – Research assistant, Historical contextualisation
+* Ruben Land – Intern & Student assistant, Historical contextualisation
+* Gavin Lip – Intern & Student assistant, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
+* Philippe Maillard – Student assistant, Historical contextualisation
+* Renate Smit – Intern & Student assistant, Historical contextualisation
+
+### Interns & volunteers
+
+* Anjana Aby – Volunteer, Historical contextualisation
+* Hannah Goossens – Intern, Semantic contextualisation
+* Andy Houwer – Intern, Historical contextualisation
+* Tara Huveneers – Intern, Project management & user interaction
+* Lija Joseph – Intern, Historical contextualisation
 * Sailaja Mundakkal – Intern, Historical contextualisation
-* Brecht Nijman – Junior researcher, Historical contextualisation
 * Eva Otten – Intern, Project management & user interaction
-* Kay Pepping – Junior researcher, Historical contextualisation
-* Lodewijk Petram – Project manager, Project management & user interaction
-* Dung Pham – Junior researcher, Historical contextualisation
 * Ramin Ravansar – Intern, Historical contextualisation
 * Linda Robertus – Intern, Historical contextualisation
-* Matthias van Rossum – Project leader, Project management & user interaction (International Institute of Social History)
-* Jona Schlegel – Developer, Technical infrastructure
-* Renate Smit – Intern & Student assistant, Historical contextualisation
-* Melinda Susanto – Community & outreach manager, Project management & user interaction
 * Lina de Swaaf – Intern, Project management & user interaction
-* Merve Tosun – Coordinator user interaction and outreach, Project management & user interaction
-* Henrike Vellinga – Student assistant & Junior researcher, Historical contextualisation
 * Arlette Verdonk – Intern, Project management & user interaction
-* Stella Verkijk – Junior researcher, Semantic contextualisation (VU University Amsterdam)
 * Marc Widmer – Intern, Historical contextualisation
-* Menzo Windhouwer – Developer, Technical infrastructure (KNAW Humanities Cluster, Digital Infrastructure)
-* Leon van Wissen – Team lead, Semantic contextualisation (University of Amsterdam)
 
 ## External collaborators
 

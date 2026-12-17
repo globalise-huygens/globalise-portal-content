@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Hans Hägerdal, originally published on the Globalise project website on 21 April 2026."
 type: "archived-post"
 slug: "documenting-the-indonesian-princely-states"
-status: "draft"
+status: "published"
 
 authors: ["Hans Hägerdal"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/"
   date: "2026-04-21"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 21 April 2026 ([original URL](https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 21 April 2026 (original URL: `https://globalise.huygens.knaw.nl/documenting-the-indonesian-princely-states/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -50,7 +50,7 @@ The dataset *Kerajaan2 Indonesia* gathers the available data about the Indonesia
 ![Page from a genealogy available in the VOC archives of Cheribon in the document titled “Memorie left behind by the Senior Merchant and Former Sahbander of Batavia, Robert Hendrik Armenault, outgoing Resident of this Comptoir, left behind for his successor the merchant titular Evert Jan van Nieuwkerken named Nijvenheim”, dated 31st August 1771. NL-HaNA, VOC, 3309, 0733, transcription GLOBALISE project, March 2024. License: CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/indonesian-princely-states-image-4-web.jpg)
 
 *Page from a genealogy available in the VOC archives of Cheribon in the document titled “Memorie left behind by the Senior Merchant and Former Sahbander of Batavia, Robert Hendrik Armenault, outgoing Resident of this Comptoir, left behind for his successor the merchant titular Evert Jan van Nieuwkerken named Nijvenheim”, dated 31st August 1771.\
-[NL-HaNA, VOC, 3309, 0733](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3309_0733), transcription [GLOBALISE project](https://globalise.huygens.knaw.nl/), March 2024. License: CC0.*
+[NL-HaNA, VOC, 3309, 0733](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_3309_0733), transcription [GLOBALISE project](https://globalise.nl/), March 2024. License: CC0.*
 
 Documentation of all these states varies enormously. While the Sultans of Ternate in the Moluccas can be followed in great detail since 1500 via European and indigenous sources, many kingdoms can only be traced from local pedigrees up to the late 19<sup>th</sup> century. Many rulers cannot be exactly dated since the preservation of exact dates was simply not practiced by the chroniclers, whose concern was rather the genealogical continuity. Often, one must strike a delicate balance between indigenous and Dutch sources when tracing the kingdoms, noting the differences as well as similarities. For example, royal pedigrees preserved on Timor are often widely different from information found in Dutch reports, and the indigenous dates of the Aceh sultans are sometimes at variance with European and epigraphic dates. While there will always remain debatable points, it is hoped that the present dataset can serve as a useful tool for those working in the field of Indonesian political and diplomatic history.
 

@@ -4,16 +4,16 @@ subtitle: ""
 summary: "The Globalise project's statement of its mission, research themes and guiding research questions (version 1.0, 2024), archived from the Globalise documentation website."
 type: "archived-post"
 slug: "mission-research-themes"
-status: "approved"
+status: "published"
 
 authors: ["Matthias van Rossum", "Manjusha Kuruppath"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/"
   date: "2024-10-18"
-  note: "**Archived document.** This statement was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at [docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/](https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/) (version 1.0, dated 18 October 2024; last revised in the documentation repository on 20 November 2024). It is reproduced here without changes to the text. Like all content of the documentation website, it is available under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence. For a shorter introduction, see [Ambitions](/pages/about/ambitions.md)."
+  note: "**Archived document.** This statement was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at `docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/` (version 1.0, dated 18 October 2024; last revised in the documentation repository on 20 November 2024). It is reproduced here without changes to the text, except that links to the former Globalise websites were updated in December 2026 to point to their current equivalents. Like all content of the documentation website, it is available under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence. For a shorter introduction, see [Ambitions](/pages/about/ambitions.md)."
 
 featured: false
 
@@ -309,7 +309,7 @@ The accompanying diagram provides an overview of this structure. The five resear
 
 Our goal is to deliver high-quality relevant data for the five prioritised domains. Datasets have been created or are in the making for polities (and rulers and dynasties), commodities, units of measurement, locations  and persons. We publish datasets as soon as first versions are ready for the public on [our Dataverse](https://datasets.iisg.amsterdam/dataverse/globalise). The social domain will be next on our list, after which we will explore what we can do to work on the environmental and cultural domains. The thesaurus for different domains is currently work in progress with colleagues from all over the globe. The entity recognition and event detection models are in full development, with the quality the first output of the entity recognition for a wide variety of classes now being evaluated. 
 For more information, visit our websites:  
-- [GLOBALISE project website](https://globalise.huygens.knaw.nl/)  
+- [GLOBALISE project website](https://globalise.nl/)  
 - [GLOBALISE GitHub environment](https://github.com/globalise-huygens/)
 
 Please note that this document is not a final statement but a plan for developing themes, reference data, and queries over time based on project demands, infrastructure, and user interaction. We welcome any input, advice, and questions to improve our work.

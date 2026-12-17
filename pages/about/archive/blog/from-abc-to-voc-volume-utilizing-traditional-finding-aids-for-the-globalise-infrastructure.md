@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Renate Smit, originally published on the Globalise project website on 20 June 2024."
 type: "archived-post"
 slug: "from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure"
-status: "draft"
+status: "published"
 
 authors: ["Renate Smit"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/"
   date: "2024-06-20"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 20 June 2024 ([original URL](https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 20 June 2024 (original URL: `https://globalise.huygens.knaw.nl/from-abc-to-voc-volume-utilizing-traditional-finding-aids-for-the-globalise-infrastructure/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -40,7 +40,7 @@ In June of 1699, seven-year-old Maria de Graeff attended school in the town of C
 
 **Rolle der schoolkinderen soodaenigh deses present alhier ter steede Cochim bevonden met aanwijsinge haerer ouderen, hun ouderdom, en wat deselve leeren*. [Nationaal Archief](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1619/file/NL-HaNA_1.04.02_1619_0528), CC0.*
 
-This practice resulted in the creation of thousands of thick volumes which we now know as the [*Overgekomen brieven en papieren* (Received Letters and Papers, OBP)](https://globalise.huygens.knaw.nl/source-corpus/): the series that GLOBALISE aims to make more accessible. It comprises many documents whose contents vary greatly. There are, for example, the General Missives: summary reports the central administration in Batavia sent to the board of the VOC (The Gentlemen Seventeen). Other documents include daily journals that describe on a day-to-day basis all important events regarding a specific establishment, or resolutions taken by local councils. You will also find a wide array of letters that were, for example, sent between the establishments and between establishments and local rulers. Many documents also show other sides to the VOC beyond that of trade and correspondence, like the list of schoolchildren mentioned above, and that you may not expect to find in the company’s archive. All of these documents together offer a rich source of information for researching the early modern world.
+This practice resulted in the creation of thousands of thick volumes which we now know as the [*Overgekomen brieven en papieren* (Received Letters and Papers, OBP)](/pages/research-responsibly/voc-archives-guide.md#did-the-globalise-project-work-with-the-entire-voc-archive): the series that GLOBALISE aims to make more accessible. It comprises many documents whose contents vary greatly. There are, for example, the General Missives: summary reports the central administration in Batavia sent to the board of the VOC (The Gentlemen Seventeen). Other documents include daily journals that describe on a day-to-day basis all important events regarding a specific establishment, or resolutions taken by local councils. You will also find a wide array of letters that were, for example, sent between the establishments and between establishments and local rulers. Many documents also show other sides to the VOC beyond that of trade and correspondence, like the list of schoolchildren mentioned above, and that you may not expect to find in the company’s archive. All of these documents together offer a rich source of information for researching the early modern world.
 
 ![A volume from the Overgekomen Brieven en Papieren series in the VOC archives. Photo Dave Straatmeyer.](https://id.globalise.nl/hdl:20.500.14722/static/media/abc-to-voc-volume-ce25e908-2f0a-4f2c-a1f7-986d77cbdc02.jpeg)
 

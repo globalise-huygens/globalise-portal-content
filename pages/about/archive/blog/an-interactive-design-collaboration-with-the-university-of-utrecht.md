@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Arno Bosse, originally published on the Globalise project website on 29 January 2024."
 type: "archived-post"
 slug: "an-interactive-design-collaboration-with-the-university-of-utrecht"
-status: "draft"
+status: "published"
 
 authors: ["Arno Bosse"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/"
   date: "2024-01-29"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 January 2024 ([original URL](https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 January 2024 (original URL: `https://globalise.huygens.knaw.nl/an-interactive-design-collaboration-with-the-university-of-utrecht/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and the documents that were attached to the original post were moved to the Globalise object store in December 2026; other links may no longer work."
 
 featured: false
 
@@ -36,7 +36,7 @@ related: ["archive"]
 
 Last year we had the pleasure of working with [Frans Wiering](https://www.uu.nl/staff/FWiering) and a large group of enthusiastic students from his [Designing Interactive Systems](https://osiris-student.uu.nl/#/onderwijscatalogus/extern/cursus?cursuscode=INFOB1OIS&taal=en&collegejaar=2023) course at the University of Utrecht. *Ontwerpen van Interactieve Systemen (OIS)* introduces Bachelor of Information Science, Game Technology, and Computer Science students to human-centred design: designing systems that closely match the activities, wishes and values of users and clients. We had heard that Frans was looking for design assignments for his students from non-profit organisations to give them an opportunity to develop their knowledge and skills in a real-world setting. The GLOBALISE project, in turn, was at the stage where we were just beginning to formulate the goals and principles on which our research portal would be built over the next several years – so we were happy to collaborate.
 
-To start off, we prepared a [two-page overview](https://globalise.huygens.knaw.nl/wp-content/uploads/2024/01/OIS-2pager-overview.pdf) of the GLOBALISE project, [the kinds of historical sources](https://globalise.huygens.knaw.nl/wp-content/uploads/2024/01/HTR-sample.pdf) the students could expect to find in the VOC dataset, the work we were already doing to transcribe and curate these source, the kinds of [questions and challenges](https://globalise.huygens.knaw.nl/wp-content/uploads/2024/01/Globalise-OIS-Presentation.pdf) they would need to address, as well as some more background material (papers, websites, demos) for extra inspiration and context. We then met in Amsterdam to give them an opportunity to interview us and ask follow-up questions. Over the following weeks the students (divided into four independent teams of c. 3-4 members each) shared several iterations of their proposed solutions with us in Amsterdam, incorporated our feedback, and finally presented mock-ups of their final prototypes to us in Utrecht. After the presentations, Frans Wiering, Lodewijk Petram, and myself then had the pleasure of picking the ‘winning team’ who had, in our view, best navigated this (really quite difficult!) set of challenges.
+To start off, we prepared a [two-page overview](https://id.globalise.nl/hdl:20.500.14722/static/media/utrecht-collaboration-ois-2pager-overview.pdf) of the GLOBALISE project, [the kinds of historical sources](https://id.globalise.nl/hdl:20.500.14722/static/media/utrecht-collaboration-htr-sample.pdf) the students could expect to find in the VOC dataset, the work we were already doing to transcribe and curate these source, the kinds of [questions and challenges](https://id.globalise.nl/hdl:20.500.14722/static/media/utrecht-collaboration-globalise-ois-presentation.pdf) they would need to address, as well as some more background material (papers, websites, demos) for extra inspiration and context. We then met in Amsterdam to give them an opportunity to interview us and ask follow-up questions. Over the following weeks the students (divided into four independent teams of c. 3-4 members each) shared several iterations of their proposed solutions with us in Amsterdam, incorporated our feedback, and finally presented mock-ups of their final prototypes to us in Utrecht. After the presentations, Frans Wiering, Lodewijk Petram, and myself then had the pleasure of picking the ‘winning team’ who had, in our view, best navigated this (really quite difficult!) set of challenges.
 
 ## **Innovative solutions for the GLOBALISE research portal**
 

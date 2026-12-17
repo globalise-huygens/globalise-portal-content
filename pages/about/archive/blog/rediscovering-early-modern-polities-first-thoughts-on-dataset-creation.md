@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Manjusha Kuruppath, originally published on the Globalise project website on 30 June 2022."
 type: "archived-post"
 slug: "rediscovering-early-modern-polities-first-thoughts-on-dataset-creation"
-status: "draft"
+status: "published"
 
 authors: ["Manjusha Kuruppath"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/"
   date: "2022-06-30"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 June 2022 ([original URL](https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 June 2022 (original URL: `https://globalise.huygens.knaw.nl/rediscovering-early-modern-polities-first-thoughts-on-dataset-creation/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -39,11 +39,11 @@ related: ["archive"]
 *Update: we published a first version of the Polities dataset in July 2024.*\
 *[https://hdl.handle.net/10622/SOS0KC](https://hdl.handle.net/10622/SOS0KC)*
 
-You have been pouring over the archives for weeks together in search of precious information on your research subject. Just when you thought you had laid your hands on the document that would answer your research question (forgive the slight exaggeration here), you hit upon the name of a place or person that you know nothing of and this causes momentary bewilderment. As historians, we know this feeling of puzzlement all too well. This is why the [GLOBALISE project](https://globalise.huygens.knaw.nl/#the-project) is working to contextualise entities like the names of the places, ships and polities in the VOC archives. The first step to making this information available to you as a user is to create datasets which contain ordered information that is relevant to the VOC archives. These datasets will then be incorporated into the user interface that is developed as part of the project. 
+You have been pouring over the archives for weeks together in search of precious information on your research subject. Just when you thought you had laid your hands on the document that would answer your research question (forgive the slight exaggeration here), you hit upon the name of a place or person that you know nothing of and this causes momentary bewilderment. As historians, we know this feeling of puzzlement all too well. This is why the [GLOBALISE project](/pages/about/what-is-globalise.md) is working to contextualise entities like the names of the places, ships and polities in the VOC archives. The first step to making this information available to you as a user is to create datasets which contain ordered information that is relevant to the VOC archives. These datasets will then be incorporated into the user interface that is developed as part of the project. 
 
 ## Re-using existing VOC datasets
 
-At the very outset, the project aims to collate existing databases that draw on information from the Dutch East India Company archives which are scattered across the web and thereby simplify the quest for such data.  A good example of this exercise in curating datasets is the one on shipping that the project has created as part of its pilot. The shipping dataset brings together information on VOC ships which feature in three separate datasets, [Dutch Asiatic Shipping](http://resources.huygens.knaw.nl/das), [Bookkeeper-General Batavia](https://bgb.huygens.knaw.nl/) and the [General Sea Muster Rolls](https://pure.knaw.nl/portal/en/publications/generale-zeemonsterrollen-verenigde-oost-indische-compagnie-1691-). The project will also create [other datasets](https://globalise.huygens.knaw.nl/share-your-data/) such as a dataset on weights, measures and commodities that will allow researchers to explore the trading pursuits of the VOC and trade in the region in general in greater detail. Any researcher will tell you that understanding the various regimes of weights and measures that were in use across the Indian Ocean in the period is woefully challenging. Yet, such data is crucial to comprehending patterns of trade, production, industry and consumption in the period and can stimulate comparative histories about standards of living in different places across the Indian Ocean world. 
+At the very outset, the project aims to collate existing databases that draw on information from the Dutch East India Company archives which are scattered across the web and thereby simplify the quest for such data.  A good example of this exercise in curating datasets is the one on shipping that the project has created as part of its pilot. The shipping dataset brings together information on VOC ships which feature in three separate datasets, [Dutch Asiatic Shipping](http://resources.huygens.knaw.nl/das), [Bookkeeper-General Batavia](https://bgb.huygens.knaw.nl/) and the [General Sea Muster Rolls](https://pure.knaw.nl/portal/en/publications/generale-zeemonsterrollen-verenigde-oost-indische-compagnie-1691-). The project will also create [other datasets](/pages/research-responsibly/data/reference-data.md) such as a dataset on weights, measures and commodities that will allow researchers to explore the trading pursuits of the VOC and trade in the region in general in greater detail. Any researcher will tell you that understanding the various regimes of weights and measures that were in use across the Indian Ocean in the period is woefully challenging. Yet, such data is crucial to comprehending patterns of trade, production, industry and consumption in the period and can stimulate comparative histories about standards of living in different places across the Indian Ocean world. 
 
 ![Determining the weight of tea chests for the VOC in Canton (now Guangzhou), China around 1770. Rijksmuseum Amsterdam, license CC0.](https://id.globalise.nl/hdl:20.500.14722/static/media/early-modern-polities-img-1-canton-scaled-web.jpg)
 

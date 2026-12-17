@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Dung Pham, originally published on the Globalise project website on 1 August 2025."
 type: "archived-post"
 slug: "a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset"
-status: "draft"
+status: "published"
 
 authors: ["Dung Pham"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/"
   date: "2025-08-01"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 August 2025 ([original URL](https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 August 2025 (original URL: `https://globalise.huygens.knaw.nl/a-gazetteer-for-the-dutch-east-india-company-archives-the-globalise-places-dataset/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -32,7 +32,7 @@ related: ["archive"]
 
 **About the author:** Dung Pham was a junior researcher in the historical contextualisation team of the Globalise project at the Huygens Institute.
 
-<!-- Bio source: Team page, https://globalise.huygens.knaw.nl/team/ (consulted 2026-10-01) -->
+<!-- Bio source: Team page, /pages/about/team.md (consulted 2026-10-01) -->
 
 ---
 
@@ -40,7 +40,7 @@ On 6 February 1642, the ships of Jacob Liesvelt, merchant of the Dutch East Indi
 
 These events were recounted in the VOC’s 1641-1642 records kept at Castle Batavia. The following pages of the record detailed how the exchange of hostages went on between Jacob Liesvelt and the king of Quinam (for your information: it did *not* go well). To a scholar interested in, say, the VOC’s involvement in local conflicts in Asia, this record might serve as an interesting source. However, to proceed with the research, wouldn’t it be good to know where these events had taken place? Which kingdoms were ‘Quinam’ and ‘Toncquin’ exactly, which cities were ‘Catsiauw’ and ‘Phaijpho’, and where were the ‘Thoron’ bay and the ‘Champello’ island located?
 
-This is where the [‘**GLOBALISE – Places in the Dutch East India Company Archives (1602-1799)**’ dataset](https://hdl.handle.net/10622/WYVERW) comes into use. This dataset is part of the [GLOBALISE project](https://globalise.huygens.knaw.nl/), whose aim is to make the VOC archives more accessible. As a step towards this goal, the researchers of the project have been creating several datasets that provide structured information on named entities in the archives, such as commodities, weights and measures, polities, and persons. Now, one can also search for place names using the Places dataset. The [first version](https://hdl.handle.net/10622/WYVERW) of the dataset has been published, featuring over 900 places mentioned in the VOC archives.
+This is where the [‘**GLOBALISE – Places in the Dutch East India Company Archives (1602-1799)**’ dataset](https://hdl.handle.net/10622/WYVERW) comes into use. This dataset is part of the [GLOBALISE project](https://globalise.nl/), whose aim is to make the VOC archives more accessible. As a step towards this goal, the researchers of the project have been creating several datasets that provide structured information on named entities in the archives, such as commodities, weights and measures, polities, and persons. Now, one can also search for place names using the Places dataset. The [first version](https://hdl.handle.net/10622/WYVERW) of the dataset has been published, featuring over 900 places mentioned in the VOC archives.
 
 ![Various place names mentioned in a VOC archival document. Nationaal Archief, CC0](https://id.globalise.nl/hdl:20.500.14722/static/media/places-dataset-liesvelt-web.jpg)
 

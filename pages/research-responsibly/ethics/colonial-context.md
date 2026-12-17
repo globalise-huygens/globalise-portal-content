@@ -4,10 +4,10 @@ subtitle: ""
 summary: "What the colonial origins of the VOC archives mean for the Globalise portal: archival descriptions, colonial terminology and categories."
 type: "page"
 slug: "colonial-context"
-status: "draft"
+status: "published"
 
 authors: ["Manjusha Kuruppath"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-04"
 
 featured: false

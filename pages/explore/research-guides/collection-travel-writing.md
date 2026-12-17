@@ -4,10 +4,10 @@ subtitle: "From voyage to foray"
 summary: "This collection is set out to demonstrate the wide variety of forms of travel writing contained within the Globalise portal. As such, it encourages users to consider the place of travel in the narratives they encounter."
 type: "collection"
 slug: "collection-travel-writing"
-status: "approved"
+status: "published"
 
 authors: ["Anna Bruins"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false

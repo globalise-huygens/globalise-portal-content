@@ -1,13 +1,13 @@
 ---
-title: "Religious Practice in the VOC territories"
+title: "Religious practice in the VOC territories"
 subtitle: "Descriptions of conflicts concerning religion, language, and origin"
 summary: "A collection of excerpts from letters describing the situation in the former Cochin, in Kerala, India, in 1670. Recorded by an official in the service of the VOC."
 type: "collection"
 slug: "collection-religious-practice"
-status: "approved"
+status: "published"
 
 authors: ["Arlette Verdonk"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false
@@ -23,7 +23,7 @@ hero:
 related: []
 ---
 
-# Religious Practice in the VOC territories
+# Religious practice in the VOC territories
 
 This collection comprises several documents that contain observations regarding religious practices in former Cochin, located in Kerala, India. These texts describe the complex situation that existed at the time of writing, in which the Catholic legacy of the former Portuguese occupiers exerted a significant influence on the social and cultural landscape shaped by the interaction between officials and soldiers of the Dutch East India Company (VOC), representatives of the Reformed Church, and the indigenous population.
 

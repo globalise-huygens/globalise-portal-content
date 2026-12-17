@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Henrike Vellinga, originally published on the Globalise project website on 5 April 2023."
 type: "archived-post"
 slug: "textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region"
-status: "draft"
+status: "published"
 
 authors: ["Henrike Vellinga"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/"
   date: "2023-04-05"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 April 2023 ([original URL](https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 April 2023 (original URL: `https://globalise.huygens.knaw.nl/textile-taxonomies-globalises-efforts-in-defining-traded-textiles-in-the-indian-ocean-region/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 

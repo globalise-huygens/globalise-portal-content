@@ -1,13 +1,13 @@
 ---
-title: "Between Church and Colony"
-subtitle: "Religious Practice and Social Order in VOC Cochin (1670)"
+title: "Between church and colony"
+subtitle: "Religious practice and social order in VOC Cochin (1670)"
 summary: "This page demonstrates how the Globalise portal can be used to explore religious practices and social relations in VOC territories through historical documents. It also highlights the opportunities and limitations of digital archival research, particularly in uncovering colonial perspectives and the voices that remain largely absent from the historical record."
 type: "theme"
 slug: "theme-religious-practice-social-order"
-status: "approved"
+status: "published"
 
 authors: ["Arlette Verdonk"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false
@@ -23,11 +23,11 @@ hero:
 related: []
 ---
 
-# Between Church and Colony
+# Between church and colony
 
 The Dutch Reformed Church and the Dutch East India Company (VOC) were closely connected in their overseas activities. While the Church sought to spread Reformed doctrine and establish lasting Christian communities, the VOC also had to safeguard its commercial interests, diplomatic relations and territorial administration. To coordinate these efforts, several regional church assemblies (classes) appointed deputies for maritime and overseas affairs. Their activities reflected the Dutch Republic’s ambition to expand its global presence and promote Protestantism beyond Europe.
 
-## Exploring the VOC Archives with Globalise
+## Exploring the VOC archives with Globalise
 
 The St. Francis Church in Fort Kochi, Kerala, reflects the successive presence of different European colonial powers and religious traditions in South India. Founded by the Portuguese in the early sixteenth century, it later became a Reformed church under Dutch rule. But what did the establishment of the Dutch Reformed Church mean for everyday religious and social life in VOC Cochin? Documents from 1670 reveal the concerns of VOC officials about the state of the Reformed faith, relationships between Dutch soldiers and local women, the continued influence of Portuguese Franciscan missionaries, and the growing number of children classified as illegitimate. Together, these sources offer a glimpse into the tensions between religious ideals and colonial reality.
 

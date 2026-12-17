@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How to search the Globalise portal using full text, metadata and entities."
 type: "tutorial"
 slug: "searching"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-12"
 
 featured: false

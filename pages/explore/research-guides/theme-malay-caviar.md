@@ -4,10 +4,10 @@ subtitle: "Malay fish roe since the 15th century"
 summary: "Terubuk is well known as malay caviar since the Malaka Kingdom was established."
 type: "theme"
 slug: "theme-malay-caviar"
-status: "draft"
+status: "published"
 
 authors: ["Bayu Amde Winata"]
-datePublished: ""
+datePublished: "2026-12-14"
 dateUpdated: "2026-12-14"
 
 featured: false

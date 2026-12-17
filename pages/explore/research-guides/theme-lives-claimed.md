@@ -1,13 +1,13 @@
 ---
-title: "Lives Claimed, Voices Unheard"
-subtitle: "Tracing “Some Slaves” in the Paiyencherry Nayar Case, Cochin, 1767"
+title: "Lives claimed, voices unheard"
+subtitle: "Tracing “some slaves” in the Paiyencherry Nayar case, Cochin, 1767"
 summary: "This page traces a dispute over the ownership of 18 enslaved people in Cochin, 1767."
 type: "theme"
 slug: "theme-lives-claimed"
-status: "draft"
+status: "published"
 
 authors: ["Meenu Rabecca Mathai"]
-datePublished: ""
+datePublished: "2026-12-14"
 dateUpdated: "2026-12-14"
 
 featured: false
@@ -23,7 +23,7 @@ hero:
 related: []
 ---
 
-# Lives Claimed, Voices Unheard: Tracing “Some Slaves” in the Paiyencherry Nayar Case, Cochin, 1767
+# Lives claimed, voices unheard: Tracing “some slaves” in the Paiyencherry Nayar case, Cochin, 1767
 
 ## Of the enslaved, what does the archive keep?
 

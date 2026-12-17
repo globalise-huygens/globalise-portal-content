@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Credits for the Globalise portal, including people, institutions, software, datasets, licences and funding."
 type: "page"
 slug: "colophon"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

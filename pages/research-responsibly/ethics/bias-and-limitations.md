@@ -6,7 +6,7 @@ type: "page"
 slug: "bias-and-limitations"
 status: "published"
 
-authors: ["Lodewijk Petram", "Manjusha Kuruppath", "Stella Verkijk"]
+authors: ["Lodewijk Petram", "Manjusha Kuruppath", "Stella Verkijk", "Sophie Arnoult"]
 datePublished: "2026-12-10"
 dateUpdated: "2026-12-17"
 

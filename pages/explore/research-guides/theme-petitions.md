@@ -1,13 +1,13 @@
 ---
-title: "Searching \"Sara Tielman\" in the VOC Archives"
-subtitle: "The Limits of Accessibility in ANRI, NA and Globalise"
+title: "Searching \"Sara Tielman\" in the VOC archives"
+subtitle: "The limits of accessibility in ANRI, NA and Globalise"
 summary: "Tracing Sara Tielman, a widow trading between Timor and Batavia, through her petitions of 1795 in ANRI, the Nationaal Archief and Globalise, and what each archive's search makes visible or leaves out."
 type: "theme"
 slug: "theme-petitions"
-status: "draft"
+status: "published"
 
 authors: ["Vany Susanto"]
-datePublished: ""
+datePublished: "2026-12-14"
 dateUpdated: "2026-12-14"
 
 featured: false
@@ -23,7 +23,7 @@ hero:
 related: []
 ---
 
-# Searching "Sara Tielman" in the VOC Archives
+# Searching "Sara Tielman" in the VOC archives
 
 I study colonial petitioning practice in Batavia, the capital of the Dutch East India Company (VOC) in Asia. It is the first systematic study of the largest repository of Dutch colonial petitions in the world: tens of thousands of *requesten* to the VOC High Government of Batavia between 1686 and 1811.[^1] This source is now archived at the Indonesian National Archive (ANRI) as the “Appendices to General Resolution.” Although the Corts Foundation scanned 763 volumes of “Appendices” in 2008, only its first six volumes are viewable online.[^2] ANRI’s personnel reported that these scans “have been corrupted and no longer accessible” since 2023.[^3] The petitions in the “Appendices” are now accessible only in their decaying form at ANRI’s reading room in Jakarta. Although I study the petitions at ANRI, I also scrutinise the VOC archives at the Nationaal Archief (Dutch National Archives) and in Globalise to reconstruct a petitioner’s biography.
 
