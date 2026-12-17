@@ -13,7 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/"
   date: "2025-04-07"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 (original URL: `https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 (original URL: `https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work. One image (product photos illustrating the comparison with fashion magazines) has been removed because its rights could not be cleared."
 
 featured: false
 
@@ -71,8 +71,6 @@ We used the first version of the lexicon for pre-annotation of documents and gat
 The biggest addition to this release of the lexicon came from an elaborate word2vec search using [a word2vec model trained on the VOC corpus](https://doi.org/10.5281/zenodo.15038313). A word2vec model is a collection of word embeddings: a computational representation of meaning where words that often appear in the same context in text are clustered together and seen as similar. An example to explain this concept could be: “I could really use a warm cup of \[blank\] right now”. As humans, we have an intuition of what should be in the blank space. Something like tea, coffee, hot chocolate. These are all drinkable liquids that humans enjoy to drink at the same temperature (hot). These are similar concepts. A word2vec model does not know anything about hot chocolate but it can learn the contexts it is used in and thus infer it is similar to coffee.
 
 A word2vec model represents semantics that it encounters in its training data. For example, if you would train a word2vec model on text from fashion magazines, it would know the word ‘clutch’ and know it is similar to a tote bag but not to a beret, but if you would train it on cookbooks it would probably not. It is thus relevant on what text you train your word2vec model. 
-
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/what-were-they-doing-image-1.png)
 
 We used the words gathered through annotation analysis and expert input as a ‘seed’ for this word2vec search. This means we put in a word we knew to refer to a specific event class and looked for the most similar words according to the word2vec model. Each similar word the model would suggest was evaluated, consulting the WNT[^3] when necessary, and added to the lexicon if the word was deemed to be indeed similar enough. Sometimes, words we accidentally came across, either through word2vec or through the WNT, were used again as a new seed. 
 
