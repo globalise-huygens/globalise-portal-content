@@ -177,3 +177,31 @@ theme-petitions:
 
 - old: '**Further Reading:**'
   new: '**Further reading:**'
+
+theme-revisiting-thai-kingdom:
+- old: reaching major VOC settlements across the Indian Ocean world
+  new: reaching major settlements of the Dutch East India Company (VOC) across the Indian Ocean world
+
+- old: the VOC Amsterdam Chamber’s *Overgekomen Brieven en Papieren* (Received Letters and Papers) from the East Indies
+  new: the VOC Amsterdam Chamber’s *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) from the East Indies
+
+- old: See in the case of the Cape in NL-HaNA, VOC 1464, inventory number 1464
+  new: See in the case of the Cape in NL-HaNA, VOC, inventory number 1464
+
+- old: 'Baker, Chris and Pasuk Phongpaichit. “The Career of *Khun Chang Khun Phaen*,” *Journal of Siamese Society*'
+  new: 'Baker, Chris and Pasuk Phongpaichit. “The Career of *Khun Chang Khun Phaen*,” *Journal of the Siam Society*'
+
+- old: 'Chris Baker and Pasuk Phongpaichit, “The Career of *Khun Chang Khun Phaen*,” *Journal of Siamese Society*'
+  new: 'Chris Baker and Pasuk Phongpaichit, “The Career of *Khun Chang Khun Phaen*,” *Journal of the Siam Society*'
+
+- old: '(Ledien: KITLV Uitgeverij, 2004)'
+  new: '(Leiden: KITLV Uitgeverij, 2004)'
+
+- old: In 2004, Remco Raben has already made an important contribution
+  new: In 2004, Remco Raben made an important contribution
+
+- old: (An Old Treatise on Horses and a Treatise on Horses in Verse)*
+  new: (An Old Treatise on Horses and a Treatise on Horses in Verse).*
+
+- old: '### Further Reading'
+  new: '### Further reading'

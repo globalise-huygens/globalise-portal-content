@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Further historical, research and media resources related to Globalise and the VOC archive."
 type: "section"
 slug: "resources"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false

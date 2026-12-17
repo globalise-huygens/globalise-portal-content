@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Arno Bosse, originally published on the Globalise project website on 11 December 2024."
 type: "archived-post"
 slug: "the-languages-of-globalise"
-status: "draft"
+status: "published"
 
 authors: ["Arno Bosse"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/the-languages-of-globalise/"
   date: "2024-12-11"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 11 December 2024 ([original URL](https://globalise.huygens.knaw.nl/the-languages-of-globalise/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 11 December 2024 (original URL: `https://globalise.huygens.knaw.nl/the-languages-of-globalise/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -118,4 +118,4 @@ However, we felt that this was not enough. Since the choices we made to determin
 
 All of these metadata, a more detailed description of our methodology, and links to the software, lexica, and language models used to create these lists can be found on the GLOBALISE [language-identification-data](https://github.com/globalise-huygens/language-identification-data) repository on GitHub. All of the files on the repository are freely available for (re)use under open-access and open-source licenses.
 
-At present, it’s not yet possible to filter on one or more language(s) in the [GLOBALISE Transcriptions Viewer](https://transcriptions.globalise.huygens.knaw.nl). But we plan to add this functionality in early 2025. Until then, we hope that these lists of identified languages stimulate many new discoveries and research questions. No doubt there will also be some mistakes in our lists (and new language identifications still to be made) in particular amongst the large set of ‘unknown’ pages. Please let us know if you have corrections or additions for us or if these metadata led you to interesting new findings – [we’d love to hear from you](https://globalise.huygens.knaw.nl/contact-us/).
+At present, it’s not yet possible to filter on one or more language(s) in the [GLOBALISE Transcriptions Viewer](https://transcriptions.globalise.huygens.knaw.nl). But we plan to add this functionality in early 2025. Until then, we hope that these lists of identified languages stimulate many new discoveries and research questions. No doubt there will also be some mistakes in our lists (and new language identifications still to be made) in particular amongst the large set of ‘unknown’ pages. Please let us know if you have corrections or additions for us or if these metadata led you to interesting new findings – [we’d love to hear from you](/pages/footer/contact.md).

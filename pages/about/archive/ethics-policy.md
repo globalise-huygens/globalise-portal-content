@@ -4,16 +4,16 @@ subtitle: ""
 summary: "The ethics policy of the Globalise project (version 2.0, 2025), archived from the Globalise documentation website."
 type: "archived-post"
 slug: "ethics-policy-archived"
-status: "approved"
+status: "published"
 
 authors: ["Mrinalini Luthra", "Amber Zijlma"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 originalPublication:
   url: "https://docs.globalise.huygens.knaw.nl/ethics/policy/"
   date: "2025-02-19"
-  note: "**Archived document.** This policy was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at [docs.globalise.huygens.knaw.nl/ethics/policy/](https://docs.globalise.huygens.knaw.nl/ethics/policy/) (version 2.0, dated 19 February 2025; last revised in the documentation repository on 12 March 2025). It is reproduced here without changes to the text. For a summary, and for what became of the policy in practice, see [Ethics policy](/pages/research-responsibly/ethics/policy.md)."
+  note: "**Archived document.** This policy was originally published on the former Globalise documentation website, docs.globalise.huygens.knaw.nl, at `docs.globalise.huygens.knaw.nl/ethics/policy/` (version 2.0, dated 19 February 2025; last revised in the documentation repository on 12 March 2025). It is reproduced here without changes to the text, except that links to the former Globalise websites were updated in December 2026 to point to their current equivalents. For a summary, and for what became of the policy in practice, see [Ethics policy](/pages/research-responsibly/ethics/policy.md)."
 
 featured: false
 
@@ -45,7 +45,7 @@ This policy should be read in conjunction with [Combatting Bias' ethical commitm
 
 We share this policy document to contribute to the ongoing conversation about ethical oversight in academia. We encourage others to adapt and utilise it.  
 
-This is a living document which we will revisit and revise. We encourage anyone with inquiries or a desire to discuss it to [reach out to us](https://globalise.huygens.knaw.nl/contact-us/). Your input and engagement are welcomed and valued. 
+This is a living document which we will revisit and revise. We encourage anyone with inquiries or a desire to discuss it to [reach out to us](/pages/footer/contact.md). Your input and engagement are welcomed and valued. 
 
 ## II. Ethics Guidelines
 
@@ -234,7 +234,7 @@ Below we provide ethics reports of two workflows:
         <li>On the level of the source material, most of the sources and gazetteers of places are findable online, for example the Generale Missiven and GeoNames.</li>
         <li>Python was used to create a crude version of the data set, the code of which is accessible.</li>
         <li>Manual processes are also back traceable to a large extent by logs kept.</li>
-        <li>Documentation and visualisation app is available: <a href="https://lab.globalise.huygens.knaw.nl/experiments/places-visualization/">https://lab.globalise.huygens.knaw.nl/experiments/places-visualization/</a>. The documentation describes the workflow in more detail, whereas the datasheet describes the context of the dataset itself. Limitations of the dataset are thoroughly discussed in these works.</li>
+        <li>Documentation and visualisation app is available: <a href="https://doi.org/10.34894/UFFFNO">https://doi.org/10.34894/UFFFNO</a>. The documentation describes the workflow in more detail, whereas the datasheet describes the context of the dataset itself. Limitations of the dataset are thoroughly discussed in these works.</li>
         <li>The main problem of transparency with datasets remains that it is difficult for the user to determine why a particular value is chosen in the end product, even if the user knows how the dataset as a whole came to be.</li>
         </td>
     </tr>

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Introduction to the Globalise project, archive, methods, outputs and team."
 type: "section"
 slug: "about"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-29"
 
 featured: false

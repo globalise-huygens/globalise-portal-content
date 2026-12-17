@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Tara Huveneers, originally published on the Globalise project website on 30 December 2025."
 type: "archived-post"
 slug: "looking-back-and-ahead-access-and-research-in-a-changing-archive"
-status: "draft"
+status: "published"
 
 authors: ["Tara Huveneers"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/"
   date: "2025-12-30"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 ([original URL](https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 (original URL: `https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -124,4 +124,4 @@ Kooria, Mahmood. “Arabic-Malayalam texts at the British Library: Themes, Genre
 
 **Disclaimer: **This post includes links to external resources for reference and further reading. We endeavour to keep these links up-to-date, but we do not take responsibility for the content and security of external websites, kindly make use of these links at your own discretion.
 
-[^1]: See the preliminary building blocks of the future digital infrastructure on GLOBALISE’s website, [Lab](https://lab.globalise.huygens.knaw.nl/), and [Dataverse](https://datasets.iisg.amsterdam/dataverse/globalise?q=&types=dataverses%3Adatasets&sort=dateSort&order=desc&page=3).
+[^1]: See the preliminary building blocks of the future digital infrastructure on GLOBALISE’s website, Lab, and [Dataverse](https://datasets.iisg.amsterdam/dataverse/globalise?q=&types=dataverses%3Adatasets&sort=dateSort&order=desc&page=3).

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Project documents and blog posts that record how Globalise developed between 2022 and 2026."
 type: "section"
 slug: "archive"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false
@@ -43,8 +43,6 @@ These documents were published on the project's former documentation website, do
 * [GLOBALISE Ethics Policy](/pages/about/archive/ethics-policy.md), by Mrinalini Luthra and Amber Zijlma (version 2.0, 19 February 2025). The principles that guided the project's work and the obligations its team members took on, with a template for ethics reports and two worked examples. A summary is given under [Ethics policy](/pages/research-responsibly/ethics/policy.md).
 
 The [TANAP resources](https://docs.globalise.huygens.knaw.nl/tanap/) on the documentation website remain online and are not archived here. See [Related projects](/pages/learn-get-started/resources/related-projects.md).
-
-<!-- TODO: before the documentation website is taken offline (except /tanap/), redirect https://docs.globalise.huygens.knaw.nl/mission/mission_researchthemes/ and https://docs.globalise.huygens.knaw.nl/ethics/policy/ to these archived pages. See issue #10. -->
 
 ## Blog posts
 

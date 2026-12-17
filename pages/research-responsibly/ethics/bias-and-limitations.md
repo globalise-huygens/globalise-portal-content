@@ -4,10 +4,10 @@ subtitle: ""
 summary: "An explanation of archival, computational and interpretive biases and limitations in Globalise."
 type: "page"
 slug: "bias-and-limitations"
-status: "draft"
+status: "published"
 
 authors: ["Lodewijk Petram", "Manjusha Kuruppath", "Stella Verkijk"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-13"
 
 featured: false

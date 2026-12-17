@@ -4,10 +4,10 @@ subtitle: ""
 summary: "The colonial context of the VOC archives, the ethics of working with them, and documentation of the Globalise data."
 type: "section"
 slug: "research-responsibly"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Contact information and instructions for reporting errors or problems."
 type: "page"
 slug: "contact-and-feedback"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-01"
 
 featured: false

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Which cookies and other browser storage the Globalise portal uses, and which other services your browser contacts."
 type: "page"
 slug: "cookies"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

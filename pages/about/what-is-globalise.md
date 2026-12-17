@@ -4,10 +4,10 @@ subtitle: ""
 summary: "An introduction to Globalise, its purpose, ambitions and research context."
 type: "page"
 slug: "what-is-globalise"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

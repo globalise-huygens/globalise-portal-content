@@ -4,10 +4,10 @@ subtitle: "Abdul Ghafoor in the VOC archives"
 summary: "A maritime merchant who operated under the Dutch East India Company but established his own monopoly."
 type: "theme"
 slug: "theme-merchant-not-broker"
-status: "draft"
+status: "published"
 
 authors: ["Rajeshree Bhakat"]
-datePublished: ""
+datePublished: "2026-12-14"
 dateUpdated: "2026-12-14"
 
 featured: false

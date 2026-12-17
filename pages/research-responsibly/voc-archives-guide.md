@@ -4,10 +4,10 @@ subtitle: "All that you didn’t know you needed to know"
 summary: "A practical introduction to the archives of the VOC by Manjusha Kuruppath"
 type: "page"
 slug: "voc-archives-guide"
-status: "draft"
+status: "published"
 
 authors: ["Manjusha Kuruppath"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-09-11"
 
 featured: false

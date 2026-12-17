@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How accessible the Globalise portal is, which parts do not yet work for everyone, and how to report a problem."
 type: "page"
 slug: "accessibility"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false
