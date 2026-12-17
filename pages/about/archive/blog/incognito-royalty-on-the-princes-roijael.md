@@ -13,7 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/"
   date: "2025-05-29"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 May 2025 (original URL: `https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 29 May 2025 (original URL: `https://globalise.huygens.knaw.nl/incognito-royalty-on-the-princes-roijael/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work. The portrait of Christian IV has been replaced by another portrait of him, because the rights to the original image could not be cleared."
 
 featured: false
 
@@ -54,9 +54,9 @@ I initially started out to search the index of the printed *Dagregisters van het
 
 One of the results that came up in the search for ‘geboorte’ and ‘Taijouan’ featured in the letter dated 16<sup>th</sup> January, 1658 from the High Government in Batavia to Directors of the Company of the Chamber of Amsterdam.[^4] This document revealed the curious fact that one of the ‘passengers’ on the Princes Roijael was a certain ‘Fredrick woldenaer van Hoogewalt’. He deserved a mention because he claimed to be a biological son of King Christian the Fourth of Denmark, but also made it understood that he had served a few years incognito in Taijouan. Now in Batavia, he made his original identity known, and according to the ones who knew him in Denmark, he expressed the desire to go to Spain. In order to show him some respect – now that it was known that he was of noble birth – he was allowed to sleep in the cabin and eat on the deckhouse during the voyage. My search for more about this nobleman in the archives took me in a few directions. First, searching for Fredrick Woldenaer van Hoogewalt in a variety of spellings – because spellings in the VOC archives are not standardized – using the Word2vec led me to another entry made a couple of years earlier (1651-2).[^5] The Fredrick Hoogewolt in this document (here spelled as Fredrick Hoochwolt) was from Hamburg, who together with another soldier Hans Steffelaer from Neurenburch (Nuerenburg), found themselves in a situation where they prayed for forgiveness from the Council of India as they were accused (contra), and were inevitably punished for misconduct on the job – for having fallen asleep while holding guard. Fredrick Hoogewolt was sentenced to half a day on the ‘wooden horse’ (or Spanish donkey).[^6]
 
-![](https://id.globalise.nl/hdl:20.500.14722/static/media/incognito-royalty-image-1-web.jpg)
+![Full-length portrait of King Christian IV of Denmark, standing in front of a red curtain, with a cane and a plumed hat.](https://id.globalise.nl/hdl:20.500.14722/static/media/incognito-royalty-christian-iv-karel-van-mander-smk-kms709.jpg)
 
-*Christian IV (1577–1648), King of Denmark, [National Trust Images](https://artuk.org/discover/artworks/christian-iv-15771648-king-of-denmark-kg-219070).*
+*Karel van Mander III, *Christian IV (1577–1648), King of Denmark*, 1640. Statens Museum for Kunst, Copenhagen, KMS709, [public domain](https://commons.wikimedia.org/wiki/File:Mander_III,_Karel_van,_Christian_IV,_,_KMS709,_Statens_Museum_for_Kunst.jpg).*
 
 ## **Archival detours before returning to gendered histories**
 
