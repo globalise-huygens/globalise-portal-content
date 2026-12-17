@@ -4,11 +4,11 @@ subtitle: ""
 summary: "An overview of the pipeline from archival scans to transcriptions, translations, annotations and other Globalise data products."
 type: "page"
 slug: "how-the-data-was-produced"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
-dateUpdated: "2026-12-03"
+datePublished: "2026-12-10"
+dateUpdated: "2026-12-17"
 
 featured: false
 

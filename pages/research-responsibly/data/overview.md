@@ -4,11 +4,11 @@ subtitle: "What you see on the portal"
 summary: "What the scans, transcriptions, translations, entities, events and documents on the portal are, and where they come from."
 type: "page"
 slug: "globalise-data"
-status: "draft"
+status: "published"
 
 authors: ["Lodewijk Petram", "Stella Verkijk"]
-datePublished: ""
-dateUpdated: "2026-12-03"
+datePublished: "2026-12-10"
+dateUpdated: "2026-12-17"
 
 featured: false
 

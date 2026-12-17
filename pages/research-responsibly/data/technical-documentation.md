@@ -4,12 +4,11 @@ subtitle: ""
 summary: "Detailed documentation of models, tools, pipelines and technical decisions."
 type: "page"
 slug: "technical-documentation"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
-
-dateUpdated: "2026-12-16"
+datePublished: "2026-12-10"
+dateUpdated: "2026-12-17"
 
 featured: false
 
@@ -299,8 +298,8 @@ The labels and examples are taken from the annotation guidelines. Some labels (S
 | Annotations, training and inference code | <https://github.com/globalise-huygens/finegrained-hist-ner>                                  |
 | Inference model used on the corpus       | <https://huggingface.co/globalise/globalise-NER>                                             |
 | Training dataset (train A+B)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
-| Development model (train A+B)             | <https://huggingface.co/globalise/globalise_NER_token_classification>       |
-| Development model (train A+B+vocgm)             | <https://huggingface.co/datasets/globalise/globalise_NER_token_classification_dataset>       |
+| Development model (train A+B)            | <https://huggingface.co/globalise/globalise_NER_token_classification>                        |
+| Development model (train A+B+vocgm)      | <https://huggingface.co/globalise/globalise_vocgm_NER_token_classification>                  |
 
 Publication: Arnoult, Nijman & Van Wissen (2025), *Fine-grained Named-Entity Recognition for the East-India Company domain* [@Arnoult2025].
 
@@ -341,8 +340,7 @@ Together, train A and train B contain about 5,900 entity mentions. Set B contain
 
 ### Choice of base model
 
-Five pretrained language models were fine-tuned on train A and compared. Validation scores are the mean of three runs. 
-Test scores were measured on the three held-out documents, counting whole entities.
+Five pretrained language models were fine-tuned on train A and compared. Validation scores are the mean of three runs. Test scores were measured on the three held-out documents, counting whole entities.
 
 | Base model                        | Parameters | Validation micro-F1 | Test micro-F1 |
 | --------------------------------- | ---------: | ------------------: | ------------: |
@@ -352,12 +350,7 @@ Test scores were measured on the three held-out documents, counting whole entiti
 | XLM-RoBERTa base                  |       277M |                77.1 |          55.1 |
 | XLM-RoBERTa large                 |       558M |                81.1 |          65.9 |
 
-The F1 score combines precision (the share of the entities found by the model that are correct) and recall 
-(the share of the entities in the text that the model found). GloBERTise scored as well as XLM-RoBERTa large on 
-the validation data and slightly better on the test documents, at less than a quarter of its size. 
-It also learned faster (best result after 15 training epochs, against 29 to 40 for the other models). 
-Because a smaller model is much cheaper to run on almost 5 million pages, GloBERTise was used as the basis for the NER models. 
-GysBERT, a model trained on historical Dutch, was not tested, because much of its training data is literary text from outside the domain.
+The F1 score combines precision (the share of the entities found by the model that are correct) and recall (the share of the entities in the text that the model found). GloBERTise scored as well as XLM-RoBERTa large on the validation data and slightly better on the test documents, at less than a quarter of its size. It also learned faster (best result after 15 training epochs, against 29 to 40 for the other models). Because a smaller model is much cheaper to run on almost 5 million pages, GloBERTise was used as the basis for the NER models. GysBERT, a model trained on historical Dutch, was not tested, because much of its training data is literary text from outside the domain.
 
 ### Adding external training data
 
@@ -399,12 +392,9 @@ Several categories occur only a few times in the test documents, so their scores
 
 ### The model used on the corpus
 
-The model used for inference, [globalise/globalise-NER](https://huggingface.co/globalise/globalise-NER), was trained on the OPB train/validation/test sets 
-and on the training split of the VOC-GM-NER corpus (set A+B+vocgm+dev+test).
-The model is based on GloBERTise, and fine-tuned for 40 epochs with class-agnostic co-training. 
+The model used for inference, [globalise/globalise-NER](https://huggingface.co/globalise/globalise-NER), was trained on all annotated documents from the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series), that is, the training, validation and test data of sets A and B, together with the training data of voc-gm-ner (historical text only, without the editorial notes). The model is based on GloBERTise, and fine-tuned for 40 epochs with class-agnostic co-training.
 
-Because all annotated documents were used for training, there is no held-out evaluation of this model. 
-The scores of the A+B+vocgm model are the best available indication of its quality.
+Because all annotated documents were used for training, there is no held-out evaluation of this model. The scores of the model trained on train A + B + voc-gm-ner are the best available indication of its quality.
 
 ## Event detection & classification
 
@@ -489,10 +479,7 @@ We ran the ROBE+ classifiers on all 5 million scans on the Snellius national sup
 
 <!-- TODO: document the code and evaluation. Relevant repositories are currently private (nlp-entity-linking, entity-linking-reference-data). -->
 
-Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, 
-the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or 
-thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were 
-later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
+Links are stored separately from the entity annotations, one row per link, with the annotation, the target URI, the linking method, the type of match and comments. Targets are either entity records (prefixes `person:`, `ship:`, `place:`, `group:`, `polity:`) or thesaurus concepts (`thesaurus:`). All URIs are normalised to `https://id.globalise.nl`, and links to thesaurus concepts that were later merged or deleted are redirected to the current concept. Links to persons and ships are filtered against the date range of the archival document.
 
 **Totals.** The statistics report gives 131,153,055 entity annotations on 4,388,188 scans in 6,914 inventories, and 97,219,533 link rows. This total counts the 5,455,158 adjectives derived from location names twice, so the number of distinct annotations is about 125.7 million. 70,218,480 annotations resolve to an entity or concept URI.
 
@@ -510,8 +497,7 @@ later merged or deleted are redirected to the current concept. Links to persons 
 | Manual linking                     | 7,086,696  | Mainly persons and places                                       | 5,876,699                          |
 | Other (three smaller methods)      | 229,502    | Mainly persons                                                  | 125,012                            |
 
-When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement 
-recorded in its comments; it did not add a row.
+When `nlp-entity-linking` matched an annotation that already had a link to the same URI, the existing row was kept and the agreement recorded in its comments; it did not add a row.
 
 <!-- TODO: explain the methods "definitive_linking" and "cluster_propagation", and the difference between "Manual linking" and "manual". -->
 
