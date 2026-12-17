@@ -220,19 +220,19 @@ See the [Accessibility statement](/pages/footer/accessibility.md) for Globalise 
 
 ## Spelling variants and query expansion
 
-<!-- Sources: Kweepeer README and man pages (https://github.com/knaw-huc/kweepeer); issue globalise-huygens/glob-portal-infomodel#97; responses of the production service https://kweepeer.globalise.nl, retrieved 2026-11-13. -->
+<!-- Sources: Kweepeer README and man pages (https://codeberg.org/proycon/kweepeer); issue globalise-huygens/glob-portal-infomodel#97; responses of the production service https://kweepeer.globalise.nl, retrieved 2026-11-13. -->
 
 The archives of the Dutch East India Company (VOC) were written before Dutch spelling was standardised. The same word can appear as *kruidnagel*, *kruydnaghel* or *crujdnaeghelen*. The automatic transcription adds variants of its own: misread letters, or punctuation attached to a word. If you search for one spelling only, you miss passages that use another.
 
 The portal therefore **expands** the words in your search with other spellings and word forms. It keeps the word you typed and adds the expansions as alternatives, so a passage is found if it contains any of them. The expansions come from two sources.
 
-**Historical spellings from the INT Historical Lexicon.** This lexicon of the [Instituut voor de Nederlandse Taal](https://ivdnt.org/) lists how Dutch words were spelt and inflected in historical texts. For each word in your search, the portal adds all the forms the lexicon gives. These are reliable, but the lexicon covers general historical Dutch: it does not know every word used in the VOC archives.
+**Historical spellings from GiGaNT-Hilex.** [GiGaNT-Hilex](https://ivdnt.org/corpora-lexica/gigant/), the historical lexicon of the Instituut voor de Nederlandse Taal (IvdNT), lists how Dutch words were spelt and inflected in historical texts. For each word in your search, the portal adds all the forms the lexicon gives. These are reliable, but the lexicon covers general historical Dutch: it does not know every word used in the VOC archives.
 
 **Spellings from the VOC archives, found with word embeddings.** The second source is a model trained on the transcriptions of the VOC archives themselves. It has learned which words occur in similar contexts, and for each word in your search it adds the ten words that are most similar. Because it learned from the transcriptions, it finds spellings that occur in this archive, including words that the automatic transcription misread. But words that occur in similar contexts are not always the same word: the model also suggests related words with a different meaning.
 
 ### Examples
 
-| You search for | INT Historical Lexicon adds | Word embeddings add (a selection) |
+| You search for | GiGaNT-Hilex adds | Word embeddings add (a selection) |
 | --- | --- | --- |
 | *kruidnagel* (clove) | *crujdnaeghelen, kruidnagelen, kruydnaghel, kruyt-nagelen* | *kruidnagelen, kruidt, kruid, buskruidt, kruidtoren, kruidkamer* |
 | *nagel* (nail, clove) | 21 forms, such as *naegel, naeghel, naghel, naghelen, nagle, negele* | *nagul, nagell, nagelbom, nagelBoomen* |
@@ -252,7 +252,7 @@ The expansions may change when the lexicon or the model is updated.
 The portal shows which words in your search were expanded, and with which forms. You decide which expansions to use. You can switch expansion on or off:
 
 * for each word in your search;
-* for each source (the INT Historical Lexicon or the word embeddings);
+* for each source (GiGaNT-Hilex or the word embeddings);
 * for each expanded form.
 
 The sentence under the bar says how many variants are searched for each word, "“peper” (+12 variants)", and a line next to it names the words: "Also searching variants of paard +29".

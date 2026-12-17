@@ -203,7 +203,7 @@ Searches on the portal can tell you what was recorded, where and when. Explainin
 The portal expands the words in a search with other spellings and word forms (see [Searching](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion)). This helps to find passages that use spellings you did not think of, but it has limits:
 
 * The expansions from word embeddings include words that occur in similar contexts without meaning the same. A search for *kruidnagel* (clove) is expanded with *buskruidt* (gunpowder), for example. Such expansions add irrelevant results, and can inflate counts.
-* The INT Historical Lexicon covers general historical Dutch. It has no forms for many words that are specific to the VOC archives, and none for words in other languages, including the many words from Asian languages that appear in the documents.
+* [GiGaNT-Hilex](https://ivdnt.org/corpora-lexica/gigant/), the historical lexicon of the Instituut voor de Nederlandse Taal (IvdNT), covers general historical Dutch. It has no forms for many words that are specific to the VOC archives, and none for words in other languages, including the many words from Asian languages that appear in the documents.
 * Neither source finds every spelling or every misreading in the transcriptions. A search that finds nothing, even with expansion, does not prove that something is not in the archive.
 
 Because results depend on which expansions are switched on, note them when you report search results or counts.
@@ -220,6 +220,4 @@ An AI assistant connected to the [Globalise MCP server](/pages/learn-get-started
 
 ## Reporting errors
 
-Content to be developed.
-
-<!-- TODO: explain how users can report errors, biased or harmful content, and what happens with their reports. Link to /pages/footer/contact.md. -->
+The Globalise project has ended, and errors in the data are no longer corrected individually, but you can still report biased or harmful content, or other problems, to the Huygens Institute by emailing [info@huygens.knaw.nl](mailto:info@huygens.knaw.nl) with "Globalise" in the subject line (see [Contact & feedback](/pages/footer/contact.md)).
