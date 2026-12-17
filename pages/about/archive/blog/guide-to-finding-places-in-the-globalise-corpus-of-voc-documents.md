@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Nikhil Bellarykar, originally published on the Globalise project website on 5 November 2025."
 type: "archived-post"
 slug: "guide-to-finding-places-in-the-globalise-corpus-of-voc-documents"
-status: "draft"
+status: "published"
 
 authors: ["Nikhil Bellarykar"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/"
   date: "2025-11-05"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 November 2025 ([original URL](https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 5 November 2025 (original URL: `https://globalise.huygens.knaw.nl/guide-to-finding-places-in-the-globalise-corpus-of-voc-documents/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
 
 featured: false
 

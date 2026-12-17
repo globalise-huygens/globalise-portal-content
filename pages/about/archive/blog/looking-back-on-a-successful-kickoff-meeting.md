@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Merve Tosun, originally published on the Globalise project website on 23 May 2022."
 type: "archived-post"
 slug: "looking-back-on-a-successful-kickoff-meeting"
-status: "draft"
+status: "published"
 
 authors: ["Merve Tosun"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/"
   date: "2022-05-23"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 23 May 2022 ([original URL](https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 23 May 2022 (original URL: `https://globalise.huygens.knaw.nl/looking-back-on-a-successful-kickoff-meeting/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -82,6 +82,6 @@ We acknowledge the importance of recognising and challenging existing biases and
 
 All in all, it has been very helpful to collectively reflect upon so many relevant questions with such a diverse group of experts. The participants’ enthusiasm and constructive feedback for the project definitely did not go unnoticed. We would like to thank everyone again for their time, energy and kind words during the project kickoff!
 
-With this, we would also like to announce that we will share more in-depth analyses of the panels, as well as posts on various themes relating to the project on our [GLOBALISE blog](https://globalise.huygens.knaw.nl/index.php/globalise-blog/).
+With this, we would also like to announce that we will share more in-depth analyses of the panels, as well as posts on various themes relating to the project on our [GLOBALISE blog](/pages/about/archive/index.md).
 
 Stay tuned!

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "What the Globalise project set out to do, how it went about it, and what it achieved."
 type: "page"
 slug: "ambitions"
-status: "approved"
+status: "published"
 
 authors: ["Manjusha Kuruppath, Lodewijk Petram, Matthias van Rossum"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

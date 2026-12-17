@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Merve Tosun, originally published on the Globalise project website on 1 March 2023."
 type: "archived-post"
 slug: "aligning-globalise-with-researchers-needs"
-status: "draft"
+status: "published"
 
 authors: ["Merve Tosun"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/"
   date: "2023-03-01"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 March 2023 ([original URL](https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 1 March 2023 (original URL: `https://globalise.huygens.knaw.nl/aligning-globalise-with-researchers-needs/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -48,7 +48,7 @@ These meetings have resulted in valuable insights into research interests, curre
 
 ------------------------------------------------------------------------
 
-*Do you have ideas about features of the future GLOBALISE research hub, or would you like to join one of our panels? Please feel free to [drop us a line](https://globalise.huygens.knaw.nl/contact-us/) (or more)!*
+*Do you have ideas about features of the future GLOBALISE research hub, or would you like to join one of our panels? Please feel free to [drop us a line](/pages/footer/contact.md) (or more)!*
 
 ------------------------------------------------------------------------
 

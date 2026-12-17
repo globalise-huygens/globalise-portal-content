@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Definitions of the classes and properties in the Globalise Ontology (GLOBo), extending CIDOC CRM, AAAo and PWRo for the VOC archives."
 type: "page"
 slug: "ontology"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-08"
 
 featured: false

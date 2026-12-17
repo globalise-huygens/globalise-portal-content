@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Arlette Verdonk, originally published on the Globalise project website on 4 February 2026."
 type: "archived-post"
 slug: "digging-deeper-in-the-voc-archives-without-the-right-keywords"
-status: "draft"
+status: "published"
 
 authors: ["Arlette Verdonk"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/"
   date: "2026-02-04"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 4 February 2026 ([original URL](https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 4 February 2026 (original URL: `https://globalise.huygens.knaw.nl/digging-deeper-in-the-voc-archives-without-the-right-keywords/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -36,7 +36,7 @@ related: ["archive"]
 
 Digging out a river along India’s Coromandel Coast in 1719 appears from the archives to have been a poorly thought-out plan: ‘*dog die is van selvs weder opgedroogt, wijlse geen af, of doortogt van boven konde crijgen, om dat ’t Lant aende zeekant hooger is, dan agter*’ (in English: ‘however, it dried up again, as no descent or passage could be obtained from above, because the land at the seaward end is higher than behind it’).[^1] Anyone looking for changes in rivers and harbors influenced by VOC activities will not easily find this passage, simply because the word ‘*rivier*’ (‘river’) appears in 67,355 pages in the GLOBALISE corpus.[^2]
 
-Searching digital archives is usually a matter of coming up with the right keywords and entering them in the correct combination into the search function. The results obtained are the documents in which the keywords appear, with or without the correct context. For example, as described in various [previous blog posts](https://globalise.huygens.knaw.nl/globalise-blog/), you can use the [GLOBALISE Transcription Viewer](https://transcriptions.globalise.huygens.knaw.nl/) to search for people, places, or goods, such as ‘Neeltje Koek’, ‘Chinkiangh’, or ‘silver’. But what if you don’t know the right keywords, yet still have a question you’d like to pose to the archive? For my internship at GLOBALISE, I explored ways to ask these questions using natural language, resulting in an evaluation set that can be used to assess the quality of a future implementation of search functionality that uses AI to find relevant documents.
+Searching digital archives is usually a matter of coming up with the right keywords and entering them in the correct combination into the search function. The results obtained are the documents in which the keywords appear, with or without the correct context. For example, as described in various [previous blog posts](/pages/about/archive/index.md), you can use the [GLOBALISE Transcription Viewer](https://transcriptions.globalise.huygens.knaw.nl/) to search for people, places, or goods, such as ‘Neeltje Koek’, ‘Chinkiangh’, or ‘silver’. But what if you don’t know the right keywords, yet still have a question you’d like to pose to the archive? For my internship at GLOBALISE, I explored ways to ask these questions using natural language, resulting in an evaluation set that can be used to assess the quality of a future implementation of search functionality that uses AI to find relevant documents.
 
 ## Experimenting with natural language search
 

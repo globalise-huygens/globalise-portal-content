@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Information about the processing of personal data associated with the Globalise portal."
 type: "page"
 slug: "privacy"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-12"
 
 featured: false

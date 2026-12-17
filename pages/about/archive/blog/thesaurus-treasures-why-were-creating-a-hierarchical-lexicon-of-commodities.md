@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Kay Pepping, originally published on the Globalise project website on 15 February 2024."
 type: "archived-post"
 slug: "thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities"
-status: "draft"
+status: "published"
 
 authors: ["Kay Pepping"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/"
   date: "2024-02-15"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 15 February 2024 ([original URL](https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 15 February 2024 (original URL: `https://globalise.huygens.knaw.nl/thesaurus-treasures-why-were-creating-a-hierarchical-lexicon-of-commodities/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -50,7 +50,7 @@ To help people with finding what they’re looking for in the archives, GLOBALIS
 
 The dataset has the form of a thesaurus: commodity entries feature a definition and a list of synonyms. We used a data model called [SKOS](https://www.w3.org/2004/02/skos/) (Simple Knowledge Organization System) to do so. Each different commodity was turned into a skos:Concept and given a special code (URI). We then gave each item a name, or label, based its mention in either the VOC archive or the literature. The most commonly used name became the main label (skos:prefLabel), while other names for the same item were considered as ‘alternate labels’ (skos:altLabel). Then, they are grouped together in a tree-like structure according to their definition.
 
-Content-wise, the thesaurus consists of commodities that appear in the shipping ledgers of the [*Boekhouder-Generaal Batavia* dataset](https://bgb.huygens.knaw.nl/), an important source of information for the Company’s trade in the eighteenth century. We provide an initial definition and classification for 1,400 of the most frequently occurring commodities from this dataset. As we have worked on commodities with the most mentions in this dataset, we presume that these 1400 concepts cover a large share of the commodity occurrences in the *[Overgekomen Brieven en Papieren](https://globalise.huygens.knaw.nl/source-corpus/)*, the corpus in the VOC archives that the Globalise Project is digitizing.
+Content-wise, the thesaurus consists of commodities that appear in the shipping ledgers of the [*Boekhouder-Generaal Batavia* dataset](https://bgb.huygens.knaw.nl/), an important source of information for the Company’s trade in the eighteenth century. We provide an initial definition and classification for 1,400 of the most frequently occurring commodities from this dataset. As we have worked on commodities with the most mentions in this dataset, we presume that these 1400 concepts cover a large share of the commodity occurrences in the *[Overgekomen Brieven en Papieren](/pages/research-responsibly/voc-archives-guide.md#did-the-globalise-project-work-with-the-entire-voc-archive)*, the corpus in the VOC archives that the Globalise Project is digitizing.
 
 It is important to note that some disparities exist between what the VOC considered ‘goods’ suitable for shipping lists and what modern historians define as commodities. One striking example is the inclusion of enslaved persons within the category ‘people treated as commodities’. While this may be unsettling, it is a deliberate choice. These entries serve as a stark reminder of the historical violence associated with the commodification of enslaved individuals. By retaining these mentions, the dataset aims to acknowledge these historical atrocities and ensure they are not forgotten.
 
@@ -110,7 +110,7 @@ As the earlier remark about NOT YET CLASSIFIED has shown, there is as much work 
 
 At the moment of writing, there are still over three years left for the project. By releasing this first version of the dataset ‘relatively’ early, we are hoping to collect and accommodate community feedback, suggestions and content. Although these are welcome in any form, there are a few ways which will be particularly helpful to us:
 
-1.  Suggestions on new or better definitions, labels and categorizations when you encounter concepts that either are NOT YET CLASSIFIED or that are defined and classified in a way you think is insufficient. The easiest way to do this is by going to our [contact form](https://globalise.huygens.knaw.nl/contact-us/). Any comments, improvements or remarks are welcome, no matter how big or small.
-2.  Datasets, glossaries and other information that you have the rights to that could improve the dataset. So far, we’ve been grateful to have received, among others, lists of animals shipped by the VOC as gifts, taxonomies, and small glossaries published with articles. The easiest way to send these to us is, again, through our [contact form](https://globalise.huygens.knaw.nl/contact-us/).
+1.  Suggestions on new or better definitions, labels and categorizations when you encounter concepts that either are NOT YET CLASSIFIED or that are defined and classified in a way you think is insufficient. The easiest way to do this is by going to our [contact form](/pages/footer/contact.md). Any comments, improvements or remarks are welcome, no matter how big or small.
+2.  Datasets, glossaries and other information that you have the rights to that could improve the dataset. So far, we’ve been grateful to have received, among others, lists of animals shipped by the VOC as gifts, taxonomies, and small glossaries published with articles. The easiest way to send these to us is, again, through our [contact form](/pages/footer/contact.md).
 
 [^1]: The ‘~’ parameter allows to take Levenshtein-distance into account when using the Transcriptions viewer. An overview of usable search parameters can be found here: [https://transcriptions.globalise.huygens.knaw.nl/help](https://transcriptions.globalise.huygens.knaw.nl/help).

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Short videos introducing the VOC, Globalise and the portal."
 type: "resource-list"
 slug: "videos"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-14"
 
 featured: true

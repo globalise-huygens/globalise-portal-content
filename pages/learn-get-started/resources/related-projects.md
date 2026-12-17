@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Other archives, databases and research projects that complement Globalise."
 type: "resource-list"
 slug: "related-projects-and-databases"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-14"
 
 featured: false

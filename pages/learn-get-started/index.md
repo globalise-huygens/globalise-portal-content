@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Guidance for learning to use the Globalise research portal."
 type: "section"
 slug: "learn"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-15"
 
 featured: false

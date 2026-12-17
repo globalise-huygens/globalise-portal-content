@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Where the Globalise project stands in relation to the VOC, its archives and colonial history."
 type: "page"
 slug: "position"
-status: "planned"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-11-13"
 
 featured: false

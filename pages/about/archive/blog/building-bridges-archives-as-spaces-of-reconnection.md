@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Tara Huveneers, originally published on the Globalise project website on 9 April 2026."
 type: "archived-post"
 slug: "building-bridges-archives-as-spaces-of-reconnection"
-status: "draft"
+status: "published"
 
 authors: ["Tara Huveneers"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/"
   date: "2026-04-09"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 9 April 2026 ([original URL](https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 9 April 2026 (original URL: `https://globalise.huygens.knaw.nl/building-bridges-archives-as-spaces-of-reconnection/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -42,7 +42,7 @@ related: ["archive"]
 
 *Detail of View of the Tijgersgracht on Batavia (1682) from the Atlas van der Hagen, volume IV, [Koninklijke Bibliotheek](https://www.kb.nl/ontdekken-bewonderen/topstukken/atlas-van-der-hagen), The Hague. Public domain.*
 
-The final week of my internship at GLOBALISE, as part of the [Master’s programme in Archival and Information Studies at the University of Amsterdam](https://www.uva.nl/shared-content/programmas/en/dual-masters/archival-and-information-studies-heritage-studies/study-programme/study-programme.html), could not have been timed more fittingly. An internship project around the theme of ‘accessibility’ of the VOC archives that began in September 2025 found its culmination in the [GLOBALISE conference](https://globalise.huygens.knaw.nl/globalise-conference-4-6-march-2026-amsterdam/) (3-6 March) in Amsterdam. For a few days, the International Institute of Social History became a gathering space where researchers and heritage practitioners from across the world – many from regions historically connected to the Dutch East India Company – came together to share, listen, and think collectively about how to engage with colonial pasts.
+The final week of my internship at GLOBALISE, as part of the [Master’s programme in Archival and Information Studies at the University of Amsterdam](https://www.uva.nl/shared-content/programmas/en/dual-masters/archival-and-information-studies-heritage-studies/study-programme/study-programme.html), could not have been timed more fittingly. An internship project around the theme of ‘accessibility’ of the VOC archives that began in September 2025 found its culmination in the [GLOBALISE conference](/pages/about/outputs.md) (3-6 March) in Amsterdam. For a few days, the International Institute of Social History became a gathering space where researchers and heritage practitioners from across the world – many from regions historically connected to the Dutch East India Company – came together to share, listen, and think collectively about how to engage with colonial pasts.
 
 For me, entering this field only recently, this experience felt markedly different from engaging with archives through texts alone. What had previously appeared as distant, often disembodied academic discourse became grounded in people. For a brief moment, this space became an epicentre of early modern Dutch colonial knowledge, but more importantly, a space where tacit knowledge could circulate.
 

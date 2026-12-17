@@ -4,16 +4,16 @@ subtitle: ""
 summary: "Blog post by Stella Verkijk, originally published on the Globalise project website on 7 April 2025."
 type: "archived-post"
 slug: "yes-okay-but-what-were-they-doing"
-status: "draft"
+status: "published"
 
 authors: ["Stella Verkijk"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/"
   date: "2025-04-07"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 ([original URL](https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/)). The text is reproduced without changes; links to other blog posts now point to their archived copies, and other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 7 April 2025 (original URL: `https://globalise.huygens.knaw.nl/yes-okay-but-what-were-they-doing/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
 
 featured: false
 
@@ -148,6 +148,6 @@ If you have critique, suggestions, know of tokens that should be deleted or know
 | ViolentContest | An event characterized by aggressive competition or conflict. | [Query](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoidmVyZHJpanZlbiBwbHVuZGVydCBnZXdlbHQgdmVyZHJpanZpbmcgcGx1bmRlcmVuIHZlcmphZ2VuIHBsdW5kZXJlbmRlIGdld2VsZCBvdmVybWVlc3RlcmVuIHZlcm1lZXN0ZXJlbiBnZXdlbGR0IHJlYmVsbGllIHJlYmVsbGlqZSByZXZvbHRlZXJlbiBvcHN0YW5kIHJlYmVsbGUgcmViZWxsZW4gcmViZWxsaWdlIG9wc3RhbnQgcmV2b2x0ZSByZWJlbGxlZXJlbmRlIHZlZ3RlbiBnZWVzc2VsaW5nIGxpamZzdHJhZmZlIGJyYW5kbWVya2VuIGdlZXNlbGFhciBhZW50YXN0ZW4gZ2VicmFudG1lcmNrdCBicmFuZG1lcmNrIGJyYW50bWVya2VuIGdlYnJhbmRtZXJrdCBnZWdlZXN0ZWx0IGthc3RpamRpbmdlbiBiZWxlZ2VyZW4gZ2VnZWVzZWxkIGJlbGVnZXJkZSBnZWVzZWxpbmcgZ2VnZWVzZWx0IGdlZ2VzZWx0IGdlZXNlbGRlIGJyYW50bWVyY2tlbiBnZWVzZWxlbiBnZWJyYW5kbWVyY2t0IGdlZ2Vlc3NlbHQgYnJhbmRtZXJja2VuIGJyYW5kdG1lcmNrIHZlY2h0ZW4gYXR0YWNxdWVyZW4ga2FzdGlqZGluZ2UgYnJhbmRtZXJrIGJyYW50bWVyY2sgYnJhbnRtZXJrIGF0dGFjcXVlZXJlbiBtb29yZGVuYWFyIG1vb3JkZW5hYXJzIGV4ZWN1dGVlcmVuIHZlcm1vb3JkIGV4ZWN1dGllIG1vb3JkZW4gbW9vcnQgbW9vcmQgZG9vZHNsYWcgZ2VtYXNzYWNyZWVyZGUgbW9vcmRlbmFlcnMgdmVybW9vcmRlbiBvbWJyZW5nZW4gZG9vZGdlc2xhZ2VuIG1hc3NhY3JlZXJlbiBleGVjdXRpZW4gbmVlcmdlc2FiZWxkZSBnZWRvb2QgbmVlcnNhYmVsZGUgbmVlcmdlc2FiZWx0IGV4ZWN1dGVyZW4gb21icmVuZ3QgZ2VtYXNzYWNyZWVyZCB2ZXJtb29ydCBnZW1hc3NhY3JlZXJ0IG1hc3NhY3JlIG9tYnJlbmdlbmRlIGdlZG9vdCBuZWVyc2FiZWxlbiBtb29yZGVuYWVyIG1hc3NhY3JlZXJkZSBpbnZhc2llIGludmFzaWVzIGludmFkZXJlbiBpbnZhZGVlcmVuIiwidGVybXMiOnt9fQ%3D%3D) |
 | Voyage | A long journey involving travel on sea. | [Query](https://transcriptions.globalise.huygens.knaw.nl/?indexName=globalise-2024.03.18-test&fragmentSize=100&from=0&size=10&sortBy=_score&sortOrder=desc&query=eyJkYXRlRnJvbSI6IjE1MDAtMDEtMDEiLCJkYXRlVG8iOiIxODAwLTAxLTAxIiwicmFuZ2VGcm9tIjoiMCIsInJhbmdlVG8iOiIzMDAwMCIsImZ1bGxUZXh0IjoicmV5c2UgcmhleXMgcmlqc2UgcmhleXNlIHJlaWp6ZSB2b3lhZ2llbiByeXplIHJ5c2UgcmVpanMgcmVpc2UgcmVpcyB2b2phZ2llIHJlaWpzZSByaGVpanNlIHVpanRyZWlqc2Ugdm95YWdpZSB2b2lqYWdpZW4gcmV5cyByZWl6IHJoZWlqemUgcmhlaWpzIHRvY2h0IHZvaWphZ2llIHJleXplIHJoZWlzZSByaGlqc2UgcmlqemUgdm9pamFnZSBkZXJlaWpzZSB0b2d0IHJlaXplIiwidGVybXMiOnt9fQ%3D%3D) |
 
-[^1]: “*en op 2: a 3: plaetsen leegerneemen om in schijn de Twee landen te verseeckeren*”, NL-HaNA, VOC (1.04.02), inv. no. 1308, fo. 45r (scan no. 98), transcription GLOBALISE project (<https://globalise.huygens.knaw.nl/>), March 2024. ([view](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1308_0098))
-[^2]: “*Verseeckeren deselve in seer goeden stant te weesen”,* NL-HaNA, VOC (1.04.02), inv. no. 4021, fo. 1153v. transcription GLOBALISE project (<https://globalise.huygens.knaw.nl/>), March 2024. ([view](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_4021_0625))
+[^1]: “*en op 2: a 3: plaetsen leegerneemen om in schijn de Twee landen te verseeckeren*”, NL-HaNA, VOC (1.04.02), inv. no. 1308, fo. 45r (scan no. 98), transcription GLOBALISE project (<https://globalise.nl/>), March 2024. ([view](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_1308_0098))
+[^2]: “*Verseeckeren deselve in seer goeden stant te weesen”,* NL-HaNA, VOC (1.04.02), inv. no. 4021, fo. 1153v. transcription GLOBALISE project (<https://globalise.nl/>), March 2024. ([view](https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:NL-HaNA_1.04.02_4021_0625))
 [^3]: Woordenboek der Nederlandsche Taal \[Dictionary of the Dutch language\], containing nearly 400,000 (historical) Dutch words from 1500 to 1976, including examples of how they are used. See: [https://wnt.inl.nl](https://wnt.inl.nl).

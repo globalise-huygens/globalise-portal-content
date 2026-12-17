@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Information about licences, attribution and reuse of Globalise data and archival material."
 type: "page"
 slug: "licences-and-reuse"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false

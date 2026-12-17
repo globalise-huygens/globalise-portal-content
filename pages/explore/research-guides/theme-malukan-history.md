@@ -4,10 +4,10 @@ subtitle: "Potential and pitfalls"
 summary: "Globalise has made the VOC's letters and papers on early modern Maluku, including long-inaccessible reports on the spice wars, searchable. This page briefly explores the potential of this resource, exploring Malukan history in general, and the career of the prominent Hituese leader Imam Rijali in particular. This example illustrates how much new material a simple search can turn up across Ambon, Ternate and Makassar. Yet, it remains important to be aware of the limits of the database, and the silences of the Company's own records. Using Globalise therefore works best when combining it with other sources."
 type: "theme"
 slug: "theme-malukan-history"
-status: "approved"
+status: "published"
 
 authors: ["Tristan Mostert"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: true

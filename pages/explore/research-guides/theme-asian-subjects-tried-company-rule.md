@@ -1,13 +1,13 @@
 ---
-title: "Asian Subjects Tried under Company Rule"
-subtitle: "Tracing Hoquanko, an 18th-Century Chinese Exile from Batavia to the Cape"
+title: "Asian subjects tried under Company rule"
+subtitle: "Tracing Hoquanko, an 18th-century Chinese exile from Batavia to the Cape"
 summary: "By tracing the life of Hoquanko, an 18th-century Chinese exile, this page demonstrates how the GLOBALISE portal enables historians to successfully reconstruct the narratives of marginalized individuals from the vast VOC archives."
 type: "theme"
 slug: "theme-asian-subjects-tried-company-rule"
-status: "approved"
+status: "published"
 
 authors: ["Chun-Ting Yeh"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: true
@@ -23,9 +23,9 @@ hero:
 related: []
 ---
 
-# Asian Subjects Tried under Company Rule
+# Asian subjects tried under Company rule
 
-## Tracing Hoquanko: An 18th-Century Chinese Exile from Batavia to the Cape
+## Tracing Hoquanko, an 18th-century Chinese exile from Batavia to the Cape
 
 During the seventeenth and eighteenth centuries, the Dutch East India Company (VOC) governed a maritime network that spanned the Indian and Pacific Oceans. As a dominant minority in Asia, the Company applied both judicial and political banishment as a means of control. Under the VOC’s colonial legal system, subjects including European employees, local rulers, free citizens (*burgers*), and ordinary Asian inhabitants could all be sentenced to lifelong banishment and forced labour. These exiles were routinely shipped far from their homelands, circulating mainly between Batavia, the Cape of Good Hope, Ceylon, and the Banda Islands, via the Company's maritime routes (fig.1).
 
@@ -33,7 +33,7 @@ During the seventeenth and eighteenth centuries, the Dutch East India Company (V
 
 *Fig. 1. View from an underground cell at Batavia's former Town Hall, where suspects awaited trial or banishment.*
 
-## Pardons of the Exiled People: Linking the ANRI Records with Globalise
+## Pardons of the exiled people: linking the ANRI records with Globalise
 
 Through the VOC’s legal system, exiles (*bannelingen*) and convicts (*bandieten*) were sent to faraway outposts across the Indian Ocean. Recent studies have made important breakthroughs in tracing high-profile political exiles, such as the Islamic scholar Sheikh Yusuf of Makassar (1626–1699). Still, reconstructing the lives of ordinary, subaltern exiles poses greater challenges. Unlike religious leaders or royal elites, these marginalised people only appear briefly in colonial archives and are often depicted as unwanted scoundrels by Company officials.
 
@@ -41,7 +41,7 @@ Once convicts were sentenced to lifelong banishment, the only way out for them w
 
 The Globalise portal transcribes the massive *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series) at the [Nationaal Archief](https://www.nationaalarchief.nl/en/research/search?activeTab=archives) (Dutch National Archives; NL-HaNA) using machine learning to recognise Dutch palaeography. Nevertheless, the portal does not cover the petition letters held separately at the ANRI in Jakarta. Researchers must combine results from the Globalise searches with archival research in Jakarta. Thanks to the digitisation and open access projects of the VOC archives at ANRI, it is now feasible to contextualise these petition letters, exploring not only the exiled themselves, but also their relatives and friends who pleaded for clemency. Now with the help of [Globalise search](https://globalise.nl/search), the names of minor historical figures, once difficult to study, have now become the perfect keywords for searching.
 
-## Tracing Hoquanko, a Chinese Exile in the Cape of Good Hope
+## Tracing Hoquanko, a Chinese exile in the Cape of Good Hope
 
 As a historian, I am interested in the history of marginalised individuals shadowed by powerful institutional forces. My research traces the microhistory of Hoquanko, a Chinese exile who had lived at the Cape of Good Hope for over twenty years.[^1] In the year 1714, the Court of Aldermen (*Raad van Schepenen*) in Batavia convicted him of purchasing stolen Japanese gold coins (*kobans*) from a slave. Consequently, he was sentenced to public whipping, two years of chained hard labor, and lifelong banishment at the Cape of Good Hope. During his years of exile, he and his family sent multiple petition letters to the High Government, of which six have survived to this day. (fig. 2)
 
@@ -83,7 +83,7 @@ In the past, fishing out marginalised individuals from a sea of colonial archive
 
 ## References
 
-## Primary Sources
+## Primary sources
 
 ## Arsip Nasional Republik Indonesia (ANRI), Jakarta
 
@@ -121,7 +121,7 @@ In the past, fishing out marginalised individuals from a sea of colonial archive
 >
 > Inv. nr. 15,86, E.V. Stade, *Cabo de Goede Hoop* (1710).
 
-## Secondary Sources
+## Secondary sources
 
 Armstrong, James C. “The Chinese exiles”, in *Cape Town between East and West: Social Identities in a Dutch Colonial Town*, edited by Nigel Worden, 101-127, 231-237. Johannesburg: Jacana Media, 2012.
 
@@ -139,7 +139,7 @@ Ward, Kerry. *Networks of Empire: Forced Migration in the Dutch East India Compa
 
 Yeh, Chun-ting. "Hoquanko: Banishment and Petitions of a Batavian Chinese (1714–1735)." Master's thesis, National Tsing Hua University, 2026. In Chinese with an English abstract.
 
-## Further Reading
+## Further reading
 
 Andrade, Tonio. *The Last Embassy: The Dutch Mission of 1795 and the Forgotten History of Western Encounters with China*. Princeton: Princeton University Press, 2021.
 
@@ -163,7 +163,7 @@ Harrison, Henrietta. *The Perils of Interpreting: The Extraordinary Lives of Two
 
 Worden, Nigel, and Gerald Groenewald, eds. *Trials of Slavery: Selected Documents Concerning Slaves from the Criminal Records of the Council of Justice at the Cape of Good Hope, 1705–1794*. Cape Town: Van Riebeeck Society, 2005.
 
-## Online Resources
+## Online resources
 
 Atlas of Mutual Heritage ([https*://*www.atlasofmutualheritage.nl](https://www.atlasofmutualheritage.nl))
 

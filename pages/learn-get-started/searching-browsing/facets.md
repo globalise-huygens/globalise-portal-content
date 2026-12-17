@@ -4,10 +4,10 @@ subtitle: ""
 summary: "How to combine searches with filters and facets to narrow results."
 type: "tutorial"
 slug: "filters-and-facets"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-12"
 
 featured: false

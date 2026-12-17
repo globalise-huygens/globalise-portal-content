@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Information about responsibility, accuracy, availability and limitations of the Globalise portal and its data."
 type: "page"
 slug: "disclaimer"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-15"
 
 featured: false

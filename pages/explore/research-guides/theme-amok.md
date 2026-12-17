@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Amok has a long history in South-East Asia as an explosive form of violence linked to honour and political allegiance. In the VOC records, it frequently emerges in the context of enslaved and indigenous resistance, but in depictions by European authors it took on connotations of madness and substance abuse."
 type: "theme"
 slug: "theme-amok"
-status: "approved"
+status: "published"
 
 authors: ["Sophie Rose"]
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false
@@ -35,7 +35,7 @@ The relationship between colonial power, the history of medicine, and mental aff
 
 *Fig. 1. Nineteenth-century print depicting an ‘amok-maker’ being chased.*
 
-## ‘Amok’ in the Globalise-records
+## ‘Amok’ in the Globalise records
 
 Because the Globalise portal allows for direct keyword search, entering [‘amok’](https://globalise.nl/search?q=amok) or its spelling variant [‘amock’](https://globalise.nl/search?q=amock) helps reveal previously unexplored instances in which the VOC records make mention of the phenomenon. [‘Amok OR amock’](https://globalise.nl/search?q=amok%20OR%20amock) is found in nearly two thousand documents, often accompanied by verbs such as *pleegen, speelen, spuwen,* or *maken*. Many of these cases are reports of criminal prosecutions against one or more individuals accused of ‘making’ amok, very often resulting in the death penalty. Interestingly, these records show that ‘amok’ was not just a label for a certain pattern of behaviour but could also be a call to action: there are dozens of reports of someone yelling out ‘amok, amok’ before erupting in violence, after which others came to their aid. These instances, and especially those where the violence was of an insurrectionary nature (against commanding officers on a ship or against slaveholders), suggest that among the Malay population ‘amok’ was a shared term that could facilitate collective anti-colonial resistance.[^4]
 

@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Detailed documentation of models, tools, pipelines and technical decisions."
 type: "page"
 slug: "technical-documentation"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-13"
 
 featured: false

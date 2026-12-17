@@ -4,10 +4,10 @@ subtitle: "Search almost 5 million pages of the Dutch East India Company archive
 summary: "Introduction to the Globalise research portal, its scope, searchable material and entry points."
 type: "landing"
 slug: "home"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-14"
 
 featured: false

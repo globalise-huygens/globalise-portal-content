@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Contextual information about colonial archives, ethics, bias, limitations and responsible use."
 type: "section"
 slug: "ethics-and-colonial-context"
-status: "draft"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-10-01"
 
 featured: false

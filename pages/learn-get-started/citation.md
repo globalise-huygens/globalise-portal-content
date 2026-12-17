@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Guidance for citing Globalise documents, entities, datasets and other outputs."
 type: "page"
 slug: "citation-guide"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false
@@ -72,6 +72,26 @@ Datasets, models and code published by the Globalise project are cited as they a
 * **Code on GitHub:** use "Cite this repository" on the repository page if it is available. Otherwise, cite the repository's name, "Globalise", the year, the URL, and the release or commit you used.
 
 Each dataset, model and repository has its own licence. See [Licences & reuse](/pages/learn-get-started/licences.md).
+
+## Research guides
+
+Each [research guide](/pages/explore/research-guides/index.md) is written by a researcher, who is named on the guide. When you use a guide, whether you quote it, build on its argument or follow its searches, cite its author, not only Globalise. Give the author's name, the title and subtitle of the guide, "Research guide, Globalise", the year, and the guide's link on this portal:
+
+* **Note:** Tristan Mostert, "Researching Malukan history through Globalise: Potential and pitfalls," research guide, Globalise, 2026, https://globalise.nl/content/theme-malukan-history.
+* **Bibliography:** Mostert, Tristan. "Researching Malukan history through Globalise: Potential and pitfalls." Research guide, Globalise, 2026. https://globalise.nl/content/theme-malukan-history.
+
+Like the other texts on this portal, the research guides are available under [CC BY 4.0](/pages/learn-get-started/licences.md#texts-on-this-portal). If you reuse a guide or part of it, credit its author as well as Globalise. The images in a guide have their own credit and licence, given with the image: reuse and credit them as stated there.
+
+To cite the documents, scans or reference data discussed in a guide, cite them directly, as described above. If you found them through the guide, cite the guide as well.
+
+## Archived blog posts
+
+The [blog posts](/pages/about/archive/index.md#blog-posts) archived on this portal were written by team members, interns, guest researchers and collaborators, and first published on the former project website. The same applies as for research guides: cite the author, not only Globalise. Give the author's name, the title as given on the portal, "blog post, Globalise", the date of first publication (stated at the top of each post), and the post's link on this portal:
+
+* **Note:** Arno Bosse, "The Languages of GLOBALISE," blog post, Globalise, 11 December 2024, https://globalise.nl/content/the-languages-of-globalise.
+* **Bibliography:** Bosse, Arno. "The Languages of GLOBALISE." Blog post, Globalise, 11 December 2024. https://globalise.nl/content/the-languages-of-globalise.
+
+The archived posts are available under [CC BY 4.0](/pages/learn-get-started/licences.md#texts-on-this-portal), like the other texts on this portal: if you reuse a post or part of it, credit its author as well as Globalise. Images in the posts have their own credit and licence.
 
 ## Version of the data
 

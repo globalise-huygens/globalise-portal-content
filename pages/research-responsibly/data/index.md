@@ -4,10 +4,10 @@ subtitle: ""
 summary: "Documentation of Globalise data, methods, access, models and technical infrastructure."
 type: "section"
 slug: "data-and-documentation"
-status: "approved"
+status: "published"
 
 authors: []
-datePublished: ""
+datePublished: "2026-12-10"
 dateUpdated: "2026-12-09"
 
 featured: false
