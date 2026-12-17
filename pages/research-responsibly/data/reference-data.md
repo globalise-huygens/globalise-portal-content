@@ -8,7 +8,7 @@ status: "published"
 
 authors: ["Manjusha Kuruppath", "Kay Pepping", "Brecht Nijman", "Lodewijk Petram"]
 datePublished: "2026-12-10"
-dateUpdated: "2026-12-07"
+dateUpdated: "2026-12-17"
 
 featured: false
 
@@ -20,12 +20,12 @@ hero:
   source: ""
   licence: ""
 
-related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontologies", "bias-and-limitations", "colonial-context"]
+related: ["globalise-data", "how-the-data-was-produced", "data-model-and-ontologies", "browsing", "bias-and-limitations", "colonial-context"]
 ---
 
 # Reference data & entity linking
 
-<!-- Sources: Globalise datasets on DataverseNL (https://dataverse.nl/dataverse/globalise): descriptions, data envelopes and documentation, downloaded 2026-10-01; README of https://github.com/globalise-huygens/reference-data-pipeline; inventory record https://id.globalise.nl/hdl:20.500.14722/inventory:1056; "Mission, Research Themes and Guiding Questions" v1.0; Globalise Ethics Policy v2.0 (ethics report on the Places Dataset); export of the Globalise thesaurus from PoolParty (concepts.trig in the documents repository, file dated 2026-10-27, last concept scheme modified 2026-10-20). -->
+<!-- Sources: Globalise datasets on DataverseNL (https://dataverse.nl/dataverse/globalise): descriptions, data envelopes and documentation, downloaded 2026-10-01; README of https://github.com/globalise-huygens/reference-data-pipeline; inventory record https://id.globalise.nl/hdl:20.500.14722/inventory:1056; "Mission, Research Themes and Guiding Questions" v1.0; Globalise Ethics Policy v2.0 (ethics report on the Places Dataset); export of the Globalise thesaurus from PoolParty (concepts.trig in the documents repository, file dated 2026-10-27, last concept scheme modified 2026-10-20); counts of records and concepts checked against the portal's search indexes (person-, place-, ship-, organization-, polity-, thesaurus- and conversion-objects, and annotated-documents.2026.12.10) on 2026-12-17. -->
 
 <!-- TODO: this page depends on the final datasets (dependency "Final datasets" in CONTENT.md). -->
 
@@ -55,7 +55,9 @@ Globalise has reference data on the following types of entities:
 * occupations, ranks and titles
 * types of places, organisations, ships and documents
 
-The two kinds work together. Entity records use concepts to describe entities: a place has a place type, a person can be described by an occupation, rank or status, a ship by its ship type, and a document by its document type. In the text, the named entity recognition model marks both kinds of words: names of persons, places and ships, which are linked to entity records, and words for commodities, professions, ship types, organisation types or ethnic and religious groups, which are linked to concepts in the thesaurus (see [How the data was produced](/pages/research-responsibly/data/production.md#4-recognising-entities)).
+Besides entities and concepts, the reference data has **conversions**: records of what a unit of money, weight or measure was worth in another unit, at a given place and time, according to the VOC (see [Weights, measures and currencies](#weights-measures-and-currencies)).
+
+Entities and concepts work together. Entity records use concepts to describe entities: a place has a place type, a person can be described by an occupation, rank or status, a ship by its ship type, and a document by its document type. In the text, the named entity recognition model marks both kinds of words: names of persons, places and ships, which are linked to entity records, and words for commodities, professions, ship types, organisation types or ethnic and religious groups, which are linked to concepts in the thesaurus (see [How the data was produced](/pages/research-responsibly/data/production.md#4-recognising-entities)).
 
 Reference data is curated, but it is not neutral. It reflects the sources it was built from and the choices and expertise of the people who made it. For example, the language competencies of the researchers have meant that English and Dutch language sources have been extensively used as compared to other language material. Because much of the data has been drawn from the colonial archives, and histories written based on the colonial archives, it tends to record colonial names, categories and perspectives more fully than local ones. The researchers devised ways to address these biases about which more can be read here: [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#reference-data) and [Colonial context](/pages/research-responsibly/ethics/colonial-context.md#place-names).
 
@@ -63,13 +65,13 @@ Reference data is curated, but it is not neutral. It reflects the sources it was
 
 The Globalise thesaurus is a set of controlled vocabularies, each covering one domain, compiled by historians on the project. The concepts in this thesaurus principally help users comprehend the contents of the VOC archives. Each concept has a preferred label in Dutch, often also in English and other languages, and alternative labels for spelling variants and synonyms. Most concepts have a definition with a reference to its source, and concepts are arranged in hierarchies of broader and narrower terms: *pepper* falls under *spices* and, several levels up, under *food and live animals*. **As numerous concepts in the thesaurus have also been sourced from secondary literature relating more broadly to early modern Asia and southern Africa, not all concepts in the thesaurus appear in the archive.**
 
-The thesaurus contains 9,339 concepts in the following vocabularies. A concept can belong to more than one vocabulary: more than 150 occupations, for example, also appear in the South Asia glossary. Similarly, many castes are also occupations.
+The thesaurus contains 9,336 concepts in the following vocabularies. A concept can belong to more than one vocabulary: more than 150 occupations, for example, also appear in the South Asia glossary. Similarly, many castes are also occupations.
 
 | Vocabulary | Concepts | What it contains |
 | --- | --- | --- |
-| Commodities | 4,100 | Goods primarily traded by the VOC, arranged in the categories of the Standard International Trade Classification (SITC), such as food and live animals, crude materials, and manufactured goods. 1,633 concepts are not yet classified. The vocabulary also includes commodities listed and defined in scholarly historical literature on early modern Asia and southern Africa. A separate category covers people who appear on VOC lists of goods. |
+| Commodities | 4,099 | Goods primarily traded by the VOC, arranged in the categories of the Standard International Trade Classification (SITC), such as food and live animals, crude materials, and manufactured goods. 1,633 concepts are not yet classified. The vocabulary also includes commodities listed and defined in scholarly historical literature on early modern Asia and southern Africa. A separate category covers people who appear on VOC lists of goods. |
 | Occupations | 2,402 | Occupations grouped by field of activity (such as administration and government, law, maritime and military occupations), occupations with a VOC-specific meaning, and 986 ranks and titles. Arranged into categories primarily drawn from the Getty Art and Architecture thesaurus. |
-| Ethnic, Religious and Caste categories | 599 | Ethnicities, demonyms (names for the inhabitants of a place), castes, religious groups and social strata |
+| Ethnic, Religious and Caste categories | 598 | Ethnicities, demonyms (names for the inhabitants of a place), castes, religious groups and social strata |
 | Person-related concepts | 564 | Forms of address, legal and social statuses (such as *enslaved* or *banneling*, exile), family and other relationships, and kinds of names (such as a ruler's regnal name) |
 | Units of measure | 631 | Units of weight, volume, length and area, and currencies |
 | Place types | 384 | Kinds of places in the built environment (buildings, settlements, trading posts, plantations), in the natural landscape (bodies of water, landforms), political and administrative divisions, and regions |
@@ -78,8 +80,8 @@ The thesaurus contains 9,339 concepts in the following vocabularies. A concept c
 | Globalise document types | 132 | Types of documents by function (such as letters, reports, orders and daily journals), form, production and provenance, and types of documents from other traditions (such as a *fatwa* or a *cartaz*, a Portuguese shipping licence) |
 | TANAP document classification | 149 | The categories that the TANAP (Towards a New Age of Partnership) project used to describe documents (in Dutch) |
 | Calendrical systems | 77 | Islamic, Javanese Islamic, Malayalam, Sinhala and Tamil calendars, their months and some other concepts related to calendrical systems. |
-| South Asia glossary and Japan glossary | 279 and 237 | Terms from these regions across domains: forms of address, ranks, commodities, coins, measures, documents and others |
-| Not otherwise classified in this thesaurus | 484 | Terms collected from glossaries and other sources that do not fit or have not been allocated to the other vocabularies |
+| South Asia glossary and Japan glossary | 281 and 237 | Terms from these regions across domains: forms of address, ranks, commodities, coins, measures, documents and others |
+| Not otherwise classified in this thesaurus | 418 | Terms collected from glossaries and other sources that do not fit or have not been allocated to the other vocabularies |
 | Miscellaneous | 86 | Technical terms used in the data, such as the categories of the named entity recognition model, the types of text regions on a page, the two versions of the transcription, the classes of entities, and identifier types |
 | Polity related concepts | 4 | Concepts used to create the GLOBALISE polities dataset: rulership, dynasty, elected monarchy and office |
 | Necessary Reunions Places | 250 | Place types used to create a gazetteer of places in Kerala (India) in the Necessary Reunions Project |
@@ -104,7 +106,11 @@ The thesaurus also groups types of concepts, from the vocabularies above, to for
 | Gendered concepts (other) | 7 | Concepts which reference people whose genders go beyond, or do not fit into categorisations that are exclusively male or female |
 | Commodities with ritual uses | 11 | Commodities that for some communities have uses related to faith and belief. This collection is incomplete and is chiefly intended as an example of alternative classifications possible with our thesaurus, that work beyond the Company’s paradigms and worldviews. |
 
-You can [browse the thesaurus on the Globalise website](https://globalise.nl/thesaurus) and [download it from DataverseNL](https://doi.org/10.34894/55LFNA). Versions of some vocabularies have been published as datasets: commodities, ethnic, religious and caste categories, and document types (see below). See also [Data model & ontologies](/pages/research-responsibly/data/data-model.md#thesauri-and-vocabularies).
+You can [browse the thesaurus on the Globalise website](https://globalise.nl/thesaurus) and [download it from DataverseNL](https://doi.org/10.34894/55LFNA):
+
+* Pepping, Kay; Pham, Thuy Dung; Kuruppath, Manjusha; Van Wissen, Leon; Brink, Femke; Nijman, Brecht; Smit, Renate; Vellinga, Henrike; Petram, Lodewijk; Van Rossum, Matthias; Rupesinghe, Nadeera; Mackenzie, Madison; Khusyairi, Johny; Bellarykar, Nikhil; Ravansar, Ramin; Hashemi, Moshen; Schlegel, Jona; Rabecca, Meenu; Aby, Anjana (2026). *GLOBALISE - Thesaurus*. <https://doi.org/10.34894/55LFNA>
+
+Versions of some vocabularies have been published as datasets: commodities, ethnic, religious and caste categories, and document types (see below). See also [Data model & ontologies](/pages/research-responsibly/data/data-model.md#thesauri-and-vocabularies).
 
 ### Which name is shown: preferred labels
 
@@ -137,12 +143,14 @@ Every entity and concept has one **preferred label** per language, the name unde
 | Persons | Entities | GLOBALISE - Person Reconstructions Dataset | 729,246 unique reconstructed persons. | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/IVLA0S) |
 | Ships | Entities | GLOBALISE – Ships and Shipping in the Dutch East India Company Records | 24,525 (partially) reconstructed ships | Version 1, December 2026 | [DataverseNL](https://doi.org/10.34894/QYC3WM) |
 | Organisations | Entities | GLOBALISE - Organisations in the Dutch East India Company Archive | 270 organisational units | Version 1, November 2026 | [DataverseNL](https://doi.org/10.34894/2VNEUG) |
-| Ethnicities, religious groups and castes | Concepts | *To be added* | 599 concepts | *To be added* | *To be added* |
-| Commodities | Concepts | *To be added* | 4,100 concepts | *To be added* | *To be added* |
-| Weights, measures and currencies | Concepts | GLOBALISE - Weights, Measures and Currencies in the 17th and 18th-century Indian Ocean World | 2,069 unit conversions, 444 currency observations | Version 3, December 2026 | [DataverseNL](https://doi.org/10.34894/GDEPNF) |
-| Thesaurus (all vocabularies) | Concepts | *To be added* | 9,339 concepts | Version 1, December 2026 | [DataverseNL](https://doi.org/10.34894/55LFNA) |
+| Ethnicities, religious groups and castes | Concepts | GLOBALISE – Ethnicities, Religious Groups and Castes in the Archives of the Dutch East India Company (1602-1799) | 598 concepts | *To be added* | [DataverseNL](https://doi.org/10.34894/RI0KGV) |
+| Commodities | Concepts | GLOBALISE Thesaurus – Commodities | 4,099 concepts | *To be added* | [DataverseNL](https://doi.org/10.34894/5PZPPK) |
+| Weights, measures and currencies | Concepts and conversions | GLOBALISE - Weights, Measures and Currencies in the 17th and 18th-century Indian Ocean World | 2,069 unit conversions, 444 currency observations | Version 3, December 2026 | [DataverseNL](https://doi.org/10.34894/GDEPNF) |
+| Thesaurus (all vocabularies) | Concepts | GLOBALISE - Thesaurus | 9,336 concepts | Version 1, December 2026 | [DataverseNL](https://doi.org/10.34894/55LFNA) |
 
-<!-- TODO: fill in the remaining "To be added" cells in this table, and remove the placeholders before publication. The datasets are converted into RDF knowledge graphs and JSON-LD with the reference-data-pipeline (https://github.com/globalise-huygens/reference-data-pipeline), which has pipelines for places, persons, organisations, polities, ships, measurements and the thesaurus. -->
+<!-- TODO: fill in the versions and dates of the ethnicities and commodities datasets. Check whether these two are still published separately, or only as part of the thesaurus. Reconcile the number of ships: the dataset row says 24,525, the ship index of the portal has 23,395 records (2026-12-17). -->
+
+<!-- The datasets are converted into RDF knowledge graphs and JSON-LD with the reference-data-pipeline (https://github.com/globalise-huygens/reference-data-pipeline), which has pipelines for places, persons, organisations, polities, ships, measurements and the thesaurus. -->
 
 ## The datasets they are based on
 
@@ -168,6 +176,10 @@ The dataset features places that have a high likelihood of being mentioned in th
 
 **What to expect:** Over 85% of the places in the dataset are in Asia, but the dataset also features places in Africa, Europe, Oceania and South America. Places that had little contact with the Company, or were of little interest to it, are likely to be missing. Place types often reflect a place's function for the VOC: a *residentie*, for instance, is a place where the Company had a trading office. 6,488 places in the dataset carry place type information. Some coordinates were filled in semi-automatically and have not all been checked by hand. Additionally, the coordinates present in sources like the Grote Atlas were converted to adhere to the present day conventions of recording coordinates.
 
+On the portal, places are related to each other. A place can be **part of** another (a fort of a town, a town of a kingdom, a kingdom of a present-day region), and one name can have several records that **overlap**, one for each sense: Kozhikode, for example, has records for the city, the kingdom and the Company settlement. Only part of the places have such relationships, and the hierarchy mixes historical units, such as kingdoms and Company territories, with present-day administrative regions. These relationships are what the filter *Region* on the Places tab and a search for the places within a region use.
+
+The portal has 7,365 place records: the places of the dataset and 157 present-day administrative regions, such as Kerala or Maluku, that group them. 6,902 records have coordinates, as a single point. Only 1,873 records are linked to mentions in the text. Text mentions are almost always linked to the main record of a place, not to its other senses, and never to the administrative regions.
+
 * GLOBALISE – Places in the Dutch East India Company Archives (1602-1799). <https://doi.org/10.34894/UFFFNO> (the final version of the dataset)
 * GLOBALISE Geographical Indices of the RGP General Missives. <https://doi.org/10.34894/PAHO7Q> (converts the indices of the General Missives into structured form which formed the basis of the creation of the Globalise Places Dataset)
 * Necessary Reunions: Gazetteer of Place Names in Kerala (India) from Dutch Maps and Textual Archives of the Seventeenth and Eighteenth Centuries. <https://doi.org/10.34894/FN1DBL> (a source dataset for the Globalise places dataset)
@@ -177,6 +189,8 @@ The dataset features places that have a high likelihood of being mentioned in th
 The dataset records information about states and other political entities that chiefly existed between 1600 and 1815, with data about their rulerships and rulers, and the dates and locations associated with them. Polities in this dataset range from the well known ones like the Qing, Ottoman and Mughal empires to a profusion of lesser known polities from the Indonesian archipelago. This dataset will help to highlight and even redress the conspicuous gaps that exist in our historical awareness of the political landscape, principally of early modern Asia.
 
 The dataset carries information about 277 polities (of which 259 are Asian, 10 European, 7 European companies and 1 African), 429 rulerships, and 3,121 rulers. Additionally, maritime Asia is better represented in the dataset as compared to mainland Asia, partly reflecting the VOC’s interaction with Asia in the period, and partly because of the nature of sources used to create the dataset.
+
+On the portal, each polity has its type, its dynasties and its reigns. The rulers are also person records (see [Persons](#persons)), so a ruler can be found on the Persons tab and in the search. Concepts such as *elected monarchy* are in the thesaurus (*Polity related concepts*).
 
 **Based on:** existing datasets and secondary literature, not on original research. The principal basis is Hans Hägerdal's *Kerajaan2 Indonesia*, a set of genealogies of more than 200 former princely states in present-day Indonesia, which Hägerdal compiled from archival research and literature since the 1990s.
 
@@ -205,7 +219,7 @@ The project aimed to describe the people who appear in the VOC archive, so that 
 | [Vrijburgers Kaap de Goede Hoop 1716](https://doi.org/10.34894/KGV6MB) | Civil and military VOC servants and their spouses at the Cape | One year; spouse relations and deaths are interpretations |
 | [Monsoon Traders](https://doi.org/10.34894/SAENX2) | Captains and owners of non-European ships calling at Makassar | Only captains and owners; selection of years. |
 
-Occupations, ranks, statuses and forms of address of persons are concepts in the thesaurus.
+Occupations, ranks, statuses and forms of address of persons are concepts in the thesaurus, and so are the ethnic, religious and caste categories (*identity*) and the family and other relationships (*relation*) recorded for some persons.
 
 **What to expect:** The dataset contains 729,246 reconstructed persons, each represented by a unique URI that stands for the hypothesis that a set of observations refers to the same individual. 98.9% of persons come from a single source; 1.1% combine observations from two or more datasets. The level of detail varies a great deal: some persons have only a name and a date, while others have occupations, statuses, relations, births, deaths and links to external databases. Dates are exact where the source gives them, and otherwise given as earliest and latest possible dates. Links between datasets are hypotheses, so two observations under one URI may be different people, and one person may appear under several URIs. The data is uneven. Some groups, such as higher-ranking VOC officials and employees in the muster rolls, are covered systematically, while others appear only where a specific source happened to record them. In the sources used, enslaved people, women and people of lower status are often absent or recorded without a name.
 
@@ -261,7 +275,9 @@ The commodities thesaurus defines goods traded by the VOC, and goods whose infor
 
 Weights, measures and currencies are described within the thesaurus as concepts as well as in an accompanying dataset of conversions and occurrences documented by the VOC. This was done in order to better represent the variety and variability of these concepts across space and time. It is recommended to not rely solely on the definitions within the thesaurus for calculating conversions.
 
-The dataset contains 2,069 unit conversions (the size or value of measurement units according to the VOC), and 444 currency observations (what currencies were used where according to the VOC).
+The dataset contains 2,069 unit conversions (the size or value of measurement units according to the VOC), and 444 currency observations (what currencies were used where according to the VOC). On the portal, each conversion is a record of its own, with a card and a tab in the search (*Conversions*): from what amount of one unit to what amount of another, when and where.
+
+<!-- TODO: the conversion index has 2,068 records (2026-12-17). Check whether the 444 currency observations are on the portal. -->
 
 In the thesaurus they form the vocabulary *Units of measure* (631 concepts, 545 of which originated from the reference data. The others were included from secondary literature).
 
@@ -285,9 +301,14 @@ Document descriptions and document types (see [How the data was produced](/pages
 
 Reference data is already used to describe the archive itself. The description of each inventory, for instance, links the settlements it concerns to records in the places dataset: inventory 1056 is linked to Bantam, Siam, Timor, Japan, Ambon and other places.
 
-Content to be developed.
+On the portal, reference data appears in six places:
 
-<!-- TODO: describe how users encounter reference data on the portal (entity pages, search filters, maps, timelines), once the interface is final. -->
+* **The catalogue.** [Catalogue](https://globalise.nl/catalog), in the menu at the top, has a tile for each type of record: persons, places, organisations, polities and rulers, ships, conversions and the thesaurus. A tile lists all the records of that type, which the filters narrow down. See [Browsing](/pages/learn-get-started/searching-browsing/browsing.md#the-catalogue).
+* **The thesaurus.** [Thesaurus](https://globalise.nl/thesaurus), in the menu at the top, lists the 17 concept schemes, each with its definition. A scheme opens as a tree, from its broadest concepts down to the most specific ones. See [Browsing](/pages/learn-get-started/searching-browsing/browsing.md#the-thesaurus).
+* **Cards.** Every person, place, ship, organisation, polity and conversion has a card with its names, details and sources, and every concept has a card with its labels, definitions and its place in the thesaurus. The card of a record lists the passages in the transcriptions that are linked to it. See [Browsing](/pages/learn-get-started/searching-browsing/browsing.md#records-people-places-ships-and-more).
+* **The search.** One search looks in the documents and in the reference data at once. The tabs *Persons*, *Places*, *Ships*, *Organisations*, *Polities & rulers*, *Conversions* and *Concepts* list the records it finds. While you type, the search bar suggests records and concepts, and a record you pick finds the mentions linked to it, in any spelling. See [Searching](/pages/learn-get-started/searching-browsing/searching.md) and [Understanding results](/pages/learn-get-started/searching-browsing/results.md).
+* **Filters.** Most filters take their values from the reference data: places, place types, occupations, statuses, ship types, document types and the schemes of the thesaurus. Places include the places within them, and concepts the concepts below them. See [Filters & facets](/pages/learn-get-started/searching-browsing/facets.md).
+* **The viewer.** Words in the transcription that are linked to a record or concept are coloured. Point at one for a short card, with a link to the full card. See [Browsing](/pages/learn-get-started/searching-browsing/browsing.md#from-the-text-to-the-records).
 
 ## Entity linking
 
@@ -339,6 +360,8 @@ Not every mention could be linked. Leaving dates aside, about six in ten mention
 <!-- TODO: adjectives derived from location names (LOC_ADJ) are left out of this table. The statistics report counts each of these 5,455,158 annotations twice (once as Place, once as PersistentItem), with inconsistent coverage figures (79.81% per class; 8.54% for PersistentItem). Clarify and add a row; the double count also inflates the totals in the statistics report (see the TODO on the technical documentation page), so exact overall totals are left out here until it is resolved. Quantities (CMTY_QUANT) do not appear in the statistics at all: check whether they are not linked, or missing from the export. -->
 
 Words for concepts are linked well: the thesaurus was built with the archive in mind, and a limited number of terms account for most mentions. Names of persons and ships are linked much less often. The reference data covers only part of the people and ships that appear in the archive, and people and ships are harder to tell apart. Links point to 135,501 of the 729,246 person records (about one in five) and to 1,493 ship records. Many people who appear in the VOC records have no record at all. Some 12.5 million mentions, about half of them names of persons, had several possible records that the automatic pipeline could not choose between, and were left unlinked.
+
+Measured by documents, 97.1% of documents have a mention linked to a place record, 75.1% to a person, 44.7% to an organisation, 24.7% to a ship and only 0.7% to a polity. Polities are usually tagged in the text as places or organisations, and are best searched by name.
 
 A mention without a link therefore does not mean that nothing is known about that person, place or thing. It means that the project could not connect it to its reference data.
 

@@ -13,7 +13,7 @@ dateUpdated: "2026-10-01"
 originalPublication:
   url: "https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/"
   date: "2025-12-30"
-  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 (original URL: `https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work."
+  note: "**Archived blog post.** This post was originally published on the Globalise project website on 30 December 2025 (original URL: `https://globalise.huygens.knaw.nl/looking-back-and-ahead-access-and-research-in-a-changing-archive/`). The text is reproduced without changes; links to other blog posts now point to their archived copies, and links to the former Globalise websites were updated in December 2026 to point to their current equivalents; other links may no longer work. The image of the 1691 treaty on gold foil (British Library) has been replaced by the Dutch copy of a 1691 treaty with the Zamorin from the VOC archives, because the rights to the original image could not be cleared; the caption links to the gold foil treaty."
 
 featured: false
 
@@ -90,9 +90,9 @@ Digital infrastructures face a similar dilemma. Highlights can be helpful but ar
 
 A number of speakers emphasised that GLOBALISE should not simply funnel users toward VOC records, but also help them discover counter-narratives and sources beyond Dutch archives from the same period. Kooria highlighted materials from the Malabar region that offer perspectives missing in VOC documents. One example is the *1691 golden-coil treaty* between the Dutch East India Company and the Zamorin. Another is the Paṭappāṭṭu, a Malayalam war song describing a battle involving the Dutch, Portuguese, and local rulers such as the Raja of Cochin and the Zamorin of Calicut.
 
-![A golden coil manuscript with inscriptions on it. Treaty between Calicut and the Dutch, India, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-manuscript-2048x1427-web.jpeg)
+![First page of a handwritten Dutch copy of the treaty of friendship between the Zamorin and the Dutch East India Company, 1691.](https://id.globalise.nl/hdl:20.500.14722/static/media/looking-back-and-ahead-treaty-zamorin-1691-nl-hana-1-04-02-1527-0629.jpg)
 
-*Treaty between Calicut and the Dutch, India*, 1691, 45 x 2030mm. From the British Library Collection: MS Malayalam 12.  
+*First page of the Dutch copy of the treaty of friendship between the Zamorin and the Dutch East India Company, concluded at Cochin on 16 November 1691.* [Nationaal Archief, VOC, 1.04.02, inv. 1527, folio 299](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1527/file/NL-HaNA_1.04.02_1527_0629), CC0. *The 1691 treaty on gold foil in Malayalam is held by the British Library (MS Malayalam 12): see it on [Google Arts & Culture](https://artsandculture.google.com/asset/gold-foil-inscribed-in-malayalam-contract-between-the-zamorin-of-calicut-and-the-dutch-east-india-company/RAFpT2vthKSndA).*
 
 These sources provide rich, locally grounded accounts of the early modern Indian Ocean world. Directing users toward them, rather than recentering Dutch material, helps foster a more balanced and multi-perspectival understanding of this history.
 
