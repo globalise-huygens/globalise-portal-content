@@ -1,5 +1,5 @@
 ---
-title: "The colony of New Netherland"
+title: "Collection - The colony of New Netherland"
 subtitle: ""
 summary: "The VOC archives contain some information about the WIC-colony of New Netherland, mostly related to news and information about Atlantic events."
 type: "collection"
