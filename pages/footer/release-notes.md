@@ -8,7 +8,7 @@ status: "published"
 
 authors: []
 datePublished: "2026-12-10"
-dateUpdated: "2026-12-13"
+dateUpdated: "2026-12-18"
 
 featured: false
 
@@ -63,7 +63,9 @@ The first update of the portal. It moves the search to the first complete search
 
 **Privacy.** The searches and the requests of the MCP server are now kept with the hour in which they were made, no longer the minute. See the [privacy statement](/pages/footer/privacy.md).
 
-**Known limitations.** Mentions of organisations are hardly linked to their records, so a picked organisation finds few documents: search an organisation by name instead. Some ships of one source (the Leenstra data) are linked under another identifier than their record has, and are not found by picking them. See [Searching](/pages/learn-get-started/searching-browsing/searching.md#what-a-search-can-and-cannot-tell-you).
+**Known limitations at the release.** Mentions of organisations were hardly linked to their records, so a picked organisation found few documents. Some ships of one source (the Leenstra data) were linked under another identifier than their record has, and were not found by picking them. Both were solved by the update of the search index below.
+
+**Update of the search index (13 to 17 December 2026).** The index `annotated-documents.2026.12.10` was filled again, under the same name and with the same 337,872 documents. Mentions of organisations are now linked to their records: 75 of the 270 organisations are linked in the texts, the Company in 217,937 documents, and a picked organisation finds the mentions that its object card lists. The ships of the Leenstra data are found by picking them. The portal itself did not change. See [Searching](/pages/learn-get-started/searching-browsing/searching.md#what-a-search-can-and-cannot-tell-you) for what is linked and what is not.
 
 ### Version 1.0.0-e (10 December 2026)
 

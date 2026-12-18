@@ -8,7 +8,7 @@ status: "published"
 
 authors: []
 datePublished: "2026-12-10"
-dateUpdated: "2026-12-13"
+dateUpdated: "2026-12-18"
 
 featured: false
 
@@ -130,7 +130,7 @@ Questions that work well:
 
 For some searches the assistant should ask you how to search, because the choice changes what it finds.
 
-**A person, place or ship: by its links only, or by its names as well.** When you ask about a particular person, place, ship, organisation or polity, the assistant can search for the mentions that Globalise has linked to that record, in whatever spelling. This is precise, but the links were made by a computer model: it misses mentions that were not linked and includes some that were linked wrongly. The assistant can also search for the names of the record. That finds mentions that were not linked, but also other people, places or ships with the same name. On 12 December 2026, for example, 72,306 documents had a mention linked to Java, and 79,357 were found when its names were searched as well. Organisations and polities are rarely linked, so for them the names matter most. The server gives the assistant the number of documents for both ways and tells it to ask you which you want. See also [By name or as one known record](/pages/learn-get-started/searching-browsing/searching.md#by-name-or-as-one-known-record).
+**A person, place or ship: by its links only, or by its names as well.** When you ask about a particular person, place, ship, organisation or polity, the assistant can search for the mentions that Globalise has linked to that record, in whatever spelling. This is precise, but the links were made by a computer model: it misses mentions that were not linked and includes some that were linked wrongly. The assistant can also search for the names of the record. That finds mentions that were not linked, but also other people, places or ships with the same name. On 12 December 2026, for example, 72,306 documents had a mention linked to Java, and 79,357 were found when its names were searched as well. Polities are rarely linked, and 195 of the 270 organisations not at all, so for them the names matter most. The server gives the assistant the number of documents for both ways and tells it to ask you which you want. See also [By name or as one known record](/pages/learn-get-started/searching-browsing/searching.md#by-name-or-as-one-known-record).
 
 **Words: as written, or with their spelling variants.** The assistant searches words as written, unless you or it asks for their spelling variants, which come from the same [query expansion](/pages/learn-get-started/searching-browsing/searching.md#spelling-variants-and-query-expansion) as on the search page. Variants can find many more documents, and some of the variants are different words. The answer should say which of the two was used.
 
