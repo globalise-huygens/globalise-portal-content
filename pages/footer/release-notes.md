@@ -8,7 +8,7 @@ status: "published"
 
 authors: []
 datePublished: "2026-12-10"
-dateUpdated: "2026-12-13"
+dateUpdated: "2026-12-18"
 
 featured: false
 
@@ -30,6 +30,40 @@ This page lists the releases of the Globalise portal and the Globalise MCP serve
 ## Globalise portal
 
 The version number of the portal is shown in the footer of every page.
+
+### Version 1.0.2-e (18 December 2026)
+
+The search index was filled again with the organisations linked to their records, and the search says so. This version also has what was added to the portal since version 1.0.1-e.
+
+**Search index.** The index `annotated-documents.2026.12.10` was filled again between 13 and 17 December 2026, under the same name and with the same 337,872 documents. In it:
+
+* mentions of organisations are linked to their records: 75 of the 270 organisations are linked in the texts, the Company in 217,937 documents (5,393 before) and the Heren XVII in 41,994;
+* the ships of the Leenstra data are linked by the identifier of their record;
+* every document has its address on `id.globalise.nl`, and none on the earlier `data.globalise.huygens.knaw.nl`.
+
+**Searching mentions.**
+
+* An organisation that you pick from the suggestions now finds the same mentions as the *References* on its object card, in any spelling, as a person, a place and a ship already did. The card of its pill and the + menu no longer say that few mentions of an organisation are linked.
+* A ship of the Leenstra data is found by picking it.
+* The numbers of documents in the [search guide](/pages/learn-get-started/searching-browsing/searching.md) that are about organisations were counted again.
+
+**Home page.** The video *Introduction to the VOC archives and the Globalise project* is on the home page.
+
+**Viewer and cards.**
+
+* The title of a page names what it shows: the name and type of a record, and for the viewer the document, the scan and the inventory, such as "[Letter, 21 June 1757] · Scan 0365 · Inventory 10390 · Globalise".
+* The viewer has one menu for the highlighting of annotations, with the entities and the events each selected as a whole or one by one. An event that you deselect on one scan no longer hides the other events on the next scan.
+* On a phone, tapping a highlighted word opens its card and keeps it open.
+
+**Search engines.** The portal has a sitemap of its pages, inventories, documents, scans and records, at `/sitemap.xml`.
+
+**Fixes.** The portal kept the data of every page it had served in memory, and so used more and more of it. It no longer does.
+
+**Code.** The code of the portal has a licence (EUPL 1.2) and a citation file, and its README describes the application and how to run it.
+
+**Known limitations.** Not every organisation is linked: 195 of the 270 organisations are linked nowhere in the texts, and about four in ten of the words that are tagged as an organisation are linked to one. Polities are rarely linked. Some persons are linked in the texts to an identifier that has no record. See [Searching](/pages/learn-get-started/searching-browsing/searching.md#what-a-search-can-and-cannot-tell-you).
+
+<!-- Source: globalise-huygens/globalise-research-portal-experimental, PR #96 (decisions 455 and 456 in DECISIONS.md) and the pull requests merged into search-vibe since the tag v1.0.1-e (#84, #88, #90, #91, #92, #93). The numbers were counted on https://search.globalise.nl on 18 December 2026. TODO: confirm the release date when the tag v1.0.2-e is made. -->
 
 ### Version 1.0.1-e (12 December 2026)
 
@@ -63,7 +97,7 @@ The first update of the portal. It moves the search to the first complete search
 
 **Privacy.** The searches and the requests of the MCP server are now kept with the hour in which they were made, no longer the minute. See the [privacy statement](/pages/footer/privacy.md).
 
-**Known limitations.** Mentions of organisations are hardly linked to their records, so a picked organisation finds few documents: search an organisation by name instead. Some ships of one source (the Leenstra data) are linked under another identifier than their record has, and are not found by picking them. See [Searching](/pages/learn-get-started/searching-browsing/searching.md#what-a-search-can-and-cannot-tell-you).
+**Known limitations at the release.** Mentions of organisations were hardly linked to their records, so a picked organisation found few documents. Some ships of one source (the Leenstra data) were linked under another identifier than their record has, and were not found by picking them. Both were solved by the update of the search index in version 1.0.2-e.
 
 ### Version 1.0.0-e (10 December 2026)
 
@@ -81,6 +115,18 @@ The documents were searched in the index `annotated-documents.2026.12.09`.
 <!-- TODO: add the exact launch date, the dated versions of the other search indices, and the version of the transcriptions and models used (see the TODO in pages/research-responsibly/data/production.md). -->
 
 ## Globalise MCP server
+
+### Version 1.0.1 (18 December 2026)
+
+The server tells AI assistants what the search index holds since it was filled again between 13 and 17 December 2026, and two tools ask the search index less.
+
+* **Organisations.** Version 1.0.0 told assistants that organisations and polities are hardly linked, and to search them by name. The server now says that polities are rarely linked, that the large organisations are linked well (the Company in 217,937 documents) and that most other organisations are linked nowhere. `get_record` gives this advice per record, by the number of documents that are linked to it.
+* **Links, or names as well.** The [choice](/pages/learn-get-started/ai-assistant.md#two-choices-to-make) between the links of Globalise alone and the names of a record as well works as before, for every kind of record. For the Company the two are now close: 217,937 documents by its links, 220,551 with its names.
+* **`corpus_statistics`** can also estimate how many mentions are tagged as an organisation, and how many of those are linked to one.
+* **`get_scan`** finds the document of a scan in the table of contents of its inventory. A scan that two documents share names the other document, and an undated document gets the date of its inventory, marked as such.
+* **`get_record` on an inventory** lists its documents in the order of the table of contents, and gives the place of the inventory in the archive.
+
+<!-- Source: globalise-huygens/globalise-mcp, release v1.0.1 of 18 December 2026 (PRs #8, #9, #10 and #11). https://mcp.globalise.nl/healthz reported version 1.0.1 on 18 December 2026. -->
 
 ### Version 1.0.0 (13 December 2026)
 

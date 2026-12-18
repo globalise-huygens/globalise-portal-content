@@ -8,7 +8,7 @@ status: "published"
 
 authors: []
 datePublished: "2026-12-10"
-dateUpdated: "2026-12-12"
+dateUpdated: "2026-12-18"
 
 featured: false
 
@@ -25,7 +25,7 @@ related: ["filters-and-facets", "understanding-results", "bias-and-limitations",
 
 # Searching
 
-<!-- Sources: the search of the experimental portal (globalise-huygens/globalise-research-portal-experimental, branch search-vibe, version 1.0.1-e of 12 December 2026) and its MANUAL.md; glob-portal-infomodel#122 (search design) and #124 (this page). The search runs on the documents index annotated-documents.2026.12.10 (337,872 documents). The numbers on this page were counted on that index on 12 December 2026, without spelling variants. -->
+<!-- Sources: the search of the experimental portal (globalise-huygens/globalise-research-portal-experimental, branch search-vibe, version 1.0.1-e of 12 December 2026) and its MANUAL.md; glob-portal-infomodel#122 (search design) and #124 (this page). The search runs on the documents index annotated-documents.2026.12.10 (337,872 documents). The numbers on this page were counted on that index on 12 December 2026, without spelling variants. The index was written again between 13 and 17 December 2026, with the links to the organisations; what the page says about organisations was counted on 18 December 2026. -->
 
 <!-- TODO: this page describes the new search: the search bar with suggestions, the + menu, the tabs and the query language of glob-portal-infomodel#122. Publish it together with that search. -->
 
@@ -107,7 +107,7 @@ A field can be used in three ways. They answer different questions, so choose on
 
 | You want | You write | It finds |
 | --- | --- | --- |
-| one known person, place, ship or concept | the field, a few letters, and a pick from the suggestions | the mentions that the data links to that record, in any spelling, and nothing else. For a person, a place and a ship these are the mentions listed under *References* on the object card of the record |
+| one known person, place, ship, organisation or concept | the field, a few letters, and a pick from the suggestions | the mentions that the data links to that record, in any spelling, and nothing else. For a person, a place, a ship and an organisation these are the mentions listed under *References* on the object card of the record |
 | a name, whoever it is | `person:swaardecroon`, or `person:swaard*` for every name with a word starting with *swaard* | the word wherever it is tagged as a name of a person, linked to a record or not, in this spelling only |
 | any mention of one kind | `person:*`, `place:*`, `event:*` | every word that is tagged as a person, a place or an event |
 
@@ -128,7 +128,7 @@ Good to know about these fields:
 * **Events are the classes of the event ontology.** `event:` takes one of the 75 classes, such as *Arriving*, *Buying* or *Besieging*, or one of the seven categories, such as `event:"Movement & transport"`, by its English or Dutch label (`event:aankomst`). Dynamic events change a situation, such as *Arriving*; static events are situations that hold for some time, such as *Being at a place*. The + menu lists the two kinds apart for each category. See the [Event ontology](/pages/research-responsibly/data/event-ontology.md).
 * **Appellations are those of the VOC.** `identity:` searches the terms that the VOC used for ethnic and religious groups, such as *Chinees* or *Moor*. They are not how people described themselves. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md).
 * **Polities are found where a word is linked to them.** The texts have no kind of mention for polities, and few words are linked to one. `polity:Mataram` finds the words linked to every polity with that name, or with a dynasty or ruler of that name. For the name as words, write `organisation:Mataram` or `place:Mataram`.
-* **Organisations are hardly linked.** Only a few thousand documents link a mention to the Company or the Heren XVII. A picked organisation finds those few, and its card says so. Search an organisation by name: `organisation:compagnie`.
+* **Not every organisation is linked.** A picked organisation finds the mentions that are linked to it, in any spelling: the Company also where it is written *Comp:e*, the Heren XVII as *Verg. van 17:e*. Of the 270 organisations, 75 are linked in the texts: the Company in two of every three documents, most others in far fewer. About four in ten of the words that are tagged as an organisation are linked to one. For the rest, search by name: `organisation:compagnie`.
 * **Origins are not only people.** `origin:` finds words such as *Javaan*, *Chineesen* and *bengaals*. The data links them to a place, but does not say whether the word is about a person, cloth or a ship. Pick a place after `origin:` to find every such word for that place.
 
 ## Certain documents only
@@ -279,7 +279,7 @@ The query expansion is done by Kweepeer, software developed for Globalise by the
 
 * **The text was read by a computer.** A word that was misread is not found by its correct spelling. Spelling variants, `~1` and wildcards find some misreadings, not all.
 * **Mentions were tagged by a computer.** `place:batavia` finds what the model tagged as a place. It misses mentions that the model did not recognise, and it includes words that the model tagged wrongly. Compare with the plain word, or use `batavia NOT IN place` to see what was left untagged.
-* **Not everything is linked.** A suggestion that you pick finds the mentions that were linked to that record. A person who is mentioned but not linked is found by name only. Few words are linked to a polity, and fewer still to an organisation.
+* **Not everything is linked.** A suggestion that you pick finds the mentions that were linked to that record. A person who is mentioned but not linked is found by name only. Few words are linked to a polity, and 195 of the 270 organisations are linked nowhere in the texts.
 * **The translations were made by a computer** and were not checked. A hit in a translation is not a reading of the source: check the Dutch text.
 * **Some things cannot be searched yet**: a region by its name (use its filter), a quantity or a date that is tagged in the text, and the headers or margins of a page separately.
 * **Nothing found is not proof of absence.** The archive is incomplete, and so is its processing. See [Bias & limitations](/pages/research-responsibly/ethics/bias-and-limitations.md#searching-and-interpreting).
