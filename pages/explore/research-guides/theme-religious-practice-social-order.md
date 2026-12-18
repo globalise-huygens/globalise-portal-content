@@ -20,12 +20,14 @@ hero:
   source: ""
   licence: "CC BY-SA 4.0,"
 
-related: []
+related: ["collection-religious-practice"]
 ---
 
 # Between church and colony
 
 The Dutch Reformed Church and the Dutch East India Company (VOC) were closely connected in their overseas activities. While the Church sought to spread Reformed doctrine and establish lasting Christian communities, the VOC also had to safeguard its commercial interests, diplomatic relations and territorial administration. To coordinate these efforts, several regional church assemblies (classes) appointed deputies for maritime and overseas affairs. Their activities reflected the Dutch Republic’s ambition to expand its global presence and promote Protestantism beyond Europe.
+
+*A collection of documents related to this guide is brought together in [Collection - Religious practice in the VOC territories](/pages/explore/research-guides/collection-religious-practice.md).*
 
 ## Exploring the VOC archives with Globalise
 

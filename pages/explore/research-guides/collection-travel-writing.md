@@ -31,6 +31,8 @@ Experimenting with different search terms can take you to exciting corners of th
 
 This collection gives a taste of the variety of travels occurring in the Globalise corpus. Some of these journeys are included in databases such as the [Atlas of Mutual Heritage](https://www.atlasofmutualheritage.nl/), [MaSS](https://mass.cultureelerfgoed.nl/), and [Dutch Asiatic Shipping](https://resources.huygens.knaw.nl/das/EnglishIntro); using these kinds of tools alongside the Globalise portal (and particularly its dataset of geographical locations) can make interpreting these complex sources a lot easier. For the more routine or everyday instances of travel, consider their historical significance: how important were they in the VOC’s daily operations? And what do they tell us about the experience of those who travelled?
 
+*For an essay about research with these documents (and more), read [The VOC archives as travel writing](/pages/explore/research-guides/travel-writing.md).*
+
 ![First page of a short account detailing the travels of a Chinese man named Tsingh, conveyed verbally to commander Anthoni Ducam](https://id.globalise.nl/hdl:20.500.14722/static/media/collection-travel-writing-1-nl-hana-1-04-02-1648-0393-groot.jpg)
 
 *Short account of the ten-year wandering of the Chinese “adventurer” Tsingh through Ankola (Sumatra, 1701).*

@@ -25,6 +25,8 @@ related: ["collection-travel-writing"]
 
 # The VOC archives as travel writing
 
+*A collection of documents related to this guide is brought together in [Collection - Travel writing from the Indian Ocean World](/pages/explore/research-guides/collection-travel-writing.md).*
+
 ## The path untrod?
 
 “The traveller sighs and steams upon the path untrod.”[^1] No one like the great poet Joost van den Vondel to render the hardships faced by those who travelled under the Dutch East India Company (VOC). Line by line, Van den Vondel’s poem dissuades readers from travelling, instead encouraging them to discover the world by leafing through the cartographic monolith it prefaced, Joan Blaeu’s *Atlas Maior* (1664).
@@ -64,8 +66,6 @@ Another way to find more quotidian forms of travel is to combine different searc
 ![Second page of a complaint to governor Laurens Pit by Carrieenra (?), inhabitant of Nagapattinam, regarding his wrongful imprisonment (1690).](https://id.globalise.nl/hdl:20.500.14722/static/media/travel-writing-5-nl-hana-1-04-02-1508-0765-groot.jpg)
 
 *Fig. 4. Complaint by a koelie, who travelled to see his friends, but found his journey interrupted by a one-armed man (Nagapattinam, 1690).*
-
-For more tips on how to find travel writing in the Globalise portal, see our [collection](https://globalise.nl/content/collection-travel-writing) on the subject.
 
 ## From voyage to visit: new ventures into the archives
 
