@@ -20,7 +20,7 @@ hero:
   source: "Rijksmuseum Collection, RP-P-1936-40."
   licence: "CC 0."
 
-related: []
+related: ["theme-religious-practice-social-order"]
 ---
 
 # Religious practice in the VOC territories
@@ -36,6 +36,8 @@ To find the relevant documents, I used several keywords, for example: ‘religie
 A useful tip for advanced searching is to extract words from the text of your search results that are relevant to your research topic. For instance, ‘Portugese\*’ might lead you to terms like ‘Christenen’ and ‘nederduijtsche’.
 
 When using the search function in the VOC archives, please be aware that colonial officials used words and expressions that may be considered offensive today. Furthermore, it is now possible to gain greater insight into the activities of representatives of the Reformed Church. The correspondence between ministers in Cochin (and elsewhere in the East Indies) and the Dutch Republic has been largely digitized and is searchable online, for example through the website of [the Amsterdam City Archives](https://archief.amsterdam/inventarissen/details/379).
+
+*For an essay about research with these documents (and more), read [Between church and colony: Religious practice and social order in VOC Cochin (1670)](/pages/explore/research-guides/theme-religious-practice-social-order.md).*
 
 ![Table of contents of Tweede boek: Westerkwartieren, Batavia, Kaap de Goede Hoop 1671](https://id.globalise.nl/hdl:20.500.14722/static/media/collection-religious-practice-1-nl-hana-1-04-02-1274-0005-groot.jpg)
 

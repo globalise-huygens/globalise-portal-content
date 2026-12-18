@@ -25,7 +25,7 @@ related: ["explore"]
 
 # Research guides
 
-Research guides show how Globalise can be used in practice. Some start from a category of material, such as persons, places, ships or commodities, and explain what can be found and how to search it. Others start from a historical field or question, such as environmental history or the history of slavery, and show which data, searches and documents can help.
+Research guides show how Globalise can be used in practice. They were written by researchers who used Globalise in their research. There are two kinds. Most guides are essays. Each starts from a historical question, such as what the VOC meant by amok, how Asian subjects fared in Company courts, or what the Company's records can and cannot tell us about the history of Maluku. It then walks through the searches, documents and pitfalls involved, with references for further reading. Guides with Collection in the title are shorter and start from the documents. Each is a small, annotated selection of sources on one subject, such as New Netherland, religious life in Cochin or travel writing, together with the search terms used to find them. Each collection is a companion to an essay by the same author, so you can read the argument and then go straight to the documents behind it.
 
 ## Guides
 

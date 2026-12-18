@@ -31,6 +31,8 @@ References to New Netherland (located in present-day New York State and surround
 
 2.  Be aware: ["Nieu Amsterdam"](https://globalise.nl/search?q=%22Nieu%20Amsterdam%22) will give many results (25 documents), all related to a ship with the same name.
 
+*For an essay about research with these documents (and more), read [Oceanic connections: Globalise and the Dutch Atlantic world](/pages/explore/research-guides/theme-new-netherland.md).*
+
 ## Tips for using this collection
 
 For further background reading see for an introduction to the Dutch Atlantic Empire:
