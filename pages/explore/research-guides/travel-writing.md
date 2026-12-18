@@ -1,6 +1,6 @@
 ---
 title: "The VOC archives as travel writing"
-subtitle: "From voyage to visit"
+subtitle: 
 summary: "Reading the VOC archives as travel writing can help to uncover different travels and travellers, furthering our understanding of the reality of living in the colonial world."
 type: "theme"
 slug: "theme-travel-writing"
@@ -37,7 +37,7 @@ For a long time, our understanding of what it was like to travel under the VOC w
 
 The contents of the *Overgekomen Brieven en Papieren* (OBP; in English the Copied Letters series), the collection forming the source base for the Globalise portal, is exceptionally varied: daily registers, journals, reports, and letters are all contained within a single corpus. Yet travel permeates them all, root and branch. From Governor-General to ‘simple’ soldier: as strangers in foreign lands, the lives of virtually all Company members were marked by their mobility. The archives that they left behind serve as a testament to how they chose to document the world they traversed.
 
-However, the wealth of the Globalise portal should not obscure the fact that it provides access only to a portion of the VOC archives. Fittingly, travel journals have been particularly prone to archival scattering. For example, while Jacob Keijser’s account of the Dutch embassy to the Chinese emperor (1655-1657) is included in the portal as part of the OBP [link to collection page](https://globalise.nl/content/collection-travel-writing), his travel companion Johan Nieuhof’s manuscript journal is not (see header image above), and neither is his best-selling publication *Het Gezantschap* (1665). These sources only reach their full analytical potential when read together and against others – and when acknowledging that even then, archival biases remain.
+However, the wealth of the Globalise portal should not obscure the fact that it provides access only to a portion of the VOC archives. Fittingly, travel journals have been particularly prone to archival scattering. For example, while [Jacob Keijser’s account of the Dutch embassy to the Chinese emperor (1655-1657)](https://globalise.nl/content/collection-travel-writing) is included in the portal as part of the OBP, his travel companion Johan Nieuhof’s manuscript journal is not (see header image above), and neither is his best-selling publication *Het Gezantschap* (1665). These sources only reach their full analytical potential when read together and against others – and when acknowledging that even then, archival biases remain.
 
 Even in cases where travel accounts have been isolated from the corpus, the Globalise portal can serve as an effective tool to reconstruct their afterlife. For example, the journal of Simon van der Stel’s expedition to Namaqualand (1685-6) has ended up in Dublin (fig. 1), with some sketches allegedly kept in Berlin and Cape Town.[^2] Still, the journey has left significant ripples throughout the OBP, with company officials making reference all the way up to at least 1762 (fig. 2). Studying these references will shed a light on the impact these kinds of expeditions had on the VOC’s operations.
 
