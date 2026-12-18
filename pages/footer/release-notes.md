@@ -126,7 +126,7 @@ The server tells AI assistants what the search index holds since it was filled a
 * **`get_scan`** finds the document of a scan in the table of contents of its inventory. A scan that two documents share names the other document, and an undated document gets the date of its inventory, marked as such.
 * **`get_record` on an inventory** lists its documents in the order of the table of contents, and gives the place of the inventory in the archive.
 
-<!-- Source: globalise-huygens/globalise-mcp, release v1.0.1 of 18 December 2026 (PRs #8, #9, #10 and #11). On 18 December 2026, 17:00 UTC, https://mcp.globalise.nl/healthz still reported version 1.0.0: TODO, confirm that 1.0.1 is running before this page is published. -->
+<!-- Source: globalise-huygens/globalise-mcp, release v1.0.1 of 18 December 2026 (PRs #8, #9, #10 and #11). https://mcp.globalise.nl/healthz reported version 1.0.1 on 18 December 2026. -->
 
 ### Version 1.0.0 (13 December 2026)
 
